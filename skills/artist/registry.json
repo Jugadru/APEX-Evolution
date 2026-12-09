@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 138,
+    "SCOPED": 141,
     "PRELIMINARY": 40,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 23,
-    "OPEN": 7
+    "NEGATIVE_CONTROL": 24,
+    "OPEN": 8
   },
   "records": [
     {
@@ -4101,6 +4101,101 @@
         "sha": "14382e44091f2fe91bc83d271d558c3548490307",
         "path": "docs/critic-08-human-review-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/14382e44091f2fe91bc83d271d558c3548490307/docs/critic-08-human-review-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC081-01",
+      "title": "Bidirectional sampled surface correspondence",
+      "status": "SCOPED",
+      "tags": [
+        "surface",
+        "shape",
+        "identity"
+      ],
+      "evidence": "192/192 historic cases; 44/44 new vs 28/44 previous, 16 recovered errors.",
+      "limits": "Registered roles, finite sampling and budgets; open winding not certified; no universal tolerance.",
+      "reuse": "Combine sampled point-to-triangle distance in both directions with position, extent and closed orientation checks; preserve abstentions.",
+      "source": {
+        "pr": null,
+        "sha": "ddc12837e33776ecacfe0472a1b8a8852dad84cc",
+        "path": "docs/critic-081-semantic-perception-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ddc12837e33776ecacfe0472a1b8a8852dad84cc/docs/critic-081-semantic-perception-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC081-02",
+      "title": "Directed functional interface constraints",
+      "status": "SCOPED",
+      "tags": [
+        "anatomy",
+        "interface",
+        "orientation"
+      ],
+      "evidence": "24/24 original registered port tests; 12/12 extra vs 4/12 scalar only.",
+      "limits": "Abstract known ports, not extraction or physical function.",
+      "reuse": "Check relative displacement vector and axis orientation; do not infer fit or flow from gap magnitude.",
+      "source": {
+        "pr": null,
+        "sha": "ddc12837e33776ecacfe0472a1b8a8852dad84cc",
+        "path": "docs/critic-081-semantic-perception-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ddc12837e33776ecacfe0472a1b8a8852dad84cc/docs/critic-081-semantic-perception-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC081-03",
+      "title": "Fixed-camera regional visibility",
+      "status": "SCOPED",
+      "tags": [
+        "visibility",
+        "review",
+        "region"
+      ],
+      "evidence": "216 comparisons; median removal .023545% global / 2.999021% local at 640²; exact duplicates zero in 72 comparisons.",
+      "limits": "Different image denominators; occlusion; not saliency, gaze or PBR.",
+      "reuse": "Use registered close-ups plus multiple views; retain geometric failures even if visually invisible.",
+      "source": {
+        "pr": null,
+        "sha": "ddc12837e33776ecacfe0472a1b8a8852dad84cc",
+        "path": "docs/critic-081-semantic-perception-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ddc12837e33776ecacfe0472a1b8a8852dad84cc/docs/critic-081-semantic-perception-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC081-04",
+      "title": "Open-winding and thin-axis counterexamples",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "shape",
+        "orientation",
+        "negative"
+      ],
+      "evidence": "Open reversed square passes; external 5/6 initially, longest-axis post-hoc 2/2. Identity residual on BMW .0001866 normalized.",
+      "limits": "Digital normalized coordinates, no industrial scale; finite surface samples; winding only for closed meshes.",
+      "reuse": "Do not equate percentage compression with absolute distance; test open normals, numerical stability, and certified bounds.",
+      "source": {
+        "pr": null,
+        "sha": "ddc12837e33776ecacfe0472a1b8a8852dad84cc",
+        "path": "docs/critic-081-semantic-perception-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ddc12837e33776ecacfe0472a1b8a8852dad84cc/docs/critic-081-semantic-perception-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC081-05",
+      "title": "Native and independent artistic qualification",
+      "status": "OPEN",
+      "tags": [
+        "native",
+        "human",
+        "validation"
+      ],
+      "evidence": "17/17 GLB triangle-count matches each engine; 123 software tests; no human responses.",
+      "limits": "Optical equivalence, actual saliency, external corpus and autonomous anatomy remain unqualified.",
+      "reuse": "Keep prior technical gates and DV26/DV29 open; do not promote.",
+      "source": {
+        "pr": null,
+        "sha": "ddc12837e33776ecacfe0472a1b8a8852dad84cc",
+        "path": "docs/critic-081-semantic-perception-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ddc12837e33776ecacfe0472a1b8a8852dad84cc/docs/critic-081-semantic-perception-skills.md"
       }
     }
   ]
