@@ -43,3 +43,7 @@ For a new session: fetch this file and ARTISTIC_MEMORY.md from the documented br
 - Allocate control faces by geometric features instead of uniform parameter intervals when the anatomy warrants it. A known parameterization experiment is not general retopology.
 - Repair using independently justified masks and undamaged samples; never claim blind correction merely because an analytic ground truth is recovered.
 - A calibrated camera in a digital scene does not establish real-world scale. Record reference units, camera setup, training/validation separation, and uncertainty. DV26 industrial and DV29 independent art review are still open. Use the latest section of ARTISTIC_MEMORY.md, not just its initial roadmap.
+
+
+## Additional caution — DV30-RES
+When using graph-distance brushes, do not infer accuracy from zero leakage or increasing vertex density alone. Fixed edge directions can retain substantial directional error even on a flat panel. Measure support undercoverage, maximum and RMS deviation against a known metric at multiple resolutions; keep failed candidates. Read DV30-DIR and DV30-RES together. Respect mesh barriers and validate intrinsic paths, especially on curved or folded surfaces.
