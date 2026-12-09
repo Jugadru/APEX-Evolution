@@ -172,3 +172,7 @@ Complemento a DV30 e DV30-DIR. [Experimento, critérios e reprodução](docs/dv3
 
 ## APEX Shape Language — ASL-OPS-01–14 (2026-12-09)
 [Operational cards and checkpoint hashes](docs/asl-02-06-operational-skills.md). 14 additional records (10 scoped, 3 negative controls, 1 open). Five archive CRC checks and 420 manifest entries verified. Historical 78 distinct Python methods and native logs recovered; no fresh model tests. Preserve ASL 0.1 migration, global safety, industrial reference and independent art gates; no production or weight changes.
+
+
+## Leonardo DV37–39 — 2026-12-09
+[Scoped evidence, protocol, limits and reproduction](docs/leonardo-dv37-39.md). 53/53 historical artifact verification tests, 8/8 new, 24/24 native GLB imports per engine, 3 diagnostic renders. DV37 vector ARAP reduces relative edge strain under hard anchors; DV38-PLANE supplies a swept gap bound only against a fixed plane, with full penetrating requests rejected; DV39 transports registered residuals in local frames. All three cataloged with immutable provenance; no general self-contact, artistic or production certificate. DV36 earlier evidence recovered, not rerun. DV26/DV29 and DV40–45 remain open. No merge.
