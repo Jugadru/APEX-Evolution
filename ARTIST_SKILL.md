@@ -106,3 +106,7 @@ Recover [CRITIC082-01–05](docs/critic-082-surface-integrity-skills.md). Compar
 
 ## CRITIC 0.8.3 — causal and safety discipline
 Recover [CRITIC083-01–07](docs/critic-083-causal-safety-skills.md). Use trusted indexed orientation, exact encoded-coordinate predicates and independent separation witnesses where their scope fits. Compare authorized paths on copies, require target attainment and every declared obstacle check, abstain on missing evidence or budget. Never infer solid clearance from disjoint surfaces, or causal learning from known-path tests. Preserve DV26/DV29, optics and production gates.
+
+
+## CRITIC 0.8.4 — volumetric and reconstruction discipline
+Recover [CRITIC084-01–07](docs/critic-084-volumetric-reconstruction-skills.md). Validate occupied-shell intent, topology and surface contacts before parity; separate swept regularity from pairwise clearance. Reconstruct only from observed data and explicit priors with hard anchors; preserve failed hidden-feature ambiguity and acquire observations or abstain. Do not claim general ARAP, CSG, physical wall gauge or full safety from these fixtures. DV26/DV29, optical and production gates remain open.
