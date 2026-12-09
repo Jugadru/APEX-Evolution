@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "3370d9f216f3885ad033fc6f34b73681087c0774",
+  "snapshot": "79d458faa441ef70c1e5123290b23cec082a0f8d",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls."
   },
   "counts": {
-    "SCOPED": 304,
-    "PRELIMINARY": 64,
+    "SCOPED": 309,
+    "PRELIMINARY": 65,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 81,
+    "NEGATIVE_CONTROL": 82,
     "OPEN": 9
   },
   "records": [
@@ -9119,6 +9119,146 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/71d0cfb8c07e9e41e70b52f97f03abe92ec8f29d/docs/leonardo-dv43-45.md"
       },
       "reuse": "Review frozen protocol, evidence, scope and counterexamples. Verify compatible fresh cases before use. No production promotion."
+    },
+    {
+      "id": "GE-OPS-38",
+      "title": "Localized two-jet-preserving octagon fairing",
+      "tags": [
+        "boundary",
+        "g2",
+        "fairing",
+        "corner"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03H: F=B+T(O-B), T product of clamped quintic or rational distance factors with zero two-jets at edge. 14 width evaluations; compact w=.2 drift .007028723, rational .1 .007855787; compact .075 .001136123 sampled and .001131821 fresh 5000 probes, G2 1.093e-12, corner .004686416, tess reserve .000047763. All pass existing .01/.005/.001 gates.",
+      "limits": "Exposed octagon graph, same G redesigned boundary s=.5, staged discrete width selection not global free boundary optimization. Original visual ripples persist; no global curvature/tessellation certificate.",
+      "source": {
+        "pr": 4,
+        "sha": "79d458faa441ef70c1e5123290b23cec082a0f8d",
+        "path": "docs/ge03h-integrated-shape-intelligence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/79d458faa441ef70c1e5123290b23cec082a0f8d/docs/ge03h-integrated-shape-intelligence.md"
+      },
+      "reuse": "Keep original and bounded negative; localize changes with two-jet-zero product, audit dense seam, corner, interior and actual mesh. fair_h.py, cert_width_h.py."
+    },
+    {
+      "id": "GE-OPS-39",
+      "title": "Continuous ideal polygon vertical drift bound",
+      "tags": [
+        "interval",
+        "rational",
+        "certificate",
+        "boundary"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03H: width .2 inconclusive 106132 cells, 61099 unresolved. Width .075: 1144 cells, zero unresolved, max accepted outward bound .009979336114878435 <= .01. Convexity/origin proved via exact rational vertices, use nearest-side weight ratios at singular corners.",
+      "limits": "Ideal chart from exact stored polygon vertices and ribbon coeffs, normalized distances rederived; not end-to-end float error, curvature or tessellation proof. IEEE arithmetic assumptions, no general rational network claim.",
+      "source": {
+        "pr": 4,
+        "sha": "79d458faa441ef70c1e5123290b23cec082a0f8d",
+        "path": "docs/ge03h-integrated-shape-intelligence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/79d458faa441ef70c1e5123290b23cec082a0f8d/docs/ge03h-integrated-shape-intelligence.md"
+      },
+      "reuse": "Bound normalized blend weights by min(1,ratio to nearest side), bound each ribbon and compact mask with outward intervals; refine cells, unresolved stays inconclusive. cert_drift_h.py."
+    },
+    {
+      "id": "GE-OPS-40",
+      "title": "Exact bivariate isolated tangency and closed ellipse",
+      "tags": [
+        "intersection",
+        "quadratic",
+        "tangency",
+        "certificate"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03H: complete square for positive-definite rational quadratic difference on shared identity XY chart. 3/3 scoped results: separation min 1e-6; isolated point (3/7,5/11); transverse ellipse min -1/40 with exact projection radii² 3/230,1/115. OCCT reports 0/0/1 lines. Boundary crossing and saddle inconclusive.",
+      "limits": "Only strictly positive definite quadratic height difference with center inside domain and ellipse wholly inside. Zero native lines cannot rule out isolated contact, not full arbitrary SSI or distance certificate.",
+      "source": {
+        "pr": 4,
+        "sha": "79d458faa441ef70c1e5123290b23cec082a0f8d",
+        "path": "docs/ge03h-integrated-shape-intelligence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/79d458faa441ef70c1e5123290b23cec082a0f8d/docs/ge03h-integrated-shape-intelligence.md"
+      },
+      "reuse": "Check common injective chart; exact SPD, minimum and projected extent; separate isolated point vs curve, preserve unresolved cases. contact_h.py."
+    },
+    {
+      "id": "GE-OPS-41",
+      "title": "Directional character-line extraction and abstention",
+      "tags": [
+        "character",
+        "curvature",
+        "perception",
+        "reference"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03H: 289 height observations each, 5 new same-session analytic fixtures, columnwise transverse curvature proxy and DP coherent path both 5/5 classification/localization; three single-crest RMSE .012436/.004524/.009651, reject ambiguous double and flat.",
+      "limits": "Known orientation and small related synthetic family, not true invariant principal-curvature ridge detector, same-session reserves not independent blind benchmark. Both methods same results, no DP advantage established.",
+      "source": {
+        "pr": 4,
+        "sha": "79d458faa441ef70c1e5123290b23cec082a0f8d",
+        "path": "docs/ge03h-integrated-shape-intelligence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/79d458faa441ef70c1e5123290b23cec082a0f8d/docs/ge03h-integrated-shape-intelligence.md"
+      },
+      "reuse": "Use transverse second-difference score, explicit strength/ambiguity abstention; don't invent single guide on multi-crest; verify line localization on known control. character_h.py."
+    },
+    {
+      "id": "GE-OPS-42",
+      "title": "Structural evolution with equal continuous DOF",
+      "tags": [
+        "evolution",
+        "architecture",
+        "character",
+        "negative"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03H: tensor 12 vs guide 9+3 continuous parameters, 18 searches x72=1296 candidates, 77 explicit architecture switches, no gate rejects. Both structural NSGA-II and random pick guide in all 6 searches each. Only one NSGA-II run marginally improves direct fit. New oblique held RMSE .009553/.009446 vs guide .001481/.001552.",
+      "limits": "Separate categorical gene and family-specific direct seeds; not pure equal-optimizer ranking or arbitrary topology/production. No new structural resume test, old engines preserved. Standalone graph fixtures not G2 network evolution.",
+      "source": {
+        "pr": 4,
+        "sha": "79d458faa441ef70c1e5123290b23cec082a0f8d",
+        "path": "docs/ge03h-integrated-shape-intelligence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/79d458faa441ef70c1e5123290b23cec082a0f8d/docs/ge03h-integrated-shape-intelligence.md"
+      },
+      "reuse": "Compare direct fit and random control, record family changes/genealogy/DOF, reserve unseen observations; don't credit evolution for initialization gains. character_h.py."
+    },
+    {
+      "id": "GE-OPS-43",
+      "title": "Adaptive finite rings and hidden-band counterexample",
+      "tags": [
+        "guided",
+        "rings",
+        "sampling",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "GE03H: 3 profiles x 3 methods, 8 stations x6 scalar values each; adaptive pole profile global RMSE 2.055e-6 vs uniform 2.545e-4, nested 5.308e-6. 8/9 old numeric/sampled mesh pass. Hidden-band adaptive tess .00138567 > .001, concentrated reflective ring.",
+      "limits": "Endpoint-roughness selection misses narrow features; finite rings not canonical guided subdivision, no continuous mesh proof. All 9 native imports pass incl. rejected candidate.",
+      "source": {
+        "pr": 4,
+        "sha": "79d458faa441ef70c1e5123290b23cec082a0f8d",
+        "path": "docs/ge03h-integrated-shape-intelligence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/79d458faa441ef70c1e5123290b23cec082a0f8d/docs/ge03h-integrated-shape-intelligence.md"
+      },
+      "reuse": "Count actual acquired data; balance forced pole and outer intervals, preserve hidden-detail/tess failure, use more discriminating acquisition not relaxed gates. rings_h.py."
+    },
+    {
+      "id": "GE-OPS-44",
+      "title": "Nonoverlapping digital chart transfer and visible negative",
+      "tags": [
+        "reference",
+        "automotive",
+        "reflection",
+        "character"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "GE03H: two new isolated side rectangles, 289 train observations each, 4000 native reserved rays after freeze, 12 continuous DOF each. All 4 numeric sampled gates pass; BMW detector abstains, forcing guide worsens both reflection RMSE .292495/.318462→.303199/.329726. Spectral accepts, .334730/.329372→.275247/.272202. 6 native checks and 6 renders.",
+      "limits": "Same licensed digital sources, different nonoverlapping E-side rectangles not blind new vehicle or metrology. BMW original narrow highlight still absent; guide cannot recover all intent. First probe grid failure, first fit import failure and prefreeze rays quarantined.",
+      "source": {
+        "pr": 4,
+        "sha": "79d458faa441ef70c1e5123290b23cec082a0f8d",
+        "path": "docs/ge03h-integrated-shape-intelligence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/79d458faa441ef70c1e5123290b23cec082a0f8d/docs/ge03h-integrated-shape-intelligence.md"
+      },
+      "reuse": "Freeze fitted coefficients before new ray extraction, retain abstention and forced-guide control, evaluate equal DOF and actual normals/reflections; independent art remains open. digital_h.py, reference_h.py."
     }
   ]
 }

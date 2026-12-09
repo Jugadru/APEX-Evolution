@@ -334,3 +334,7 @@ Owner approved close visual study of Ferrari 296 GT3; manufacturer photos studie
 
 ## Leonardo DV43–45 — scoped operator integration (2026-12-09)
 [Evidence, source and reproduction](docs/leonardo-dv43-45.md). 95/95 historical artifact checks, 10/10 new, 9/9 GLBs per engine, five executable operators, four explicit refusals and six numerical exercises passed. Composition of trim and XYZ spline demonstrated on folded skin. Source hashes match local tested files. Independent artistic competency not run; DV26/DV29, general DV38 and broader DV40–42 gates remain open. No promotion or merge.
+
+
+## GE03H Integrated Shape Intelligence — GE-OPS-38–44
+[Seven operational cards and counterexamples](docs/ge03h-integrated-shape-intelligence.md). 1897 prior manifest entries, 132+16 Python, 133+27 Blender geometry checks pass. Octagon joint sampled gates recovered; compact width .075 ideal continuous vertical drift <=.009979336, 1144 cells; wide .2 inconclusive. Exact bivariate isolated tangency/ellipse scoped to SPD shared graph; native missed point. Directional character extraction 5/5 limited fixtures, structural 1296 candidates but direct fit explains gains. Adaptive rings hidden-band tess FAIL, new digital BMW forced guide negative, Spectral improves. 14 diagnostic renders, art still open; no general tessellation/curvature or SSI certificate. GE04/full vehicle blocked, DV26/DV29 open. No assets, merge, production or weights changed.

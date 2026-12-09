@@ -582,3 +582,17 @@ Recover [AM-060–066](../../docs/memory-14-rev6-semantic-skills.md) for dense l
 | DV45-ART-GATE | Independent industrial artistic competence | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/71d0cfb8c07e9e41e70b52f97f03abe92ec8f29d/docs/leonardo-dv43-45.md) |
 
 [Executable library](../../experiments/leonardo_dv43_45/operators.py) and [helpers](../../experiments/leonardo_dv43_45/prior_operators.py). Scoped integration PASS; independent artistic competence remains open. The rule router is not learned or universal.
+
+
+## GE03H Integrated Shape Intelligence
+[Operational evidence](../../docs/ge03h-integrated-shape-intelligence.md). Current totals in registry.json; no promotion or merge.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| GE-OPS-38 | Localized two-jet-preserving octagon fairing | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/79d458faa441ef70c1e5123290b23cec082a0f8d/docs/ge03h-integrated-shape-intelligence.md) |
+| GE-OPS-39 | Continuous ideal polygon vertical drift bound | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/79d458faa441ef70c1e5123290b23cec082a0f8d/docs/ge03h-integrated-shape-intelligence.md) |
+| GE-OPS-40 | Exact bivariate isolated tangency and closed ellipse | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/79d458faa441ef70c1e5123290b23cec082a0f8d/docs/ge03h-integrated-shape-intelligence.md) |
+| GE-OPS-41 | Directional character-line extraction and abstention | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/79d458faa441ef70c1e5123290b23cec082a0f8d/docs/ge03h-integrated-shape-intelligence.md) |
+| GE-OPS-42 | Structural evolution with equal continuous DOF | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/79d458faa441ef70c1e5123290b23cec082a0f8d/docs/ge03h-integrated-shape-intelligence.md) |
+| GE-OPS-43 | Adaptive finite rings and hidden-band counterexample | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/79d458faa441ef70c1e5123290b23cec082a0f8d/docs/ge03h-integrated-shape-intelligence.md) |
+| GE-OPS-44 | Nonoverlapping digital chart transfer and visible negative | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/79d458faa441ef70c1e5123290b23cec082a0f8d/docs/ge03h-integrated-shape-intelligence.md) |
