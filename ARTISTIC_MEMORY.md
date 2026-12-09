@@ -315,3 +315,7 @@ Owner approved visual refinement, explicitly criticized toy-like graphical style
 
 ## ASL 0.6.1-C REV1 — sculptural anatomy
 [Five new scoped cards and counterexamples](docs/asl-061c-rev1-sculptural-anatomy.md). 114 prior + 13 new Python verification methods, 20 native imports, 6 protected parts byte-identical. Semantic partition fixes seat coverage; 4 mm reserved normal FAIL, final 3 mm passes two additional probe sets. Curved section loft and Bezier cups, 28 static CAD and 26 axial envelope readback queries zero volume overlap. Exact stored self-contact in 5 meshes only. No optical, full assembly DSL, independent artistic or production approval. Preserve DV26/DV29 and earlier failures.
+
+
+## Endurance REV9 — topology-preserving correspondence (2026-12-09)
+[END-OPS-31–35](docs/endurance-g32-rev9-topology-correspondence-skills.md). Exact dyadic original UV domain audits, 646771 overlap candidates zero positive area overlaps, 384/384 within-chart hard joins per LOD preserved. Rational inclusion recovers 439 missing, 537228 native point outcomes pass separate UV interpolation target; 19892 fail historical nearest. Homogeneous bypass and conservative cone experiments rejected for new screen failures. Exact fragment bit readback confirms four BVH-active failures; canonical edge distances reduce 3138→2270 failures in 13522 queries, not promoted. Native geometry/clearance and historical Factory regressions rerun, prior gates remain. No weight update or production.

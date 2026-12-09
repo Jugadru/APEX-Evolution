@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "3395f1568221f434b8289cad7c75002a477a1b78",
+  "snapshot": "d9d68b29bb420fb41760d88279f9d48430d768c6",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only."
   },
   "counts": {
-    "SCOPED": 289,
+    "SCOPED": 292,
     "PRELIMINARY": 62,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 77,
+    "NEGATIVE_CONTROL": 79,
     "OPEN": 8
   },
   "records": [
@@ -8678,6 +8678,106 @@
         "path": "docs/asl-061c-rev1-sculptural-anatomy.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/3395f1568221f434b8289cad7c75002a477a1b78/docs/asl-061c-rev1-sculptural-anatomy.md"
       }
+    },
+    {
+      "id": "END-OPS-31",
+      "title": "Exact dyadic UV-domain and hard-seam preservation",
+      "tags": [
+        "uv2",
+        "topology",
+        "seams",
+        "exact-predicates"
+      ],
+      "status": "SCOPED",
+      "evidence": "Original pre-adaptive UV2: 166/166 oriented boundaries, exact signed/absolute areas, connected component counts and Euler characteristics equal per LOD. 646771 global AABB candidate pairs tested with exact integer separating axes, zero positive overlaps. 384 within-chart normal discontinuity edges preserve exact UV keys and both endpoint normal pairs per LOD.",
+      "limits": "Stored planar UV domains only; no general 3D bijection, arbitrary chart topology, continuous mechanics or semantic fidelity. Distinct 3318 hard 3D edge count.",
+      "source": {
+        "pr": 4,
+        "sha": "d9d68b29bb420fb41760d88279f9d48430d768c6",
+        "path": "docs/endurance-g32-rev9-topology-correspondence-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d9d68b29bb420fb41760d88279f9d48430d768c6/docs/endurance-g32-rev9-topology-correspondence-skills.md"
+      },
+      "reuse": "Audit directed incidence, exact dyadic areas, global overlap and hard seam keys separately; preserve source domains and decoded native validation."
+    },
+    {
+      "id": "END-OPS-32",
+      "title": "Rational boundary fallback in chart correspondence",
+      "tags": [
+        "uv2",
+        "barycentric",
+        "projection",
+        "precision"
+      ],
+      "status": "SCOPED",
+      "evidence": "Recovered 439 previously unresolved points in 358152 old changed-face queries with exact rational inclusion; fresh 179076 queries all resolved, 14446 exact fallbacks. Godot canvas with supplied face ID and weights: 537228/537228 within 1 degree of source UV interpolation, max .00148292524 degrees.",
+      "limits": "Fast interior GEOS lookup floating; no spatial mapping, semantic oracle, or full production integration. Historical nearest reference still fails 19892/537228, max 89.99912573 degrees; separate target.",
+      "source": {
+        "pr": 4,
+        "sha": "d9d68b29bb420fb41760d88279f9d48430d768c6",
+        "path": "docs/endurance-g32-rev9-topology-correspondence-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d9d68b29bb420fb41760d88279f9d48430d768c6/docs/endurance-g32-rev9-topology-correspondence-skills.md"
+      },
+      "reuse": "Use exact candidate bounds of low face, normalize rational weights, test inclusion without widening tolerances; retain historical target and no fallback as valid when unresolved."
+    },
+    {
+      "id": "END-OPS-33",
+      "title": "Homogeneous bypass and conservative normal-cone bound",
+      "tags": [
+        "lod",
+        "shader",
+        "normals",
+        "performance"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "140 exact surfaces bypass failed eight pixels across eight old views; 139 after restoring Undertray passed old but four new-view failures. Cone criterion radius <=.49 degrees on source/low normals gives ideal convex angular diameter <=.98 degrees; only 18 surfaces eligible. Old views pass, triangle visits 4672347 to 4666577 (-.12349%). Four failures in 289863 additional pixels occur on BVH-active surfaces.",
+      "limits": "No float-certified cone bound or measured GPU benefit. Exposed views not blind; fresh screen gate FAIL, no promotion.",
+      "source": {
+        "pr": 4,
+        "sha": "d9d68b29bb420fb41760d88279f9d48430d768c6",
+        "path": "docs/endurance-g32-rev9-topology-correspondence-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d9d68b29bb420fb41760d88279f9d48430d768c6/docs/endurance-g32-rev9-topology-correspondence-skills.md"
+      },
+      "reuse": "Do not build a growing exception list from favorable renders; prove a sufficient condition and test new views, distinguish bypass failures from active projection."
+    },
+    {
+      "id": "END-OPS-34",
+      "title": "Exact float-bit fragment readback",
+      "tags": [
+        "renderer",
+        "precision",
+        "qa",
+        "shader"
+      ],
+      "status": "SCOPED",
+      "evidence": "8 nibble passes recover each float32 coordinate with floatBitsToUint. All normal/ID/visit/calibration captures equal preceding runs. 289863 pixels: maximum old position decode error 1.7752772434e-6 m, zero reference shifts >1 degree, four historical and four exact-input failures.",
+      "limits": "Does not establish universal bit-readback correctness or resolve projection. Actual same 2 witness positions repeated across LODs; llvmpipe only.",
+      "source": {
+        "pr": 4,
+        "sha": "d9d68b29bb420fb41760d88279f9d48430d768c6",
+        "path": "docs/endurance-g32-rev9-topology-correspondence-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d9d68b29bb420fb41760d88279f9d48430d768c6/docs/endurance-g32-rev9-topology-correspondence-skills.md"
+      },
+      "reuse": "Check capture masks, palette and equal diagnostics, compare actual input and historical decode without substituting gate."
+    },
+    {
+      "id": "END-OPS-35",
+      "title": "Canonical shared-edge distance reduces but does not eliminate ties",
+      "tags": [
+        "projection",
+        "seams",
+        "precision",
+        "shader"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Godot native point shader canonical endpoint order, cross-product segment distance, direct endpoint distance. 13522 queries: baseline 3138 >1 degree, candidate 2270; 250 ±2 ULP witness grid 124→45; 13272 hard-edge samples 3014→2225. Two original screen witnesses ~90 degrees→.001185/.001015 degrees; worst 126.12394 degrees remains.",
+      "limits": "Candidate not installed spatially; same historical oracle, designed adversarial fixtures not blind. Near-identical closest distances can have orthogonal normals; not universal tie contract.",
+      "source": {
+        "pr": 4,
+        "sha": "d9d68b29bb420fb41760d88279f9d48430d768c6",
+        "path": "docs/endurance-g32-rev9-topology-correspondence-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d9d68b29bb420fb41760d88279f9d48430d768c6/docs/endurance-g32-rev9-topology-correspondence-skills.md"
+      },
+      "reuse": "Canonicalize shared edge arithmetic, retain all hard-edge and float32 counterexamples; resolve independently justified seam semantics and preserve old gates."
     }
   ]
 }

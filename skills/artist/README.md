@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 445 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 450 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -544,3 +544,14 @@ DV40–42 scoped synthetic experiments; arbitrary retopology, broad/semantic def
 | ASL-061CR1-LOFT | Rim-anchored curved housing and Bezier meridian cups | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3395f1568221f434b8289cad7c75002a477a1b78/docs/asl-061c-rev1-sculptural-anatomy.md) |
 | ASL-061CR1-ENVELOPE | Conservative axial service envelopes | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3395f1568221f434b8289cad7c75002a477a1b78/docs/asl-061c-rev1-sculptural-anatomy.md) |
 | ASL-061CR1-ART | Continuous primary lens and remaining assembly art gates | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3395f1568221f434b8289cad7c75002a477a1b78/docs/asl-061c-rev1-sculptural-anatomy.md) |
+
+
+## Endurance REV9 — topology correspondence
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| END-OPS-31 | Exact dyadic UV-domain and hard-seam preservation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d9d68b29bb420fb41760d88279f9d48430d768c6/docs/endurance-g32-rev9-topology-correspondence-skills.md) |
+| END-OPS-32 | Rational boundary fallback in chart correspondence | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d9d68b29bb420fb41760d88279f9d48430d768c6/docs/endurance-g32-rev9-topology-correspondence-skills.md) |
+| END-OPS-33 | Homogeneous bypass and conservative normal-cone bound | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d9d68b29bb420fb41760d88279f9d48430d768c6/docs/endurance-g32-rev9-topology-correspondence-skills.md) |
+| END-OPS-34 | Exact float-bit fragment readback | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d9d68b29bb420fb41760d88279f9d48430d768c6/docs/endurance-g32-rev9-topology-correspondence-skills.md) |
+| END-OPS-35 | Canonical shared-edge distance reduces but does not eliminate ties | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d9d68b29bb420fb41760d88279f9d48430d768c6/docs/endurance-g32-rev9-topology-correspondence-skills.md) |

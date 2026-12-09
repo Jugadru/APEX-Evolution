@@ -200,3 +200,7 @@ Recover [ACA-L-041–045](docs/academy-aca01-r10-skills.md) before arrangement c
 
 ## ASL 061C REV1 — sculpture with protected functional interfaces
 Read [the REV1 skill cards](docs/asl-061c-rev1-sculptural-anatomy.md). Analytic flat seats require conforming tessellation; independent angular probes can reject coarse meshes. Keep rim/back interfaces, evaluate curved CAD sections and service envelopes with declared removed parts. Separate overlap volume, contact, physical sealing and optical behavior. Do not use lower triangle count or opaque Workbench views as artistic proof. Preserve prior gates and no production promotion.
+
+
+## Endurance REV9 — END-OPS-31–35
+Recover [REV9 cards](docs/endurance-g32-rev9-topology-correspondence-skills.md) before chart or seam-sensitive LOD work. Audit dyadic areas, directed boundaries and exact hard-edge keys; use rational inclusion near borders. Distinguish UV-domain correspondence from semantic and historical nearest targets. Validate actual fragment bits, not assumed readback precision; preserve canonical-distance negative control and failed spatial bypasses. Use proven sufficient conditions, not view-specific exception lists. No gate relaxation or automatic production approval.
