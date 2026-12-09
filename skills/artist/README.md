@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 56 records as of 2026-12-09; this is not a collection of 56 independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 78 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
