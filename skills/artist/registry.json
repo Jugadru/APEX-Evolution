@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification."
   },
   "counts": {
-    "SCOPED": 252,
-    "PRELIMINARY": 58,
+    "SCOPED": 257,
+    "PRELIMINARY": 59,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 64,
+    "NEGATIVE_CONTROL": 65,
     "OPEN": 8
   },
   "records": [
@@ -7593,6 +7593,152 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/e9e1a8463e9440de10625595074657acc8bda278/docs/endurance-g32-rev8-seam-provenance-skills.md"
       },
       "reuse": "Bypass projection per proven homogeneous surface; investigate robust mixed-face provenance without global vertex expansion, preserve surface/mesh contract."
+    },
+    {
+      "id": "AM-053",
+      "title": "Shifted local acquisition and residual spline fitting",
+      "status": "SCOPED",
+      "tags": [
+        "acquisition",
+        "R07",
+        "residual",
+        "spectral",
+        "multiresolution"
+      ],
+      "evidence": "R07 development recovery 18961 distinct fit sites +36864 probe sites. Only cell 2,3 refined to 128. Same-node direct cubic, residual cubic, residual quintic dense max .0823664/.0823664/.0497237 mm, all <=.5mm.",
+      "limits": "Higher acquisition budget, known synthetic family, selected via quintic probe residual, not blind transfer or causal memory advantage.",
+      "reuse": "Count fit and probe sites separately, use same-node baselines and denser independently reserved evaluation. Preserve old-budget failure.",
+      "source": {
+        "pr": 4,
+        "sha": "c4bb22bc18a90d9a36fd1400bb99c9c6c26d93a3",
+        "path": "docs/memory-14-rev5-anatomical-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/c4bb22bc18a90d9a36fd1400bb99c9c6c26d93a3/docs/memory-14-rev5-anatomical-skills.md"
+      }
+    },
+    {
+      "id": "AM-054",
+      "title": "Dense reserve exposes hidden reconstruction failure",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "aliasing",
+        "R08",
+        "acquisition",
+        "holdout"
+      ],
+      "evidence": "New compact bump R08 68369 fit sites +36864 probes. 197 global grid passes all 3, 257x257 per-cell reserve fails 1.365/1.365/4.656 mm.",
+      "limits": "Constructed synthetic narrower detail. More samples do not guarantee arbitrary hidden features.",
+      "reuse": "Do not use favorable coarse reserve as global certificate; require independent observations or justified regularity bound, abstain as needed.",
+      "source": {
+        "pr": 4,
+        "sha": "c4bb22bc18a90d9a36fd1400bb99c9c6c26d93a3",
+        "path": "docs/memory-14-rev5-anatomical-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/c4bb22bc18a90d9a36fd1400bb99c9c6c26d93a3/docs/memory-14-rev5-anatomical-skills.md"
+      }
+    },
+    {
+      "id": "AM-055",
+      "title": "Positive rank bound versus chart magnitude",
+      "status": "SCOPED",
+      "tags": [
+        "regularity",
+        "Jacobian",
+        "G2",
+        "metric",
+        "interval"
+      ],
+      "evidence": "Exact rational det/Frobenius and remainder bound for ideal decimal analytic REV4 inner-wall formulas gives .001189423/.000437111 m²; sampled angular .008462666/.002392835 < original .01 FAIL.",
+      "limits": "Rank guarantee only for analytic formula, not exact floating transcendental evaluation or new shell/lips. Normalized chart increases sampled magnitude, not shape.",
+      "reuse": "Retain historical gate, distinguish rank and parameter scale, verify world-frame curvature and actual seams.",
+      "source": {
+        "pr": 4,
+        "sha": "c4bb22bc18a90d9a36fd1400bb99c9c6c26d93a3",
+        "path": "docs/memory-14-rev5-anatomical-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/c4bb22bc18a90d9a36fd1400bb99c9c6c26d93a3/docs/memory-14-rev5-anatomical-skills.md"
+      }
+    },
+    {
+      "id": "AM-056",
+      "title": "Exact UV curve simplicity by rational hull separation",
+      "status": "SCOPED",
+      "tags": [
+        "trim",
+        "Bezier",
+        "rational",
+        "NURBS",
+        "topology"
+      ],
+      "evidence": "Frozen REV3 cubic loops: intake 6 monotone pieces, lamp original 5-piece monotonicity check fails, split into 10 passes; all nonadjacent hulls strictly separated, adjacent hulls separated except endpoint. Crossed bowtie rejected.",
+      "limits": "Simple UV curves only, not 3D injection, exact clipping-domain topology or general CAD B-rep.",
+      "reuse": "Check exact endpoints, monotonicity and convex hull separation; subdivide and abstain when unresolved; validate mapping and coverage separately.",
+      "source": {
+        "pr": 4,
+        "sha": "c4bb22bc18a90d9a36fd1400bb99c9c6c26d93a3",
+        "path": "docs/memory-14-rev5-anatomical-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/c4bb22bc18a90d9a36fd1400bb99c9c6c26d93a3/docs/memory-14-rev5-anatomical-skills.md"
+      }
+    },
+    {
+      "id": "AM-057",
+      "title": "Semantic outlines, integrated flange and protected lens seating",
+      "status": "SCOPED",
+      "tags": [
+        "anatomy",
+        "flange",
+        "lens",
+        "gasket",
+        "cavity"
+      ],
+      "evidence": "Initial 4mm lamp opposing pairs 24/32 unresolved, revised 5mm passes with front flange remaining 11mm. Lens planar band radius .8 to .6 improves projected coverage 86.8639% to 100%; flange-less control 49.13%; native projected coverage remains 100%.",
+      "limits": "Design changed material volume, known synthetic outlines, numerical projected coverage and .5mm intentional air gaps, not gasket contact/sealing or optics.",
+      "reuse": "Protect seating band, compare equal-count control, measure actual decoded geometry, design explicit interfaces instead of material-only detail.",
+      "source": {
+        "pr": 4,
+        "sha": "c4bb22bc18a90d9a36fd1400bb99c9c6c26d93a3",
+        "path": "docs/memory-14-rev5-anatomical-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/c4bb22bc18a90d9a36fd1400bb99c9c6c26d93a3/docs/memory-14-rev5-anatomical-skills.md"
+      }
+    },
+    {
+      "id": "AM-058",
+      "title": "Exact encoded assembly separation and collision control",
+      "status": "SCOPED",
+      "tags": [
+        "intersection",
+        "thickness",
+        "assembly",
+        "Godot",
+        "compression"
+      ],
+      "evidence": "72903 self-contact candidates incl 58400 adjacent, zero improper; 2950400 opposed-layer pairs, 34270 rational separating witnesses >=3mm; 6 pairwise axis gaps min .5mm. All 7 meshes pass decoded safety in both Godot modes; negative lens contacts gasket at 324 triangle pairs in each. Max drift .004970027/.00000910113 mm.",
+      "limits": "Opposed groups exclude joining rims; gasket axial face spacing separately checked. Finite static encoded geometry, not general analytic thickness, motion, optics or vehicle safety.",
+      "reuse": "Certify separation and explicit intended contacts individually, preserve colliding control, rerun actual decoded predicates and audit attributes separately.",
+      "source": {
+        "pr": 4,
+        "sha": "c4bb22bc18a90d9a36fd1400bb99c9c6c26d93a3",
+        "path": "docs/memory-14-rev5-anatomical-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/c4bb22bc18a90d9a36fd1400bb99c9c6c26d93a3/docs/memory-14-rev5-anatomical-skills.md"
+      }
+    },
+    {
+      "id": "AM-059",
+      "title": "Anatomical assembly visual critique",
+      "status": "PRELIMINARY",
+      "tags": [
+        "clay",
+        "zebra",
+        "anatomy",
+        "assembly",
+        "critique"
+      ],
+      "evidence": "6 Cycles CPU views; unshifted assembly source, exploded diagnostic. More elongated lamp, physical flange and cavity but opaque form proxy, generic duct, faceted tips and bunched reflection bands.",
+      "limits": "Same-author critique, no bumper integration, lens optics, mounting, sealing or independent industrial/artistic approval.",
+      "reuse": "Use semantic character lines and actual functional geometry; inspect cross sections, multi-angle clay/reflections; preserve DV26/DV29.",
+      "source": {
+        "pr": 4,
+        "sha": "c4bb22bc18a90d9a36fd1400bb99c9c6c26d93a3",
+        "path": "docs/memory-14-rev5-anatomical-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/c4bb22bc18a90d9a36fd1400bb99c9c6c26d93a3/docs/memory-14-rev5-anatomical-skills.md"
+      }
     }
   ]
 }
