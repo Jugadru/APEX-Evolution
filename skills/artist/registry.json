@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 144,
+    "SCOPED": 149,
     "PRELIMINARY": 40,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 25,
-    "OPEN": 9
+    "NEGATIVE_CONTROL": 26,
+    "OPEN": 10
   },
   "records": [
     {
@@ -4291,6 +4291,139 @@
         "sha": "9d8c8dc9a19f79789ad3b41dcc352ab9514628ec",
         "path": "docs/critic-082-surface-integrity-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/9d8c8dc9a19f79789ad3b41dcc352ab9514628ec/docs/critic-082-surface-integrity-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC083-01",
+      "title": "Registered curved orientation",
+      "status": "SCOPED",
+      "tags": [
+        "orientation",
+        "surface",
+        "provenance"
+      ],
+      "evidence": "21/21 states and 4/4 connected fold supplement; old sampled comparator 13/21.",
+      "limits": "Trusted lineage and same triangle membership, float cosine; not arbitrary surface matching.",
+      "reuse": "Preserve 5 degree gate, abstain on unknown lineage, check shape and topology separately.",
+      "source": {
+        "pr": null,
+        "sha": "083528ad751862579a161b8fd22c71115ed3fa45",
+        "path": "docs/critic-083-causal-safety-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/083528ad751862579a161b8fd22c71115ed3fa45/docs/critic-083-causal-safety-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC083-02",
+      "title": "Rational distance and BMW numerical diagnosis",
+      "status": "SCOPED",
+      "tags": [
+        "distance",
+        "numerics",
+        "reference"
+      ],
+      "evidence": "120 comparisons max 3.46945e-18 m; BMW self residual .0001865855 vs direct 3.472e-18 and exact selected-face upper witness 3.471e-18.",
+      "limits": "Normalized external coordinates, selected-face upper witness only; no exhaustive general minimum or root cause inside Trimesh.",
+      "reuse": "Use rational encoded-point oracle and direct plane residual; preserve old comparator.",
+      "source": {
+        "pr": null,
+        "sha": "083528ad751862579a161b8fd22c71115ed3fa45",
+        "path": "docs/critic-083-causal-safety-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/083528ad751862579a161b8fd22c71115ed3fa45/docs/critic-083-causal-safety-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC083-03",
+      "title": "Exact encoded surface contacts",
+      "status": "SCOPED",
+      "tags": [
+        "collision",
+        "topology",
+        "geometry"
+      ],
+      "evidence": "12/12 cases and 157/157 independent numerical coplanar controls.",
+      "limits": "Small finite triangles, candidate budget, no solid containment.",
+      "reuse": "Classify indexed shared simplex separately from improper contact; retain coplanar/duplicate negatives.",
+      "source": {
+        "pr": null,
+        "sha": "083528ad751862579a161b8fd22c71115ed3fa45",
+        "path": "docs/critic-083-causal-safety-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/083528ad751862579a161b8fd22c71115ed3fa45/docs/critic-083-causal-safety-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC083-04",
+      "title": "Fixed-orientation swept translation",
+      "status": "SCOPED",
+      "tags": [
+        "ccd",
+        "motion",
+        "clearance"
+      ],
+      "evidence": "20/20 analytic cases, six missed by endpoints, 20/20 submitted certificates.",
+      "limits": "Rigid translations only, conservative 3.01 mm research margin, no arbitrary deformation or rotation.",
+      "reuse": "Require fixed separating-axis witness over whole segment; abstain without proof.",
+      "source": {
+        "pr": null,
+        "sha": "083528ad751862579a161b8fd22c71115ed3fa45",
+        "path": "docs/critic-083-causal-safety-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/083528ad751862579a161b8fd22c71115ed3fa45/docs/critic-083-causal-safety-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC083-05",
+      "title": "Supervised counterfactual path comparison",
+      "status": "SCOPED",
+      "tags": [
+        "repair",
+        "causal",
+        "safety"
+      ],
+      "evidence": "Direct/partial rejected, detour passes; 6/6 declared guard scenarios and 42/42 independent certificate checks.",
+      "limits": "Supplied paths/target/obstacles and authority, no autonomous causal inference.",
+      "reuse": "Compare alternatives on copies, require target and proof for each declared pair, reject or abstain otherwise.",
+      "source": {
+        "pr": null,
+        "sha": "083528ad751862579a161b8fd22c71115ed3fa45",
+        "path": "docs/critic-083-causal-safety-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/083528ad751862579a161b8fd22c71115ed3fa45/docs/critic-083-causal-safety-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC083-06",
+      "title": "Nested solid negative control",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "containment",
+        "collision",
+        "negative"
+      ],
+      "evidence": "Surface audit PASS on nested boxes despite occupied-volume overlap.",
+      "limits": "Specific analytic concentric boxes; no universal containment algorithm.",
+      "reuse": "Never infer solid safety from absence of surface intersection.",
+      "source": {
+        "pr": null,
+        "sha": "083528ad751862579a161b8fd22c71115ed3fa45",
+        "path": "docs/critic-083-causal-safety-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/083528ad751862579a161b8fd22c71115ed3fa45/docs/critic-083-causal-safety-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC083-07",
+      "title": "Integrated safety and independent art",
+      "status": "OPEN",
+      "tags": [
+        "human",
+        "optics",
+        "production"
+      ],
+      "evidence": "21/21 imports per engine, 30/30 native directed readback checks; 159 cumulative unit tests.",
+      "limits": "No optics, arbitrary CCD, containment, industrial/human assessment or default integration.",
+      "reuse": "Preserve DV26/DV29, optical and production blocks; do not promote 0.9.",
+      "source": {
+        "pr": null,
+        "sha": "083528ad751862579a161b8fd22c71115ed3fa45",
+        "path": "docs/critic-083-causal-safety-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/083528ad751862579a161b8fd22c71115ed3fa45/docs/critic-083-causal-safety-skills.md"
       }
     }
   ]
