@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 250 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 255 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -257,3 +257,16 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | DV39 | Local-frame transport of registered residuals | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/398185c0c6597653ca981171929b7196e838ebaa/docs/leonardo-dv37-39.md) |
 
 Full DV38, DV40–45 and DV26/DV29 remain open. DV36 is earlier scoped evidence, not rerun in this checkpoint.
+
+
+## G4 native readiness subskills
+
+| ID | Technique | Status |
+|---|---|---|
+| G4-R01 | Explicit protected-region and source/evaluated UV audit | SCOPED |
+| G4-R02 | Triangulated evaluated copies for tangents | SCOPED |
+| G4-R03 | Isolated per-object UV unwrap and native decoded audit | SCOPED |
+| G4-R04 | Sampled cavity and static door diagnostics | SCOPED |
+| G4-R05 | Read-only native reference density audit | SCOPED |
+
+[Pinned aggregate evidence](https://github.com/Jugadru/APEX-Evolution/blob/860627f98451c80557cfcee62159b18f5fa26da9/docs/g4-readiness-native-revalidation.md). Current total 255: 165 SCOPED, 45 PRELIMINARY, 7 INCONCLUSIVE, 30 NEGATIVE_CONTROL, 8 OPEN. Original G4-OPS parent cards and unresolved gates preserved.
