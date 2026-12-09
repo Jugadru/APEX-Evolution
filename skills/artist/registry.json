@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "3b7426e368c0336f75111d28577ee2085906a258",
+  "snapshot": "902ab67f8c442ed587e5b927113bac034debcd6f",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval and registry checks only; experiment results are historical reports, not rerun in this task."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task."
   },
   "counts": {
-    "SCOPED": 34,
+    "SCOPED": 51,
     "PRELIMINARY": 16,
-    "INCONCLUSIVE": 2,
-    "NEGATIVE_CONTROL": 2,
-    "OPEN": 2
+    "INCONCLUSIVE": 5,
+    "NEGATIVE_CONTROL": 3,
+    "OPEN": 3
   },
   "records": [
     {
@@ -1035,6 +1035,426 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md"
       },
       "reuse": "Recover private checkpoint by documented hash, review DV counterparts and counterexamples, freeze new gates and rerun native validation. No automatic production approval."
+    },
+    {
+      "id": "VISION-REF",
+      "title": "Admissão e proveniência de referências",
+      "tags": [
+        "vision",
+        "reference",
+        "provenance"
+      ],
+      "status": "SCOPED",
+      "evidence": "P01/P11/P17/P23: catálogo de 15 fichas, 9 hashes publicados; importação offline, integridade, duplicatas e lote testados com fixtures sintéticos.",
+      "limits": "0 originais de automóveis admitidos; licença/revisão declaradas não provam identidade física nem sessão.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Registrar configuração, escala, autoria, licença, EXIF, transformações e hashes; separar ajuste/validação/teste por exemplar e sessão, congelar splits e auditar duplicatas."
+    },
+    {
+      "id": "VISION-CAMERA",
+      "title": "Calibração e perspectiva",
+      "tags": [
+        "vision",
+        "camera",
+        "calibration"
+      ],
+      "status": "SCOPED",
+      "evidence": "P02/P12: PnP e distorção sintéticos, tabuleiro 6 vistas de ajuste + 2 reservadas; erro focal máximo 0,0666%, RMS reservado 0,0526 px; 2/2 checks.",
+      "limits": "Sem tabuleiro físico ou calibração real de carro; ID de câmera não autentica pose; affine não prova ortografia.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Fixar intrínsecos, pose, resolução e transformação; homografia só em plano verificado ou rotação pura; nunca deformar carro inteiro para encaixar imagem."
+    },
+    {
+      "id": "VISION-MEASURE",
+      "title": "Landmarks, proporções e identidade",
+      "tags": [
+        "vision",
+        "landmarks",
+        "anatomy"
+      ],
+      "status": "SCOPED",
+      "evidence": "P04/P09/P13: API de extremos semânticos 3D e razão projetada; estados de visibilidade e omissões; teste sintético. Fichas de coupé, endurance, monoposto.",
+      "limits": "Nenhuma dimensão real deduzida de preview; score de identidade não calibrado; anotador HTML browser NOT_RUN.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Coordenada nula para oculto; não converter pixels em metros sem escala verificada; comparar ano, variante e landmarks semânticos por classe."
+    },
+    {
+      "id": "VISION-CRITIC",
+      "title": "Crítica local e silhueta",
+      "tags": [
+        "vision",
+        "critic",
+        "contours"
+      ],
+      "status": "SCOPED",
+      "evidence": "P03/P05/P08/P14: IoU, distâncias simétricas de contorno, landmarks, curvas e ROIs; máscaras sintéticas com pequenas falhas e identidade interna diferente; borda de validade não é contorno real.",
+      "limits": "Primeiro fixture monoposto corrigido após execução; não é teste cego. Similaridade global não comprova identidade.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Render na câmera registrada; avaliar cobertura, ausência/excesso, curvas e erros por região; revisar máscara, enquadramento e pose independentemente."
+    },
+    {
+      "id": "VISION-TRI",
+      "title": "Triangulação e incerteza",
+      "tags": [
+        "vision",
+        "multiview",
+        "uncertainty"
+      ],
+      "status": "SCOPED",
+      "evidence": "P07/P15: DLT sintético com câmeras conhecidas, 12 pontos reservados e terceira vista; pior erro 8,397 mm, terceira vista 0,573 px; rejeição de baixa paralaxe.",
+      "limits": "Incerteza condicional a ruído 2D; não inclui erro de escala/pose; não é SfM automático.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Exigir cheirality, paralaxe mínima 2 graus, reprojeção máxima 3 px sob protocolo 0.1; validar vista não usada e escala independente."
+    },
+    {
+      "id": "VISION-STEREO",
+      "title": "Estéreo e comparação com GT",
+      "tags": [
+        "vision",
+        "stereo",
+        "depth"
+      ],
+      "status": "SCOPED",
+      "evidence": "P15/P19: Middlebury Motorcycle conhecido; SGBM 87,23% cobertura, 18,27% bad2 incluindo ausências, 4/4; BM 78,40%, 27,02%, 3/4.",
+      "limits": "Não é carro, ROI inclui fundo, profundidade P95 SGBM 217,25 mm; sem generalização.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Comparar no mesmo suporte, penalizar ausência e conservar baseline."
+    },
+    {
+      "id": "VISION-STEREO-FILTER",
+      "title": "Consistência e custo de abstensão",
+      "tags": [
+        "vision",
+        "stereo",
+        "visibility"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "P18/P19: filtro esquerda-direita melhora MAE 1,117→0,977 px mas reduz cobertura 87,23→81,15%; bad2 estrito piora 18,27→23,21%.",
+      "limits": "Não domina SGBM original.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Usar como revisão conservadora, não substituir automaticamente; reportar precisão e cobertura juntas."
+    },
+    {
+      "id": "VISION-MASK",
+      "title": "Segmentação assistida e profundidade",
+      "tags": [
+        "vision",
+        "segmentation",
+        "depth"
+      ],
+      "status": "INCONCLUSIVE",
+      "evidence": "P03/P13/P18: GrabCut assistido + profundidade aumenta IoU entre propostas 91,36→97,10%; fundo 11/16→13/16, primeiro plano 8/10 em pontos manuais.",
+      "limits": "Duas máscaras podem concordar e estar erradas; estante residual e raios incompletos; sem GT semântico independente.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Guardar propostas, revisar oclusões e estruturas finas; não usar estabilidade como acurácia."
+    },
+    {
+      "id": "VISION-VISIBILITY",
+      "title": "Máscara de três estados",
+      "tags": [
+        "vision",
+        "occlusion",
+        "segmentation"
+      ],
+      "status": "SCOPED",
+      "evidence": "P21/P22: fundo/objeto/desconhecido e z-buffer por fonte; 26 sentinelas: 21/5/0 corretos/errados/desconhecidos no baseline, 18/2/6 no filtro.",
+      "limits": "Erro condicional 19,23→10%, estrito 19,23→30,77%; ROI cobertura 83,07%. Visibilidade raster não garante contínua.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Não converter desconhecido em fundo ou acerto; conservar baseline e alternativa seletiva, reportar abstensão."
+    },
+    {
+      "id": "VISION-CURVE",
+      "title": "Curvas de caráter e curvatura assinada",
+      "tags": [
+        "vision",
+        "curves",
+        "character-lines"
+      ],
+      "status": "SCOPED",
+      "evidence": "P05/P24: spline por arco, inflexão e curvatura; círculo analítico erro relativo mediano 0,00695%.",
+      "limits": "Não detecta automaticamente linhas de caráter reais; depende de anotação e orientação.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Diferenciar linha de teto, cintura, vinco, junta e pintura; comparar extremos e curvas em mesmo referencial."
+    },
+    {
+      "id": "VISION-EDGE",
+      "title": "Aparência versus geometria",
+      "tags": [
+        "vision",
+        "reflection",
+        "materials"
+      ],
+      "status": "SCOPED",
+      "evidence": "P06/P25: fixture com pintura fixa, vinco e realce móvel; persistência + variação de normal distingue casos controlados.",
+      "limits": "Normais fornecidas no oráculo; foto única ambígua; não é separação BRDF/semântica geral.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Exigir suporte geométrico, várias iluminações/vistas registradas; normal ausente = desconhecido."
+    },
+    {
+      "id": "VISION-SIFT",
+      "title": "Correspondência multiescala",
+      "tags": [
+        "vision",
+        "matching",
+        "multiview"
+      ],
+      "status": "SCOPED",
+      "evidence": "P19/P26: SIFT recíproco e deduplicado, entrada única 681 úteis vs 1215 em escalas extras; 703 bins comuns MAE 2,511 vs 2,513 px.",
+      "limits": "Cena Motorcycle conhecida; maior cobertura não melhora necessariamente precisão; custo maior.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Comparar GT, suporte comum, reciprocidade e erro epipolar; não tratar contagem de matches como prova de identidade."
+    },
+    {
+      "id": "VISION-TOPO",
+      "title": "Auditoria de estruturas finas",
+      "tags": [
+        "vision",
+        "topology",
+        "negative-space"
+      ],
+      "status": "SCOPED",
+      "evidence": "P27: abertura 3x3 destruiu fixture de 1 componente/1 buraco em 4 componentes/0 buracos; esqueleto 221→126 pixels.",
+      "limits": "Detecta degradação, não recupera automaticamente rodas e suspensões.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Medir componentes, furos, esqueleto e área antes/depois; rejeitar limpeza indiscriminada."
+    },
+    {
+      "id": "VISION-NORMAL",
+      "title": "Estimação de normais estéreo",
+      "tags": [
+        "vision",
+        "normals",
+        "depth"
+      ],
+      "status": "INCONCLUSIVE",
+      "evidence": "P28/P29: centrais 23,295° mediana; planos locais 17,668°; Huber 17,737°; P95 planos 64,459° vs Huber 65,096°.",
+      "limits": "GT derivada de disparidade, não normal física medida; precisão insuficiente; Huber não domina.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Manter planos locais e Huber como candidato; avaliar erros no suporte fixo/comum, cobertura e falhas."
+    },
+    {
+      "id": "VISION-PARTIAL",
+      "title": "Malha parcial sem preenchimento arbitrário",
+      "tags": [
+        "vision",
+        "reconstruction",
+        "uncertainty"
+      ],
+      "status": "INCONCLUSIVE",
+      "evidence": "P28: exportação NPZ local 286705 vértices/558584 triângulos; 2835/505526 faces com GT cruzaram salto >2 px. Intervalo condicional ±2 px: cobertura 93,691% nos avaliáveis.",
+      "limits": "Proteção da disparidade prevista não elimina saltos reais; intervalo não calibrado; malha não redistribuída.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Preservar NaN, lacunas, raster original e calibração; não declarar superfície completa ou precisão física."
+    },
+    {
+      "id": "VISION-PHOTOMETRY",
+      "title": "Fotometria robusta sob luz controlada",
+      "tags": [
+        "vision",
+        "normals",
+        "photometry",
+        "reflection"
+      ],
+      "status": "SCOPED",
+      "evidence": "P29: 4225 pontos, 12 luzes de ajuste + 4 reservadas; mediana 24,2215→0,4376°, P95 42,7274→1,0288°. Blender 5.3 RC Cycles CPU: material misto 19,7523→2,7167°, P95 53,895→4,9402°, 34 EXR incluindo 2 zebras.",
+      "limits": "Modelo Lambertiano robusto, não BRDF geral; resíduo fotométrico misto 0,3510; material sintético, não fotografia de carro.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Câmara fixa, luzes e exposição conhecidas, dados lineares, seleção de inliers; medir normais e luzes reservadas; usar somente domínio compatível."
+    },
+    {
+      "id": "VISION-CURVATURE",
+      "title": "Curvaturas principais de gráfico métrico",
+      "tags": [
+        "vision",
+        "curvature",
+        "surfaces"
+      ],
+      "status": "SCOPED",
+      "evidence": "P30: formas fundamentais e operador de forma; esfera raio 0,5 m erro máximo 0,00015305 m^-1; plano e sela testados.",
+      "limits": "Não é Hessiano cru nem superfície arbitrária dobrada; ruído afeta derivadas.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Verificar escala, orientação, regularidade e domínio; aplicar diagnóstico de continuidade separado."
+    },
+    {
+      "id": "VISION-ZEBRA",
+      "title": "Reflexos zebra como diagnóstico",
+      "tags": [
+        "vision",
+        "reflection",
+        "critic"
+      ],
+      "status": "SCOPED",
+      "evidence": "P31: experimento analítico e 2 renders Blender nativos do cupom com mudança deliberada de inclinação.",
+      "limits": "Faixas dependem de câmera, material, ambiente; não certificam G2/Class-A.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Inspecionar clay, dois eixos de reflexão, vistas e normais; complementar com auditoria matemática."
+    },
+    {
+      "id": "VISION-INTEGRATION",
+      "title": "Integração de normais com lacunas",
+      "tags": [
+        "vision",
+        "reconstruction",
+        "normals"
+      ],
+      "status": "SCOPED",
+      "evidence": "P32: integração de gradientes de gráfico em componentes desconectados; quadrática analítica RMSE 1,31e-10 m após retirar constante de cada componente.",
+      "limits": "Altura absoluta indeterminada; dado ideal, não precisão fotográfica; escala fornecida.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Integrar apenas vizinhos válidos; separar componentes, não preencher buracos; medir erro e resíduos."
+    },
+    {
+      "id": "VISION-HULL",
+      "title": "Visual hull ortográfico conservador",
+      "tags": [
+        "vision",
+        "multiview",
+        "reconstruction"
+      ],
+      "status": "SCOPED",
+      "evidence": "P33: esfera sólida IoU 81,56% (3 vistas) e 90,54% (9); 0 falsos negativos no grid conservador, 8217 voxels de cavidade não recuperados.",
+      "limits": "Silhueta não identifica concavidade interna; voxel sobrevivente não é ocupação comprovada. Perspectiva ainda não implementada neste checkpoint.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Carvar só fundo confirmado com projeção calibrada; desconhecido não exclui; medir excesso, ausências e cavidades."
+    },
+    {
+      "id": "VISION-NEURAL",
+      "title": "SAM/DINOv2/COLMAP e referências reais",
+      "tags": [
+        "vision",
+        "neural",
+        "sfm",
+        "reference"
+      ],
+      "status": "OPEN",
+      "evidence": "P07/P15/P20: dependências e fontes pesquisadas; Torch CPU disponível; 0/15 originais admitidos, SAM/SAM2/DINOv2/COLMAP/PyCOLMAP NOT_RUN.",
+      "limits": "DNS/download bloqueados no histórico; sem pesos verificados, sem benchmark automotivo cego.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Obter arquivos e pesos autorizados, verificar hashes, comparar contra GrabCut/SIFT/SGBM; nunca alegar inferência não executada."
+    },
+    {
+      "id": "VISION-DISCIPLINE",
+      "title": "Memória e critérios de evidência",
+      "tags": [
+        "vision",
+        "qa",
+        "memory"
+      ],
+      "status": "SCOPED",
+      "evidence": "P10/P16: logs, protocolos, casos falhos e manifestos; total histórico 169 unitários e 33 checks, correção de repetição de suíte preservada.",
+      "limits": "Não equivale a competência universal ou novo treinamento; resultados expostos são regressões.",
+      "source": {
+        "pr": 4,
+        "sha": "902ab67f8c442ed587e5b927113bac034debcd6f",
+        "path": "docs/vision-01-024-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
+      },
+      "reuse": "Recuperar checkpoint, verificar manifesto, fixar gates, executar suites em cópia, separar evidência histórica de novos testes e registrar contraexemplos."
     }
   ]
 }

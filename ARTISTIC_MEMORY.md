@@ -138,3 +138,7 @@ Complemento a DV30 e DV30-DIR. [Experimento, critérios e reprodução](docs/dv3
 
 ## G4 practical modeling skills — checkpoint recovery (2026-12-09)
 [Six operational skill cards G4-OPS-01–06](docs/g4-operational-modeling-skills.md) now indexed in skills/artist/registry.json. Three archive CRC checks, 20/20 available manifest entries, and per-object count reconciliation performed in this recovery. Historical G4.2 front geometry comparison 59/59; no native rerun, no new geometry or publication. PRELIMINARY only, preserve limitations and negative evidence. DV26/DV29 remain open. No model weight update.
+
+
+## VISION cross-laboratory memory (0.1–0.2.4)
+[22 searchable cards covering P01–P33, original checkpoint hashes, methods, limits and reproduction](docs/vision-01-024-skills.md). Six local archives reopened and CRC/SHA-256 checked. Historical 169/169 unit tests and 33/33 checks, not rerun in this cataloging task. Native Blender 5.3 RC controlled reflective coupon: normal median 19.7523° → 2.7167° using robust calibrated photometry; not real automotive paint or full inverse BRDF. Preserve SGBM baseline, selective-mask trade-offs, local-plane normal baseline, thin-structure audit and visual-hull cavity counterexample. Real car originals 0/15; 9 hashes pinned, SAM/DINOv2/COLMAP NOT_RUN. DV26/DV29 open. Recover these records before camera-based surface or identity work; do not mistake operational memory for weights or authorization to model a full vehicle. No assets published.

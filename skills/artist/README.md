@@ -85,7 +85,36 @@ Public, versioned technical research catalog. 56 records as of 2026-12-09; this 
 | G4-OPS-05 | Native multi-view critique and density accounting | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 | G4-OPS-06 | Read-only reference anatomy and provenance | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 
-Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 34; PRELIMINARY 16; INCONCLUSIVE 2; NEGATIVE_CONTROL 2; OPEN 2. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
+Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 51; PRELIMINARY 16; INCONCLUSIVE 5; NEGATIVE_CONTROL 3; OPEN 3. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
 
 ## Leonardo handoff
 DV36 / Heat FEM already has scoped reported evidence; recover its source and compare against Steiner/graph methods under identical new gates rather than renumbering or claiming the same work as new. DV26 physical calibrated reference and DV29 independent art remain open. DV37–45 are future research; no automatic promotion. Prioritize vector edits with protected anchors, self-intersection and clearance screening, detail transport in local frames, retopology, independent defect detection/repair and evidence-based selection of operators. Do not construct a full vehicle without authorization.
+
+
+## VISION 0.1–0.2.4 — visual intelligence
+[Detailed evidence, archive hashes and procedure mapping](../../docs/vision-01-024-skills.md). 22 additional cards; historical 169 unit tests and 33 checks, not rerun here. Reuse only within scope.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| VISION-REF | Admissão e proveniência de referências | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-CAMERA | Calibração e perspectiva | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-MEASURE | Landmarks, proporções e identidade | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-CRITIC | Crítica local e silhueta | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-TRI | Triangulação e incerteza | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-STEREO | Estéreo e comparação com GT | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-STEREO-FILTER | Consistência e custo de abstensão | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-MASK | Segmentação assistida e profundidade | INCONCLUSIVE | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-VISIBILITY | Máscara de três estados | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-CURVE | Curvas de caráter e curvatura assinada | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-EDGE | Aparência versus geometria | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-SIFT | Correspondência multiescala | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-TOPO | Auditoria de estruturas finas | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-NORMAL | Estimação de normais estéreo | INCONCLUSIVE | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-PARTIAL | Malha parcial sem preenchimento arbitrário | INCONCLUSIVE | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-PHOTOMETRY | Fotometria robusta sob luz controlada | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-CURVATURE | Curvaturas principais de gráfico métrico | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-ZEBRA | Reflexos zebra como diagnóstico | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-INTEGRATION | Integração de normais com lacunas | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-HULL | Visual hull ortográfico conservador | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-NEURAL | SAM/DINOv2/COLMAP e referências reais | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+| VISION-DISCIPLINE | Memória e critérios de evidência | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
