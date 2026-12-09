@@ -51,3 +51,7 @@ For a new session: fetch this file and ARTISTIC_MEMORY.md from the documented br
 - Match boundary jets when justified, then audit the entire interior: DV28-XYZ-T01 demonstrates a quintic bridge can satisfy endpoint constraints yet fold or approach a singularity.
 - Use comparable cross-section/opening views to expose hidden deformation. A favorable top view is insufficient. DV36 corrected a cropped low-contrast diagnostic camera; both rounds were retained.
 - Record newly verified operational techniques with hypotheses, frozen criteria, source revision, real test evidence, failed candidates, limitations and reproduction. No promotion based on synthetic tests alone. DV26/DV29 remain open. This is external skill memory, not modification of AI model weights.
+
+## Central discovery index
+
+Start at [skills/artist/README.md](skills/artist/README.md) and its [registry.json](skills/artist/registry.json). This catalog links the independent research PRs #5–15 with immutable evidence references, without merging them. Filter by domain and status, inspect original evidence and current gates before reuse. The index is not training memory or proof of general competence. Leonardo must recover the existing DV36 heat study and unresolved DV26/DV29 first.
