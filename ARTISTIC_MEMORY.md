@@ -200,3 +200,7 @@ Complemento a DV30 e DV30-DIR. [Experimento, critérios e reprodução](docs/dv3
 
 ## Surface Mastery 1.4 — sculptural design (2026-12-09)
 [SM14-01–07 evidence](docs/surface-mastery-14-skills.md) indexed in central registry. 47 previous distinct tests preserved and rerun; 10 new, 6/6 native SubD regressions. Four SCOPED, two NEGATIVE_CONTROL, one PRELIMINARY. Parameter deduplication, arch endpoint sampling, anchored longitudinal fairing, folded vector quintic bridge; position/tangent-only seam and poor visual quality despite high density remain negative controls. New body bucks are not production models: material-only glass, no full physical anatomy, calibrated fidelity or artistic certification. Pure Gregory remains FAIL; DV26/DV29 remain open. Local ZIP SHA-256 9dc6ac1658051b5fc37b737d907c77ec3d62c4a767003f7c8cf4b110240a56e6. No weights changed or merge.
+
+
+## Endurance REV6 — geometry-aware projection (2026-12-09)
+[Six new records END-OPS-15–20](docs/endurance-g32-rev6-projection-skills.md): scoped conservative candidate pruning and cross-product barycentric stability; preliminary component provenance; negative controls for microcharts, ray envelopes and expanded vertex buffers. Local package manifest 110/110. No angular screen-space or production approval; 1 degree threshold unchanged. No assets or model weights published/modified.

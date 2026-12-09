@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 279 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 285 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -315,3 +315,15 @@ Full DV38, DV40–45 and DV26/DV29 remain open. DV36 is earlier scoped evidence,
 | SM14-05 | Folded vector quintic bridge | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/825ed19c544b4418bd598d945c96224905738b3e/docs/surface-mastery-14-skills.md) |
 | SM14-06 | Distinct styling network architecture | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/825ed19c544b4418bd598d945c96224905738b3e/docs/surface-mastery-14-skills.md) |
 | SM14-07 | Density is not artistic quality | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/825ed19c544b4418bd598d945c96224905738b3e/docs/surface-mastery-14-skills.md) |
+
+
+## Endurance REV6
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| END-OPS-15 | Component provenance from exact geometry and UV0 keys | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0554f38d7b70729570faf505ff79908374b577bf/docs/endurance-g32-rev6-projection-skills.md) |
+| END-OPS-16 | Conservative local nearest-projection candidates | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0554f38d7b70729570faf505ff79908374b577bf/docs/endurance-g32-rev6-projection-skills.md) |
+| END-OPS-17 | Cross-product barycentric stability in native shader | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0554f38d7b70729570faf505ff79908374b577bf/docs/endurance-g32-rev6-projection-skills.md) |
+| END-OPS-18 | Residual microchart selection and finite-resolution failure | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0554f38d7b70729570faf505ff79908374b577bf/docs/endurance-g32-rev6-projection-skills.md) |
+| END-OPS-19 | Bidirectional ray envelope non-equivalence | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0554f38d7b70729570faf505ff79908374b577bf/docs/endurance-g32-rev6-projection-skills.md) |
+| END-OPS-20 | Spatial analytic preview exposes per-face attribute cost | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0554f38d7b70729570faf505ff79908374b577bf/docs/endurance-g32-rev6-projection-skills.md) |

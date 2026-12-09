@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "825ed19c544b4418bd598d945c96224905738b3e",
+  "snapshot": "0554f38d7b70729570faf505ff79908374b577bf",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded."
   },
   "counts": {
-    "SCOPED": 181,
-    "PRELIMINARY": 46,
+    "SCOPED": 183,
+    "PRELIMINARY": 47,
     "INCONCLUSIVE": 8,
-    "NEGATIVE_CONTROL": 36,
+    "NEGATIVE_CONTROL": 39,
     "OPEN": 8
   },
   "records": [
@@ -5365,6 +5365,124 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/825ed19c544b4418bd598d945c96224905738b3e/docs/surface-mastery-14-skills.md"
       },
       "reuse": "Keep this failure visible; do not promote from the stated partial metrics."
+    },
+    {
+      "id": "END-OPS-15",
+      "title": "Component provenance from exact geometry and UV0 keys",
+      "tags": [
+        "lod",
+        "projection",
+        "provenance"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "Position+UV0 keys and edge connectivity recovered one candidate source component for each of 58688 low faces. 176064 queries: no cross-component nearest selection, zero angular change; 890 distances exceed diagnostic 12 mm.",
+      "limits": "Not true edge-collapse lineage; same-facing regions within connected sheets remain ambiguous. Distances alone are not correctness labels.",
+      "source": {
+        "pr": 4,
+        "sha": "0554f38d7b70729570faf505ff79908374b577bf",
+        "path": "docs/endurance-g32-rev6-projection-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0554f38d7b70729570faf505ff79908374b577bf/docs/endurance-g32-rev6-projection-skills.md"
+      },
+      "reuse": "Preserve explicit original provenance when available; check key collisions and semantic boundaries; treat recovered components as candidates."
+    },
+    {
+      "id": "END-OPS-16",
+      "title": "Conservative local nearest-projection candidates",
+      "tags": [
+        "projection",
+        "bounds",
+        "bvh",
+        "lod"
+      ],
+      "status": "SCOPED",
+      "evidence": "AABB lower bounds and convex upper bounds, followed by separating-axis pruning, matched full same-primitive double BVH in 704256+704256 sampled queries. Index/offset bytes 26765020→9806868; median candidates 60→13.",
+      "limits": "Same numerical nearest oracle, not semantic ground truth; float64 bounds plus 1e-10 m margin are not interval-certified. Max list 2544; no performance certification.",
+      "source": {
+        "pr": 4,
+        "sha": "0554f38d7b70729570faf505ff79908374b577bf",
+        "path": "docs/endurance-g32-rev6-projection-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0554f38d7b70729570faf505ff79908374b577bf/docs/endurance-g32-rev6-projection-skills.md"
+      },
+      "reuse": "Use distance to fixed triangle convexity and normalized axis separation; retain ties; test independent samples and worst-case precision/cost."
+    },
+    {
+      "id": "END-OPS-17",
+      "title": "Cross-product barycentric stability in native shader",
+      "tags": [
+        "shader",
+        "barycentric",
+        "precision",
+        "normals"
+      ],
+      "status": "SCOPED",
+      "evidence": "Godot float32 probe initially failed one of 463 with 12.627° error on narrow triangle; cross-product numerators and relative position evaluation gave zero >1° across 463 repeated and 1894 additional queries, max .001651°.",
+      "limits": "Mesa llvmpipe, point queries, 16-bit output; not universal numerical stability or screen-space/hardware certificate.",
+      "source": {
+        "pr": 4,
+        "sha": "0554f38d7b70729570faf505ff79908374b577bf",
+        "path": "docs/endurance-g32-rev6-projection-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0554f38d7b70729570faf505ff79908374b577bf/docs/endurance-g32-rev6-projection-skills.md"
+      },
+      "reuse": "Avoid subtracting nearly equal Gram products; use consistent cross-product determinant/numerators and local relative arithmetic. Retain thin-triangle regression and test ties/precision independently."
+    },
+    {
+      "id": "END-OPS-18",
+      "title": "Residual microchart selection and finite-resolution failure",
+      "tags": [
+        "microcharts",
+        "residual",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "REV5 252 errors reproduced; 205 from unselected faces. Wider train and adaptive 32/64/128 grid reduced old errors to 19, fresh errors 3896→98 of 704256, max 3.055799°.",
+      "limits": "Old validation is exposed regression. New validation not used for selection; same nearest-surface oracle, not artistic truth. 50977260 raw grid bytes; angular gate still FAIL.",
+      "source": {
+        "pr": 4,
+        "sha": "0554f38d7b70729570faf505ff79908374b577bf",
+        "path": "docs/endurance-g32-rev6-projection-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0554f38d7b70729570faf505ff79908374b577bf/docs/endurance-g32-rev6-projection-skills.md"
+      },
+      "reuse": "Do not increase resolution indiscriminately or tune on holdout. Investigate nearest-region discontinuities; preserve 1° and evaluate new withheld samples."
+    },
+    {
+      "id": "END-OPS-19",
+      "title": "Bidirectional ray envelope non-equivalence",
+      "tags": [
+        "baking",
+        "projection",
+        "ray",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Native Blender ray test 58688 points: 12 mm / 45 degree diagnostic envelope rejected 319 and 218 accepted differed >1° from nearest. 120 mm resolved all but 305 differed >1°.",
+      "limits": "Not a full authored cage or proof nearest is semantically better. Limits diagnostic; no relaxation.",
+      "source": {
+        "pr": 4,
+        "sha": "0554f38d7b70729570faf505ff79908374b577bf",
+        "path": "docs/endurance-g32-rev6-projection-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0554f38d7b70729570faf505ff79908374b577bf/docs/endurance-g32-rev6-projection-skills.md"
+      },
+      "reuse": "Reject as equivalent drop-in. Evaluate authored cages with semantic provenance and independent targets; abstention is not valid baked data."
+    },
+    {
+      "id": "END-OPS-20",
+      "title": "Spatial analytic preview exposes per-face attribute cost",
+      "tags": [
+        "godot",
+        "lod",
+        "render",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "16 native software renders: 152 meshes/166 surfaces per level, 8 silhouette comparisons IoU 1.0. Face-ID duplication increased active vertices 34520→92160 and 33000→83904.",
+      "limits": "No AO integration, screen-space angular oracle, physical GPU or full tangents audit for expanded buffers. Visual differences remain. No production certification.",
+      "source": {
+        "pr": 4,
+        "sha": "0554f38d7b70729570faf505ff79908374b577bf",
+        "path": "docs/endurance-g32-rev6-projection-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0554f38d7b70729570faf505ff79908374b577bf/docs/endurance-g32-rev6-projection-skills.md"
+      },
+      "reuse": "Keep source scene intact. Investigate selective fallback and compact per-face mapping; measure active vertices, texture reads, VRAM and full PBR before promotion."
     }
   ]
 }

@@ -117,3 +117,7 @@ Read [the new ASL evidence](docs/asl-061a-adaptive-trimming.md) before trimming 
 
 ## SM1.4 — styling networks and diagnostic transfer
 Read [SM14-01–07](docs/surface-mastery-14-skills.md). Deduplicate known parameter identities, not arbitrary geometry. Refine where chord audits reveal local arch errors; do not trade artistic quality for excessive density. Protect semantic lines in fairing and reject candidates that violate dimensional gates. A position/tangent match can hide large curvature jumps; vector quintic transfer passed one folded analytic case, not general Gregory. Judge category-specific primary volumes in multiple actual native views, inspect reflection concentrations and physical apertures. A material-only windshield or flat capped buck is not a vehicle. Preserve prior physical assemblies and DV26/DV29. No production or model-weight training.
+
+
+## Endurance REV6 — bounded projection
+Read [END-OPS-15–20](docs/endurance-g32-rev6-projection-skills.md) before LOD detail transfer. Prefer explicit lineage; use convex upper and separating-axis lower distance bounds, retain ties, and verify numerical stability on thin triangles. Do not equate nearest-oracle equality with semantic fidelity, isolated shader tests with all-pixel correctness, or silhouette equality with PBR approval. Preserve the microchart, ray-envelope and vertex-expansion negative controls. Revalidate the original 1 degree and production gates.
