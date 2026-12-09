@@ -204,3 +204,6 @@ Complemento a DV30 e DV30-DIR. [Experimento, critérios e reprodução](docs/dv3
 
 ## Endurance REV6 — geometry-aware projection (2026-12-09)
 [Six new records END-OPS-15–20](docs/endurance-g32-rev6-projection-skills.md): scoped conservative candidate pruning and cross-product barycentric stability; preliminary component provenance; negative controls for microcharts, ray envelopes and expanded vertex buffers. Local package manifest 110/110. No angular screen-space or production approval; 1 degree threshold unchanged. No assets or model weights published/modified.
+
+## MEMORY 1.4 REV3 — Automotive Geometry Kernel
+[AM-038–044](docs/memory-14-rev3-geometry-skills.md) indexed in the central registry. 122 prior checks and 78 imports rerun; 21 new tests, 5 new native meshes, 12 CPU renders. R03 recovered only with greater acquisition budget; R05 remains negative. Curved trim polygonal-domain bounds, vector Hermite bridge, exact nonadjacent triangle tests and oriented post-import correspondence remain scoped. Preserve legacy compression ambiguity and S13/S14/S19 contracts. No independent artist approval, arbitrary CAD/G2/intersection certificate, or promotion.
