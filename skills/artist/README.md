@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 262 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 264 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -284,3 +284,10 @@ Full DV38, DV40–45 and DV26/DV29 remain open. DV36 is earlier scoped evidence,
 | VISION-DEPTH-REAL | Same-source stereo regularization | INCONCLUSIVE | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9d29ce5fba9c05ff3abef88c89a4b52bb8f75460/docs/vision-025-reflective-skills.md) |
 | VISION-PATCH-C2 | Shared boundary jets for metric height patches | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9d29ce5fba9c05ff3abef88c89a4b52bb8f75460/docs/vision-025-reflective-skills.md) |
 | VISION-HULL-PINHOLE | Perspective visual hull with unknown regions | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9d29ce5fba9c05ff3abef88c89a4b52bb8f75460/docs/vision-025-reflective-skills.md) |
+
+
+## Protected cavity transfer
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| MP4-CROWN-T01 | Protected cavity / compact quintic crown transfer | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/49ae4e955b97d5961535ff4b26fd7d4d030d935f/docs/mp427-protected-crown-transfer.md) |
+| MP4-CROWN-N01 | Silhouette gains conceal duct intrusion | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/49ae4e955b97d5961535ff4b26fd7d4d030d935f/docs/mp427-protected-crown-transfer.md) |
