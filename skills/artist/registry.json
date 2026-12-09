@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded."
   },
   "counts": {
-    "SCOPED": 188,
+    "SCOPED": 193,
     "PRELIMINARY": 48,
     "INCONCLUSIVE": 8,
-    "NEGATIVE_CONTROL": 40,
+    "NEGATIVE_CONTROL": 44,
     "OPEN": 8
   },
   "records": [
@@ -5622,6 +5622,178 @@
         "sha": "1e2580f0f3e4366c30b08c09104b3c7ad5c57005",
         "path": "docs/memory-14-rev3-geometry-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/1e2580f0f3e4366c30b08c09104b3c7ad5c57005/docs/memory-14-rev3-geometry-skills.md"
+      }
+    },
+    {
+      "id": "GE07-DIFF-BUDGET",
+      "title": "Reduced direct differential measurement budget",
+      "status": "SCOPED",
+      "tags": [
+        "reconstruction",
+        "differential",
+        "acquisition"
+      ],
+      "evidence": "81 simulated direct measurement sites, 16/16 across four synthetic charts/eight shape-seed pairs; worst extended .50650 mm, .19920 deg, .0912304 /m.",
+      "limits": "Known UV, direct noisy jets, exact anchors; not physical scanning or position-only; exposed historical cases.",
+      "reuse": "Revalidate measurement noise, shape family and equal information budgets; compare both site distributions.",
+      "source": {
+        "pr": 4,
+        "sha": "e166a0a6bb7168e46e9f4a4d2a973a33641758b8",
+        "path": "docs/ge07-differential-multiresolution-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e166a0a6bb7168e46e9f4a4d2a973a33641758b8/docs/ge07-differential-multiresolution-transfer.md"
+      }
+    },
+    {
+      "id": "GE07-DIFF-EST",
+      "title": "Estimated jet counterexample",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "reconstruction",
+        "differential",
+        "noise"
+      ],
+      "evidence": "0/6 from robust local polynomial estimates on same positional scan; worst extended curvature 2.67268 /m.",
+      "limits": "Correlated estimates not independent observations.",
+      "reuse": "Do not transfer direct acquisition approval to estimated jets.",
+      "source": {
+        "pr": 4,
+        "sha": "e166a0a6bb7168e46e9f4a4d2a973a33641758b8",
+        "path": "docs/ge07-differential-multiresolution-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e166a0a6bb7168e46e9f4a4d2a973a33641758b8/docs/ge07-differential-multiresolution-transfer.md"
+      }
+    },
+    {
+      "id": "GE07-THB",
+      "title": "Three-level rectangular truncated spline basis",
+      "status": "SCOPED",
+      "tags": [
+        "THB",
+        "splines",
+        "multiresolution"
+      ],
+      "evidence": "72/36/9 active functions, partition 6.66e-16, rank 117; coarse derivative reproduction max 1.351e-10, exterior sampled jets unchanged.",
+      "limits": "Nested rectangles and dyadic degree-five basis only; no arbitrary adaptive mesh or T-spline proof.",
+      "reuse": "Validate support, rank and reproduction independently before fitting.",
+      "source": {
+        "pr": 4,
+        "sha": "e166a0a6bb7168e46e9f4a4d2a973a33641758b8",
+        "path": "docs/ge07-differential-multiresolution-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e166a0a6bb7168e46e9f4a4d2a973a33641758b8/docs/ge07-differential-multiresolution-transfer.md"
+      }
+    },
+    {
+      "id": "GE07-THB-FIT",
+      "title": "Compact feature fitting counterexample",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "THB",
+        "sculpt",
+        "curvature"
+      ],
+      "evidence": "0/3 clean feature fits with 9/121/361 fine controls; curvature 3.87227/.96732/.45324 /m.",
+      "limits": "Exterior preserved, but shape gates failed.",
+      "reuse": "Preserve earlier C3 operator; compare differential fitting and feature-aligned refinement.",
+      "source": {
+        "pr": 4,
+        "sha": "e166a0a6bb7168e46e9f4a4d2a973a33641758b8",
+        "path": "docs/ge07-differential-multiresolution-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e166a0a6bb7168e46e9f4a4d2a973a33641758b8/docs/ge07-differential-multiresolution-transfer.md"
+      }
+    },
+    {
+      "id": "GE07-CERT",
+      "title": "Rational Bernstein projected-Gram certificate",
+      "status": "SCOPED",
+      "tags": [
+        "interval",
+        "certification",
+        "curvature"
+      ],
+      "evidence": "Small rotated polynomial perturbation: continuous position .01 mm, normal chord .000357782, curvature .00309930 /m upper bounds.",
+      "limits": "Only small polynomial case proved; other cases inconclusive. No collision or fitted noisy chart certificate.",
+      "reuse": "Use exact coefficient bounds; preserve uncertainty and independently justify regularity.",
+      "source": {
+        "pr": 4,
+        "sha": "e166a0a6bb7168e46e9f4a4d2a973a33641758b8",
+        "path": "docs/ge07-differential-multiresolution-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e166a0a6bb7168e46e9f4a4d2a973a33641758b8/docs/ge07-differential-multiresolution-transfer.md"
+      }
+    },
+    {
+      "id": "GE07-CC-TANGENT",
+      "title": "Stationary Catmull-Clark tangent eigenspace",
+      "status": "SCOPED",
+      "tags": [
+        "subd",
+        "extraordinary",
+        "eigenbasis"
+      ],
+      "evidence": "Five valences 3/4/5/6/8 pass limit and plane invariance; residuals <5e-16.",
+      "limits": "Unoriented tangent plane of smooth interior stars; not extraordinary curvature or full evaluation.",
+      "reuse": "Validate against independent native derivatives and reject degeneracy.",
+      "source": {
+        "pr": 4,
+        "sha": "e166a0a6bb7168e46e9f4a4d2a973a33641758b8",
+        "path": "docs/ge07-differential-multiresolution-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e166a0a6bb7168e46e9f4a4d2a973a33641758b8/docs/ge07-differential-multiresolution-transfer.md"
+      }
+    },
+    {
+      "id": "GE07-SEAM",
+      "title": "World-frame continuity classification",
+      "status": "SCOPED",
+      "tags": [
+        "seams",
+        "G2",
+        "G3",
+        "curvature"
+      ],
+      "evidence": "5/5 analytic controls G3/G2/G1/G0/disconnected; G2-only covariant-II rate difference .48 /m².",
+      "limits": "Known mapping, sampled regular synthetic charts.",
+      "reuse": "Check physical tensor and correspondence; audit whole interior, not just boundary jets.",
+      "source": {
+        "pr": 4,
+        "sha": "e166a0a6bb7168e46e9f4a4d2a973a33641758b8",
+        "path": "docs/ge07-differential-multiresolution-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e166a0a6bb7168e46e9f4a4d2a973a33641758b8/docs/ge07-differential-multiresolution-transfer.md"
+      }
+    },
+    {
+      "id": "GE07-TRIM",
+      "title": "Nonconvex trim tessellation counterexample",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "trim",
+        "tessellation",
+        "normals"
+      ],
+      "evidence": "Exact UV coverage and two loops at four levels; 0/4 3D gates; finest chord 19.55 mm, max angle 31.65 degrees.",
+      "limits": "Known chart, no native trim export or walls.",
+      "reuse": "Require geometric tessellation and normal quality, not topology alone.",
+      "source": {
+        "pr": 4,
+        "sha": "e166a0a6bb7168e46e9f4a4d2a973a33641758b8",
+        "path": "docs/ge07-differential-multiresolution-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e166a0a6bb7168e46e9f4a4d2a973a33641758b8/docs/ge07-differential-multiresolution-transfer.md"
+      }
+    },
+    {
+      "id": "GE07-NO-UV",
+      "title": "Unparameterized fit counterexample",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "point-cloud",
+        "registration",
+        "reconstruction"
+      ],
+      "evidence": "0/8 alternating fit/projection iterations; even clean data, projected normals >170 degrees despite decreasing train error.",
+      "limits": "Approximate supplied atlas and exact anchors, not blind reconstruction.",
+      "reuse": "Audit chart regularity and bidirectional geometry; do not equate residual decrease with validity.",
+      "source": {
+        "pr": 4,
+        "sha": "e166a0a6bb7168e46e9f4a4d2a973a33641758b8",
+        "path": "docs/ge07-differential-multiresolution-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e166a0a6bb7168e46e9f4a4d2a973a33641758b8/docs/ge07-differential-multiresolution-transfer.md"
       }
     }
   ]
