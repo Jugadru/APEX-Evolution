@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 482 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 495 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -611,3 +611,15 @@ Recover [AM-060–066](../../docs/memory-14-rev6-semantic-skills.md) for dense l
 | VISION-TRIG-G2-029 | Exact envelope and independently fitted patch joins | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6537f49dcd241798961b60fbb1c12a8ca71d1371/docs/vision-029-multi-evidence-skills.md) |
 | VISION-NATIVE-L2-029 | Tight native Euclidean interpolation certificate | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6537f49dcd241798961b60fbb1c12a8ca71d1371/docs/vision-029-multi-evidence-skills.md) |
 | VISION-COMPONENT-SIGN-029 | Common-projection component separation and contact | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6537f49dcd241798961b60fbb1c12a8ca71d1371/docs/vision-029-multi-evidence-skills.md) |
+
+
+## ASL 0.6.1-C REV2
+[Scoped evidence](../../docs/asl-061c-rev2-integrated-surface.md).
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| ASL-061CR2-CURVE | Periodic spline outline with protected mechanical rim | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/779227ef693cbdc948acc6d249c7ca8c7765da99/docs/asl-061c-rev2-integrated-surface.md) |
+| ASL-061CR2-SHARED | Coordinated exterior graph and protected seat partition | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/779227ef693cbdc948acc6d249c7ca8c7765da99/docs/asl-061c-rev2-integrated-surface.md) |
+| ASL-061CR2-DENSITY | Curved integration increases mesh cost and exposes angular tails | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/779227ef693cbdc948acc6d249c7ca8c7765da99/docs/asl-061c-rev2-integrated-surface.md) |
+| ASL-061CR2-NATIVE | Native compression exception for curved boundary slivers | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/779227ef693cbdc948acc6d249c7ca8c7765da99/docs/asl-061c-rev2-integrated-surface.md) |
+| ASL-061CR2-ART | Integrated surface prototype still lacks convincing optical anatomy | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/779227ef693cbdc948acc6d249c7ca8c7765da99/docs/asl-061c-rev2-integrated-surface.md) |

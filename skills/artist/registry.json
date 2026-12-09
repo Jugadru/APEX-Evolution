@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "48cdccbd510243a15075f21bea7ddba809b7610f",
+  "snapshot": "779227ef693cbdc948acc6d249c7ca8c7765da99",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only."
   },
   "counts": {
-    "SCOPED": 320,
-    "PRELIMINARY": 66,
+    "SCOPED": 323,
+    "PRELIMINARY": 67,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 86,
+    "NEGATIVE_CONTROL": 87,
     "OPEN": 9
   },
   "records": [
@@ -9580,6 +9580,112 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/ed41222065c37062dbea6657e67eb50c6e4abca9/docs/academy-aca01-r11-skills.md"
       },
       "reuse": "Recuperar R11, revalidar em nova família e representação; preservar critérios, falhas e limitações. Sem promoção automática ou treino de pesos."
+    },
+    {
+      "id": "ASL-061CR2-CURVE",
+      "title": "Periodic spline outline with protected mechanical rim",
+      "tags": [
+        "asl",
+        "curve",
+        "trim",
+        "anatomy",
+        "seam"
+      ],
+      "status": "SCOPED",
+      "evidence": "Three outline representations: original polygon, 6 mm round offset of fixed housing rim and periodic cubic spline interpolating offset samples. Spline chosen, 277 chord segments, 0.0243273 mm max sampled chord error (gate .05), zero periodic 0/1/2 derivative residuals, positive sampled speed. 418.961 mm width, 5.85912 mm seat margin, 1.995465 mm projected aperture gap. Actual projected coverage and ray controls pass.",
+      "limits": "C2 parameter curve and valid sampled polygon do not prove continuous simplicity, optimal fairness or visually rounded identity. External aperture intentionally redesigned; mechanical rim preserved. Not arbitrary curve booleans.",
+      "reuse": "Separate functional rim from external styling, compare polygon/round/periodic alternatives, inspect actual chord and projected clearance, certify continuous trim separately.",
+      "source": {
+        "pr": 4,
+        "sha": "779227ef693cbdc948acc6d249c7ca8c7765da99",
+        "path": "docs/asl-061c-rev2-integrated-surface.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/779227ef693cbdc948acc6d249c7ca8c7765da99/docs/asl-061c-rev2-integrated-surface.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2-SHARED",
+      "title": "Coordinated exterior graph and protected seat partition",
+      "tags": [
+        "asl",
+        "surface",
+        "lens",
+        "body",
+        "seating",
+        "reflection"
+      ],
+      "status": "SCOPED",
+      "evidence": "Shared quintic exterior elevation plus prior compact crown; separate lens band, gasket seat, interior and three body chart strips. Reference height residual 8.88e-16 mm by construction, flat-body counterexample 1.68945 mm at aperture. Eight CAD parts each OBJ/NPZ/STEP byte-identical. Final lens uncovered seat 1.668e-8 mm², crown 7.999744 mm, valley 0; actual ray/projection and 28 CAD pairs pass.",
+      "limits": "Separated parts with gap, not a welded C2 seam. Vertical thickness 2.5/2 mm only; no actual sealing, general injectivity or optical performance. Reference residual not independent art evidence.",
+      "reuse": "Coordinate both surfaces in common graph where appropriate, preserve contact regions via conforming constraints, audit actual mesh boundaries and coverage; use other charts for overhangs.",
+      "source": {
+        "pr": 4,
+        "sha": "779227ef693cbdc948acc6d249c7ca8c7765da99",
+        "path": "docs/asl-061c-rev2-integrated-surface.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/779227ef693cbdc948acc6d249c7ca8c7765da99/docs/asl-061c-rev2-integrated-surface.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2-DENSITY",
+      "title": "Curved integration increases mesh cost and exposes angular tails",
+      "tags": [
+        "asl",
+        "tessellation",
+        "negative-control",
+        "sampling",
+        "precision"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "6/4/3 mm candidates fail on both new parts; body 3 mm old probes 7.435907 deg pass, new reserve 9.175802 deg FAIL. Final 2 mm lens/body 42496/45164 triangles; fresh 654112/673728 probes max angle 6.810151/6.280181 deg, chord .068211/.070220 mm. Assembly 96506 vs 25426 triangles (+279.56%). Exact stored self-contact 316585+374493 candidates, zero improper contacts.",
+      "limits": "Sampled, not continuous approximation bound. Uniform cell CDT, no adaptive optimization, same designed family; more geometry not artistic evidence.",
+      "reuse": "Preserve rejected coarse cases; measure angular tails with independent distributions and compare at same gates. Investigate conforming refinement and sliver prevention before production.",
+      "source": {
+        "pr": 4,
+        "sha": "779227ef693cbdc948acc6d249c7ca8c7765da99",
+        "path": "docs/asl-061c-rev2-integrated-surface.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/779227ef693cbdc948acc6d249c7ca8c7765da99/docs/asl-061c-rev2-integrated-surface.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2-NATIVE",
+      "title": "Native compression exception for curved boundary slivers",
+      "tags": [
+        "asl",
+        "godot",
+        "native",
+        "negative-control",
+        "precision"
+      ],
+      "status": "SCOPED",
+      "evidence": "Blender 5.3 RC 10/10 imports. Godot 4.7.2 default 8/10, lens 19 and panel 18 triangles area <=1e-12 m². Disable compression only for those two parts, unchanged OBJ; corrected 10/10, zero degenerates. Prior ASL-OPS-09 precision technique transfers to new fixture.",
+      "limits": "No production default-compression pass; RAM/VRAM and decoded exact contact/clearance not measured. Selective exception is not a universal recommendation.",
+      "reuse": "Audit imported buffers; retain standard failure, prefer mesh quality repair when default compression required; measure precision and performance independently.",
+      "source": {
+        "pr": 4,
+        "sha": "779227ef693cbdc948acc6d249c7ca8c7765da99",
+        "path": "docs/asl-061c-rev2-integrated-surface.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/779227ef693cbdc948acc6d249c7ca8c7765da99/docs/asl-061c-rev2-integrated-surface.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2-ART",
+      "title": "Integrated surface prototype still lacks convincing optical anatomy",
+      "tags": [
+        "asl",
+        "art",
+        "reflection",
+        "assembly",
+        "open-gate"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "127 prior +13 new verification methods, five actual native Workbench diagnostics. Rounded spline and surrounding body roll produce physically separated sculpted skin; self-critique notes angular planform, rectangular panel, ridge-like reflections, jagged flat-normal zebra and opaque diagnostic lens.",
+      "limits": "Partial REV2-A only. No new projector or optical simulation, generic declarative assembly, full deterministic replay, independent human assessment or industrial calibration. No production, no 0.7.",
+      "reuse": "Redesign global shape and surface fairness before adding detail; compare fixed views and optical elements with separate function/appearance gates. Preserve DV26/DV29.",
+      "source": {
+        "pr": 4,
+        "sha": "779227ef693cbdc948acc6d249c7ca8c7765da99",
+        "path": "docs/asl-061c-rev2-integrated-surface.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/779227ef693cbdc948acc6d249c7ca8c7765da99/docs/asl-061c-rev2-integrated-surface.md"
+      }
     }
   ]
 }

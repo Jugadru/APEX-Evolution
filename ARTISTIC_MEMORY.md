@@ -349,3 +349,7 @@ Owner approved close visual study of Ferrari 296 GT3; manufacturer photos studie
 
 ## Automotive Academy ACA.01 R11 — uncertainty-aware reconstruction and multiscale kernel
 [ACA-L-046–050](docs/academy-aca01-r11-skills.md) indexed in registry. Native integer limbs and shared chart IDs decode 8/8 exact rational graphs, 83 vertices, 104 edges, 107 charts, 211 incidences; zero shared disagreements, 25 ordinary global edge collapses retained. Two distant microholes each 2^-88 m² preserved, no globally welded ordinary mesh. 25+12 first-hit rays, 22/22 sensor/budget audits, 3/22 IoU, none also pass sampled visibility diagnostic. Two-slot and rectangle indistinguishable on actual 37-ray transcripts; conditional SDF coverage low, conservative hit-distance bounds wide. Corner-aware LFS selector 24/24 in simple ordered families. R11 CRC and 787 hashes verified. Physical FAIL, P1 INCONCLUSIVE, level2 LOCKED, DV26/DV29 open. No production, merge or weights changed.
+
+
+## ASL 0.6.1-C REV2 — integrated exterior surface
+[Five new records](docs/asl-061c-rev2-integrated-surface.md). Periodic contour and coordinated exterior elevation, eight CAD pieces byte-identical. 127 prior + 13 new checks; 691078 stored-triangle candidates, zero improper contacts. Uniform fine tessellation raises total 25426→96506. Godot default 37 degenerates, selective precision exception recovers 10/10. Preserve coarse and native failures; no projector, general DSL, independent art or full REV2/0.7 approval. No weight or production changes.

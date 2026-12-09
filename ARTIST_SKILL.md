@@ -226,3 +226,7 @@ Consult [FORGE-21–23](docs/forge-rev6-certified-nearest-skills.md). For repres
 
 ## Academy R11 — exact chart decoding and honest uncertainty
 Recover [ACA-L-046–050](docs/academy-aca01-r11-skills.md) for rational chart identity, multiscale edge storage, visibility planning and medial models. Encode exact integer limbs with explicit origin/denominator and verify native readback; do not infer ordinary welded mesh or delete microholes. A hypothesis bank can omit the true topology, so low entropy and agreement are not calibrated confidence. Count all rays and misses; distinguish observed free ray, boundary hit and unknown, never assume interior behind hit. Use conservative noiseless hit-distance intervals only with stated assumptions; preserve wide bounds and failed shape/SDF cases. Select corner-aware medial models from observation residuals, revalidate beyond simple families. No automatic artistic approval or weight training.
+
+
+## ASL 061C REV2 — coordinated skin and trim
+Read [the REV2 cards](docs/asl-061c-rev2-integrated-surface.md) before integrated lens/body work. Separate styled outer contour and physical seat, use common surface reference where appropriate, audit actual coverage and gap. Preserve coarse angular tails and native compression failures; a shared analytic reference does not certify optical quality or a welded seam. Density, reflective fairness, optical anatomy, generic DSL and DV26/DV29 remain separate gates.
