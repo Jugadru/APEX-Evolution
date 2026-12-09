@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 78 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 88 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -118,3 +118,18 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | VISION-HULL | Visual hull ortográfico conservador | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
 | VISION-NEURAL | SAM/DINOv2/COLMAP e referências reais | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
 | VISION-DISCIPLINE | Memória e critérios de evidência | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+
+
+## MP4-27 operational modeling
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| MP4-OPS-01 | Editable SubD and cockpit recess | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md) |
+| MP4-OPS-02 | Sculpted hollow ducts and section audits | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md) |
+| MP4-OPS-03 | Multi-element airfoil assembly | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md) |
+| MP4-OPS-04 | Slotted wing and visual DRS | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md) |
+| MP4-OPS-05 | Mechanical hierarchy and rigid links | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md) |
+| MP4-OPS-06 | Functional cockpit anatomy | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md) |
+| MP4-OPS-07 | Fragment livery and reflection diagnostics | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md) |
+| MP4-OPS-08 | Shape-aware UV2 packing and native audit | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md) |
+| MP4-OPS-09 | Hybrid reference and frozen-camera audit | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md) |
+| MP4-OPS-10 | Isolated cowling/airbox warp failure | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md) |
