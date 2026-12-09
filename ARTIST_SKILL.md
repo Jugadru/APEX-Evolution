@@ -105,3 +105,7 @@ Recover [P34–P39](docs/vision-025-reflective-skills.md) before reflective surf
 
 ## Protected cavity transfer — G7.4.0
 Read [MP4-CROWN-T01 / MP4-CROWN-N01](docs/mp427-protected-crown-transfer.md) before integrated cowling/airbox work. Separate visual fit from internal occupancy, keep functional apertures/anchors protected, audit evaluated SubD and native import. A higher silhouette score concealed bore intrusions; the feasible D revision still produced an artistically unacceptable detached hump. Do not use this result as proof of integrated topology, G2 or full-car homologation. Preserve rejected variants and original baseline.
+
+
+## Academy R07 — algebraic splitting and structural contour ordering
+Recover [ACA-L-026–030](docs/academy-aca01-r07-skills.md) when handling stationary roots, branched planar boundaries and unordered samples. Certify exact quadratic-field roots and native chords within the rational cubic scope; do not apply this as a general algebraic cusp solver. Use exact halfedge walks and preserve true microholes with local origins; verify contacts and topology separately from geometry. Directed tangent observations can improve C-like contours, but the channel must actually be available and validated; preserve point-only and sparse Crust failures. Real calibrated photography remains blocked. No blind, artistic or production qualification.
