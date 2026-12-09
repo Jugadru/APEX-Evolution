@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "0554f38d7b70729570faf505ff79908374b577bf",
+  "snapshot": "ae10f980939454e577ae5b4021889db907b5b4ce",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded."
   },
   "counts": {
-    "SCOPED": 193,
+    "SCOPED": 195,
     "PRELIMINARY": 48,
     "INCONCLUSIVE": 8,
-    "NEGATIVE_CONTROL": 44,
+    "NEGATIVE_CONTROL": 45,
     "OPEN": 8
   },
   "records": [
@@ -5795,6 +5795,64 @@
         "path": "docs/ge07-differential-multiresolution-transfer.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/e166a0a6bb7168e46e9f4a4d2a973a33641758b8/docs/ge07-differential-multiresolution-transfer.md"
       }
+    },
+    {
+      "id": "FORGE-15",
+      "title": "Tensor de curvatura em coordenadas físicas",
+      "tags": [
+        "curvature",
+        "seams",
+        "numerics"
+      ],
+      "status": "SCOPED",
+      "evidence": "Experimentos sintéticos em Python/Blender: plano, esfera, cilindro, sela e reparametrização não linear de gráfico e cilindro; classificar G0/G1/G2 em pontos correspondentes usando QR do jacobiano, normal orientada e tensor completo. 17 testes novos de curvatura/receitas aprovados no conjunto.",
+      "limits": "Não certificar toda a junção a partir de pontos amostrados; diferenças finitas requerem condicionamento e convergência; igualdade de autovalores não basta.",
+      "source": {
+        "pr": 4,
+        "sha": "ae10f980939454e577ae5b4021889db907b5b4ce",
+        "path": "docs/forge-rev4-curvature-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ae10f980939454e577ae5b4021889db907b5b4ce/docs/forge-rev4-curvature-skills.md"
+      },
+      "reuse": "Recuperar DV02-WORLD-T01, comparar tensor em referencial físico; rejeitar charts singulares e verificar correspondência física. Usar oráculo analítico onde possível."
+    },
+    {
+      "id": "FORGE-16",
+      "title": "Regularidade analítica de escultura compacta e offset radial",
+      "tags": [
+        "sculpt",
+        "offset",
+        "curvature"
+      ],
+      "status": "SCOPED",
+      "evidence": "Dois fixtures analíticos de suporte compacto: limites positivos da derivada horizontal/radial .625 e .8557225483; 2401 pontos por receita, verificações analíticas das curvaturas. No segundo, a coordenada radial física é monotônica e o gráfico radial tem derivadas primeira e segunda nulas no centro e no limite de suporte.",
+      "limits": "Prova das receitas exatas específicas, não de malha, normal estimada numericamente, offset arbitrário, espessura global ou Class-A.",
+      "source": {
+        "pr": 4,
+        "sha": "ae10f980939454e577ae5b4021889db907b5b4ce",
+        "path": "docs/forge-rev4-curvature-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ae10f980939454e577ae5b4021889db907b5b4ce/docs/forge-rev4-curvature-skills.md"
+      },
+      "reuse": "Provar regularidade/injetividade do mapa físico sob hipóteses conhecidas; analisar centros e bordas, não só interior; medir discrepância entre fórmula e implementação."
+    },
+    {
+      "id": "FORGE-17",
+      "title": "Redução por curvatura e contraexemplo de QA de normais",
+      "tags": [
+        "tessellation",
+        "curvature",
+        "normals",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "37 candidatos de redução em dois estudos sintéticos; 33 cumpriram 2 mm amostrados, nenhum cumpriu todos os gates de normais anteriores. Coarsening de blocos exatamente planos preservou triângulos de altura não nula e normais de vértices compartilhados; 376 triângulos a menos na cena e zero interseções inválidas detectadas, mas métricas BVH p95/variação pioraram ligeiramente. Não promovido.",
+      "limits": "Não prova equivalência visual, nem causa das diferenças de medição; hipótese de empate de vizinhança/precisão a confirmar. Não reduzir thresholds ou substituir gate antigo retrospectivamente.",
+      "source": {
+        "pr": 4,
+        "sha": "ae10f980939454e577ae5b4021889db907b5b4ce",
+        "path": "docs/forge-rev4-curvature-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ae10f980939454e577ae5b4021889db907b5b4ce/docs/forge-rev4-curvature-skills.md"
+      },
+      "reuse": "Manter fonte e controles; comparar métodos locais conformantes em vez de só remover linhas inteiras; investigar empates de nearest-face com oráculo independente e validar antes de promover."
     }
   ]
 }
