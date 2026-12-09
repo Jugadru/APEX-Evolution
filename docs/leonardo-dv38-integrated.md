@@ -29,3 +29,7 @@ Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0, Trimesh 4.11.1. In local package: pyth
 
 ## DV38.7 disposition
 Scoped local integrated prototype PASS; general/production homologation BLOCKED, external comparison INCONCLUSIVE at cutoff. Arbitrary curved collision-constrained optimization, arbitrary nonlinear paths, semantic clearance on dense vehicle meshes, large independent witness replay, full vehicle and independent external benchmark remain open. Independent artistic DV26/DV29 and later DV40+ not advanced. Historical E0/full Evolution source suite not rerun. Other isolated artistic research may use these specific verified contracts without claiming general DV38 completion. No reduction of existing criteria; no weights changed.
+
+
+## Final CI observation (supersedes cutoff status and archive hash)
+Run 48365942767 completed with failure: original Tight Inclusion and comparator built successfully; runner shutdown signal at 17:51:24 UTC canceled comparison. No CASE/SUMMARY numerical output. DV38.2 remains INCONCLUSIVE, not a numerical detector failure or pass. No third attempt. Updated local archive: 72 entries, 3948940 bytes, SHA256 192f25df81ccb891c3c587bb934921e3913b1b00dd704cbe901f4c0a23abe12c, CRC and file hashes verified. All local evidence unchanged.
