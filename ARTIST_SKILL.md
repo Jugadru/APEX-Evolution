@@ -192,3 +192,7 @@ Recover [P52–P57](docs/vision-028-distribution-certified-skills.md). Separate 
 
 ## FORGE REV5 — nearest-face and adaptive geometry
 Consult [FORGE-18–20](docs/forge-rev5-adaptive-skills.md). Do not assume unique nearest-face normal when distances tie. Test face-order permutations, precision and source provenance. Compute curvature from evaluated shape-key mixture, not undeformed cage. Keep unit edge stations at quadtree boundaries, audit coverage and native world geometry. Never replace the original normal gate retrospectively; all ten corrected candidates rejected. Preserve DV26/DV29 and independent visual approval.
+
+
+## Academy R10 — shared identity and visibility-aware evidence
+Recover [ACA-L-041–045](docs/academy-aca01-r10-skills.md) before arrangement connectivity or narrow-feature reconstruction. Allocate canonical exact rational vertex IDs before quantization, audit decoded contact classes and area separately from ordinary Blender coordinates, preserve raw-channel collapse and use explicit residual channels or local charts only within their contract. Never weld by arbitrary tolerance or delete microholes. Compare structural hypotheses without truth-based selection; count all initial and new rays including misses and distinguish nearest-boundary queries from first-hit sensing. Implicit RBF/EDT proxy is not calibrated SDF; preserve visibility and rectangle medial-axis counterexamples. Revalidate on new geometry; no automatic promotion or training of weights.
