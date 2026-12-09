@@ -1,0 +1,343 @@
+{
+  "bank": {
+    "rounded": {
+      "delta": [
+        1,
+        -1,
+        0
+      ],
+      "episodes": [
+        {
+          "id": "train-rounded-0",
+          "delta": [
+            1,
+            -1,
+            0
+          ]
+        },
+        {
+          "id": "train-rounded-1",
+          "delta": [
+            0,
+            -2,
+            0
+          ]
+        },
+        {
+          "id": "train-rounded-2",
+          "delta": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "train-rounded-3",
+          "delta": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "train-rounded-4",
+          "delta": [
+            1,
+            -1,
+            1
+          ]
+        },
+        {
+          "id": "train-rounded-5",
+          "delta": [
+            1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "id": "train-rounded-6",
+          "delta": [
+            1,
+            -1,
+            0
+          ]
+        },
+        {
+          "id": "train-rounded-7",
+          "delta": [
+            1,
+            -2,
+            0
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "id": "val-rounded-0",
+          "before": 0.7724399494310998,
+          "after": 1,
+          "pass": true
+        },
+        {
+          "id": "val-rounded-1",
+          "before": 0.6226415094339622,
+          "after": 1,
+          "pass": true
+        },
+        {
+          "id": "val-rounded-2",
+          "before": 0.7313868613138687,
+          "after": 1,
+          "pass": true
+        },
+        {
+          "id": "val-rounded-3",
+          "before": 0.7377436503248671,
+          "after": 1,
+          "pass": true
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "mode": "none",
+      "id": {
+        "n": 36,
+        "pass": 0,
+        "firstPass": 0,
+        "IoU": 0.6288225022242967,
+        "hidden": 0.8224482233578014,
+        "dimensionMAE": 0.8333333333333334,
+        "attempts": 1,
+        "recovered": 0,
+        "initialErrors": 36,
+        "remainingErrors": 36,
+        "voxelChecks": 246924
+      },
+      "ood": {
+        "n": 12,
+        "pass": 0,
+        "firstPass": 0,
+        "IoU": 0.43639057590889924,
+        "hidden": 0.5291152217155086,
+        "dimensionMAE": 0.9444444444444445,
+        "attempts": 1,
+        "recovered": 0,
+        "initialErrors": 12,
+        "remainingErrors": 12,
+        "voxelChecks": 82308
+      }
+    },
+    {
+      "mode": "doc",
+      "id": {
+        "n": 36,
+        "pass": 0,
+        "firstPass": 0,
+        "IoU": 0.4558615430346846,
+        "hidden": 0.6565767592218082,
+        "dimensionMAE": 0.9444444444444445,
+        "attempts": 1,
+        "recovered": 0,
+        "initialErrors": 36,
+        "remainingErrors": 36,
+        "voxelChecks": 246924
+      },
+      "ood": {
+        "n": 12,
+        "pass": 0,
+        "firstPass": 0,
+        "IoU": 0.2393644879426904,
+        "hidden": 0.3380230155837261,
+        "dimensionMAE": 1.8333333333333333,
+        "attempts": 1,
+        "recovered": 0,
+        "initialErrors": 12,
+        "remainingErrors": 12,
+        "voxelChecks": 82308
+      }
+    },
+    {
+      "mode": "skill",
+      "id": {
+        "n": 36,
+        "pass": 7,
+        "firstPass": 7,
+        "IoU": 0.7127193930626414,
+        "hidden": 0.8240964639387285,
+        "dimensionMAE": 0.6481481481481481,
+        "attempts": 1,
+        "recovered": 0,
+        "initialErrors": 29,
+        "remainingErrors": 29,
+        "voxelChecks": 246924
+      },
+      "ood": {
+        "n": 12,
+        "pass": 0,
+        "firstPass": 0,
+        "IoU": 0.43639057590889924,
+        "hidden": 0.5291152217155086,
+        "dimensionMAE": 0.9444444444444445,
+        "attempts": 1,
+        "recovered": 0,
+        "initialErrors": 12,
+        "remainingErrors": 12,
+        "voxelChecks": 82308
+      }
+    },
+    {
+      "mode": "self",
+      "id": {
+        "n": 36,
+        "pass": 2,
+        "firstPass": 0,
+        "IoU": 0.7174111388878015,
+        "hidden": 0.8312897104885129,
+        "dimensionMAE": 0.6481481481481481,
+        "attempts": 1.4722222222222223,
+        "recovered": 2,
+        "initialErrors": 36,
+        "remainingErrors": 34,
+        "voxelChecks": 363527
+      },
+      "ood": {
+        "n": 12,
+        "pass": 0,
+        "firstPass": 0,
+        "IoU": 0.47622337542625814,
+        "hidden": 0.5828671628315747,
+        "dimensionMAE": 0.8888888888888888,
+        "attempts": 1.3333333333333333,
+        "recovered": 0,
+        "initialErrors": 12,
+        "remainingErrors": 12,
+        "voxelChecks": 109744
+      }
+    },
+    {
+      "mode": "visual",
+      "id": {
+        "n": 36,
+        "pass": 1,
+        "firstPass": 0,
+        "IoU": 0.7742034199981787,
+        "hidden": 0.8887328535597088,
+        "dimensionMAE": 0.3703703703703704,
+        "attempts": 1.9444444444444444,
+        "recovered": 1,
+        "initialErrors": 36,
+        "remainingErrors": 35,
+        "voxelChecks": 480130
+      },
+      "ood": {
+        "n": 12,
+        "pass": 0,
+        "firstPass": 0,
+        "IoU": 0.5507492549508594,
+        "hidden": 0.681810356116182,
+        "dimensionMAE": 0.4444444444444444,
+        "attempts": 2,
+        "recovered": 0,
+        "initialErrors": 12,
+        "remainingErrors": 12,
+        "voxelChecks": 164616
+      }
+    },
+    {
+      "mode": "external",
+      "id": {
+        "n": 36,
+        "pass": 36,
+        "firstPass": 0,
+        "IoU": 1,
+        "hidden": 1,
+        "dimensionMAE": 0,
+        "attempts": 2,
+        "recovered": 36,
+        "initialErrors": 36,
+        "remainingErrors": 0,
+        "voxelChecks": 493848
+      },
+      "ood": {
+        "n": 12,
+        "pass": 0,
+        "firstPass": 0,
+        "IoU": 0.5384426563835346,
+        "hidden": 0.6609024388147116,
+        "dimensionMAE": 0,
+        "attempts": 2,
+        "recovered": 0,
+        "initialErrors": 12,
+        "remainingErrors": 0,
+        "voxelChecks": 164616
+      }
+    },
+    {
+      "mode": "skill+visual",
+      "id": {
+        "n": 36,
+        "pass": 11,
+        "firstPass": 7,
+        "IoU": 0.8303915783989038,
+        "hidden": 0.9173831346995198,
+        "dimensionMAE": 0.25925925925925924,
+        "attempts": 1.7222222222222223,
+        "recovered": 4,
+        "initialErrors": 29,
+        "remainingErrors": 25,
+        "voxelChecks": 425258
+      },
+      "ood": {
+        "n": 12,
+        "pass": 0,
+        "firstPass": 0,
+        "IoU": 0.5507492549508594,
+        "hidden": 0.681810356116182,
+        "dimensionMAE": 0.4444444444444444,
+        "attempts": 2,
+        "recovered": 0,
+        "initialErrors": 12,
+        "remainingErrors": 12,
+        "voxelChecks": 164616
+      }
+    },
+    {
+      "mode": "skill+visual+external",
+      "id": {
+        "n": 36,
+        "pass": 36,
+        "firstPass": 7,
+        "IoU": 1,
+        "hidden": 1,
+        "dimensionMAE": 0,
+        "attempts": 2.4166666666666665,
+        "recovered": 29,
+        "initialErrors": 29,
+        "remainingErrors": 0,
+        "voxelChecks": 596733
+      },
+      "ood": {
+        "n": 12,
+        "pass": 0,
+        "firstPass": 0,
+        "IoU": 0.5384426563835346,
+        "hidden": 0.6609024388147116,
+        "dimensionMAE": 0,
+        "attempts": 3,
+        "recovered": 0,
+        "initialErrors": 12,
+        "remainingErrors": 0,
+        "voxelChecks": 246924
+      }
+    }
+  ],
+  "sizes": [
+    24,
+    12,
+    36,
+    12
+  ]
+}
