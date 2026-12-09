@@ -120,3 +120,6 @@ Local evidence SHA-256:
 - posthoc.json c7dd26b8db362404cf41b9cfc240c995c6c37f0696dfb13ce037b484275e11e0
 
 Local checkpoint contains scripts and failed run. Reproduce with python experiment.py and python -m unittest -v. Blender/Godot, E0 and prior Evolution/VISION regression suites NOT_RUN in this mathematical exercise; no weight retraining. DV26/DV29 stay open. No merge.
+
+## DV-PROJ-01 — projection provenance (2026-12-09)
+Confirmed scoped analytic counterexample: orientation and distance cannot resolve competing same-facing regions within a common mesh/material group. Known region + orientation + distance envelope passed 884/884 query outcomes (663 resolved, 221 expected abstentions) versus nearest 0/884, orientation 221/884, orientation + envelope 442/884. Four planar fixtures, not independent samples of arbitrary meshes; provenance supplied, not inferred. Read [experiment, criteria and limitations](docs/dv-proj-01.md). No production or artistic approval. PR #5 folded locality extension remains a separate source: https://github.com/Jugadru/APEX-Evolution/pull/5 .
