@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 450 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 457 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -86,7 +86,7 @@ Public, versioned technical research catalog. 450 records as of 2026-12-09; this
 | G4-OPS-05 | Native multi-view critique and density accounting | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 | G4-OPS-06 | Read-only reference anatomy and provenance | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 
-Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 280; PRELIMINARY 61; INCONCLUSIVE 9; NEGATIVE_CONTROL 74; OPEN 8. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
+Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 298; PRELIMINARY 63; INCONCLUSIVE 9; NEGATIVE_CONTROL 79; OPEN 8. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
 
 ## Leonardo handoff
 DV36 / Heat FEM already has scoped reported evidence; recover its source and compare against Steiner/graph methods under identical new gates rather than renumbering or claiming the same work as new. DV26 physical calibrated reference and DV29 independent art remain open. DV37–45 are future research; no automatic promotion. Prioritize vector edits with protected anchors, self-intersection and clearance screening, detail transport in local frames, retopology, independent defect detection/repair and evidence-based selection of operators. Do not construct a full vehicle without authorization.
@@ -555,3 +555,6 @@ DV40–42 scoped synthetic experiments; arbitrary retopology, broad/semantic def
 | END-OPS-33 | Homogeneous bypass and conservative normal-cone bound | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d9d68b29bb420fb41760d88279f9d48430d768c6/docs/endurance-g32-rev9-topology-correspondence-skills.md) |
 | END-OPS-34 | Exact float-bit fragment readback | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d9d68b29bb420fb41760d88279f9d48430d768c6/docs/endurance-g32-rev9-topology-correspondence-skills.md) |
 | END-OPS-35 | Canonical shared-edge distance reduces but does not eliminate ties | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d9d68b29bb420fb41760d88279f9d48430d768c6/docs/endurance-g32-rev9-topology-correspondence-skills.md) |
+
+## MEMORY REV6 — semantic sculpture
+Recover [AM-060–066](../../docs/memory-14-rev6-semantic-skills.md) for dense local sampling, compatible Gordon guide refinement, native inverse SubD, compact C2 ridges, panel cutouts and native sliver diagnosis. Preserve narrow SubD, original R08 and compression negatives. No independent art or full assembly safety approval.
