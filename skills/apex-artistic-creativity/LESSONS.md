@@ -32,3 +32,6 @@ Consulte [CREATIVITY_7.md](CREATIVITY_7.md) para as novas lições, evidências 
 
 ## Atualização C8
 Consulte [CREATIVITY_8.md](CREATIVITY_8.md) para os experimentos de escultura restrita, perspectiva, reconhecimento de subcurvas, retopologia e bloqueios.
+
+## Atualização C9
+Consulte [CREATIVITY_9.md](CREATIVITY_9.md) para os experimentos de observação anatômica, ARAP, reconstrução não convexa, retopologia e bloqueios.
