@@ -35,3 +35,6 @@ Consulte [CREATIVITY_8.md](CREATIVITY_8.md) para os experimentos de escultura re
 
 ## Atualização C9
 Consulte [CREATIVITY_9.md](CREATIVITY_9.md) para os experimentos de observação anatômica, ARAP, reconstrução não convexa, retopologia e bloqueios.
+
+## Atualização C10
+Consulte [CREATIVITY_10.md](CREATIVITY_10.md). O gatilho de cancelamento do QuadriFlow em Carapace foi reproduzido: tolerância absoluta de arestas curtas; escalar coordenadas temporariamente antes da operação e restaurar escala depois. Não alterar tolerâncias, reauditar saída e medir desvio. O documento também registra os limites das novas técnicas.
