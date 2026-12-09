@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 285 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 292 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -86,7 +86,7 @@ Public, versioned technical research catalog. 285 records as of 2026-12-09; this
 | G4-OPS-05 | Native multi-view critique and density accounting | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 | G4-OPS-06 | Read-only reference anatomy and provenance | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 
-Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 170; PRELIMINARY 45; INCONCLUSIVE 8; NEGATIVE_CONTROL 31; OPEN 8. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
+Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 188; PRELIMINARY 48; INCONCLUSIVE 8; NEGATIVE_CONTROL 40; OPEN 8. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
 
 ## Leonardo handoff
 DV36 / Heat FEM already has scoped reported evidence; recover its source and compare against Steiner/graph methods under identical new gates rather than renumbering or claiming the same work as new. DV26 physical calibrated reference and DV29 independent art remain open. DV37–45 are future research; no automatic promotion. Prioritize vector edits with protected anchors, self-intersection and clearance screening, detail transport in local frames, retopology, independent defect detection/repair and evidence-based selection of operators. Do not construct a full vehicle without authorization.
@@ -327,3 +327,6 @@ Full DV38, DV40–45 and DV26/DV29 remain open. DV36 is earlier scoped evidence,
 | END-OPS-18 | Residual microchart selection and finite-resolution failure | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0554f38d7b70729570faf505ff79908374b577bf/docs/endurance-g32-rev6-projection-skills.md) |
 | END-OPS-19 | Bidirectional ray envelope non-equivalence | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0554f38d7b70729570faf505ff79908374b577bf/docs/endurance-g32-rev6-projection-skills.md) |
 | END-OPS-20 | Spatial analytic preview exposes per-face attribute cost | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0554f38d7b70729570faf505ff79908374b577bf/docs/endurance-g32-rev6-projection-skills.md) |
+
+## MEMORY REV3 — geometry kernel
+Recover [AM-038–044](../../docs/memory-14-rev3-geometry-skills.md) for anisotropic acquisition, curved trim, vector Hermite bridges, exact triangle contact and oriented post-import bounds. Consult registry for current counts and immutable references. Retain S13/R05 and the old correspondence failure; no general CAD or artistic certification.
