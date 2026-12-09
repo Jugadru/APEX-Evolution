@@ -43,3 +43,11 @@ For a new session: fetch this file and ARTISTIC_MEMORY.md from the documented br
 - Allocate control faces by geometric features instead of uniform parameter intervals when the anatomy warrants it. A known parameterization experiment is not general retopology.
 - Repair using independently justified masks and undamaged samples; never claim blind correction merely because an analytic ground truth is recovered.
 - A calibrated camera in a digital scene does not establish real-world scale. Record reference units, camera setup, training/validation separation, and uncertainty. DV26 industrial and DV29 independent art review are still open. Use the latest section of ARTISTIC_MEMORY.md, not just its initial roadmap.
+
+
+## Cross-lab transfer: DV30-DIR, DV28-XYZ-T01, DV30-CHART and DV36
+- Check the most recent ARTISTIC_MEMORY.md sections before starting a model; recover evidence and limitations, not merely the historical roadmap. Read the destination repository's rules and relevant checkpoint. If recovery is blocked, state the blocker rather than claiming it.
+- For folded layers use exact intrinsic chart distance where available. When it is not, evaluate graph or heat-method approximations on the actual mesh. DV36 heat FEM passed 12/12 controlled cases, but has no universal guarantee. Dijkstra zero leakage is not enough: measure distance error and normal changes under regular/irregular tessellation and multiple resolutions. Preserve the counterexamples and do not create graph shortcuts over holes or barriers.
+- Match boundary jets when justified, then audit the entire interior: DV28-XYZ-T01 demonstrates a quintic bridge can satisfy endpoint constraints yet fold or approach a singularity.
+- Use comparable cross-section/opening views to expose hidden deformation. A favorable top view is insufficient. DV36 corrected a cropped low-contrast diagnostic camera; both rounds were retained.
+- Record newly verified operational techniques with hypotheses, frozen criteria, source revision, real test evidence, failed candidates, limitations and reproduction. No promotion based on synthetic tests alone. DV26/DV29 remain open. This is external skill memory, not modification of AI model weights.
