@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "49ae4e955b97d5961535ff4b26fd7d4d030d935f",
+  "snapshot": "5146689449e6555cfec7b772dafc5e9fc0e1ed17",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only."
   },
   "counts": {
-    "SCOPED": 175,
+    "SCOPED": 177,
     "PRELIMINARY": 45,
     "INCONCLUSIVE": 8,
-    "NEGATIVE_CONTROL": 33,
+    "NEGATIVE_CONTROL": 34,
     "OPEN": 8
   },
   "records": [
@@ -5164,6 +5164,69 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/68636cdac4fe2339f8cb1d5ffea20047f06e1fb0/docs/academy-aca01-r07-skills.md"
       },
       "reuse": "Reabrir checkpoint R07, preservar falhas e critérios, repetir em nova família; resultados expostos são regressões, não provas cegas. Nenhuma promoção automática."
+    },
+    {
+      "id": "ASL-061A-TRIM",
+      "title": "Audited Delaunay adaptive trimming",
+      "tags": [
+        "asl",
+        "trim",
+        "tessellation",
+        "mesh",
+        "coverage"
+      ],
+      "status": "SCOPED",
+      "evidence": "ASL 0.6.1-A: two original curved single-patch elliptical shells, 50960 triangles each to 6028/6216; sampled position 0.392524/0.378921 mm, normal 3.51917/4.00764 degrees, walls 0.306008/0.277501 mm. All prior 0.5 mm/8 degree gates, ray tests, UV polygon coverage and 2 mm paired offset passed; 78/78 prior + 9/9 new Python tests; 4/4 native OBJ imports. Deterministic geometry and final OBJ hash identity.",
+      "limits": "Unconstrained Delaunay with explicit boundary/coverage audit, not general constrained triangulation; single interior ellipse per regular patch, same exposed fixtures, global UV retriangulation; no exact curved-domain or global error/clearance proof.",
+      "reuse": "Preserve boundary vertex IDs, seed adequately, refine failing interior edges, independently audit required edges, union/overlap and exact analytic wall probes. Reject missing constraints; test non-star/multi-patch separately.",
+      "source": {
+        "pr": 4,
+        "sha": "5146689449e6555cfec7b772dafc5e9fc0e1ed17",
+        "path": "docs/asl-061a-adaptive-trimming.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5146689449e6555cfec7b772dafc5e9fc0e1ed17/docs/asl-061a-adaptive-trimming.md"
+      }
+    },
+    {
+      "id": "ASL-061A-SEED-FAIL",
+      "title": "Sparse seeds and indiscriminate refinement failure",
+      "tags": [
+        "asl",
+        "tessellation",
+        "negative-control",
+        "trim"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "ASL 0.6.1-A initial boundary 128 ellipse/48 per side, 13-grid seeds and centroid+edge insertion: both adaptive candidates hit iteration budget. Improved 192/64, 33-grid and edge-only insertion converged in 2 refinement rounds on both fixtures; coarse candidate still fails position gate.",
+      "limits": "Multiple factors changed together; no attribution to one factor. Refinement targets 0.3 mm/5.5 degrees to 0.4 mm/7 degrees, still stricter than unchanged final 0.5 mm/8 degrees.",
+      "reuse": "Retain failed candidates and log iteration/budget; treat initial seed distribution, boundary sampling and insertion policy as experimental variables, not universal constants.",
+      "source": {
+        "pr": 4,
+        "sha": "5146689449e6555cfec7b772dafc5e9fc0e1ed17",
+        "path": "docs/asl-061a-adaptive-trimming.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5146689449e6555cfec7b772dafc5e9fc0e1ed17/docs/asl-061a-adaptive-trimming.md"
+      }
+    },
+    {
+      "id": "ASL-061A-SAFETY",
+      "title": "Opposing shell distance and nonincident BVH screen",
+      "tags": [
+        "asl",
+        "shell",
+        "thickness",
+        "intersection",
+        "blender",
+        "safety"
+      ],
+      "status": "SCOPED",
+      "evidence": "Blender 5.3 RC float BVH crossing/distant controls pass, zero reported overlaps for faces sharing no vertex on both final meshes; 8146/8428 vertex+centroid probes in both directions give nearest opposite-sheet minima 1.995920/1.993792 mm despite exact 2 mm corresponding offset.",
+      "limits": "Not exact self-intersection or global minimum thickness proof; excludes shared-index faces, coplanar/other contacts may escape; samples stored float triangle meshes, not analytic limit. No new minimum thickness gate or independent art review.",
+      "reuse": "Use positive and negative controls; distinguish paired offset from actual nearest opposing surfaces; follow with rigorous intersection, containment and thickness certification where required.",
+      "source": {
+        "pr": 4,
+        "sha": "5146689449e6555cfec7b772dafc5e9fc0e1ed17",
+        "path": "docs/asl-061a-adaptive-trimming.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5146689449e6555cfec7b772dafc5e9fc0e1ed17/docs/asl-061a-adaptive-trimming.md"
+      }
     }
   ]
 }

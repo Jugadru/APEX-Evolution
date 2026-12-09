@@ -109,3 +109,7 @@ Read [MP4-CROWN-T01 / MP4-CROWN-N01](docs/mp427-protected-crown-transfer.md) bef
 
 ## Academy R07 — algebraic splitting and structural contour ordering
 Recover [ACA-L-026–030](docs/academy-aca01-r07-skills.md) when handling stationary roots, branched planar boundaries and unordered samples. Certify exact quadratic-field roots and native chords within the rational cubic scope; do not apply this as a general algebraic cusp solver. Use exact halfedge walks and preserve true microholes with local origins; verify contacts and topology separately from geometry. Directed tangent observations can improve C-like contours, but the channel must actually be available and validated; preserve point-only and sparse Crust failures. Real calibrated photography remains blocked. No blind, artistic or production qualification.
+
+
+## ASL 0.6.1-A — audited adaptive trimming
+Read [the new ASL evidence](docs/asl-061a-adaptive-trimming.md) before trimming or shell optimization. Audit prescribed edges and coverage, refine only justified interior regions, preserve failed seed/iteration examples. Separate paired offset from sampled opposite-sheet distance and exact geometric certification. Revalidate on new anatomy. No general CDT or production/independent art approval.

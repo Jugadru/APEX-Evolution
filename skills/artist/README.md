@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 264 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 272 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -291,3 +291,13 @@ Full DV38, DV40–45 and DV26/DV29 remain open. DV36 is earlier scoped evidence,
 |---|---|---|---|
 | MP4-CROWN-T01 | Protected cavity / compact quintic crown transfer | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/49ae4e955b97d5961535ff4b26fd7d4d030d935f/docs/mp427-protected-crown-transfer.md) |
 | MP4-CROWN-N01 | Silhouette gains conceal duct intrusion | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/49ae4e955b97d5961535ff4b26fd7d4d030d935f/docs/mp427-protected-crown-transfer.md) |
+
+
+## ASL 0.6.1-A
+[Scoped evidence](../../docs/asl-061a-adaptive-trimming.md).
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| ASL-061A-TRIM | Audited Delaunay adaptive trimming | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5146689449e6555cfec7b772dafc5e9fc0e1ed17/docs/asl-061a-adaptive-trimming.md) |
+| ASL-061A-SEED-FAIL | Sparse seeds and indiscriminate refinement failure | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5146689449e6555cfec7b772dafc5e9fc0e1ed17/docs/asl-061a-adaptive-trimming.md) |
+| ASL-061A-SAFETY | Opposing shell distance and nonincident BVH screen | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5146689449e6555cfec7b772dafc5e9fc0e1ed17/docs/asl-061a-adaptive-trimming.md) |

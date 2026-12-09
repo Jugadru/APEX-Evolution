@@ -192,3 +192,7 @@ Complemento a DV30 e DV30-DIR. [Experimento, critérios e reprodução](docs/dv3
 
 ## Automotive Academy ACA.01 R07 — algebraic and structural perception
 [ACA-L-026–030](docs/academy-aca01-r07-skills.md) indexed in registry. 4/4 exact quadratic-field split certificates, 0/4 unsplit; 4/4 new rational occupancy comparisons, 3 historical boundary rewalks, 17/17 native rings and 7/7 contact signatures. Oriented contour 5/5, C 99.628% IoU with simulated tangent channel; prior point-only FAIL preserved. Crust 0/5, physical reference/CGAL BLOCKED, Power Crust research only. R07 archive CRC and 496 hashes verified. Rational cubic collinear scope; no general algebraic curve or independent art approval. P1 INCONCLUSIVE, level 2 LOCKED, DV26/DV29 open. No weight update or production.
+
+
+## ASL 0.6.1-A — adaptive trimming (2026-12-09)
+[Three new scoped skills and counterexample](docs/asl-061a-adaptive-trimming.md): ASL-061A-TRIM, ASL-061A-SEED-FAIL, ASL-061A-SAFETY. Two original models, ~88% fewer triangles within unchanged sampled gates. 78/78 prior + 9/9 new Python tests, 4/4 native imports. Paired 2 mm offset does not prove global minimum thickness. First candidate failed; preserve. No general CDT, arbitrary/multipatch trim, production or DV26/DV29 approval.
