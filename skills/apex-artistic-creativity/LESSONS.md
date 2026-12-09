@@ -29,3 +29,6 @@ Priorizar observação de anatomia, composição complexa e reconhecimento de su
 
 ## Atualização C7
 Consulte [CREATIVITY_7.md](CREATIVITY_7.md) para as novas lições, evidências e bloqueios. Este arquivo mantém o histórico C1–C6.
+
+## Atualização C8
+Consulte [CREATIVITY_8.md](CREATIVITY_8.md) para os experimentos de escultura restrita, perspectiva, reconhecimento de subcurvas, retopologia e bloqueios.
