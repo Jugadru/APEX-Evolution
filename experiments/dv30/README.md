@@ -1,6 +1,6 @@
-# DV30 — Intrinsic locality on a folded developable panel (confirmed, restricted scope)
+# DV30-U-REPL — Intrinsic locality on a folded developable panel (confirmed, restricted scope)
 
-2026-12-09. Parent artistic memory c00555035d5f0c27626c09901396e79cadd8756c (PR #4). DV24 and DV11 motivate this exercise; the latter is not evidence for a general geodesic solver. No model weights changed. Public synthetic fixture only.
+2026-12-09. Parent artistic memory c00555035d5f0c27626c09901396e79cadd8756c (PR #4). DV24 and DV11 motivated this exercise before concurrent updates were seen; the latter is not evidence for a general geodesic solver. No model weights changed. Public synthetic fixture only.
 
 ## Hypothesis and gates
 A Euclidean compact brush can leak across nearby layers, even in XYZ. On a developable U-shaped panel parametrized by arclength s and transverse coordinate y, the intrinsic metric is exactly ds²+dy². Use d=hypot(s-cx,y-cy), q=d/0.23, w=max(1-q,0)^4*(4q+1); move by 0.035*w along the normal. Compare XY compact, XYZ compact, intrinsic Gaussian exp(-4q²), intrinsic compact on identical meshes. Three fixed cases (bend radii 0.03,0.07,0.15 m), two resolutions 51 and 101, 24 evaluations. No random seed. DV24 gates preserved: peak 35 ±0.05 mm, outside support <=0.001 mm, sampled normal dot >=0.8. Additional protected opposite-sheet displacement <=0.001 mm, consistent winding, connected mesh and triangle area >1e-12 m². All set before execution. Staggered samples for normal check; not a blind external reference.
@@ -26,3 +26,6 @@ Local results.json SHA256 7219ff7663153f80d85b1fd40532461d541a8952c0a27a0b88dcc4
 
 ## Reuse and counterexample
 For layered developable panels with known metric, use intrinsic compact support and protect opposite sheets. XYZ may suffice when separation exceeds support (case 3 passes); do not prohibit XYZ universally. For nondevelopable surfaces, test geodesic approximation accuracy, cut loci, connectivity, mesh-density bias and collision separately. A smooth deformation field alone does not prove surface quality. All exposed cases are future regressions, not blind holdouts. DV26 and DV29 remain NOT_RUN. GE-04 and vehicle production not advanced. Historical suites not reexecuted in this isolated experiment; no historical files replaced or claims of homologation.
+
+## Concurrent updates reviewed
+PR #4 advanced to 7bc2479e3f2eaefd22b3fc52eeeaa52dbdaa435f and already contains numbered DV30–35, DV30-DIR and DV28-XYZ-T01. PRs #5 (DV24-L1), #6 (DV30-RES) and #7 (DV24-T01) contain closely related tests, including graph anisotropy and field-error failures. Treat this card as a complementary replication, not a new numbered phase or an independent blind discovery. Its distinguishing comparison is the intrinsic Gaussian control and the third gap where XYZ passes. It does not supersede the stricter pointwise field-error gates in #5/#7, which were not executed here. To avoid conflicting with parallel updates, this PR leaves the shared root memory index unchanged; the card is standalone in experiments/dv30/README.md. Integrate the index only after branch reconciliation and review.
