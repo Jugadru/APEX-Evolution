@@ -273,3 +273,7 @@ Owner approved visual refinement, explicitly criticized toy-like graphical style
 
 ## Automotive Academy ACA.01 R09 — general arrangements and intrinsic shape discovery
 [ACA-L-036–040](docs/academy-aca01-r09-skills.md) indexed in registry. Four exact rational straight-segment arrangements verified; 48/48 native edges persist, 39 exact; five microedges exact, six junction mismatches, only 2/4 exact native coordinate sets. New derivative-factor curves degrees 5–8: 4/4 interval certificates, 0/4 unsplit, 379 segments. Point-only same-side notch hypothesis corrects historical double slot to 99.7561% with 12 nearest-boundary queries; frozen same-side double/triple pass, opposite slots and first-hit fail. Angular medial proxy filter exploratory, preserve smoothing counterexample. R09 CRC and 650 hashes verified. Physical reference and CGAL blocked; P1 INCONCLUSIVE, level 2 LOCKED, DV26/DV29 open. No production, merge or weights changed.
+
+
+## ASL 0.6.1-C — functional housing prototype
+[Four new records](docs/asl-061c-functional-housing.md): protected lens seating, negative sampling/boundary controls, CAD static interfaces, preliminary art/DSL scope. 100 prior + 14 new verification methods, 20 native imports, 10 components. Exact stored lens/panel audits and 28 CAD readback pair checks. Fixed research assembly, no optical/industrial or 0.7 promotion. Preserve failures and independent DV26/DV29 gates.

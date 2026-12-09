@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 377 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 386 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -450,3 +450,14 @@ Local scoped gates pass; external comparison and general production qualificatio
 | VISION-XYZ-SPLINE-027 | Adaptive tensor spline patch fitting | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/99d3be8c807423f4cd6a053e4d3d500b7fff3712/docs/vision-027-uncertainty-adaptive-skills.md) |
 | VISION-XYZ-BOUNDARY-027 | Acquisition budget and maximum-error counterexample | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/99d3be8c807423f4cd6a053e4d3d500b7fff3712/docs/vision-027-uncertainty-adaptive-skills.md) |
 | VISION-SPATIAL-BRDF-027 | Spatially varying affine material fit | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/99d3be8c807423f4cd6a053e4d3d500b7fff3712/docs/vision-027-uncertainty-adaptive-skills.md) |
+
+
+## ASL 0.6.1-C
+[Scoped evidence](../../docs/asl-061c-functional-housing.md).
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| ASL-061C-SEATING | Compact freeform lens with protected seating band | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/50323ab04a512653d8382c8b0632e61d12245340/docs/asl-061c-functional-housing.md) |
+| ASL-061C-SEED-FAIL | Valid topology or curved shape alone does not guarantee seating and precision | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/50323ab04a512653d8382c8b0632e61d12245340/docs/asl-061c-functional-housing.md) |
+| ASL-061C-CAD | CAD cavity and static assembly interfaces with readback | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/50323ab04a512653d8382c8b0632e61d12245340/docs/asl-061c-functional-housing.md) |
+| ASL-061C-ART | First functional housing prototype and remaining artistic/DSL gates | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/50323ab04a512653d8382c8b0632e61d12245340/docs/asl-061c-functional-housing.md) |

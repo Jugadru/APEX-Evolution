@@ -166,3 +166,7 @@ Recover [P46–P51](docs/vision-027-uncertainty-adaptive-skills.md). Calibrate o
 
 ## Academy R09 — structural hypotheses and general rational arrangements
 Recover [ACA-L-036–040](docs/academy-aca01-r09-skills.md) before straight-segment arrangements, algebraic curve tessellation and narrow-slot reconstruction. Keep exact segment provenance, face ownership and shared vertex identities separate from native floating geometry; even intact microedges can have mismatched junctions. Certify factored derivatives on saved chords. Infer structural priors from observations and target uncertain recess bottoms, maintain the query budget and preserve opposite-side/first-hit counterexamples. Nearest-boundary oracle is not a physical sensor. Medial filtering depends on scale and known cyclic order. Physical calibration and independent art remain open; no automatic promotion.
+
+
+## ASL 0.6.1-C — housing and physical interfaces
+Recover [the functional housing cards](docs/asl-061c-functional-housing.md) for protected seating bands, real cavity anatomy and static CAD fit. Verify actual planar contact region, positive specified gaps, disconnected mounting ears, optical/thermal and motion separately. Native diagnostic images remain preliminary; no generic DSL operator or production qualification. Preserve all earlier gates.

@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "99d3be8c807423f4cd6a053e4d3d500b7fff3712",
+  "snapshot": "50323ab04a512653d8382c8b0632e61d12245340",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification."
   },
   "counts": {
-    "SCOPED": 249,
-    "PRELIMINARY": 55,
+    "SCOPED": 251,
+    "PRELIMINARY": 56,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 61,
+    "NEGATIVE_CONTROL": 62,
     "OPEN": 8
   },
   "records": [
@@ -7410,6 +7410,89 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/2abf17513dd87a112badcb21409523cd166c0980/docs/academy-aca01-r09-skills.md"
       },
       "reuse": "Recuperar R09 e critérios; revalidar em nova família e representação pertinente. Preservar contraexemplos, sem prova cega retroativa ou promoção."
+    },
+    {
+      "id": "ASL-061C-SEATING",
+      "title": "Compact freeform lens with protected seating band",
+      "tags": [
+        "asl",
+        "lens",
+        "sculpt",
+        "functional",
+        "sealing"
+      ],
+      "status": "SCOPED",
+      "evidence": "Original asymmetric 410 mm polygon lens, compact interior bulges 8/6 mm, vertical 2.5 mm shell. 32300 triangles, sampled chord .065782 mm/normal 6.16145 deg; projected planar gasket seating area 2554.5808 mm², uncovered 0. Exact stored lens self-contact audit 267569 candidates, zero improper contacts.",
+      "limits": "Synthetic graph lens with polygonal boundary; vertical thickness not normal or minimum thickness certificate; static projected seating not sealing, optical or material qualification. Initial bulges redesigned.",
+      "reuse": "Protect seating by explicit support containment, check actual lower surface band coverage, test geometry error and optical/mechanical interfaces separately.",
+      "source": {
+        "pr": 4,
+        "sha": "50323ab04a512653d8382c8b0632e61d12245340",
+        "path": "docs/asl-061c-functional-housing.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/50323ab04a512653d8382c8b0632e61d12245340/docs/asl-061c-functional-housing.md"
+      }
+    },
+    {
+      "id": "ASL-061C-SEED-FAIL",
+      "title": "Valid topology or curved shape alone does not guarantee seating and precision",
+      "tags": [
+        "asl",
+        "lens",
+        "trim",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Initial compact support intruded on seating band; narrower 15/10 mm bulges failed at 3 mm grid (16.85 deg). Redesigned 8/6 mm bulges still fail 3 mm grid (9.0477 deg), pass 2 mm. Initial per-cell CDT on new planar 3-patch aperture failed boundary audit; direct patch CDT recovered 92 triangles.",
+      "limits": "Multiple design and sampling choices, not universal optimal resolution or proof of arbitrary curved trim.",
+      "reuse": "Freeze final gates, preserve failed shapes and clipping; respect interface bands and audit actual seams. Choose simplest representation appropriate to flat vs curved anatomy.",
+      "source": {
+        "pr": 4,
+        "sha": "50323ab04a512653d8382c8b0632e61d12245340",
+        "path": "docs/asl-061c-functional-housing.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/50323ab04a512653d8382c8b0632e61d12245340/docs/asl-061c-functional-housing.md"
+      }
+    },
+    {
+      "id": "ASL-061C-CAD",
+      "title": "CAD cavity and static assembly interfaces with readback",
+      "tags": [
+        "asl",
+        "cad",
+        "housing",
+        "clearance",
+        "anatomy"
+      ],
+      "status": "SCOPED",
+      "evidence": "8 CAD parts, 28 STEP-readback pairs zero overlap volume in OCCT; 0.2 mm pin clearances, 81.0143 mm reflector gap, intended support contacts. Oversized cup overlap 985.9646 mm³; solid-cavity and pin oversize controls, actual ray probes. Straight housing one solid, tapered candidate two solids rejected.",
+      "limits": "Static synthetic anatomy, kernel tolerances not exact universal proof; no optical beam, thermal, sealing, installation motion, real manufacture or combined mesh certificate.",
+      "reuse": "Require CAD validity and connected solids, containment/volume and positive functional gaps, distinguish intended contacts, verify STEP and mesh separately; test insertion paths before functional promotion.",
+      "source": {
+        "pr": 4,
+        "sha": "50323ab04a512653d8382c8b0632e61d12245340",
+        "path": "docs/asl-061c-functional-housing.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/50323ab04a512653d8382c8b0632e61d12245340/docs/asl-061c-functional-housing.md"
+      }
+    },
+    {
+      "id": "ASL-061C-ART",
+      "title": "First functional housing prototype and remaining artistic/DSL gates",
+      "tags": [
+        "asl",
+        "art",
+        "housing",
+        "native",
+        "open-gate"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "100 previous + 14 new Python verification methods, 10 native imports per engine, 41548 triangles; 3 Workbench diagnostic views. Geometry exists but angular enclosure, flat body panel, simplified conical reflectors and opaque diagnostic lens are visibly preliminary.",
+      "limits": "Fixed research fixture, not generic ASL operator or optical headlamp, no independent art/DV26/DV29, production, UV/PBR/LOD or full 0.6.1 certification. Exact stored audit lens/panel only.",
+      "reuse": "Use physical interface evidence as foundation, redesign primary surfaces before adding detail, compare calibrated views and reflection flow, then generalize to declarative assembly and revalidate.",
+      "source": {
+        "pr": 4,
+        "sha": "50323ab04a512653d8382c8b0632e61d12245340",
+        "path": "docs/asl-061c-functional-housing.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/50323ab04a512653d8382c8b0632e61d12245340/docs/asl-061c-functional-housing.md"
+      }
     }
   ]
 }
