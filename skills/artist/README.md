@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 331 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 341 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -380,3 +380,20 @@ DV38 linear encoded-surface safety certificate implemented; production-scale DV3
 | ASL-061B-GRID-FAIL | Coarse constrained triangulation still misses surface precision | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/20de7816faca8b464e122166e74d46b5b9958512/docs/asl-061b-advanced-trimming.md) |
 | ASL-061B-EXACT | Exact stored-triangle improper contact classification | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/20de7816faca8b464e122166e74d46b5b9958512/docs/asl-061b-advanced-trimming.md) |
 | ASL-061B-THICKNESS | Rational lower bound for opposing triangle layers | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/20de7816faca8b464e122166e74d46b5b9958512/docs/asl-061b-advanced-trimming.md) |
+
+
+## Surface Mastery 1.5
+[Evidence, gates and reproduction](../../docs/surface-mastery-15-skills.md). Ten new records. Current registry: 341 records (SCOPED 221; PRELIMINARY 50; INCONCLUSIVE 8; NEGATIVE_CONTROL 54; OPEN 8).
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| SM15-01 | Anisotropic same-source tessellation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md) |
+| SM15-02 | Complete compatible Gordon guides and rational arcs | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md) |
+| SM15-03 | Inverse native SubD stencil fit | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md) |
+| SM15-04 | Anchored ARAP convergence | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md) |
+| SM15-05 | Connectivity-aware brush on close layers | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md) |
+| SM15-06 | Frozen-metric fairing counterexample | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md) |
+| SM15-07 | Exact shared cavity ring boundaries | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md) |
+| SM15-08 | Local C2 character curves | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md) |
+| SM15-09 | Boundary-preserving quality edge flips | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md) |
+| SM15-10 | Chord-only and radial-annulus negative controls | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md) |

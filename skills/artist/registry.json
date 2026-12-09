@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "20de7816faca8b464e122166e74d46b5b9958512",
+  "snapshot": "30e958e4bf39098f981ca45239f79309460e4f90",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped."
   },
   "counts": {
-    "SCOPED": 214,
-    "PRELIMINARY": 49,
+    "SCOPED": 221,
+    "PRELIMINARY": 50,
     "INCONCLUSIVE": 8,
-    "NEGATIVE_CONTROL": 52,
+    "NEGATIVE_CONTROL": 54,
     "OPEN": 8
   },
   "records": [
@@ -6390,6 +6390,206 @@
         "path": "docs/asl-061b-advanced-trimming.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/20de7816faca8b464e122166e74d46b5b9958512/docs/asl-061b-advanced-trimming.md"
       }
+    },
+    {
+      "id": "SM15-01",
+      "title": "Anisotropic same-source tessellation",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "tessellation",
+        "anisotropic",
+        "precision"
+      ],
+      "evidence": "Original SM1.4 GT 564024→155364, END 551552→179000 triangles, excluding caps; reduction 72.45/67.55%; reserved chord max .518/.517 mm, train <=.586 mm. Native zero degenerates/nonmanifold/nonadjacent BVH candidates.",
+      "limits": "Same analytic chart and shared grid, not continuous bound or full body safety; shell open.",
+      "source": {
+        "pr": 4,
+        "sha": "30e958e4bf39098f981ca45239f79309460e4f90",
+        "path": "docs/surface-mastery-15-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md"
+      },
+      "reuse": "Recover matching original checkpoint by hash, inspect source and domain, freeze new gates, rerun native evidence before transfer. No automatic production approval."
+    },
+    {
+      "id": "SM15-02",
+      "title": "Complete compatible Gordon guides and rational arcs",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "gordon",
+        "nurbs",
+        "character-lines"
+      ],
+      "evidence": "5×5 intersection network with separate guide deviations; RMS .192 mm vs crossing-only 15.393/15.989 mm; max .500 mm. Rational .12 m arc 2.78e-17 m radial error vs 7.279 mm polynomial.",
+      "limits": "Synthetic favorable construction with extra curve information; not arbitrary CAD or equal-information ranking.",
+      "source": {
+        "pr": 4,
+        "sha": "30e958e4bf39098f981ca45239f79309460e4f90",
+        "path": "docs/surface-mastery-15-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md"
+      },
+      "reuse": "Recover matching original checkpoint by hash, inspect source and domain, freeze new gates, rerun native evidence before transfer. No automatic production approval."
+    },
+    {
+      "id": "SM15-03",
+      "title": "Inverse native SubD stencil fit",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "subd",
+        "stencils",
+        "controls"
+      ],
+      "evidence": "Two new freeform charts, 9×9/17×17 controls: fitted 4/4, naive 0/4; 81-control RMS 1.483/1.410 mm, max 5.866/5.927.",
+      "limits": "Untrimmed charts, unilateral BVH including boundary; no exact global error/G2 certificate.",
+      "source": {
+        "pr": 4,
+        "sha": "30e958e4bf39098f981ca45239f79309460e4f90",
+        "path": "docs/surface-mastery-15-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md"
+      },
+      "reuse": "Recover matching original checkpoint by hash, inspect source and domain, freeze new gates, rerun native evidence before transfer. No automatic production approval."
+    },
+    {
+      "id": "SM15-04",
+      "title": "Anchored ARAP convergence",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "arap",
+        "deformation",
+        "anchors"
+      ],
+      "evidence": "Uniform-edge local/global SVD, same handle (8,0,16) mm; 40 iterations GT 9.145% FAIL; 150 gives GT/END 10.522/28.781% RMS relative edge strain reductions, anchor error zero.",
+      "limits": "Only two synthetic surfaces; not collision proof or universal convergence.",
+      "source": {
+        "pr": 4,
+        "sha": "30e958e4bf39098f981ca45239f79309460e4f90",
+        "path": "docs/surface-mastery-15-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md"
+      },
+      "reuse": "Recover matching original checkpoint by hash, inspect source and domain, freeze new gates, rerun native evidence before transfer. No automatic production approval."
+    },
+    {
+      "id": "SM15-05",
+      "title": "Connectivity-aware brush on close layers",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "intrinsic",
+        "brush",
+        "connectivity"
+      ],
+      "evidence": "Two disconnected directional 12 mm backing fixtures; compact XYZ leaks 17.5205 mm vs graph 0.",
+      "limits": "Dijkstra graph approximation; no universal geodesic or clearance claim.",
+      "source": {
+        "pr": 4,
+        "sha": "30e958e4bf39098f981ca45239f79309460e4f90",
+        "path": "docs/surface-mastery-15-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md"
+      },
+      "reuse": "Recover matching original checkpoint by hash, inspect source and domain, freeze new gates, rerun native evidence before transfer. No automatic production approval."
+    },
+    {
+      "id": "SM15-06",
+      "title": "Frozen-metric fairing counterexample",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "surface-mastery",
+        "fairing",
+        "curvature",
+        "negative"
+      ],
+      "evidence": "Vector cotan mass-weighted bending with hard anchors, 0/2 overall pass. Fixed proxy can improve while recomputed proxy worsens.",
+      "limits": "Preserve both metric audits and original dimensional gates; not approved fairing.",
+      "source": {
+        "pr": 4,
+        "sha": "30e958e4bf39098f981ca45239f79309460e4f90",
+        "path": "docs/surface-mastery-15-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md"
+      },
+      "reuse": "Preserve failure as a regression; do not promote based on partial metrics."
+    },
+    {
+      "id": "SM15-07",
+      "title": "Exact shared cavity ring boundaries",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "trimming",
+        "interfaces",
+        "topology"
+      ],
+      "evidence": "Skin/wall/floor separate objects; radial floor with same ring samples, native exact edge identity 970/970; final reserved floor chord .332/.722 mm. Initial clipped-cell floors degenerate, 7 nonmanifold edges each; direct CDT dense.",
+      "limits": "Only known star-shaped hole; no generic trim, thickness, optical/flow or solid intersection guarantee.",
+      "source": {
+        "pr": 4,
+        "sha": "30e958e4bf39098f981ca45239f79309460e4f90",
+        "path": "docs/surface-mastery-15-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md"
+      },
+      "reuse": "Recover matching original checkpoint by hash, inspect source and domain, freeze new gates, rerun native evidence before transfer. No automatic production approval."
+    },
+    {
+      "id": "SM15-08",
+      "title": "Local C2 character curves",
+      "status": "PRELIMINARY",
+      "tags": [
+        "surface-mastery",
+        "character-lines",
+        "fairing",
+        "critic"
+      ],
+      "evidence": "Deliberate redesign removes repeated sinusoidal guide ripples; estimated gradient-H energy GT 460.718→7.260, END 1865.407→32.505 (98.42/98.26% smaller). Native visual improvement.",
+      "limits": "Shape changed, not fairing within same geometry or calibrated reconstruction; independent art absent.",
+      "source": {
+        "pr": 4,
+        "sha": "30e958e4bf39098f981ca45239f79309460e4f90",
+        "path": "docs/surface-mastery-15-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md"
+      },
+      "reuse": "Research lead only; calibrated references and independent artistic gates required."
+    },
+    {
+      "id": "SM15-09",
+      "title": "Boundary-preserving quality edge flips",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "tessellation",
+        "normals",
+        "trimming"
+      ],
+      "evidence": "UV convexity, improved XYZ normal/triangle quality and training chord <=.65 mm. Same vertices and 2092/4495 skin triangles. Max angle 20.033→.95857°,87.126→2.64749° native; p95 .52644°/.64353°; zero >5° vs 6/27. Reserved chord .539/.551 mm, UV coverage error <=2.49e-13; 970 ring edges still exact.",
+      "limits": "Triangle-face vs analytic vertex-normal average; not G2 or continuous bound. No custom normal trick.",
+      "source": {
+        "pr": 4,
+        "sha": "30e958e4bf39098f981ca45239f79309460e4f90",
+        "path": "docs/surface-mastery-15-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md"
+      },
+      "reuse": "Recover matching original checkpoint by hash, inspect source and domain, freeze new gates, rerun native evidence before transfer. No automatic production approval."
+    },
+    {
+      "id": "SM15-10",
+      "title": "Chord-only and radial-annulus negative controls",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "surface-mastery",
+        "negative",
+        "normals",
+        "qa"
+      ],
+      "evidence": "Position gate missed severe slivers; radial annulus gave max 23.43°/51.95°, END p95 2.102°, more triangles.",
+      "limits": "Keep failed seeds and compare close renders and angle; no universal radial technique.",
+      "source": {
+        "pr": 4,
+        "sha": "30e958e4bf39098f981ca45239f79309460e4f90",
+        "path": "docs/surface-mastery-15-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md"
+      },
+      "reuse": "Preserve failure as a regression; do not promote based on partial metrics."
     }
   ]
 }
