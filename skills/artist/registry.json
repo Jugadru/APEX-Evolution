@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec",
+  "snapshot": "2cd0527a6006b5b4e0921915eeab6675b4762578",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun."
   },
   "counts": {
-    "SCOPED": 147,
+    "SCOPED": 157,
     "PRELIMINARY": 45,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 27,
-    "OPEN": 7
+    "NEGATIVE_CONTROL": 30,
+    "OPEN": 8
   },
   "records": [
     {
@@ -4457,6 +4457,283 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
       },
       "reuse": "Certificar projeção fortemente monótona onde aplicável; não substituir teste geral de interseções."
+    },
+    {
+      "id": "ASL-OPS-01",
+      "title": "Semantic dependency graph",
+      "tags": [
+        "dsl",
+        "cache",
+        "surface",
+        "determinism"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.2: control edit recompiles 3/16 nodes, retessellates 2/4 patches; cold/incremental OBJ equal. 0.3: 1/4; 0.5 global line: 3/4.",
+      "limits": "Uniform cache only; assembly global, no eviction/cross-platform guarantee.",
+      "reuse": "Hash semantic nodes and dependencies; verify cold/incremental equality.",
+      "source": {
+        "pr": 4,
+        "sha": "2cd0527a6006b5b4e0921915eeab6675b4762578",
+        "path": "docs/asl-02-06-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md"
+      }
+    },
+    {
+      "id": "ASL-OPS-02",
+      "title": "Quintic boundary-jet transition",
+      "tags": [
+        "surface",
+        "bezier",
+        "c2",
+        "seam"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.2: 4/4 seams, position gap 0 m, second derivative gap 4.13e-15.",
+      "limits": "Directed regular patches with shared transverse chart; not arbitrary G2 or injectivity.",
+      "reuse": "Scale jets by span; inspect interior, world curvature tensors and mesh separately.",
+      "source": {
+        "pr": 4,
+        "sha": "2cd0527a6006b5b4e0921915eeab6675b4762578",
+        "path": "docs/asl-02-06-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md"
+      }
+    },
+    {
+      "id": "ASL-OPS-03",
+      "title": "C2 does not ensure fairness",
+      "tags": [
+        "curvature",
+        "critique",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "0.2: span 1.0 to 1.35 raises fairing sampled curvature ~1.553 to ~2.564 m^-1 while retaining C2.",
+      "limits": "Synthetic sensitivity; no independent artistic judgement.",
+      "reuse": "Inspect interior and reflections, not just boundary jets.",
+      "source": {
+        "pr": 4,
+        "sha": "2cd0527a6006b5b4e0921915eeab6675b4762578",
+        "path": "docs/asl-02-06-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md"
+      }
+    },
+    {
+      "id": "ASL-OPS-04",
+      "title": "Compact normal character line",
+      "tags": [
+        "sculpt",
+        "character-line",
+        "c2",
+        "locality"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.3: compact polynomial bump along cubic transverse path, analytic normal derivatives; seams preserved, no-feature OBJ identical to 0.2.",
+      "limits": "Interior regular patch, parametric width, not a hard crease or collision guarantee.",
+      "reuse": "Preserve protected regions and path; validate derivatives; recover DV24/DV30 for folds.",
+      "source": {
+        "pr": 4,
+        "sha": "2cd0527a6006b5b4e0921915eeab6675b4762578",
+        "path": "docs/asl-02-06-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md"
+      }
+    },
+    {
+      "id": "ASL-OPS-05",
+      "title": "Intent-preserving width search",
+      "tags": [
+        "repair",
+        "sculpt",
+        "curvature"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.3: 35 mm relief and path retained; peak curvature 168.45 to 58.55 and 371.81 to 56.49 m^-1 by different width edits.",
+      "limits": "Known intent/base and six discrete candidates; synthetic limits.",
+      "reuse": "Search smallest allowed edit, not indiscriminate smoothing; recheck seams.",
+      "source": {
+        "pr": 4,
+        "sha": "2cd0527a6006b5b4e0921915eeab6675b4762578",
+        "path": "docs/asl-02-06-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md"
+      }
+    },
+    {
+      "id": "ASL-OPS-06",
+      "title": "Fixed grids miss microdefects",
+      "tags": [
+        "critique",
+        "sampling",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "0.3 narrow defect missed by 81x81 and 161x161 grids; 0.4 both miss all 13 reconstructed/new defects.",
+      "limits": "Historical original parameters incomplete; later method has support provenance.",
+      "reuse": "No alert is not a certificate; retain counterexamples.",
+      "source": {
+        "pr": 4,
+        "sha": "2cd0527a6006b5b4e0921915eeab6675b4762578",
+        "path": "docs/asl-02-06-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md"
+      }
+    },
+    {
+      "id": "ASL-OPS-07",
+      "title": "Support-aware adaptive critic",
+      "tags": [
+        "critique",
+        "provenance",
+        "curvature",
+        "sampling"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.4 detects 13/13 synthetic defects, six inside intended region; nominal alerts 0/2; 3266 vs 25921 evaluations per defect.",
+      "limits": "Known actual/expected supports and reference; heuristic convergence, no opaque-mesh/global certification.",
+      "reuse": "Use support-aligned probes and expected profile; abstain for unsupported inputs.",
+      "source": {
+        "pr": 4,
+        "sha": "2cd0527a6006b5b4e0921915eeab6675b4762578",
+        "path": "docs/asl-02-06-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md"
+      }
+    },
+    {
+      "id": "ASL-OPS-08",
+      "title": "Balanced conforming tessellation",
+      "tags": [
+        "tessellation",
+        "adaptive",
+        "mesh",
+        "seam"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.4: 9088/11706/13772 triangles; reserved sampled error <=0.292 mm and 6.55 degrees; gates 0.5 mm/8 degrees. Tensor/unbalanced/unseeded variants fail some cases.",
+      "limits": "Known support, sampled not global bound, global rebuild.",
+      "reuse": "Seed verified supports, balance 2:1, share seam/hanging-node samples; audit heldout probes, orientation, coverage.",
+      "source": {
+        "pr": 4,
+        "sha": "2cd0527a6006b5b4e0921915eeab6675b4762578",
+        "path": "docs/asl-02-06-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md"
+      }
+    },
+    {
+      "id": "ASL-OPS-09",
+      "title": "Native compression destroys narrow features",
+      "tags": [
+        "godot",
+        "precision",
+        "native",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "0.4: default Godot 4.7.2 produces 304 triangles area <=1e-12 m² in microfixture; selective force_disable_mesh_compression=true yields zero with unchanged OBJ.",
+      "limits": "Specific fixture, storage/RAM cost unmeasured.",
+      "reuse": "Audit decoded buffers; justify smallest precision exception, never lower area gate.",
+      "source": {
+        "pr": 4,
+        "sha": "2cd0527a6006b5b4e0921915eeab6675b4762578",
+        "path": "docs/asl-02-06-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md"
+      }
+    },
+    {
+      "id": "ASL-OPS-10",
+      "title": "Cross-patch director transport",
+      "tags": [
+        "sculpt",
+        "character-line",
+        "seam",
+        "c2"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.5: direct normal displacement fails 4/4 C2 seams; quintic collar director passes 4/4; second derivative gap <=4.13e-15, deviation from normal <=2.60 degrees.",
+      "limits": "Directed chain, matching transverse chart, regular base/nonzero director; parametric width.",
+      "reuse": "C2 base does not imply C2 normal. Use compatible seam director and verify interior and mesh.",
+      "source": {
+        "pr": 4,
+        "sha": "2cd0527a6006b5b4e0921915eeab6675b4762578",
+        "path": "docs/asl-02-06-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md"
+      }
+    },
+    {
+      "id": "ASL-OPS-11",
+      "title": "Real curved trim and shell",
+      "tags": [
+        "trim",
+        "shell",
+        "thickness",
+        "mesh"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.6: two single-patch elliptical through-openings with 2 mm offset, closed genus-one meshes, ray probes; refined 50960 triangles each, position <=0.204 mm, wall <=0.240 mm, angle <=2.83 degrees; coarse fails.",
+      "limits": "Single interior ellipse/radial grid; paired offset not minimum thickness or global injectivity.",
+      "reuse": "Choose anatomy-appropriate constrained trim, verify wall/ray/topology, then independent intersection and clearance.",
+      "source": {
+        "pr": 4,
+        "sha": "2cd0527a6006b5b4e0921915eeab6675b4762578",
+        "path": "docs/asl-02-06-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md"
+      }
+    },
+    {
+      "id": "ASL-OPS-12",
+      "title": "Backend selection by anatomy",
+      "tags": [
+        "cad",
+        "brep",
+        "implicit",
+        "tessellation"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.6 planar 400x200x10 mm plate, 80 mm hole: CAD 520 triangles/0.002778% volume error; parametric 16896/0.004959%; implicit 2 mm 82580/0.352128%; 1 mm 330272/0.066499%.",
+      "limits": "Different discretizations; volume/count comparison only, not matched surface error or runtime ranking; implicit benchmark not integrated.",
+      "reuse": "Compare common task-specific gates; CAD for dimensional interfaces where justified.",
+      "source": {
+        "pr": 4,
+        "sha": "2cd0527a6006b5b4e0921915eeab6675b4762578",
+        "path": "docs/asl-02-06-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md"
+      }
+    },
+    {
+      "id": "ASL-OPS-13",
+      "title": "Static coaxial fit and interference",
+      "tags": [
+        "cad",
+        "fit",
+        "clearance",
+        "functional"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.6: radius 40 mm hole; 39 mm insert yields 1 mm gap and zero overlap; 40 mm contact rejected; 41 mm overlap 2544.6900494 mm³ agrees with analytic annulus.",
+      "limits": "Static concentric fit only, not motion or general tolerances.",
+      "reuse": "Require positive specified gap and actual intersection test; validate swept envelopes separately.",
+      "source": {
+        "pr": 4,
+        "sha": "2cd0527a6006b5b4e0921915eeab6675b4762578",
+        "path": "docs/asl-02-06-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md"
+      }
+    },
+    {
+      "id": "ASL-OPS-14",
+      "title": "Unresolved ASL safety and art gates",
+      "tags": [
+        "production",
+        "art",
+        "intersection",
+        "open-gate"
+      ],
+      "status": "OPEN",
+      "evidence": "0.6 historical 78 distinct Python methods and 12 new native imports, synthetic fixtures.",
+      "limits": "0.1 migration, opaque critic, global intersection/minimum thickness, multipatch trims, adaptive cache, independent art and industrial references not established.",
+      "reuse": "Resume 0.6.1 with existing gates; DV07, DV05/DV10, DV02-WORLD-T01, DV30-STEINER and DV36; DV26/DV29 open.",
+      "source": {
+        "pr": 4,
+        "sha": "2cd0527a6006b5b4e0921915eeab6675b4762578",
+        "path": "docs/asl-02-06-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md"
+      }
     }
   ]
 }

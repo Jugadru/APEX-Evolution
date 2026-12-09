@@ -168,3 +168,7 @@ Complemento a DV30 e DV30-DIR. [Experimento, critérios e reprodução](docs/dv3
 
 ## MEMORY 1.0–1.4 REV2 — recuperação interlaboratórios
 [AM-001–037: operadores, resultados, limites e contraexemplos](docs/memory-01-14-rev2-skills.md) e [60 hábitos/erros/lacunas](docs/memory-habits-60.md), indexados em [registry.json](skills/artist/registry.json). Cinco ZIPs reabertos, CRC PASS, 262/262 entradas de manifesto verificadas nesta recuperação. Evidência histórica: 122 verificações de software (inclui assertions sobre relatórios) e 78 importações nativas acumuladas; não reexecutadas nesta transferência. Recuperar perfis escalares limitados, patches aditivos, tensor Bernstein C2, curvatura S14, Gordon, NURBS multipatch, G2 geométrico, quadtree intervalar S19 e orçamento de erro pós-GLB. Preservar S13 incompatível, R03 alta frequência, solvers inviáveis, regressões UV2, compressão e ausência de vantagem causal sobre baseline informada. DV26/DV29 e gates de produção permanecem abertos. Somente documentação técnica pública, sem código/assets privados ou alteração dos pesos.
+
+
+## APEX Shape Language — ASL-OPS-01–14 (2026-12-09)
+[Operational cards and checkpoint hashes](docs/asl-02-06-operational-skills.md). 14 additional records (10 scoped, 3 negative controls, 1 open). Five archive CRC checks and 420 manifest entries verified. Historical 78 distinct Python methods and native logs recovered; no fresh model tests. Preserve ASL 0.1 migration, global safety, industrial reference and independent art gates; no production or weight changes.

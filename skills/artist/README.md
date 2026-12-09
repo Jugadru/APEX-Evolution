@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 233 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 247 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -225,3 +225,24 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 
 ## MEMORY — quick recovery
 [37 AM cards](../../docs/memory-01-14-rev2-skills.md) through 1.4 REV2, plus [60 habit observations](../../docs/memory-habits-60.md). For profile selection use AM-003/004/017; for surface families AM-018–023/030/034; for curvature AM-024/028/035; for adaptive meshes AM-025/027/031; for information recovery AM-029/033; for post-import error AM-036; for injetividade AM-037. Check the registry for exact current counts and immutable sources. Source checkpoint hashes verified, historical experiments not rerun for cataloging. No private source or assets copied. S13 and R03 negative; DV26/DV29 open.
+
+
+## Shape Language 0.2–0.6
+[Evidence and recovery](../../docs/asl-02-06-operational-skills.md). Current registry: 247 entries; counts in registry.json supersede older snapshots. Five archives/420 manifest entries verified, historical tests not rerun.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| ASL-OPS-01 | Semantic dependency graph | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md) |
+| ASL-OPS-02 | Quintic boundary-jet transition | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md) |
+| ASL-OPS-03 | C2 does not ensure fairness | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md) |
+| ASL-OPS-04 | Compact normal character line | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md) |
+| ASL-OPS-05 | Intent-preserving width search | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md) |
+| ASL-OPS-06 | Fixed grids miss microdefects | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md) |
+| ASL-OPS-07 | Support-aware adaptive critic | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md) |
+| ASL-OPS-08 | Balanced conforming tessellation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md) |
+| ASL-OPS-09 | Native compression destroys narrow features | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md) |
+| ASL-OPS-10 | Cross-patch director transport | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md) |
+| ASL-OPS-11 | Real curved trim and shell | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md) |
+| ASL-OPS-12 | Backend selection by anatomy | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md) |
+| ASL-OPS-13 | Static coaxial fit and interference | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md) |
+| ASL-OPS-14 | Unresolved ASL safety and art gates | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md) |
