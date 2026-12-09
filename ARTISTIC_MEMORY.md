@@ -185,3 +185,7 @@ Complemento a DV30 e DV30-DIR. [Experimento, critérios e reprodução](docs/dv3
 
 ## Artistic Critic 0.8.3 — causal reconstruction and scoped safety
 [CRITIC083-01–07](docs/critic-083-causal-safety-skills.md). 141 prior +18 new tests, 21+4 curved orientation cases, 12 static and 20 swept cases, 157 independent numerical coplanar comparisons, BMW normalized self-residual diagnosis, 6/6 declared correction scenarios, 20+42 independent separation certificate checks, 21 native imports per engine and 30 readback checks. Preserve initial goal-test error, nested-solid counterexample and all optical/industrial/human/integration gates. No weight training, production or promotion.
+
+
+## Artistic Critic 0.8.4 — volumetric intelligence and constrained reconstruction
+[CRITIC084-01–07](docs/critic-084-volumetric-reconstruction-skills.md). 159 prior +20 new unit tests, 26/26 solid states, 5/5 analytic probes, 20/20 affine pair sweep states, six independent certificates, four regularity controls; harmonic 1/4 and quadratic 3/4 masked height reconstruction. Preserve identical-input 6mm hidden feature counterexample (minimax error >=3mm), swept collapse despite gap PASS, and corrected index validation. 12 native imports per engine and six solid classifications per engine. General solid thickness, arbitrary deformation, independent art, optical and production gates open. No model weights changed.
