@@ -1,0 +1,12 @@
+{
+  "version": "5.3.0 Release Candidate",
+  "vertices": 482,
+  "triangles": 960,
+  "dimensions": [
+    2.999998092651367,
+    1.7999993562698364,
+    1.2000000476837158
+  ],
+  "degenerate": 0,
+  "render": "ellipsoid.png"
+}
