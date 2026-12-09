@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "89474a3b9a81d2573cca1c0882c59d11875532b4",
+  "snapshot": "3395f1568221f434b8289cad7c75002a477a1b78",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only."
   },
   "counts": {
-    "SCOPED": 286,
-    "PRELIMINARY": 61,
+    "SCOPED": 289,
+    "PRELIMINARY": 62,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 76,
+    "NEGATIVE_CONTROL": 77,
     "OPEN": 8
   },
   "records": [
@@ -8572,6 +8572,112 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/1a4bc6c7cfc2b806a129b2eed08d2e1d34c23466/docs/academy-aca01-r10-skills.md"
       },
       "reuse": "Recuperar R10 e protocolo; revalidar em nova família e sensor pertinente, preservar falhas e critérios. Sem promoção automática ou prova cega retroativa."
+    },
+    {
+      "id": "ASL-061CR1-SEAM",
+      "title": "Semantic tessellation of protected lens seating",
+      "tags": [
+        "asl",
+        "lens",
+        "trim",
+        "cdt",
+        "seam",
+        "sealing"
+      ],
+      "status": "SCOPED",
+      "evidence": "Convex half-plane quintic C2 collar and asymmetric broad crown; unchanged polygon and 8 mm target peak. Analytic flat seat alone fails actual flat-face coverage at all four unconstrained grids (840–2051 mm² uncovered). Per-cell CDT of explicit seat/interior domains shares 339 seam edges at final 3 mm grid, 9.1563e-9 mm² uncovered, 2 mm projected gap; final sampled valley 0 vs 6 mm original.",
+      "limits": "Polygon convexity, graph surface, 2.5 mm vertical thickness; no general arbitrary trim or physical sealing. Zero valley is a synthetic proxy, not independent art.",
+      "reuse": "Require physical interface boundaries as mesh constraints, audit both directions and coverage from actual triangles, not only analytic support.",
+      "source": {
+        "pr": 4,
+        "sha": "3395f1568221f434b8289cad7c75002a477a1b78",
+        "path": "docs/asl-061c-rev1-sculptural-anatomy.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3395f1568221f434b8289cad7c75002a477a1b78/docs/asl-061c-rev1-sculptural-anatomy.md"
+      }
+    },
+    {
+      "id": "ASL-061CR1-RESERVE",
+      "title": "Additional angular probes reject initially accepted coarse lens",
+      "tags": [
+        "asl",
+        "tessellation",
+        "sampling",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "4 mm partition 9636 triangles passes original 6.9583° but fails new reserve 8.260236° >8° over 109368 probes. Final 3 mm 16488 triangles, 189480 probes 6.309166°, fresh 252640 probes 6.439553°/.085900 mm; 48.9536% fewer lens triangles vs original. Retain rejected candidate, not claimed 70% reduction.",
+      "limits": "Sampled not a continuous bound; selected 3 mm using exposed first reserve, second seed new but same geometry; no arbitrary-surface guarantee.",
+      "reuse": "Keep criteria; test near corners/edges via independent probe distributions; refine failed geometry rather than change limits. Separate candidate and final metrics.",
+      "source": {
+        "pr": 4,
+        "sha": "3395f1568221f434b8289cad7c75002a477a1b78",
+        "path": "docs/asl-061c-rev1-sculptural-anatomy.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3395f1568221f434b8289cad7c75002a477a1b78/docs/asl-061c-rev1-sculptural-anatomy.md"
+      }
+    },
+    {
+      "id": "ASL-061CR1-LOFT",
+      "title": "Rim-anchored curved housing and Bezier meridian cups",
+      "tags": [
+        "asl",
+        "housing",
+        "loft",
+        "cad",
+        "reflector",
+        "anatomy"
+      ],
+      "status": "SCOPED",
+      "evidence": "Positive and negative 2 mm outer sectional lofts preserve rim/back and both pass static CAD; chosen positive per frozen preference, material volume 298917.12 vs 237918.76 mm³. Two hollow Bezier revolution cups preserve mouth/base/support, radial side thickness 1.5 mm, 3 mm base. 10 parts, six old parts byte-identical, 25426 total triangles vs 41548. 5 stored meshes exact self-audit 215279 pairs no improper contacts.",
+      "limits": "Static kernel validity and stored per-part self-contact only, not combined exact/native or continuous safety. Cavity still straight, polygon rim, wall min thickness not certified, not optical focus. Increased housing material.",
+      "reuse": "Anchor contact geometry, compare actual readback validity and interfaces, reject detached hardware; measure material tradeoffs; model optical/thermal/clearance separately.",
+      "source": {
+        "pr": 4,
+        "sha": "3395f1568221f434b8289cad7c75002a477a1b78",
+        "path": "docs/asl-061c-rev1-sculptural-anatomy.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3395f1568221f434b8289cad7c75002a477a1b78/docs/asl-061c-rev1-sculptural-anatomy.md"
+      }
+    },
+    {
+      "id": "ASL-061CR1-ENVELOPE",
+      "title": "Conservative axial service envelopes",
+      "tags": [
+        "asl",
+        "cad",
+        "assembly",
+        "clearance",
+        "motion"
+      ],
+      "status": "SCOPED",
+      "evidence": "26 CAD intersection-volume queries on final STEP-readback cylindrical envelopes for two reflector axial insertions (lens/gasket/panel removed) and two pins, maximum 0 mm³; 28 static pairs also 0. Pin radial gap .2 mm, reflector separation 81.014285 mm, support contact zero. Oversized pin/cup controls positive overlap.",
+      "limits": "Envelope encloses chosen fixed-axis translating parts in this fixture; volume test permits zero-volume contact, OCCT tolerances; no arbitrary trajectories, continuous contact prohibition or physical installation/sealing.",
+      "reuse": "Use actual swept bounding envelope or exact swept method, declare removed components, intended contacts, and path limits; distinguish zero overlap from positive clearance.",
+      "source": {
+        "pr": 4,
+        "sha": "3395f1568221f434b8289cad7c75002a477a1b78",
+        "path": "docs/asl-061c-rev1-sculptural-anatomy.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3395f1568221f434b8289cad7c75002a477a1b78/docs/asl-061c-rev1-sculptural-anatomy.md"
+      }
+    },
+    {
+      "id": "ASL-061CR1-ART",
+      "title": "Continuous primary lens and remaining assembly art gates",
+      "tags": [
+        "asl",
+        "art",
+        "reflection",
+        "assembly",
+        "open-gate"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "114 historical methods rerun, 13 new, 10/10 native imports each, three same-view Workbench renders. Continuous crown replaces two dimples; 38.8033% total triangle reduction. Visible angular outline, flat panel, simple cups and opaque diagnostic material remain.",
+      "limits": "One synthetic configuration, no independent art/DV26/DV29, no calibrated optics, UV/PBR/LOD, universal declarative assembly or full 0.6.1/0.7 approval. Only collar schema implemented, local lens replay not full assembly.",
+      "reuse": "Redesign coordinated curved contour and surrounding surface before more details, compare fixed cameras, protect functional interfaces; generalized operator and independent review remain gates.",
+      "source": {
+        "pr": 4,
+        "sha": "3395f1568221f434b8289cad7c75002a477a1b78",
+        "path": "docs/asl-061c-rev1-sculptural-anatomy.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3395f1568221f434b8289cad7c75002a477a1b78/docs/asl-061c-rev1-sculptural-anatomy.md"
+      }
     }
   ]
 }

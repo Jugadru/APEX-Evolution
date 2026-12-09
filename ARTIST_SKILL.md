@@ -196,3 +196,7 @@ Consult [FORGE-18–20](docs/forge-rev5-adaptive-skills.md). Do not assume uniqu
 
 ## Academy R10 — shared identity and visibility-aware evidence
 Recover [ACA-L-041–045](docs/academy-aca01-r10-skills.md) before arrangement connectivity or narrow-feature reconstruction. Allocate canonical exact rational vertex IDs before quantization, audit decoded contact classes and area separately from ordinary Blender coordinates, preserve raw-channel collapse and use explicit residual channels or local charts only within their contract. Never weld by arbitrary tolerance or delete microholes. Compare structural hypotheses without truth-based selection; count all initial and new rays including misses and distinguish nearest-boundary queries from first-hit sensing. Implicit RBF/EDT proxy is not calibrated SDF; preserve visibility and rectangle medial-axis counterexamples. Revalidate on new geometry; no automatic promotion or training of weights.
+
+
+## ASL 061C REV1 — sculpture with protected functional interfaces
+Read [the REV1 skill cards](docs/asl-061c-rev1-sculptural-anatomy.md). Analytic flat seats require conforming tessellation; independent angular probes can reject coarse meshes. Keep rim/back interfaces, evaluate curved CAD sections and service envelopes with declared removed parts. Separate overlap volume, contact, physical sealing and optical behavior. Do not use lower triangle count or opaque Workbench views as artistic proof. Preserve prior gates and no production promotion.

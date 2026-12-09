@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 432 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 445 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -532,3 +532,15 @@ DV40–42 scoped synthetic experiments; arbitrary retopology, broad/semantic def
 | VISION-THB-028 | Two-level THB basis and fit counterexample | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/cc40bfdeeb1d931838bea6c40d017e6b82f26605/docs/vision-028-distribution-certified-skills.md) |
 | VISION-RATIONAL-CERT-028 | Exact rational chart certificate and G2 split | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/cc40bfdeeb1d931838bea6c40d017e6b82f26605/docs/vision-028-distribution-certified-skills.md) |
 | VISION-NATIVE-PL-CERT-028 | Exact stored native mesh certificate | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/cc40bfdeeb1d931838bea6c40d017e6b82f26605/docs/vision-028-distribution-certified-skills.md) |
+
+
+## ASL 0.6.1-C REV1
+[Scoped evidence](../../docs/asl-061c-rev1-sculptural-anatomy.md).
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| ASL-061CR1-SEAM | Semantic tessellation of protected lens seating | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3395f1568221f434b8289cad7c75002a477a1b78/docs/asl-061c-rev1-sculptural-anatomy.md) |
+| ASL-061CR1-RESERVE | Additional angular probes reject initially accepted coarse lens | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3395f1568221f434b8289cad7c75002a477a1b78/docs/asl-061c-rev1-sculptural-anatomy.md) |
+| ASL-061CR1-LOFT | Rim-anchored curved housing and Bezier meridian cups | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3395f1568221f434b8289cad7c75002a477a1b78/docs/asl-061c-rev1-sculptural-anatomy.md) |
+| ASL-061CR1-ENVELOPE | Conservative axial service envelopes | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3395f1568221f434b8289cad7c75002a477a1b78/docs/asl-061c-rev1-sculptural-anatomy.md) |
+| ASL-061CR1-ART | Continuous primary lens and remaining assembly art gates | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3395f1568221f434b8289cad7c75002a477a1b78/docs/asl-061c-rev1-sculptural-anatomy.md) |
