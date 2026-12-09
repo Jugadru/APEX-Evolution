@@ -26,3 +26,6 @@ Manifold Dual Contouring integral com emissão recursiva; Gregory biquíntico pu
 
 ## Próximo estudo C7
 Priorizar observação de anatomia, composição complexa e reconhecimento de subformas; reconstrução fiel de peças isoladas em trilha separada; melhorar alinhamento e remalhamento; preservar acervo, falhas, critérios. Não iniciar automaticamente nem modificar produção.
+
+## Atualização C7
+Consulte [CREATIVITY_7.md](CREATIVITY_7.md) para as novas lições, evidências e bloqueios. Este arquivo mantém o histórico C1–C6.
