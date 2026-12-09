@@ -102,3 +102,7 @@ Recover [CRITIC081-01–05](docs/critic-081-semantic-perception-skills.md). Matc
 
 ## CRITIC 0.8.2 — surface integrity
 Recover [CRITIC082-01–05](docs/critic-082-surface-integrity-skills.md). Compare oriented surfaces using registered references, audit edge/vertex topology and adaptive distance bounds; abstain on ambiguous ties or exhausted budget. Correct only authorized indexed winding or restore trusted source geometry. Local fidelity and unchanged neighbors never waive swept clearance. Preserve prior optical, independent art and production gates.
+
+
+## CRITIC 0.8.3 — causal and safety discipline
+Recover [CRITIC083-01–07](docs/critic-083-causal-safety-skills.md). Use trusted indexed orientation, exact encoded-coordinate predicates and independent separation witnesses where their scope fits. Compare authorized paths on copies, require target attainment and every declared obstacle check, abstain on missing evidence or budget. Never infer solid clearance from disjoint surfaces, or causal learning from known-path tests. Preserve DV26/DV29, optics and production gates.
