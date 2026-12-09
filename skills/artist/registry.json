@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 149,
+    "SCOPED": 154,
     "PRELIMINARY": 40,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 26,
-    "OPEN": 10
+    "NEGATIVE_CONTROL": 27,
+    "OPEN": 11
   },
   "records": [
     {
@@ -4424,6 +4424,139 @@
         "sha": "083528ad751862579a161b8fd22c71115ed3fa45",
         "path": "docs/critic-083-causal-safety-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/083528ad751862579a161b8fd22c71115ed3fa45/docs/critic-083-causal-safety-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC084-01",
+      "title": "Validated single-shell occupancy",
+      "status": "SCOPED",
+      "tags": [
+        "solid",
+        "containment",
+        "geometry"
+      ],
+      "evidence": "26/26 cases and 5/5 through-hole probes; exact encoded ray parity after validated boundary audit.",
+      "limits": "Single connected closed embedded oriented shell; no CSG, multishell or general thickness.",
+      "reuse": "Audit topology, contacts and declared occupancy before two-way parity; abstain on ambiguity.",
+      "source": {
+        "pr": null,
+        "sha": "abb22cd753d9d16cca071f0a07d76668c1c265f0",
+        "path": "docs/critic-084-volumetric-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/abb22cd753d9d16cca071f0a07d76668c1c265f0/docs/critic-084-volumetric-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC084-02",
+      "title": "Affine deforming pair separation",
+      "status": "SCOPED",
+      "tags": [
+        "ccd",
+        "deformation",
+        "clearance"
+      ],
+      "evidence": "20/20 expected states, six independent PASS certificate checks; non-dyadic contact abstains.",
+      "limits": "Sufficient exact projected bounds for pair only, not complete CCD.",
+      "reuse": "Require whole interval certificate and retain unresolved intervals.",
+      "source": {
+        "pr": null,
+        "sha": "abb22cd753d9d16cca071f0a07d76668c1c265f0",
+        "path": "docs/critic-084-volumetric-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/abb22cd753d9d16cca071f0a07d76668c1c265f0/docs/critic-084-volumetric-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC084-03",
+      "title": "Separate swept regularity",
+      "status": "SCOPED",
+      "tags": [
+        "regularity",
+        "bernstein",
+        "deformation"
+      ],
+      "evidence": "4/4 expected states; gap PASS can conceal edge collapse at t=1/3.",
+      "limits": "Sufficient common strict projected cross-product sign, not complete mesh validity.",
+      "reuse": "Maintain separate area and clearance gates.",
+      "source": {
+        "pr": null,
+        "sha": "abb22cd753d9d16cca071f0a07d76668c1c265f0",
+        "path": "docs/critic-084-volumetric-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/abb22cd753d9d16cca071f0a07d76668c1c265f0/docs/critic-084-volumetric-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC084-04",
+      "title": "Constrained scalar reconstruction",
+      "status": "SCOPED",
+      "tags": [
+        "sculpt",
+        "reconstruction",
+        "anchors"
+      ],
+      "evidence": "Harmonic 1/4 vs quadratic 3/4, 144 outside samples, 25 masked; protected heights unchanged.",
+      "limits": "Known XY chart and mask, related quadratic fixtures, not vector ARAP or blind method selection.",
+      "reuse": "Fit observed data only, use withheld geometry and independent safety gates.",
+      "source": {
+        "pr": null,
+        "sha": "abb22cd753d9d16cca071f0a07d76668c1c265f0",
+        "path": "docs/critic-084-volumetric-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/abb22cd753d9d16cca071f0a07d76668c1c265f0/docs/critic-084-volumetric-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC084-05",
+      "title": "Hidden-feature nonidentifiability",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "reconstruction",
+        "uncertainty",
+        "negative"
+      ],
+      "evidence": "Identical inputs, 6mm true difference, >=3mm worst-case error; both candidates fail hidden bump.",
+      "limits": "Constructed ambiguity, not universal error magnitude.",
+      "reuse": "Acquire additional evidence or abstain; never use hidden truth to select candidate.",
+      "source": {
+        "pr": null,
+        "sha": "abb22cd753d9d16cca071f0a07d76668c1c265f0",
+        "path": "docs/critic-084-volumetric-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/abb22cd753d9d16cca071f0a07d76668c1c265f0/docs/critic-084-volumetric-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC084-06",
+      "title": "Native occupancy readback",
+      "status": "SCOPED",
+      "tags": [
+        "blender",
+        "godot",
+        "solid"
+      ],
+      "evidence": "12/12 imports each; six solid classifications per engine reproduced.",
+      "limits": "Identity-transform fixtures, exact coordinate connectivity, no native motion or optics.",
+      "reuse": "Use native triangles and explicit winding convention, not import counts alone.",
+      "source": {
+        "pr": null,
+        "sha": "abb22cd753d9d16cca071f0a07d76668c1c265f0",
+        "path": "docs/critic-084-volumetric-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/abb22cd753d9d16cca071f0a07d76668c1c265f0/docs/critic-084-volumetric-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC084-07",
+      "title": "Integrated volumetric and artistic qualification",
+      "status": "OPEN",
+      "tags": [
+        "human",
+        "optics",
+        "production"
+      ],
+      "evidence": "179 software tests, no human evaluation or full vehicle solid certification.",
+      "limits": "General thickness, self-contact, hidden reconstruction and optics unresolved.",
+      "reuse": "Preserve DV26/DV29 and 0.9 blocks.",
+      "source": {
+        "pr": null,
+        "sha": "abb22cd753d9d16cca071f0a07d76668c1c265f0",
+        "path": "docs/critic-084-volumetric-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/abb22cd753d9d16cca071f0a07d76668c1c265f0/docs/critic-084-volumetric-reconstruction-skills.md"
       }
     }
   ]
