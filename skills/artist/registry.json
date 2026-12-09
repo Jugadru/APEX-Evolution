@@ -9,7 +9,7 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun."
   },
   "counts": {
-    "SCOPED": 160,
+    "SCOPED": 165,
     "PRELIMINARY": 45,
     "INCONCLUSIVE": 7,
     "NEGATIVE_CONTROL": 30,
@@ -4791,6 +4791,102 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/398185c0c6597653ca981171929b7196e838ebaa/docs/leonardo-dv37-39.md"
       },
       "reuse": "Read frozen protocol, negative controls and limits; match task domain, preserve previous gates, validate on fresh independent fixtures. No production promotion."
+    },
+    {
+      "id": "G4-R01",
+      "title": "Protected-region source and evaluated regression",
+      "tags": [
+        "geometry",
+        "regression",
+        "protection"
+      ],
+      "status": "SCOPED",
+      "evidence": "59/59 geometry and source UV; evaluated UV nondeterminism up to 5.960464477539063e-08 on same file.",
+      "limits": "No exact evaluated UV equality claim; limited material/normal signatures; no global clearance.",
+      "source": {
+        "pr": 4,
+        "sha": "860627f98451c80557cfcee62159b18f5fa26da9",
+        "path": "docs/g4-readiness-native-revalidation.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/860627f98451c80557cfcee62159b18f5fa26da9/docs/g4-readiness-native-revalidation.md"
+      },
+      "reuse": "Recover native report; match domain and units, preserve original failed controls, validate anew. No automatic production promotion."
+    },
+    {
+      "id": "G4-R02",
+      "title": "Triangulated-copy tangent preparation",
+      "tags": [
+        "tangents",
+        "triangulation",
+        "export"
+      ],
+      "status": "SCOPED",
+      "evidence": "Native n-gon tangent failure 0/8; evaluated triangulated copies 8/8 structurally valid, counts and summed area unchanged.",
+      "limits": "Not triangle-connectivity or normal-map equivalence; original editable source preserved.",
+      "source": {
+        "pr": 4,
+        "sha": "860627f98451c80557cfcee62159b18f5fa26da9",
+        "path": "docs/g4-readiness-native-revalidation.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/860627f98451c80557cfcee62159b18f5fa26da9/docs/g4-readiness-native-revalidation.md"
+      },
+      "reuse": "Recover native report; match domain and units, preserve original failed controls, validate anew. No automatic production promotion."
+    },
+    {
+      "id": "G4-R03",
+      "title": "Isolated per-object UV unwrap",
+      "tags": [
+        "uv",
+        "tangents",
+        "godot",
+        "export"
+      ],
+      "status": "SCOPED",
+      "evidence": "3 evaluated copies, 12176 triangles; six UV layer tests pass in Blender and decoded Godot buffers.",
+      "limits": "No original UV0 equivalence, shared atlas, mip safety, LOD or editor compression claim.",
+      "source": {
+        "pr": 4,
+        "sha": "860627f98451c80557cfcee62159b18f5fa26da9",
+        "path": "docs/g4-readiness-native-revalidation.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/860627f98451c80557cfcee62159b18f5fa26da9/docs/g4-readiness-native-revalidation.md"
+      },
+      "reuse": "Recover native report; match domain and units, preserve original failed controls, validate anew. No automatic production promotion."
+    },
+    {
+      "id": "G4-R04",
+      "title": "Sampled cavity and static door diagnostics",
+      "tags": [
+        "anatomy",
+        "trims",
+        "clearance"
+      ],
+      "status": "SCOPED",
+      "evidence": "36/36 rays reach backing, 36/36 adjacent controls hit; static door/body BVH overlaps zero.",
+      "limits": "No global minimum gap, kinematic safety, airflow, optical quality or intended joint classification.",
+      "source": {
+        "pr": 4,
+        "sha": "860627f98451c80557cfcee62159b18f5fa26da9",
+        "path": "docs/g4-readiness-native-revalidation.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/860627f98451c80557cfcee62159b18f5fa26da9/docs/g4-readiness-native-revalidation.md"
+      },
+      "reuse": "Recover native report; match domain and units, preserve original failed controls, validate anew. No automatic production promotion."
+    },
+    {
+      "id": "G4-R05",
+      "title": "Native read-only reference density audit",
+      "tags": [
+        "reference",
+        "license",
+        "topology"
+      ],
+      "status": "SCOPED",
+      "evidence": "Spectral archive match, CC0 declared; native count 254 meshes, 56006 vertices; four text/badge meshes 46.37%.",
+      "limits": "File-specific license review required; no professional fidelity, commercial rights for BMW/DrivAer or physical calibration.",
+      "source": {
+        "pr": 4,
+        "sha": "860627f98451c80557cfcee62159b18f5fa26da9",
+        "path": "docs/g4-readiness-native-revalidation.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/860627f98451c80557cfcee62159b18f5fa26da9/docs/g4-readiness-native-revalidation.md"
+      },
+      "reuse": "Recover native report; match domain and units, preserve original failed controls, validate anew. No automatic production promotion."
     }
   ]
 }
