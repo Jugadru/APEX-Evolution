@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded."
   },
   "counts": {
-    "SCOPED": 207,
+    "SCOPED": 211,
     "PRELIMINARY": 49,
     "INCONCLUSIVE": 8,
-    "NEGATIVE_CONTROL": 50,
+    "NEGATIVE_CONTROL": 51,
     "OPEN": 8
   },
   "records": [
@@ -6211,6 +6211,102 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/a67b853a089b3ff0cee87964fda451db488e46b3/docs/vision-026-joint-skills.md"
       },
       "reuse": "Read full camera basis from native engine, verify pixel convention/roll/scale before radiometry, preserve initial failure and retest independent cameras."
+    },
+    {
+      "id": "ACA-L-031",
+      "title": "Cúspides não colineares e intervalos racionais",
+      "tags": [
+        "curves",
+        "singularity",
+        "exact",
+        "certification"
+      ],
+      "status": "SCOPED",
+      "evidence": "4/4 degree 6/9 split, 0/4 unsplit; 7 roots, 5 ordinary cusps; max .228502 mm, .532708 deg.",
+      "limits": "Related rational polynomial family only; not arbitrary algebraic coefficients or injectivity.",
+      "source": {
+        "pr": 4,
+        "sha": "26e01a92c350725ce61f60018a6d5095e061e20f",
+        "path": "docs/academy-aca01-r08-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/26e01a92c350725ce61f60018a6d5095e061e20f/docs/academy-aca01-r08-skills.md"
+      },
+      "reuse": "Reabrir R08, preservar falhas e critérios, revalidar em nova família e sensor pertinente. Sem promoção automática ou prova cega retroativa."
+    },
+    {
+      "id": "ACA-L-032",
+      "title": "Associação exata de faces reticuladas",
+      "tags": [
+        "topology",
+        "dcel",
+        "holes"
+      ],
+      "status": "SCOPED",
+      "evidence": "4/4 area/Euler, 94/94 winding witnesses; outer/inner/zero cycles and isolated vertices.",
+      "limits": "Axis-aligned segments only; generic DCEL and CGAL untested.",
+      "source": {
+        "pr": 4,
+        "sha": "26e01a92c350725ce61f60018a6d5095e061e20f",
+        "path": "docs/academy-aca01-r08-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/26e01a92c350725ce61f60018a6d5095e061e20f/docs/academy-aca01-r08-skills.md"
+      },
+      "reuse": "Reabrir R08, preservar falhas e critérios, revalidar em nova família e sensor pertinente. Sem promoção automática ou prova cega retroativa."
+    },
+    {
+      "id": "ACA-L-033",
+      "title": "Coalescência exata de subdivisões artificiais",
+      "tags": [
+        "topology",
+        "precision",
+        "mesh"
+      ],
+      "status": "SCOPED",
+      "evidence": "10 collapsed native edges exposed, 41 auxiliary degree-2 vertices coalesced; 20/20 cycles exact, genuine microhole retained.",
+      "limits": "Local rational origin required; no general world float32 or filled manifold certificate.",
+      "source": {
+        "pr": 4,
+        "sha": "26e01a92c350725ce61f60018a6d5095e061e20f",
+        "path": "docs/academy-aca01-r08-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/26e01a92c350725ce61f60018a6d5095e061e20f/docs/academy-aca01-r08-skills.md"
+      },
+      "reuse": "Reabrir R08, preservar falhas e critérios, revalidar em nova família e sensor pertinente. Sem promoção automática ou prova cega retroativa."
+    },
+    {
+      "id": "ACA-L-034",
+      "title": "Exploração ativa sem tangentes",
+      "tags": [
+        "vision",
+        "contours",
+        "occlusion"
+      ],
+      "status": "SCOPED",
+      "evidence": "Maximin and hybrid 7/7 development, 2/3 fresh each with 12 simulated queries.",
+      "limits": "Thin double notch FAIL 75.647/78.049%; exact nearest-boundary oracle not real sensor.",
+      "source": {
+        "pr": 4,
+        "sha": "26e01a92c350725ce61f60018a6d5095e061e20f",
+        "path": "docs/academy-aca01-r08-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/26e01a92c350725ce61f60018a6d5095e061e20f/docs/academy-aca01-r08-skills.md"
+      },
+      "reuse": "Reabrir R08, preservar falhas e critérios, revalidar em nova família e sensor pertinente. Sem promoção automática ou prova cega retroativa."
+    },
+    {
+      "id": "ACA-L-035",
+      "title": "Instabilidade do proxy Voronoi de LFS",
+      "tags": [
+        "vision",
+        "medial_axis",
+        "contours"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Clipped Crust 3/7; 18 LFS sensitivity cases, circle max relative error 89.4723% with noise.",
+      "limits": "Not certified medial axis; exploratory, no frozen LFS gate or physical calibration.",
+      "source": {
+        "pr": 4,
+        "sha": "26e01a92c350725ce61f60018a6d5095e061e20f",
+        "path": "docs/academy-aca01-r08-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/26e01a92c350725ce61f60018a6d5095e061e20f/docs/academy-aca01-r08-skills.md"
+      },
+      "reuse": "Reabrir R08, preservar falhas e critérios, revalidar em nova família e sensor pertinente. Sem promoção automática ou prova cega retroativa."
     }
   ]
 }
