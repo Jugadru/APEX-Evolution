@@ -196,3 +196,7 @@ Complemento a DV30 e DV30-DIR. [Experimento, critérios e reprodução](docs/dv3
 
 ## ASL 0.6.1-A — adaptive trimming (2026-12-09)
 [Three new scoped skills and counterexample](docs/asl-061a-adaptive-trimming.md): ASL-061A-TRIM, ASL-061A-SEED-FAIL, ASL-061A-SAFETY. Two original models, ~88% fewer triangles within unchanged sampled gates. 78/78 prior + 9/9 new Python tests, 4/4 native imports. Paired 2 mm offset does not prove global minimum thickness. First candidate failed; preserve. No general CDT, arbitrary/multipatch trim, production or DV26/DV29 approval.
+
+
+## Surface Mastery 1.4 — sculptural design (2026-12-09)
+[SM14-01–07 evidence](docs/surface-mastery-14-skills.md) indexed in central registry. 47 previous distinct tests preserved and rerun; 10 new, 6/6 native SubD regressions. Four SCOPED, two NEGATIVE_CONTROL, one PRELIMINARY. Parameter deduplication, arch endpoint sampling, anchored longitudinal fairing, folded vector quintic bridge; position/tangent-only seam and poor visual quality despite high density remain negative controls. New body bucks are not production models: material-only glass, no full physical anatomy, calibrated fidelity or artistic certification. Pure Gregory remains FAIL; DV26/DV29 remain open. Local ZIP SHA-256 9dc6ac1658051b5fc37b737d907c77ec3d62c4a767003f7c8cf4b110240a56e6. No weights changed or merge.

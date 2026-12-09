@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 272 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 279 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -301,3 +301,17 @@ Full DV38, DV40–45 and DV26/DV29 remain open. DV36 is earlier scoped evidence,
 | ASL-061A-TRIM | Audited Delaunay adaptive trimming | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5146689449e6555cfec7b772dafc5e9fc0e1ed17/docs/asl-061a-adaptive-trimming.md) |
 | ASL-061A-SEED-FAIL | Sparse seeds and indiscriminate refinement failure | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5146689449e6555cfec7b772dafc5e9fc0e1ed17/docs/asl-061a-adaptive-trimming.md) |
 | ASL-061A-SAFETY | Opposing shell distance and nonincident BVH screen | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5146689449e6555cfec7b772dafc5e9fc0e1ed17/docs/asl-061a-adaptive-trimming.md) |
+
+
+## Surface Mastery 1.4
+[Evidence, gates and reproduction](../../docs/surface-mastery-14-skills.md). Seven new records. Current registry: 279 records (SCOPED 181; PRELIMINARY 46; INCONCLUSIVE 8; NEGATIVE_CONTROL 36; OPEN 8).
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| SM14-01 | Parameter identity and lattice deduplication | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/825ed19c544b4418bd598d945c96224905738b3e/docs/surface-mastery-14-skills.md) |
+| SM14-02 | Arch endpoint-sensitive sampling | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/825ed19c544b4418bd598d945c96224905738b3e/docs/surface-mastery-14-skills.md) |
+| SM14-03 | Hard-anchor longitudinal fairing | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/825ed19c544b4418bd598d945c96224905738b3e/docs/surface-mastery-14-skills.md) |
+| SM14-04 | Position/tangent does not ensure curvature | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/825ed19c544b4418bd598d945c96224905738b3e/docs/surface-mastery-14-skills.md) |
+| SM14-05 | Folded vector quintic bridge | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/825ed19c544b4418bd598d945c96224905738b3e/docs/surface-mastery-14-skills.md) |
+| SM14-06 | Distinct styling network architecture | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/825ed19c544b4418bd598d945c96224905738b3e/docs/surface-mastery-14-skills.md) |
+| SM14-07 | Density is not artistic quality | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/825ed19c544b4418bd598d945c96224905738b3e/docs/surface-mastery-14-skills.md) |

@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "5146689449e6555cfec7b772dafc5e9fc0e1ed17",
+  "snapshot": "825ed19c544b4418bd598d945c96224905738b3e",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped."
   },
   "counts": {
-    "SCOPED": 177,
-    "PRELIMINARY": 45,
+    "SCOPED": 181,
+    "PRELIMINARY": 46,
     "INCONCLUSIVE": 8,
-    "NEGATIVE_CONTROL": 34,
+    "NEGATIVE_CONTROL": 36,
     "OPEN": 8
   },
   "records": [
@@ -5227,6 +5227,144 @@
         "path": "docs/asl-061a-adaptive-trimming.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/5146689449e6555cfec7b772dafc5e9fc0e1ed17/docs/asl-061a-adaptive-trimming.md"
       }
+    },
+    {
+      "id": "SM14-01",
+      "title": "Parameter identity and lattice deduplication",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "topology",
+        "precision"
+      ],
+      "evidence": "Initial END min area 2.78e-21 m² from near duplicate .7/.7000000000000001. Round unique known parameter values, recheck; final native min area 5.57e-10 m².",
+      "limits": "Do not merge arbitrary close geometry or microholes.",
+      "source": {
+        "pr": 4,
+        "sha": "825ed19c544b4418bd598d945c96224905738b3e",
+        "path": "docs/surface-mastery-14-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/825ed19c544b4418bd598d945c96224905738b3e/docs/surface-mastery-14-skills.md"
+      },
+      "reuse": "Recover local checkpoint and compare independent gates before reuse; no automatic production approval."
+    },
+    {
+      "id": "SM14-02",
+      "title": "Arch endpoint-sensitive sampling",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "tessellation",
+        "wheel-arch"
+      ],
+      "evidence": "Initial GT upper/side chord 1.261/13.123 mm, END .637/16.711 mm. Refine grid and cluster near arc endpoints and ramp. Final GT .567/.445, END .288/.445 mm, 4/4 sampled gates.",
+      "limits": "Both triangle diagonals sampled, not continuous bound. Excessive 1,116,696 body triangles including caps; not production tessellation.",
+      "source": {
+        "pr": 4,
+        "sha": "825ed19c544b4418bd598d945c96224905738b3e",
+        "path": "docs/surface-mastery-14-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/825ed19c544b4418bd598d945c96224905738b3e/docs/surface-mastery-14-skills.md"
+      },
+      "reuse": "Recover local checkpoint and compare independent gates before reuse; no automatic production approval."
+    },
+    {
+      "id": "SM14-03",
+      "title": "Hard-anchor longitudinal fairing",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "fairing",
+        "anchors",
+        "curvature"
+      ],
+      "evidence": "Sparse solve on actual z field, minimize distance plus longitudinal second differences, preserve semantic rows/end anchors. GT 18.55% reduction, RMS .344 mm max 2.117 mm; END 33.57%, RMS .947 mm max 5.020 mm. Zero anchor change. Stronger candidates rejected.",
+      "limits": "Not intrinsic or full vector fairing; transverse regularity open; candidate arrays not integrated into bucks.",
+      "source": {
+        "pr": 4,
+        "sha": "825ed19c544b4418bd598d945c96224905738b3e",
+        "path": "docs/surface-mastery-14-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/825ed19c544b4418bd598d945c96224905738b3e/docs/surface-mastery-14-skills.md"
+      },
+      "reuse": "Recover local checkpoint and compare independent gates before reuse; no automatic production approval."
+    },
+    {
+      "id": "SM14-04",
+      "title": "Position/tangent does not ensure curvature",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "surface-mastery",
+        "g2",
+        "seams",
+        "negative"
+      ],
+      "evidence": "Independent END spans share position and physical transverse slope, but directional second derivative jump 29.247 m^-1. Compact correction support .10 gives max 5.848 mm, directional residual .002019 m^-1; .15/.20 fail max.",
+      "limits": "Directional height derivative only, cancellation-sensitive; full G2/reflections unverified; correction not integrated.",
+      "source": {
+        "pr": 4,
+        "sha": "825ed19c544b4418bd598d945c96224905738b3e",
+        "path": "docs/surface-mastery-14-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/825ed19c544b4418bd598d945c96224905738b3e/docs/surface-mastery-14-skills.md"
+      },
+      "reuse": "Keep this failure visible; do not promote from the stated partial metrics."
+    },
+    {
+      "id": "SM14-05",
+      "title": "Folded vector quintic bridge",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "hermite",
+        "overhang",
+        "g2"
+      ],
+      "evidence": "On analytic non-height-field P(u,v)=((.55+.045cos(3v))cos(u+.2v),v,(.55+.045cos(3v))sin(u+.2v)), bridge u in [-.32,.32]. Cubic P/Pu RMS .163 mm but world-frame curvature tensor jump .058111 m^-1 FAIL. Quintic P/Pu/Puu RMS .000509 mm, max .000882 mm, tensor delta <=1.059e-5 m^-1 PASS, gap 0, normal ~1.21e-6 deg; sampled min jac .570675. Native meshes 25600 triangles each, min area >2.85e-5 m².",
+      "limits": "Known analytic source, unequal boundary information, not independent industrial surfaces or universal Gregory solution; native G2/chord not audited.",
+      "source": {
+        "pr": 4,
+        "sha": "825ed19c544b4418bd598d945c96224905738b3e",
+        "path": "docs/surface-mastery-14-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/825ed19c544b4418bd598d945c96224905738b3e/docs/surface-mastery-14-skills.md"
+      },
+      "reuse": "Recover local checkpoint and compare independent gates before reuse; no automatic production approval."
+    },
+    {
+      "id": "SM14-06",
+      "title": "Distinct styling network architecture",
+      "status": "PRELIMINARY",
+      "tags": [
+        "surface-mastery",
+        "anatomy",
+        "silhouette",
+        "cabins"
+      ],
+      "evidence": "GT continuous transverse PCHIP with broad roof, long hood; endurance central/fender spans. Seven semantic curves each; native side/top/rear inspection and static wheel envelope proxy.",
+      "limits": "Visual identity legible but generic, glazing material only, no real clearances or calibrated fidelity. Prior physical 1.3 cabin unchanged.",
+      "source": {
+        "pr": 4,
+        "sha": "825ed19c544b4418bd598d945c96224905738b3e",
+        "path": "docs/surface-mastery-14-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/825ed19c544b4418bd598d945c96224905738b3e/docs/surface-mastery-14-skills.md"
+      },
+      "reuse": "Research lead only; require fresh calibrated references, physical anatomy and independent critique."
+    },
+    {
+      "id": "SM14-07",
+      "title": "Density is not artistic quality",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "surface-mastery",
+        "critic",
+        "reflections",
+        "qa"
+      ],
+      "evidence": "Zero detected nonadjacent shell BVH overlap on 564590 GT and 552106 END triangles; reflection proxy still shows severe stripe concentration and geometry looks like blockouts.",
+      "limits": "BVH excludes shared-vertex pairs, containment, wheel contacts and dynamics. No Class-A, DV26/DV29 or production approval.",
+      "source": {
+        "pr": 4,
+        "sha": "825ed19c544b4418bd598d945c96224905738b3e",
+        "path": "docs/surface-mastery-14-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/825ed19c544b4418bd598d945c96224905738b3e/docs/surface-mastery-14-skills.md"
+      },
+      "reuse": "Keep this failure visible; do not promote from the stated partial metrics."
     }
   ]
 }

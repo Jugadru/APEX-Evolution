@@ -113,3 +113,7 @@ Recover [ACA-L-026–030](docs/academy-aca01-r07-skills.md) when handling statio
 
 ## ASL 0.6.1-A — audited adaptive trimming
 Read [the new ASL evidence](docs/asl-061a-adaptive-trimming.md) before trimming or shell optimization. Audit prescribed edges and coverage, refine only justified interior regions, preserve failed seed/iteration examples. Separate paired offset from sampled opposite-sheet distance and exact geometric certification. Revalidate on new anatomy. No general CDT or production/independent art approval.
+
+
+## SM1.4 — styling networks and diagnostic transfer
+Read [SM14-01–07](docs/surface-mastery-14-skills.md). Deduplicate known parameter identities, not arbitrary geometry. Refine where chord audits reveal local arch errors; do not trade artistic quality for excessive density. Protect semantic lines in fairing and reject candidates that violate dimensional gates. A position/tangent match can hide large curvature jumps; vector quintic transfer passed one folded analytic case, not general Gregory. Judge category-specific primary volumes in multiple actual native views, inspect reflection concentrations and physical apertures. A material-only windshield or flat capped buck is not a vehicle. Preserve prior physical assemblies and DV26/DV29. No production or model-weight training.
