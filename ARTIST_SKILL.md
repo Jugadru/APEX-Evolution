@@ -101,3 +101,7 @@ Consult [G4-R01–05 native evidence](docs/g4-readiness-native-revalidation.md) 
 
 ## VISION 0.2.5 — reflective surfaces
 Recover [P34–P39](docs/vision-025-reflective-skills.md) before reflective surface fitting. Use calibrated linear multi-light captures and an independently calibrated material when justified; assess held radiometry, tails and coverage, not just median normal error. Distinguish effective GGX lobes from full material physics. Anchor depth integration per connected component, preserve unknowns, use calibrated log-depth gradients in perspective; same-source stereo is regularization, not independent sensor fusion. Match shared patch jets in a valid metric chart and audit maximum error and interior. Preserve pinhole hull cavity counterexample and native free-material radiometric FAIL. No industrial or Class-A approval.
+
+
+## Protected cavity transfer — G7.4.0
+Read [MP4-CROWN-T01 / MP4-CROWN-N01](docs/mp427-protected-crown-transfer.md) before integrated cowling/airbox work. Separate visual fit from internal occupancy, keep functional apertures/anchors protected, audit evaluated SubD and native import. A higher silhouette score concealed bore intrusions; the feasible D revision still produced an artistically unacceptable detached hump. Do not use this result as proof of integrated topology, G2 or full-car homologation. Preserve rejected variants and original baseline.
