@@ -24,3 +24,6 @@ Protocol SHA256 b27262652d8f72b241f534f4448ac68d2b233328b941a47e2f3528156ea863df
 Generator SHA256 e64b262785542dc3f738a29c98c9a527af1b0f3f60415712993a0a432a1638b2.
 Oracle SHA256 0fdcea6300d73607fc5866893eed1aadb1d19719592d500deec9e62bf21f1f7c.
 Native result SHA256 75b8df7ae001fb3ab6bc2739341c7cc413e62cb2fb10ecba95a121df7dc66b05.
+
+## Concurrent evidence reconciliation
+During this work PR #4 advanced to 7bc2479e3f2eaefd22b3fc52eeeaa52dbdaa435f. Recovered both updated artistic files, DV30–35, DV30-DIR, DV28-XYZ-T01, and PR #5 DV24-L1 and PR #6 DV30-RES. DV24-T01 is complementary native persistence evidence on two polygonally folded strips, not a newly discovered universal technique or a replacement of the related analytic studies. DV24-L1 reported intrinsic 4/4, edge graph 0/4 overall; DV30-RES reported locality 12/12 but distance accuracy 0/12. DV30-DIR also distinguishes RMS from maximum error. The industrial and art gates remain open. To avoid conflicting edits to the evolving central memory, this PR adds a separate report only; no changes to the current PR #4 branch or other PRs.
