@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 407 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 417 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -491,3 +491,15 @@ Recover [AM-053–059](../../docs/memory-14-rev5-anatomical-skills.md) for hidde
 | SM16-07 | Local boundary-preserving diagonal correction | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ff08eeaf02ff949058308aa49adbfecb466300fd/docs/surface-mastery-16-skills.md) |
 | SM16-08 | Remaining headlamp normal failures | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ff08eeaf02ff949058308aa49adbfecb466300fd/docs/surface-mastery-16-skills.md) |
 | SM16-09 | Integrated exterior anatomy | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ff08eeaf02ff949058308aa49adbfecb466300fd/docs/surface-mastery-16-skills.md) |
+
+## Leonardo DV40–42 — retopology and defect feedback
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| DV40-DISK-QUAD | Four-corner harmonic chart quad retopology | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e9423e2a44e16278e58eb39d54de39685e24ecec/docs/leonardo-dv40-42.md) |
+| DV41-LOCAL-SPIKE | Robust leave-one-out local quadratic defect detection | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e9423e2a44e16278e58eb39d54de39685e24ecec/docs/leonardo-dv40-42.md) |
+| DV42-MASK-FEEDBACK | Predicted-mask repair with protected-region feedback | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e9423e2a44e16278e58eb39d54de39685e24ecec/docs/leonardo-dv40-42.md) |
+| DV41-CREASE-NEG | Intentional crease misclassified as defect | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e9423e2a44e16278e58eb39d54de39685e24ecec/docs/leonardo-dv40-42.md) |
+| DV41-BROAD-NEG | Broad defect invisible to local residual | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e9423e2a44e16278e58eb39d54de39685e24ecec/docs/leonardo-dv40-42.md) |
+
+DV40–42 scoped synthetic experiments; arbitrary retopology, broad/semantic defects and general collision-constrained repair remain open. Preserve DV38 production block; DV43–45 not executed.

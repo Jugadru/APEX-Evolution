@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved."
   },
   "counts": {
-    "SCOPED": 267,
+    "SCOPED": 270,
     "PRELIMINARY": 60,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 68,
+    "NEGATIVE_CONTROL": 70,
     "OPEN": 8
   },
   "records": [
@@ -8017,6 +8017,103 @@
         "path": "docs/ge08-rev1-continuous-tessellation-transfer.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/ba81bc0db5683a06719c7b33983c4ec6ac44e3e9/docs/ge08-rev1-continuous-tessellation-transfer.md"
       }
+    },
+    {
+      "id": "DV40-DISK-QUAD",
+      "title": "Four-corner harmonic chart quad retopology",
+      "tags": [
+        "retopology",
+        "topology",
+        "surface",
+        "harmonic"
+      ],
+      "status": "SCOPED",
+      "evidence": "3/3 synthetic disk patches without original UV; 768 editable quads each, RMS 0.146–0.477 mm and P95 normal error <=3.24 degrees on separate analytic samples.",
+      "limits": "Requires four ordered semantic corners, valid disk topology; no arbitrary holes, chart segmentation, global intersections, symmetric Hausdorff or professional edge flow.",
+      "source": {
+        "pr": 4,
+        "sha": "e9423e2a44e16278e58eb39d54de39685e24ecec",
+        "path": "docs/leonardo-dv40-42.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e9423e2a44e16278e58eb39d54de39685e24ecec/docs/leonardo-dv40-42.md"
+      },
+      "reuse": "Review frozen protocol, evidence, scope and counterexamples. Verify compatible fresh cases before use. No production promotion."
+    },
+    {
+      "id": "DV41-LOCAL-SPIKE",
+      "title": "Robust leave-one-out local quadratic defect detection",
+      "tags": [
+        "critic",
+        "defect",
+        "repair",
+        "statistics"
+      ],
+      "status": "SCOPED",
+      "evidence": "36 isolated ±8 mm defects found with 0 FP/FN across 3 controlled smooth height charts; clean and protected crease controls unchanged.",
+      "limits": "Local height chart, sparse well-separated corruption, known semantic crease protection; misses broad defects and cannot infer intention.",
+      "source": {
+        "pr": 4,
+        "sha": "e9423e2a44e16278e58eb39d54de39685e24ecec",
+        "path": "docs/leonardo-dv40-42.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e9423e2a44e16278e58eb39d54de39685e24ecec/docs/leonardo-dv40-42.md"
+      },
+      "reuse": "Review frozen protocol, evidence, scope and counterexamples. Verify compatible fresh cases before use. No production promotion."
+    },
+    {
+      "id": "DV42-MASK-FEEDBACK",
+      "title": "Predicted-mask repair with protected-region feedback",
+      "tags": [
+        "repair",
+        "critic",
+        "sculpt"
+      ],
+      "status": "SCOPED",
+      "evidence": "Three isolated corruption cases RMS reduced >99.94%; maximum error <=.008469 mm; zero unflagged displacement and zero postrepair flags.",
+      "limits": "Predicted mask from DV41 only; scalar height chart, synthetic sparse defects. No general 3D repair, collision certification or blind artistic judgment.",
+      "source": {
+        "pr": 4,
+        "sha": "e9423e2a44e16278e58eb39d54de39685e24ecec",
+        "path": "docs/leonardo-dv40-42.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e9423e2a44e16278e58eb39d54de39685e24ecec/docs/leonardo-dv40-42.md"
+      },
+      "reuse": "Review frozen protocol, evidence, scope and counterexamples. Verify compatible fresh cases before use. No production promotion."
+    },
+    {
+      "id": "DV41-CREASE-NEG",
+      "title": "Intentional crease misclassified as defect",
+      "tags": [
+        "critic",
+        "defect",
+        "feature"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "35 false flags on unprotected intentional crease; 0 when known semantic region protected.",
+      "limits": "Protection supplied, not inferred. Do not assume all sharp features are flaws or claim detection inside protected area.",
+      "source": {
+        "pr": 4,
+        "sha": "e9423e2a44e16278e58eb39d54de39685e24ecec",
+        "path": "docs/leonardo-dv40-42.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e9423e2a44e16278e58eb39d54de39685e24ecec/docs/leonardo-dv40-42.md"
+      },
+      "reuse": "Review frozen protocol, evidence, scope and counterexamples. Verify compatible fresh cases before use. No production promotion."
+    },
+    {
+      "id": "DV41-BROAD-NEG",
+      "title": "Broad defect invisible to local residual",
+      "tags": [
+        "critic",
+        "defect",
+        "multiscale"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Smooth bump peak 7.875587 mm; 53 vertices displaced >2 mm, zero detected; max residual .230148 mm.",
+      "limits": "Counterexample to universal local detector, not a general population estimate. Need multiscale or external reference and intent.",
+      "source": {
+        "pr": 4,
+        "sha": "e9423e2a44e16278e58eb39d54de39685e24ecec",
+        "path": "docs/leonardo-dv40-42.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e9423e2a44e16278e58eb39d54de39685e24ecec/docs/leonardo-dv40-42.md"
+      },
+      "reuse": "Review frozen protocol, evidence, scope and counterexamples. Verify compatible fresh cases before use. No production promotion."
     }
   ]
 }
