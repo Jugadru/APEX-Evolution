@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 196 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 211 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -222,3 +222,24 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | END-OPS-12 | Adaptive microchart and absolute-normal counterexamples | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md) |
 | END-OPS-13 | Matched-camera and native state regression | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md) |
 | END-OPS-14 | Unresolved Endurance production qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md) |
+
+
+## Artistic Critic 0.1–0.7
+
+| ID | Técnica | Estado | Fonte |
+|---|---|---|---|
+| CRITIC-OPS-01 | Crítica regional baseada em evidências | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md) |
+| CRITIC-OPS-02 | Resíduo de superfície multiescala | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md) |
+| CRITIC-OPS-03 | Referência semântica de linha de caráter | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md) |
+| CRITIC-OPS-04 | Cobertura e conectividade intrínseca | NEGATIVE_CONTROL | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md) |
+| CRITIC-OPS-05 | Proteção regional complementar | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md) |
+| CRITIC-OPS-06 | Anatomia com contrato funcional | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md) |
+| CRITIC-OPS-07 | Folga intermediária contra plano | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md) |
+| CRITIC-OPS-08 | Silhueta não convexa e inspeção regional | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md) |
+| CRITIC-OPS-09 | Calibração independente e incerteza | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md) |
+| CRITIC-OPS-10 | Conformidade PBR e escala de textura | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md) |
+| CRITIC-OPS-11 | Importação não garante propriedades ópticas | NEGATIVE_CONTROL | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md) |
+| CRITIC-OPS-12 | Descritores complementares de identidade | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md) |
+| CRITIC-OPS-13 | Contagem não estabelece semântica de detalhes | NEGATIVE_CONTROL | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md) |
+| CRITIC-OPS-14 | Importação nativa e triangulação independente | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md) |
+| CRITIC-OPS-15 | Revisão humana e aparência artificial | OPEN | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md) |
