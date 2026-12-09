@@ -1,0 +1,94 @@
+{
+  "base": "2c472c2437394e03f618d992bba0618034910e07",
+  "tests": {
+    "prior": 48,
+    "new": 4,
+    "passed": 52
+  },
+  "artistic_memory": {
+    "sha": "619ed2ac99d5f9fa9735a11c445b49fcead9dccc",
+    "records": 359
+  },
+  "seeds": [
+    1203623807,
+    924515147,
+    1530740642
+  ],
+  "oracle": {
+    "sites": 54,
+    "max_abs_bound": 9.106655983896194e-7,
+    "max_truncation": 9.106652641262024e-7,
+    "contains_zero": true,
+    "legacy_lower": 4.5499465817603895,
+    "legacy_gate": 0.003,
+    "coarse_narrow_gate": "FAIL_UNCHANGED"
+  },
+  "selection": {
+    "calibration": 39,
+    "k": 38,
+    "target_marginal": 0.95,
+    "bound": 0.0007585168500643391,
+    "fresh": 20,
+    "coverage": 18,
+    "shift_coverage": 0,
+    "raw_per_task": 768,
+    "selected_pass": 0,
+    "linear_pass": 0,
+    "robust_pass": 0,
+    "selected_mean": 0.00048588185366078005,
+    "linear_mean": 0.0009056266719460998,
+    "robust_mean": 0.00041779295856907985,
+    "fixed_mean": 0.0005789858802764918,
+    "choices": [
+      7,
+      13
+    ]
+  },
+  "thb": {
+    "columns": 82,
+    "levels": [
+      49,
+      8,
+      25
+    ],
+    "rank_dense": 82,
+    "rank_observed": 72,
+    "partition": 4.440892098500626e-16,
+    "derivative": 2.4158453015843406e-13,
+    "fit_pass": 0,
+    "total": 5
+  },
+  "xyz": {
+    "scoped_pass": 3,
+    "negative_control_pass": 0,
+    "total": 3,
+    "native_seam_diagnostic_reference_pass": 0,
+    "native_seam_diagnostic_candidate_pass": 0,
+    "maximum_native_position_error": 0.000006258487701416016
+  },
+  "noise_native": {
+    "selected_pass": 0,
+    "total": 3
+  },
+  "runtime": {
+    "models": 18,
+    "renders": 54,
+    "rays": 345600,
+    "seconds": 9.531687574000017,
+    "blender": "5.3.0 Release Candidate",
+    "build": "f78a5e153839"
+  },
+  "source_blob_sha": {
+    "certified/oracle.py": "247a7f3453d6b5bbf09ef3591d4233bbf7ca3410",
+    "certified/selection.py": "6fa7cc7a46c722316fce543225dc014a96b73bf1",
+    "certified/thb.py": "db7576691dd6c7dea9d78319b7008f16c7162d6b",
+    "certified/xyz.py": "21d53ecb0d4f3aff2b6865dbb6615a38d73518a0",
+    "certified/reproduce.py": "cfaceadd419c72befc8fde5219a36bc4bfb5ce43",
+    "test_certified.py": "696dc9c4140781aabdcad94a6781a3dd176ea707"
+  },
+  "memory_sha256": {
+    "discovery": "024417b0c806c15e7736709542c1f35bff5d0db3ae0db2b58cfc57f97253e6d8",
+    "academy": "c4f2af2b6a5b2f97fc4aaceea076b6777f23734aa1446b9ce15680ebedbf398b"
+  },
+  "status": "BLOCKED"
+}
