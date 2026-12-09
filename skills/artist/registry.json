@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "dcceeed041d3829d9e03d2c82f2cea96c52e9c37",
+  "snapshot": "1063235166d37fea5801d5e4811c8265a185f319",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical."
   },
   "counts": {
-    "SCOPED": 85,
-    "PRELIMINARY": 25,
+    "SCOPED": 114,
+    "PRELIMINARY": 29,
     "INCONCLUSIVE": 6,
-    "NEGATIVE_CONTROL": 7,
+    "NEGATIVE_CONTROL": 13,
     "OPEN": 4
   },
   "records": [
@@ -2377,6 +2377,778 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/dcceeed041d3829d9e03d2c82f2cea96c52e9c37/docs/forge-operational-skills.md"
       },
       "reuse": "Consultar DV02, DV28, DV02-WORLD-T01 (PR #9); exigir referência calibrada, tensor em referencial físico, regularidade interior e revisão independente."
+    },
+    {
+      "id": "SM01",
+      "title": "Coons vs interior volumes",
+      "tags": [
+        "surface-mastery",
+        "surfaces",
+        "coons",
+        "bspline"
+      ],
+      "status": "SCOPED",
+      "evidence": "Coons loses the interior volume of fender, cabin and rear; B-spline with interior controls retains it. Original checkpoint evidence: study.json.",
+      "limits": "Only four analytic boundaries supplied to Coons; not a universal ranking.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM02",
+      "title": "Localized B-spline character line",
+      "tags": [
+        "surface-mastery",
+        "bspline",
+        "character-lines",
+        "controls"
+      ],
+      "status": "SCOPED",
+      "evidence": "8×13 controls concentrated near v=.22 reduced hood RMS 3.51→0.172 mm; max 0.419 mm. Original checkpoint evidence: hood_refinement.json.",
+      "limits": "Known feature, synthetic hood; do not hardcode knot positions.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM03",
+      "title": "Periodic seam continuity",
+      "tags": [
+        "surface-mastery",
+        "seams",
+        "periodic"
+      ],
+      "status": "SCOPED",
+      "evidence": "Ordinary lamp/duct B-spline seam normal jumps ~13°/14.6°; periodic or Coons alternatives passed sampled continuity. Original checkpoint evidence: seams.json; extra_candidates.json.",
+      "limits": "Periodic geometry and topology welding are separate checks.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM04",
+      "title": "Naive SubD shrinkage",
+      "tags": [
+        "surface-mastery",
+        "subd",
+        "controls"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Directly sampled cage failed dimensional gate in all six cases. Original checkpoint evidence: blender_native.json.",
+      "limits": "Not a rejection of Catmull-Clark; see SM11-01.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Retain this failure as a regression; do not apply as a successful operator."
+    },
+    {
+      "id": "SM05",
+      "title": "Global Gregory fit failure",
+      "tags": [
+        "surface-mastery",
+        "gregory",
+        "surfaces"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Global 20-control fit failed 6/6 cases. Original checkpoint evidence: extra_candidates.json.",
+      "limits": "Not valence-dependent construction.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Retain this failure as a regression; do not apply as a successful operator."
+    },
+    {
+      "id": "SM06",
+      "title": "Orientation and welded boundaries",
+      "tags": [
+        "surface-mastery",
+        "topology",
+        "winding"
+      ],
+      "status": "SCOPED",
+      "evidence": "Duplicated toroidal seam and wrong signed volume corrected; 14/14 assembly incidence/area/volume checks. Original checkpoint evidence: assembly_native_main.json.",
+      "limits": "Incidence and volume do not prove no intersections or every face orientation.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM07",
+      "title": "Independent continuity and visual diagnostics",
+      "tags": [
+        "surface-mastery",
+        "curvature",
+        "qa",
+        "zebra"
+      ],
+      "status": "SCOPED",
+      "evidence": "RMS alone misses normal jumps, silhouette and curvature; separate seam, curvature and zebra checks. Original checkpoint evidence: seams.json; renders/zebra_x.png.",
+      "limits": "Human/real reference validation pending.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM08",
+      "title": "Adaptive tessellation cost counterexample",
+      "tags": [
+        "surface-mastery",
+        "tessellation",
+        "qa"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "6/6 selected chord <=0.75 mm on new samples; tensor refinement sometimes increases triangles. Original checkpoint evidence: selected_audit.json.",
+      "limits": "Sampled error only; no universal cost improvement.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Retain this failure as a regression; do not apply as a successful operator."
+    },
+    {
+      "id": "SM11-01",
+      "title": "Inverse native SubD cage fit",
+      "tags": [
+        "surface-mastery",
+        "subd",
+        "stencils",
+        "controls"
+      ],
+      "status": "SCOPED",
+      "evidence": "Native inverse fit 6/6 vs original 0/6; RMS 0.035–0.681 mm for initial selected cages. Original checkpoint evidence: subd.json; native_subd.json.",
+      "limits": "Unilateral BVH reference-to-mesh; arbitrary topology and boundary fidelity not certified.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM11-02",
+      "title": "Feature-aligned cage rows",
+      "tags": [
+        "surface-mastery",
+        "subd",
+        "character-lines",
+        "controls"
+      ],
+      "status": "SCOPED",
+      "evidence": "Hood with 104 controls and same triangulation: RMS 0.6513→0.2377 mm, max 0.748 mm. Original checkpoint evidence: subd.json.",
+      "limits": "Known narrow feature; sparse elsewhere may lose form.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM11-03",
+      "title": "Periodic SubD topology",
+      "tags": [
+        "surface-mastery",
+        "subd",
+        "periodic",
+        "seams"
+      ],
+      "status": "SCOPED",
+      "evidence": "Lamp/duct periodic cages native RMS 0.035/0.038 mm. Original checkpoint evidence: native_subd.json.",
+      "limits": "Not general seam or wall certification.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM11-04",
+      "title": "Independent-parent quintic blend",
+      "tags": [
+        "surface-mastery",
+        "hermite",
+        "seams",
+        "g2"
+      ],
+      "status": "SCOPED",
+      "evidence": "Scaled cross-derivative jets match position, first and second derivatives; 4/4 sampled G2 seams. Original checkpoint evidence: network.json.",
+      "limits": "Compatible parameters only; audit interior and reflections, see DV28-XYZ-T01.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM11-05",
+      "title": "Shared multipatch edge samples",
+      "tags": [
+        "surface-mastery",
+        "tessellation",
+        "seams",
+        "topology"
+      ],
+      "status": "SCOPED",
+      "evidence": "Synchronize parameters and share indices before export; reject mismatches. Original checkpoint evidence: network.json.",
+      "limits": "Compatible u-edge only, no arbitrary B-rep.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM11-06",
+      "title": "Semantic material partitions",
+      "tags": [
+        "surface-mastery",
+        "materials",
+        "tessellation",
+        "anatomy"
+      ],
+      "status": "SCOPED",
+      "evidence": "Insert material boundaries into parametric tessellation; spatial centroid classification yielded staircase. Original checkpoint evidence: network.json; renders/cabin_main.png.",
+      "limits": "Render observation; no structural glazing certificate.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM11-07",
+      "title": "Gregory shared edge controls",
+      "tags": [
+        "surface-mastery",
+        "gregory",
+        "seams"
+      ],
+      "status": "SCOPED",
+      "evidence": "Shared edge controls eliminate gap; native 3/5 fan approximations meet positional gate. Original checkpoint evidence: gregory_seams.json.",
+      "limits": "G0 only; G1/G2 fail.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM11-08",
+      "title": "Excessive tangent penalty",
+      "tags": [
+        "surface-mastery",
+        "gregory",
+        "optimization",
+        "g2"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Strong C1 constraint can improve angle while violating distance and curvature. Original checkpoint evidence: gregory_seams.json.",
+      "limits": "Do not trade shape accuracy for seam angle.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Retain this failure as a regression; do not apply as a successful operator."
+    },
+    {
+      "id": "SM11-09",
+      "title": "Rational surface polygonal trim",
+      "tags": [
+        "surface-mastery",
+        "nurbs",
+        "trimming",
+        "tessellation"
+      ],
+      "status": "SCOPED",
+      "evidence": "UV constrained Delaunay and conforming refinement preserve cylinder hole, 36864 triangles, chord 0.197 mm. Original checkpoint evidence: network.json; native_gregory_trim.json.",
+      "limits": "Polygonal contour, expensive; not exact B-rep trim.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM11-10",
+      "title": "Distinct cabin anatomy",
+      "tags": [
+        "surface-mastery",
+        "anatomy",
+        "cabins",
+        "reference"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "GT broader cabin and lateral window divisions; endurance narrow swept canopy. Original checkpoint evidence: network.json.",
+      "limits": "Qualitative comparison, local dimensions synthetic.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Research lead only; establish fresh reference and geometry/artistic gates before reuse."
+    },
+    {
+      "id": "SM12-01",
+      "title": "Extract native limit stencils",
+      "tags": [
+        "surface-mastery",
+        "subd",
+        "stencils",
+        "extraordinary"
+      ],
+      "status": "SCOPED",
+      "evidence": "2312 stencils; reconstruction error <=96.4 nm and analytic center check on valences 3/5. Original checkpoint evidence: limit.json.",
+      "limits": "Smooth interior quad fans only; no crease/boundary guarantee.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM12-02",
+      "title": "Gregory map with shared graph",
+      "tags": [
+        "surface-mastery",
+        "gregory",
+        "g2",
+        "hybrid"
+      ],
+      "status": "SCOPED",
+      "evidence": "Valence 3/5 shared smooth graph: RMS 0.448/0.565 mm, sampled G2 passes; max 2.967/4.699 mm. Original checkpoint evidence: extraordinary.json.",
+      "limits": "Not pure Gregory; graph restriction excludes arbitrary overhangs; max slightly increases.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM12-03",
+      "title": "Topological radial identity welding",
+      "tags": [
+        "surface-mastery",
+        "topology",
+        "seams",
+        "tessellation"
+      ],
+      "status": "SCOPED",
+      "evidence": "Share IDs instead of proximity weld; 155 seam edges audited, zero incorrect. Original checkpoint evidence: extraordinary.json; native_extraordinary.json.",
+      "limits": "Compatible parameter orientation only.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM12-04",
+      "title": "Analytic trim curve sampling",
+      "tags": [
+        "surface-mastery",
+        "trimming",
+        "curves"
+      ],
+      "status": "SCOPED",
+      "evidence": "120 segments from analytic curve; reserved contour chord 0.138 mm. Original checkpoint evidence: tessellate.json.",
+      "limits": "Polygonal approximation, not exact trimmed B-rep.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM12-05",
+      "title": "Conforming marked-edge refinement",
+      "tags": [
+        "surface-mastery",
+        "tessellation",
+        "trimming"
+      ],
+      "status": "SCOPED",
+      "evidence": "36864→13144 triangles (64.3% fewer); surface chord 0.595 mm <=0.75. Original checkpoint evidence: tessellate.json.",
+      "limits": "Different contour sampling/chord; not runtime benchmark.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM12-06",
+      "title": "Boundary-jet preserving fairing",
+      "tags": [
+        "surface-mastery",
+        "fairing",
+        "g2",
+        "anchors"
+      ],
+      "status": "SCOPED",
+      "evidence": "Interior correction preserves outer position/first/second derivatives by construction. Original checkpoint evidence: cabins.json.",
+      "limits": "Known synthetic noise; preserve intentional creases.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM12-07",
+      "title": "Category-dependent fairing response",
+      "tags": [
+        "surface-mastery",
+        "fairing",
+        "curvature",
+        "cabins"
+      ],
+      "status": "SCOPED",
+      "evidence": "Curvature variation proxy reduced 85.13% GT vs 4.38% endurance. Original checkpoint evidence: cabins.json; native_fairing.json.",
+      "limits": "Not full Class-A metric or generalizable gain.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM12-08",
+      "title": "Wheelbase-scaled side landmarks",
+      "tags": [
+        "surface-mastery",
+        "vision",
+        "calibration",
+        "reference"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "Height checks +0.83% BMW and +6.14% Porsche from preview side scaling. Original checkpoint evidence: cabins.json.",
+      "limits": "Not camera calibration; transverse geometry unknown.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Research lead only; establish fresh reference and geometry/artistic gates before reuse."
+    },
+    {
+      "id": "SM12-09",
+      "title": "Full semantic adjacency graph",
+      "tags": [
+        "surface-mastery",
+        "topology",
+        "seams",
+        "materials"
+      ],
+      "status": "SCOPED",
+      "evidence": "19 overlaps from incomplete weld graph corrected; no detected nonadjacent overlaps. Original checkpoint evidence: native_cabins_initial_partial_weld.json; native_cabins.json.",
+      "limits": "BVH scope only, inspect all edges.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM12-10",
+      "title": "Positive and negative BVH controls",
+      "tags": [
+        "surface-mastery",
+        "qa",
+        "intersection",
+        "bvh"
+      ],
+      "status": "SCOPED",
+      "evidence": "Crossed and separated triangles classified correctly. Original checkpoint evidence: native_cabins.json.",
+      "limits": "Excludes shared-vertex pairs; not exact predicates or clearance.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM13-01",
+      "title": "Extraordinary endcap isolation",
+      "tags": [
+        "surface-mastery",
+        "gregory",
+        "extraordinary",
+        "g2"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Isolation depth 2 reduces sampled angle to ~0.475°/0.473° but all six pure Gregory attempts fail G1/G2. Original checkpoint evidence: endcaps.json.",
+      "limits": "Shrinking domains; outside network unbuilt; not OpenSubdiv conversion.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Retain this failure as a regression; do not apply as a successful operator."
+    },
+    {
+      "id": "SM13-02",
+      "title": "Native closed limit pole test",
+      "tags": [
+        "surface-mastery",
+        "subd",
+        "stencils",
+        "extraordinary"
+      ],
+      "status": "SCOPED",
+      "evidence": "Closed quad cages valence 3/5/6; analytic pole check max 68.12 nm against native finite level 5. Original checkpoint evidence: native_valence.json.",
+      "limits": "Unilateral finite reference; no endcap API exposure or G2 proof.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM13-03",
+      "title": "Closed non-graph periodic chart",
+      "tags": [
+        "surface-mastery",
+        "surfaces",
+        "periodic",
+        "overhang"
+      ],
+      "status": "SCOPED",
+      "evidence": "Toroidal parametrization supports closed non-height-field geometry. Original checkpoint evidence: torus.json.",
+      "limits": "Known torus chart only, not arbitrary atlas.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM13-04",
+      "title": "Metric-aware curvature fairing",
+      "tags": [
+        "surface-mastery",
+        "fairing",
+        "curvature",
+        "geometry"
+      ],
+      "status": "SCOPED",
+      "evidence": "Known torus Fourier candidates selected by mean-curvature Dirichlet energy: 18609.717→87.320; RMS 1.432 mm, max 3.444 mm. Original checkpoint evidence: torus.json.",
+      "limits": "Synthetic known chart; not full curvature variation or direct nonlinear global minimization.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM13-05",
+      "title": "Periodic index reuse",
+      "tags": [
+        "surface-mastery",
+        "tessellation",
+        "periodic",
+        "topology"
+      ],
+      "status": "SCOPED",
+      "evidence": "Closed periodic torus 30208→25600 triangles; chord 0.244 mm after smoothing. Original checkpoint evidence: torus.json; native_torus.json.",
+      "limits": "Compatible tensor grid, not arbitrary independently parameterized atlas.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM13-06",
+      "title": "Separate physical cabin elements",
+      "tags": [
+        "surface-mastery",
+        "anatomy",
+        "cabins",
+        "glazing"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "43 GT +35 endurance closed elements, continuous roof, glazing/pillar volumes, seals/shoulders. Original checkpoint evidence: cabins.json; native_cabins.json.",
+      "limits": "Synthetic dimensions, no optical/structural or complete assembly validation.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Research lead only; establish fresh reference and geometry/artistic gates before reuse."
+    },
+    {
+      "id": "SM13-07",
+      "title": "Normal offset folding",
+      "tags": [
+        "surface-mastery",
+        "offset",
+        "intersection",
+        "thickness"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Normal offset produced 154 nonadjacent rail triangle pairs and 3 component pairs; directional alternative 76 component pairs. Original checkpoint evidence: native_cabins_initial_intersections.json; native_cabins_directional_fail.json.",
+      "limits": "Local normal offset not a global thickness guarantee.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Retain this failure as a regression; do not apply as a successful operator."
+    },
+    {
+      "id": "SM13-08",
+      "title": "Common section-radial construction",
+      "tags": [
+        "surface-mastery",
+        "offset",
+        "anatomy",
+        "intersection"
+      ],
+      "status": "SCOPED",
+      "evidence": "Common section direction resolved detected hits, 78 closed elements; chord <=0.348 mm. Original checkpoint evidence: native_cabins.json.",
+      "limits": "Directional lengths not normal gauge; no arbitrary geometry guarantee.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM13-09",
+      "title": "Component-pair BVH audit",
+      "tags": [
+        "surface-mastery",
+        "qa",
+        "intersection",
+        "bvh"
+      ],
+      "status": "SCOPED",
+      "evidence": "252 AABB-filtered component pairs and nonadjacent self-overlap checks, zero detected; controls pass. Original checkpoint evidence: native_cabins.json; bvh_controls.json.",
+      "limits": "No containment, adjacent intersections, tolerance contact or dynamic clearance.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM13-10",
+      "title": "DLT multiview sensitivity",
+      "tags": [
+        "surface-mastery",
+        "vision",
+        "calibration",
+        "triangulation"
+      ],
+      "status": "SCOPED",
+      "evidence": "30 control/30 reserve, 3 synthetic cameras: 0.25/1/3 px noise → 2.889/10.073/30.445 mm RMS; coplanar case rejected. Original checkpoint evidence: calibration.json.",
+      "limits": "Real multiview BLOCKED; no physical scale proof.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Recover matching archive and report by hash; check domain and units, freeze independent gates, compare alternatives and retain failure cases. No automatic production approval."
+    },
+    {
+      "id": "SM13-11",
+      "title": "Reflection and artistic critique",
+      "tags": [
+        "surface-mastery",
+        "critic",
+        "zebra",
+        "anatomy"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "Zebra exposes strip bunching; floating shoulders, discontinuous seal corners and generic cabin silhouettes remain. Original checkpoint evidence: renders/cabins_zebraX.png; README.md.",
+      "limits": "Self critique, no independent art review or Class-A.",
+      "source": {
+        "pr": 4,
+        "sha": "1063235166d37fea5801d5e4811c8265a185f319",
+        "path": "docs/surface-mastery-10-13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
+      },
+      "reuse": "Research lead only; establish fresh reference and geometry/artistic gates before reuse."
     }
   ]
 }

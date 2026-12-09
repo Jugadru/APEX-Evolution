@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 88 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 166 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -85,7 +85,7 @@ Public, versioned technical research catalog. 88 records as of 2026-12-09; this 
 | G4-OPS-05 | Native multi-view critique and density accounting | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 | G4-OPS-06 | Read-only reference anatomy and provenance | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 
-Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 51; PRELIMINARY 16; INCONCLUSIVE 5; NEGATIVE_CONTROL 3; OPEN 3. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
+Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 114; PRELIMINARY 29; INCONCLUSIVE 6; NEGATIVE_CONTROL 13; OPEN 4. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
 
 ## Leonardo handoff
 DV36 / Heat FEM already has scoped reported evidence; recover its source and compare against Steiner/graph methods under identical new gates rather than renumbering or claiming the same work as new. DV26 physical calibrated reference and DV29 independent art remain open. DV37–45 are future research; no automatic promotion. Prioritize vector edits with protected anchors, self-intersection and clearance screening, detail transport in local frames, retopology, independent defect detection/repair and evidence-based selection of operators. Do not construct a full vehicle without authorization.
@@ -133,3 +133,49 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | MP4-OPS-08 | Shape-aware UV2 packing and native audit | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md) |
 | MP4-OPS-09 | Hybrid reference and frozen-camera audit | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md) |
 | MP4-OPS-10 | Isolated cowling/airbox warp failure | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md) |
+
+
+## Surface Mastery 1.0–1.3
+[Detailed evidence and recovery](../../docs/surface-mastery-10-13-skills.md). 39 additional original cards; 488 manifest entries and 47 distinct Python tests checked in recovery. Native results historical. Current registry: 166 records (SCOPED 114; PRELIMINARY 29; INCONCLUSIVE 6; NEGATIVE_CONTROL 13; OPEN 4).
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| SM01 | Coons vs interior volumes | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM02 | Localized B-spline character line | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM03 | Periodic seam continuity | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM04 | Naive SubD shrinkage | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM05 | Global Gregory fit failure | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM06 | Orientation and welded boundaries | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM07 | Independent continuity and visual diagnostics | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM08 | Adaptive tessellation cost counterexample | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM11-01 | Inverse native SubD cage fit | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM11-02 | Feature-aligned cage rows | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM11-03 | Periodic SubD topology | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM11-04 | Independent-parent quintic blend | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM11-05 | Shared multipatch edge samples | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM11-06 | Semantic material partitions | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM11-07 | Gregory shared edge controls | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM11-08 | Excessive tangent penalty | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM11-09 | Rational surface polygonal trim | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM11-10 | Distinct cabin anatomy | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM12-01 | Extract native limit stencils | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM12-02 | Gregory map with shared graph | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM12-03 | Topological radial identity welding | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM12-04 | Analytic trim curve sampling | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM12-05 | Conforming marked-edge refinement | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM12-06 | Boundary-jet preserving fairing | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM12-07 | Category-dependent fairing response | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM12-08 | Wheelbase-scaled side landmarks | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM12-09 | Full semantic adjacency graph | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM12-10 | Positive and negative BVH controls | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM13-01 | Extraordinary endcap isolation | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM13-02 | Native closed limit pole test | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM13-03 | Closed non-graph periodic chart | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM13-04 | Metric-aware curvature fairing | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM13-05 | Periodic index reuse | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM13-06 | Separate physical cabin elements | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM13-07 | Normal offset folding | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM13-08 | Common section-radial construction | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM13-09 | Component-pair BVH audit | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM13-10 | DLT multiview sensitivity | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+| SM13-11 | Reflection and artistic critique | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
