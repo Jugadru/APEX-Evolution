@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 457 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 463 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -558,3 +558,16 @@ DV40–42 scoped synthetic experiments; arbitrary retopology, broad/semantic def
 
 ## MEMORY REV6 — semantic sculpture
 Recover [AM-060–066](../../docs/memory-14-rev6-semantic-skills.md) for dense local sampling, compatible Gordon guide refinement, native inverse SubD, compact C2 ridges, panel cutouts and native sliver diagnosis. Preserve narrow SubD, original R08 and compression negatives. No independent art or full assembly safety approval.
+
+
+## Surface Mastery 1.7
+[Evidence and reproduction](../../docs/surface-mastery-17-skills.md). Six new records. Current registry: 463 records (SCOPED 301; PRELIMINARY 64; INCONCLUSIVE 9; NEGATIVE_CONTROL 81; OPEN 8).
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| SM17-01 | Positive one-ring parametric vertex relocation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3370d9f216f3885ad033fc6f34b73681087c0774/docs/surface-mastery-17-skills.md) |
+| SM17-02 | Canonical shared input before deformation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3370d9f216f3885ad033fc6f34b73681087c0774/docs/surface-mastery-17-skills.md) |
+| SM17-03 | Directional-gauge-preserving common map | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3370d9f216f3885ad033fc6f34b73681087c0774/docs/surface-mastery-17-skills.md) |
+| SM17-04 | Dual fairing epigraph negative | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3370d9f216f3885ad033fc6f34b73681087c0774/docs/surface-mastery-17-skills.md) |
+| SM17-05 | Same-topology primary-volume deformation negative | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3370d9f216f3885ad033fc6f34b73681087c0774/docs/surface-mastery-17-skills.md) |
+| SM17-06 | Comparative reflection and multiview critique | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3370d9f216f3885ad033fc6f34b73681087c0774/docs/surface-mastery-17-skills.md) |
