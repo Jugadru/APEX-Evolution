@@ -90,3 +90,7 @@ Read [the Endurance skill cards](docs/endurance-g32-operational-skills.md) throu
 
 ## Artistic Critic — crítica antes, durante e depois da construção
 Antes de modelar, recuperar [CRITIC-OPS-01–15](docs/critic-01-07-operational-skills.md) e CRITIC-DETAIL-T01 pelo registro. Fixar referência independente, contratos, regiões protegidas e critérios; avaliar silhueta global e regional, reflexão multiescala, anatomia, posição/multiplicidade dos detalhes e PBR. Não desativar alertas de vincos, nem usar contagem/proximidade como correspondência individual. Preservar resultados inconclusivos e negativos; validar em Python e nos motores nativos quando pertinente. Separar artista, crítico, QA e avaliação humana. Não considerar render favorável, importação ou nota como certificação. Aplicar procedimento operacional no documento de competências; DV26/DV29 e promoção permanecem bloqueados.
+
+
+## CRITIC 0.8 — human alignment
+Recover [CRITIC08-01–04](docs/critic-08-human-review-skills.md). Distinguish visibility from geometric validity, include UNKNOWN and ties separately, counterbalance pairs, never substitute software fixtures for human judgments. Preserve same-bounds shape and coincident-duplicate counterexamples. No promotion without independent evaluation and technical gates.

@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 136,
+    "SCOPED": 138,
     "PRELIMINARY": 40,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 22,
-    "OPEN": 6
+    "NEGATIVE_CONTROL": 23,
+    "OPEN": 7
   },
   "records": [
     {
@@ -4026,6 +4026,82 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md"
       },
       "reuse": "Recrutar avaliação independente, usar referências autorizadas, randomizar e registrar divergência; não promover por nota subjetiva."
+    },
+    {
+      "id": "CRITIC08-01",
+      "title": "Registered detail multiplicity and size",
+      "status": "SCOPED",
+      "tags": [
+        "detail",
+        "landmarks",
+        "geometry"
+      ],
+      "evidence": "144/144 historical, 16/16 adversarial, 32/32 related additional cases; 5 mm center and extent constraints.",
+      "limits": "Supplied roles, related fixtures; equal bounds may conceal shape differences.",
+      "reuse": "Combine with independent shape, orientation, function and regional checks.",
+      "source": {
+        "pr": null,
+        "sha": "14382e44091f2fe91bc83d271d558c3548490307",
+        "path": "docs/critic-08-human-review-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/14382e44091f2fe91bc83d271d558c3548490307/docs/critic-08-human-review-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC08-02",
+      "title": "Visible versus measurable defects",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "visibility",
+        "critique",
+        "negative"
+      ],
+      "evidence": "Coincident duplicates: zero changed pixels in four profiles. Removed detail: .0114–.0256% changed foreground.",
+      "limits": "Pixel difference is not perceptual detection or gaze.",
+      "reuse": "Use targeted views and abstention; never waive engineering failures.",
+      "source": {
+        "pr": null,
+        "sha": "14382e44091f2fe91bc83d271d558c3548490307",
+        "path": "docs/critic-08-human-review-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/14382e44091f2fe91bc83d271d558c3548490307/docs/critic-08-human-review-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC08-03",
+      "title": "Counterbalanced anonymous review software",
+      "status": "SCOPED",
+      "tags": [
+        "human",
+        "review",
+        "qa"
+      ],
+      "evidence": "32 pairs, 40 stimuli, two forms, four flipped repeats; software tests passed, zero human responses.",
+      "limits": "No browser execution or chance-corrected agreement; no actual human calibration.",
+      "reuse": "Separate QA key and evaluator pack; gather actual independent responses.",
+      "source": {
+        "pr": null,
+        "sha": "14382e44091f2fe91bc83d271d558c3548490307",
+        "path": "docs/critic-08-human-review-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/14382e44091f2fe91bc83d271d558c3548490307/docs/critic-08-human-review-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC08-04",
+      "title": "Independent human and reference calibration",
+      "status": "OPEN",
+      "tags": [
+        "human",
+        "reference",
+        "art"
+      ],
+      "evidence": "Two licensed local digital models inspected, no independent human labels.",
+      "limits": "No industrial calibration, professional gold standard or optical revalidation.",
+      "reuse": "Preserve DV26/DV29 and all engineering gates; no promotion.",
+      "source": {
+        "pr": null,
+        "sha": "14382e44091f2fe91bc83d271d558c3548490307",
+        "path": "docs/critic-08-human-review-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/14382e44091f2fe91bc83d271d558c3548490307/docs/critic-08-human-review-skills.md"
+      }
     }
   ]
 }
