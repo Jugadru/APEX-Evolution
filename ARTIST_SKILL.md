@@ -98,3 +98,7 @@ Recover [CRITIC08-01–04](docs/critic-08-human-review-skills.md). Distinguish v
 
 ## CRITIC 0.8.1 — deep semantic critique
 Recover [CRITIC081-01–05](docs/critic-081-semantic-perception-skills.md). Match shapes bidirectionally in registered frames; test directed interface vectors, not only lengths. Use fixed-reference close-ups and preserve invisible duplicate and open-winding counterexamples. Absolute and normalized units must not be confused. No human or production qualification.
+
+
+## CRITIC 0.8.2 — surface integrity
+Recover [CRITIC082-01–05](docs/critic-082-surface-integrity-skills.md). Compare oriented surfaces using registered references, audit edge/vertex topology and adaptive distance bounds; abstain on ambiguous ties or exhausted budget. Correct only authorized indexed winding or restore trusted source geometry. Local fidelity and unchanged neighbors never waive swept clearance. Preserve prior optical, independent art and production gates.
