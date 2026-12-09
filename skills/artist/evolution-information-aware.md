@@ -1,0 +1,7 @@
+# Information-Aware Geometry — research skill cards
+- EVO-THB-RANK-ACQ (SCOPED): recover sampled rank 72->82 with 33 information-selected sites within 246 total; 6/6 exact-in-basis targets vs fixed 0/6. Same-basis synthetic reference; not generic shape reconstruction.
+- EVO-HYBRID-RESIDUAL (SCOPED/NEGATIVE_CONTROL): purchased residual probes weight leverage; same 6/6 THB but worse mean Gaussian error and THB condition than leverage alone. Both 0/4 Gaussian. Preserve mismatch and compare baseline.
+- EVO-ANCHOR-BIAS (SCOPED comparative): 24 simulated independent zero-reference coupon readings within 768 budget reduce constant offset; matched coverage 19/20, shifted 20/20; all 60 fail geometric gate. Spatial field unresolved; not physical metrology.
+- EVO-CONFORMAL-SHIFT (PRELIMINARY): 39 task-level calibration, bound .001808019; no guarantee after shift or proof of geometric tolerance. Do not treat empirical coverage as safety.
+- EVO-XYZ-INDEPENDENT-JETS (SCOPED): separate patch observations and joint constrained polynomial fit share first three coefficient blocks; 3/3 native position/vision, unconstrained also 3/3; analytic C2, not arbitrary G2 or topology.
+- EVO-QUANT-RATIONAL (SCOPED): exact float32 rounding cells and rational cubic stencil bound on stored analytic recipe, 6/6 step cases and 6/6 rejection controls. Conservative fine 2/3 preserved. Not proof of C2 on PL mesh or automatic gate replacement.
