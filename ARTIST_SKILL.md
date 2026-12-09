@@ -55,3 +55,10 @@ For a new session: fetch this file and ARTISTIC_MEMORY.md from the documented br
 ## Central discovery index
 
 Start at [skills/artist/README.md](skills/artist/README.md) and its [registry.json](skills/artist/registry.json). This catalog links the independent research PRs #5–15 with immutable evidence references, without merging them. Filter by domain and status, inspect original evidence and current gates before reuse. The index is not training memory or proof of general competence. Leonardo must recover the existing DV36 heat study and unresolved DV26/DV29 first.
+
+
+## Recuperação transversal — EVOLUTION
+- Consultar [cartões de competências EVOLUTION](skills/artist/evolution.md) e filtrar o registro por tags. Recuperar estratégias, não malhas finais ou parâmetros de um único exemplo.
+- Começar com a representação mais simples compatível com anatomia e evidência. Comparar Bézier, B-splines, grau tensorial, nós locais e bases harmônicas somente quando o domínio justificar. Não aplicar funções de altura a dobras/saliências não unívocas; preferir XYZ paramétrico, CAD ou SubD nesses casos.
+- Inspecionar silhueta, profundidade, normais, malha avaliada, bordas e interfaces; separar oráculos de seleção e de validação. Manter vistas reservadas e contraexemplos.
+- Recuperar habilidades por família/versão e testar sua aplicabilidade antes de usar; congelar código e memória em benchmarks novos, preservar falhas e quarentena. Não promover OOD gaussiano, regularização ruidosa ou substituição do C2 histórico enquanto gates falharem.

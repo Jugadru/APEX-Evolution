@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 50 records as of 2026-12-09; this is not a collection of 50 independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 68 records as of 2026-12-09; this is not a collection of 68 independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -77,7 +77,28 @@ Public, versioned technical research catalog. 50 records as of 2026-12-09; this 
 | AA18 | Academy scoped lesson bundle | SCOPED | [PR #14, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/99c010793a4006af21fa892966d9443870847335/docs/ACADEMY_1_8_SCOPED_LESSONS.md) |
 | DV07-RF | Robust fairing research bundle | PRELIMINARY | [PR #15, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ac980a780f15c046e1e83eda033b8e4d3cef4bcd/docs/dv07-robust-fairing-checkpoint.md) |
 
-Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 34; PRELIMINARY 10; INCONCLUSIVE 2; NEGATIVE_CONTROL 2; OPEN 2. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
+Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 43; PRELIMINARY 17; INCONCLUSIVE 2; NEGATIVE_CONTROL 4; OPEN 2. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
 
 ## Leonardo handoff
 DV36 / Heat FEM already has scoped reported evidence; recover its source and compare against Steiner/graph methods under identical new gates rather than renumbering or claiming the same work as new. DV26 physical calibrated reference and DV29 independent art remain open. DV37–45 are future research; no automatic promotion. Prioritize vector edits with protected anchors, self-intersection and clearance screening, detail transport in local frames, retopology, independent defect detection/repair and evidence-based selection of operators. Do not construct a full vehicle without authorization.
+
+
+## EVOLUTION cross-lab competencies (PRs #1–3)
+[Detailed Portuguese skill cards and reuse rules](evolution.md). These records supplement the independent artistic PRs; none is merged or production-promoted by this catalog update.
+
+| ID | Skill | Status | Source |
+|---|---|---|---|
+| EVO-E1-CAL | Persistent dimensional calibration | SCOPED | [PR #1, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/eba5713cb51cc9ea5bbdbdd42dfa90c56e8be5d5/docs/foundation.md) |
+| EVO-E1-MEM | Versioned experience and quarantine | SCOPED | [PR #1, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/eba5713cb51cc9ea5bbdbdd42dfa90c56e8be5d5/docs/foundation.md) |
+| EVO-GEO-001 | Local cubic representation selection | SCOPED | [PR #2, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/68e906cbd241fe839c89241aba38f4a0eededc97/docs/academy-02.md) |
+| EVO-GEO-QA | Native mesh audit with independent reference | SCOPED | [PR #2, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/68e906cbd241fe839c89241aba38f4a0eededc97/docs/academy-02.md) |
+| EVO-VISION-MULTI | Multiview silhouette, depth and normals | SCOPED | [PR #3, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/b3094e41816ee50c1f37df05c9a3af960d5ac97f/docs/discovery-021.md) |
+| EVO-ADAPT-POLY | Bivariate degree selection | SCOPED | [PR #3, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/b3094e41816ee50c1f37df05c9a3af960d5ac97f/docs/discovery-021.md) |
+| EVO-ADAPT-KNOT | Residual-guided spline knot insertion | SCOPED | [PR #3, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/b3094e41816ee50c1f37df05c9a3af960d5ac97f/docs/discovery-021.md) |
+| EVO-ADAPT-HARM | Harmonic tensor basis | SCOPED | [PR #3, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/b3094e41816ee50c1f37df05c9a3af960d5ac97f/docs/discovery-021.md) |
+| EVO-ADAPT-TRANSFER | Read-only post-freeze skill transfer | SCOPED | [PR #3, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/b3094e41816ee50c1f37df05c9a3af960d5ac97f/docs/discovery-021.md) |
+| EVO-C2-ORACLE | Legacy cubic continuity estimator conflict | NEGATIVE_CONTROL | [PR #3, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/b3094e41816ee50c1f37df05c9a3af960d5ac97f/docs/discovery-021.md) |
+| EVO-OOD-GAUSS | Gaussian freeform reconstruction failure | NEGATIVE_CONTROL | [PR #3, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/b3094e41816ee50c1f37df05c9a3af960d5ac97f/docs/discovery-021.md) |
+| EVO-REG-NOISE | Curvature regularization under noise | PRELIMINARY | [PR #3, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/b3094e41816ee50c1f37df05c9a3af960d5ac97f/docs/discovery-021.md) |
+
+Historical reported results only; no experiment rerun in this documentation update. The previous 56 registry records are unchanged.
