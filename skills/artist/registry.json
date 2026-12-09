@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped."
   },
   "counts": {
-    "SCOPED": 246,
-    "PRELIMINARY": 54,
+    "SCOPED": 249,
+    "PRELIMINARY": 55,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 60,
+    "NEGATIVE_CONTROL": 61,
     "OPEN": 8
   },
   "records": [
@@ -7310,6 +7310,106 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/99d3be8c807423f4cd6a053e4d3d500b7fff3712/docs/vision-027-uncertainty-adaptive-skills.md"
       },
       "reuse": "Use additional independent starts after warm-start failure, select training residual only; check reserved light/spatial errors, tails and material prior."
+    },
+    {
+      "id": "ACA-L-036",
+      "title": "Arranjos racionais de segmentos gerais",
+      "tags": [
+        "topology",
+        "dcel",
+        "exact",
+        "intersection"
+      ],
+      "status": "SCOPED",
+      "evidence": "4/4 exact straight-segment arrangements incl overlap, provenance and face areas; SymPy and GEOS checks.",
+      "limits": "Finite small fixtures; no curved DCEL or scalable sweep, CGAL unavailable.",
+      "source": {
+        "pr": 4,
+        "sha": "2abf17513dd87a112badcb21409523cd166c0980",
+        "path": "docs/academy-aca01-r09-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2abf17513dd87a112badcb21409523cd166c0980/docs/academy-aca01-r09-skills.md"
+      },
+      "reuse": "Recuperar R09 e critérios; revalidar em nova família e representação pertinente. Preservar contraexemplos, sem prova cega retroativa ou promoção."
+    },
+    {
+      "id": "ACA-L-037",
+      "title": "Separar grafo exato de junções nativas",
+      "tags": [
+        "topology",
+        "precision",
+        "mesh",
+        "holes"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "48/48 edges persist, 39 exact, five tiny edges exact; six junction mismatches across two cases.",
+      "limits": "2/4 exact native sets; tolerance and sidecar do not certify welded mesh.",
+      "source": {
+        "pr": 4,
+        "sha": "2abf17513dd87a112badcb21409523cd166c0980",
+        "path": "docs/academy-aca01-r09-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2abf17513dd87a112badcb21409523cd166c0980/docs/academy-aca01-r09-skills.md"
+      },
+      "reuse": "Recuperar R09 e critérios; revalidar em nova família e representação pertinente. Preservar contraexemplos, sem prova cega retroativa ou promoção."
+    },
+    {
+      "id": "ACA-L-038",
+      "title": "Certificação intervalar de fatores da derivada",
+      "tags": [
+        "curves",
+        "singularity",
+        "certification",
+        "exact"
+      ],
+      "status": "SCOPED",
+      "evidence": "4/4 degree 5/6/7/8 split certificates; 379 segments, .226364 mm, .529911 degrees; unsplit 0/4.",
+      "limits": "Selected rational polynomial family; no arbitrary algebraic coefficients, injectivity or Class-A.",
+      "source": {
+        "pr": 4,
+        "sha": "2abf17513dd87a112badcb21409523cd166c0980",
+        "path": "docs/academy-aca01-r09-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2abf17513dd87a112badcb21409523cd166c0980/docs/academy-aca01-r09-skills.md"
+      },
+      "reuse": "Recuperar R09 e critérios; revalidar em nova família e representação pertinente. Preservar contraexemplos, sem prova cega retroativa ou promoção."
+    },
+    {
+      "id": "ACA-L-039",
+      "title": "Hipótese estrutural de recortes e aquisição dirigida",
+      "tags": [
+        "vision",
+        "contours",
+        "occlusion",
+        "acquisition"
+      ],
+      "status": "SCOPED",
+      "evidence": "Historical double notch 99.7561%, 12 point-only nearest-boundary queries; frozen same-side double/triple 2/2.",
+      "limits": "Opposite slots 93.7019%, first-hit 63.4664% FAIL; privileged simulated nearest-boundary; no physical sensor or blind art.",
+      "source": {
+        "pr": 4,
+        "sha": "2abf17513dd87a112badcb21409523cd166c0980",
+        "path": "docs/academy-aca01-r09-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2abf17513dd87a112badcb21409523cd166c0980/docs/academy-aca01-r09-skills.md"
+      },
+      "reuse": "Recuperar R09 e critérios; revalidar em nova família e representação pertinente. Preservar contraexemplos, sem prova cega retroativa ou promoção."
+    },
+    {
+      "id": "ACA-L-040",
+      "title": "Filtragem angular e escala de proxy medial",
+      "tags": [
+        "vision",
+        "medial_axis",
+        "contours",
+        "uncertainty"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "72 exploratory rows; unfiltered vs angle120 no smoothing circle 96.575→1.404%, stadium 80.923→2.752% worst error.",
+      "limits": "Known cyclic order; sigma2 filtered stadium worse; no frozen LFS gate or exact medial proof.",
+      "source": {
+        "pr": 4,
+        "sha": "2abf17513dd87a112badcb21409523cd166c0980",
+        "path": "docs/academy-aca01-r09-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2abf17513dd87a112badcb21409523cd166c0980/docs/academy-aca01-r09-skills.md"
+      },
+      "reuse": "Recuperar R09 e critérios; revalidar em nova família e representação pertinente. Preservar contraexemplos, sem prova cega retroativa ou promoção."
     }
   ]
 }
