@@ -1,0 +1,30 @@
+{
+  "baseline": {
+    "pass": 0,
+    "first_pass": 0,
+    "attempts": 6,
+    "visual_iou": 0.9198463306653702,
+    "wall_ms": 3.21422199999688
+  },
+  "memory": {
+    "pass": 6,
+    "first_pass": 6,
+    "attempts": 6,
+    "visual_iou": 1,
+    "wall_ms": 3.0498899999997775
+  },
+  "external": {
+    "pass": 6,
+    "first_pass": 0,
+    "attempts": 12,
+    "visual_iou": 1,
+    "wall_ms": 2.9779750000216154
+  },
+  "combined": {
+    "pass": 6,
+    "first_pass": 6,
+    "attempts": 6,
+    "visual_iou": 1,
+    "wall_ms": 3.0378630000313933
+  }
+}
