@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved."
   },
   "counts": {
-    "SCOPED": 282,
+    "SCOPED": 286,
     "PRELIMINARY": 61,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 75,
+    "NEGATIVE_CONTROL": 76,
     "OPEN": 8
   },
   "records": [
@@ -8474,6 +8474,104 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/89474a3b9a81d2573cca1c0882c59d11875532b4/docs/forge-rev5-adaptive-skills.md"
       },
       "reuse": "Calcular métrica na mistura realmente avaliada, preservar o negativo original e validar normais, fronteiras, reflexos e espessura antes de promover. Manter gates e baseline."
+    },
+    {
+      "id": "ACA-L-041",
+      "title": "Identidade canônica de vértices racionais",
+      "tags": [
+        "topology",
+        "dcel",
+        "exact",
+        "mesh"
+      ],
+      "status": "SCOPED",
+      "evidence": "4/4 historical local native graph contacts/order/area PASS; six junction mismatches to zero; 18/18 shared index and exact provenance.",
+      "limits": "Non-dyadic coordinates are not exactly binary representable; no arbitrary curved or industrial proof.",
+      "source": {
+        "pr": 4,
+        "sha": "1a4bc6c7cfc2b806a129b2eed08d2e1d34c23466",
+        "path": "docs/academy-aca01-r10-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1a4bc6c7cfc2b806a129b2eed08d2e1d34c23466/docs/academy-aca01-r10-skills.md"
+      },
+      "reuse": "Recuperar R10 e protocolo; revalidar em nova família e sensor pertinente, preservar falhas e critérios. Sem promoção automática ou prova cega retroativa."
+    },
+    {
+      "id": "ACA-L-042",
+      "title": "Multiprecisão e cartas locais de microestruturas",
+      "tags": [
+        "precision",
+        "topology",
+        "holes",
+        "mesh"
+      ],
+      "status": "SCOPED",
+      "evidence": "6/6 high+low decoded arrangements; 18/18 DCEL metadata; two local charts preserve 10 microedges and exact areas 2^-68 m² each.",
+      "limits": "Raw local hi 5/6; distant pair collapses five edges without decoder, charts not globally welded. Rational sidecar authoritative.",
+      "source": {
+        "pr": 4,
+        "sha": "1a4bc6c7cfc2b806a129b2eed08d2e1d34c23466",
+        "path": "docs/academy-aca01-r10-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1a4bc6c7cfc2b806a129b2eed08d2e1d34c23466/docs/academy-aca01-r10-skills.md"
+      },
+      "reuse": "Recuperar R10 e protocolo; revalidar em nova família e sensor pertinente, preservar falhas e critérios. Sem promoção automática ou prova cega retroativa."
+    },
+    {
+      "id": "ACA-L-043",
+      "title": "Hipóteses concorrentes de fendas opostas",
+      "tags": [
+        "vision",
+        "contours",
+        "acquisition"
+      ],
+      "status": "SCOPED",
+      "evidence": "Historical opposite slots 99.3713% with 12 point-only nearest-boundary requests; frozen initial multi 2/3, revision 1/3.",
+      "limits": "Privileged simulated sensor, no general winner; same-side revision and slanted controls fail.",
+      "source": {
+        "pr": 4,
+        "sha": "1a4bc6c7cfc2b806a129b2eed08d2e1d34c23466",
+        "path": "docs/academy-aca01-r10-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1a4bc6c7cfc2b806a129b2eed08d2e1d34c23466/docs/academy-aca01-r10-skills.md"
+      },
+      "reuse": "Recuperar R10 e protocolo; revalidar em nova família e sensor pertinente, preservar falhas e critérios. Sem promoção automática ou prova cega retroativa."
+    },
+    {
+      "id": "ACA-L-044",
+      "title": "Orçamento de raios e consciência de visibilidade",
+      "tags": [
+        "vision",
+        "occlusion",
+        "sdf",
+        "acquisition"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "36/36 independent sensor/budget checks; 25 initial exterior casts + 12 new, multiview improves 4/4 but passes 0/4 IoU; implicit RBF 0/4.",
+      "limits": "No real sensor, metric SDF or calibration proof; preserve all misses, behind-hit sign heuristic and physical FAIL.",
+      "source": {
+        "pr": 4,
+        "sha": "1a4bc6c7cfc2b806a129b2eed08d2e1d34c23466",
+        "path": "docs/academy-aca01-r10-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1a4bc6c7cfc2b806a129b2eed08d2e1d34c23466/docs/academy-aca01-r10-skills.md"
+      },
+      "reuse": "Recuperar R10 e protocolo; revalidar em nova família e sensor pertinente, preservar falhas e critérios. Sem promoção automática ou prova cega retroativa."
+    },
+    {
+      "id": "ACA-L-045",
+      "title": "Persistência medial multiescala com controle de cantos",
+      "tags": [
+        "vision",
+        "medial_axis",
+        "uncertainty"
+      ],
+      "status": "SCOPED",
+      "evidence": "90 rows paired noise; new frozen 20mm absolute LFS gate, persistence circle/stadium 6/6 each.",
+      "limits": "Rectangle 0/6, 355.8684mm worst; known cyclic order, no exact medial or universal smoothing.",
+      "source": {
+        "pr": 4,
+        "sha": "1a4bc6c7cfc2b806a129b2eed08d2e1d34c23466",
+        "path": "docs/academy-aca01-r10-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1a4bc6c7cfc2b806a129b2eed08d2e1d34c23466/docs/academy-aca01-r10-skills.md"
+      },
+      "reuse": "Recuperar R10 e protocolo; revalidar em nova família e sensor pertinente, preservar falhas e critérios. Sem promoção automática ou prova cega retroativa."
     }
   ]
 }
