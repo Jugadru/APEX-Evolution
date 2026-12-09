@@ -277,3 +277,7 @@ Owner approved visual refinement, explicitly criticized toy-like graphical style
 
 ## ASL 0.6.1-C — functional housing prototype
 [Four new records](docs/asl-061c-functional-housing.md): protected lens seating, negative sampling/boundary controls, CAD static interfaces, preliminary art/DSL scope. 100 prior + 14 new verification methods, 20 native imports, 10 components. Exact stored lens/panel audits and 28 CAD readback pair checks. Fixed research assembly, no optical/industrial or 0.7 promotion. Preserve failures and independent DV26/DV29 gates.
+
+
+## Endurance REV8 — seam-aware provenance (2026-12-09)
+[END-OPS-26–30](docs/endurance-g32-rev8-seam-provenance-skills.md). 97 bit-identical float32 input pairs with incompatible historical nearest targets, worst 120.749189°; reexecuted original collapse output byte-identical and recovered 58688/58688 ancestor face IDs. 2817024 uniform outcomes pass historical 1° gate, but old/fresh edge FAIL 629/591; direct exact-face interpolation passes its separate scoped reference. Preserve UV-domain/ancestor and extended-precision counterexamples; never replace original gate silently. 140 homogeneous surfaces, mixed-face provenance open. Native geometric/clearance regressions reexecuted, no spatial PBR/GPU or production approval. No weights changed.

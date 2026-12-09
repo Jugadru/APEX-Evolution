@@ -170,3 +170,7 @@ Recover [ACA-L-036–040](docs/academy-aca01-r09-skills.md) before straight-segm
 
 ## ASL 0.6.1-C — housing and physical interfaces
 Recover [the functional housing cards](docs/asl-061c-functional-housing.md) for protected seating bands, real cavity anatomy and static CAD fit. Verify actual planar contact region, positive specified gaps, disconnected mounting ears, optical/thermal and motion separately. Native diagnostic images remain preliminary; no generic DSL operator or production qualification. Preserve all earlier gates.
+
+
+## Endurance REV8 — END-OPS-26–30
+Recover [REV8 evidence](docs/endurance-g32-rev8-seam-provenance-skills.md) before seam-sensitive LOD transfer. Test whether identical input bits imply incompatible reference targets; preserve counterexamples. Instrument collapse replay to recover ancestry without changing decisions and verify corner ordering. Do not equate ancestor ID, nearest point, chart inverse or semantic target. Use source-face interpolation only for proven unchanged faces and keep original angular gate. Mixed surfaces need face-specific information without indiscriminate expansion. No production or independent artistic approval.

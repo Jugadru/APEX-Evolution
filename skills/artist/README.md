@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 386 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 391 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -461,3 +461,14 @@ Local scoped gates pass; external comparison and general production qualificatio
 | ASL-061C-SEED-FAIL | Valid topology or curved shape alone does not guarantee seating and precision | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/50323ab04a512653d8382c8b0632e61d12245340/docs/asl-061c-functional-housing.md) |
 | ASL-061C-CAD | CAD cavity and static assembly interfaces with readback | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/50323ab04a512653d8382c8b0632e61d12245340/docs/asl-061c-functional-housing.md) |
 | ASL-061C-ART | First functional housing prototype and remaining artistic/DSL gates | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/50323ab04a512653d8382c8b0632e61d12245340/docs/asl-061c-functional-housing.md) |
+
+
+## Endurance REV8 — seam provenance
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| END-OPS-26 | Identical float32 input incompatibility certificate | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e9e1a8463e9440de10625595074657acc8bda278/docs/endurance-g32-rev8-seam-provenance-skills.md) |
+| END-OPS-27 | Instrumented edge-collapse face lineage | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e9e1a8463e9440de10625595074657acc8bda278/docs/endurance-g32-rev8-seam-provenance-skills.md) |
+| END-OPS-28 | Explicit source-face interpolation in native point shader | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e9e1a8463e9440de10625595074657acc8bda278/docs/endurance-g32-rev8-seam-provenance-skills.md) |
+| END-OPS-29 | Original UV domain and ancestor transfer counterexamples | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e9e1a8463e9440de10625595074657acc8bda278/docs/endurance-g32-rev8-seam-provenance-skills.md) |
+| END-OPS-30 | Indexed-buffer homogeneous-surface opportunity | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e9e1a8463e9440de10625595074657acc8bda278/docs/endurance-g32-rev8-seam-provenance-skills.md) |
