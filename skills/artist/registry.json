@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "eb5650e5def0856045cab75b2e49b488e7ffb689",
+  "snapshot": "f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun."
   },
   "counts": {
     "SCOPED": 125,
-    "PRELIMINARY": 30,
+    "PRELIMINARY": 40,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 16,
-    "OPEN": 4
+    "NEGATIVE_CONTROL": 19,
+    "OPEN": 5
   },
   "records": [
     {
@@ -3465,6 +3465,279 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md"
       },
       "reuse": "Não aumentar subdivisão para mascarar falha G2; selecionar outra representação quando exigir curvatura contínua; Gregory e SubD modificada ainda NOT_RUN. GE03B subd.py, GE03C README.md."
+    },
+    {
+      "id": "END-OPS-01",
+      "title": "Attribute-aware constrained LOD simplification",
+      "tags": [
+        "lod",
+        "qem",
+        "uv2",
+        "topology"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "G3.2: QEM with locked attribute boundaries, link condition and UV orientation/area gates; 162 UV2 and 186 UV0 degenerations in native baseline versus zero in 287 audited candidate records. 34 effective serialized reductions, not 287 distinct LODs.",
+      "limits": "Selected geometry reduction 34.19%; no cumulative geometric error bound or universal simplifier claim.",
+      "source": {
+        "pr": 4,
+        "sha": "f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec",
+        "path": "docs/endurance-g32-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md"
+      },
+      "reuse": "Protect semantic boundaries, audit exact UV domain and geometry, then mechanics/visuals; never merely delete degenerate faces."
+    },
+    {
+      "id": "END-OPS-02",
+      "title": "Mechanical counterexample to UV-only acceptance",
+      "tags": [
+        "lod",
+        "clearance",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "G3.2: initial LOD3 passed UV checks but failed 8/36 sampled wheel clearances; restored four fender groups to previous safe level. REV1–5 report 7488/7488 sampled clearance checks.",
+      "limits": "Discrete 2 degree/5 mm grid, not continuous swept-volume proof; no physical force or collision certification.",
+      "source": {
+        "pr": 4,
+        "sha": "f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec",
+        "path": "docs/endurance-g32-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md"
+      },
+      "reuse": "Protect articulation and evaluate mixed tire/body levels; reject geometry that passes UV but fails function."
+    },
+    {
+      "id": "END-OPS-03",
+      "title": "Independent mesh buffers per LOD",
+      "tags": [
+        "lod",
+        "tangents",
+        "godot"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "REV1: independent buffers permit per-level tangent reconstruction and active vertex reduction 39795 to 32531; explicit swaps 7/7 and pivot checks 28/28.",
+      "limits": "Not total memory reduction, automatic transition or universal MikkTSpace equivalence. Later reparameterization changes vertex counts.",
+      "source": {
+        "pr": 4,
+        "sha": "f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec",
+        "path": "docs/endurance-g32-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md"
+      },
+      "reuse": "Use distinct level resources when attributes differ; serialize/reopen and compare native arrays."
+    },
+    {
+      "id": "END-OPS-04",
+      "title": "Phase-aware UV chart coverage",
+      "tags": [
+        "uv2",
+        "atlas",
+        "rasterization"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "REV2: adaptive chart scale and texel-grid phase achieved zero triangles missing strict interior texel centers in all three LODs at 4096 square; base occupancy fell 85.23% to 39.79%.",
+      "limits": "Coverage does not establish sufficient sampling density, efficiency, or native compression safety. Island counting conventions differ between reports.",
+      "source": {
+        "pr": 4,
+        "sha": "f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec",
+        "path": "docs/endurance-g32-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md"
+      },
+      "reuse": "Audit coverage as well as area and overlap; refine problem charts rather than blindly increasing all resolutions."
+    },
+    {
+      "id": "END-OPS-05",
+      "title": "Native compression changes UV guarantees",
+      "tags": [
+        "uv2",
+        "compression",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "REV2: default Godot compression yielded positive UV2 overlap and 27/46/51 triangles losing center coverage by level; explicit uncompressed reconstruction passed these checks.",
+      "limits": "Not a fix to default compression. Extra storage and portability unmeasured.",
+      "source": {
+        "pr": 4,
+        "sha": "f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec",
+        "path": "docs/endurance-g32-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md"
+      },
+      "reuse": "Inspect native decoded buffers after import and serialization; preserve UV0, positions, normals and tangents separately."
+    },
+    {
+      "id": "END-OPS-06",
+      "title": "Independent UV2 local tangent frame",
+      "tags": [
+        "tangents",
+        "uv2",
+        "normals"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "REV3: float64 derivatives, angle weighting, orientation separation and two face-frame fallbacks; zero invalid frames in 303552 corners; UV0 tangents preserved in independent attribute.",
+      "limits": "Structural validity is not proof of compatibility with MikkTSpace or Cycles baked normals.",
+      "source": {
+        "pr": 4,
+        "sha": "f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec",
+        "path": "docs/endurance-g32-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md"
+      },
+      "reuse": "Compare independently against bake and shader frames; treat degenerate/canceling accumulations explicitly."
+    },
+    {
+      "id": "END-OPS-07",
+      "title": "Isolated constant PBR material encoding",
+      "tags": [
+        "pbr",
+        "materials",
+        "emission",
+        "mipmaps"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "G3.2: ten constant materials, 22 isolated textures; 192 binding-mip checks, zero mixing; sRGB color/emission versus linear metallic/roughness, residual factors and HDR emission preserved.",
+      "limits": "Constant textures only; not full artistic baking or universal atlas solution.",
+      "source": {
+        "pr": 4,
+        "sha": "f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec",
+        "path": "docs/endurance-g32-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md"
+      },
+      "reuse": "Keep physical channels in correct color space; test emission and original factors in native renderer."
+    },
+    {
+      "id": "END-OPS-08",
+      "title": "Independent chart mips and precision-safe filtering",
+      "tags": [
+        "pbr",
+        "mipmaps",
+        "shader",
+        "texture-array"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "REV3: 16-bit channels split into RGBA8, logical size halved; automatic texture-array filtering 147/192 versus manual 192/192 tests in llvmpipe. REV4 reports 576/576 fixture tests.",
+      "limits": "Manual sampling can be expensive; isolated mips and test fixtures do not certify spatial shader or GPU performance.",
+      "source": {
+        "pr": 4,
+        "sha": "f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec",
+        "path": "docs/endurance-g32-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md"
+      },
+      "reuse": "Decode before linear blending, clamp reads to chart, separately test angular fidelity, AO, texture memory and GPU cost."
+    },
+    {
+      "id": "END-OPS-09",
+      "title": "Float64 rasterized smooth normal reconstruction",
+      "tags": [
+        "baking",
+        "normals",
+        "rasterization"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "REV4: 18586820 strict interior texel centers over three levels; largest angular error 46.72196 degrees for prior Cycles map versus 0.001510 degrees for independent reconstruction.",
+      "limits": "Reference is interpolated smooth normals of the same mesh, not independent high-poly detail transfer. Absolute maps failed subsequent spatial filtering.",
+      "source": {
+        "pr": 4,
+        "sha": "f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec",
+        "path": "docs/endurance-g32-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md"
+      },
+      "reuse": "Use independent barycentric sampling as a diagnostic; separate texel-center accuracy from filtered screen-space accuracy."
+    },
+    {
+      "id": "END-OPS-10",
+      "title": "Residual normal mapping and neutral-channel elimination",
+      "tags": [
+        "normals",
+        "residual",
+        "lod",
+        "pbr"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "REV5: normalize(n_low + delta), delta = n_target - n_low in local coordinates. LOD0 residual exactly zero; 147030 visible pixels with zero >1 degree and 16/16 identical renders after AO-only encoding. LOD0 logical map storage 187.92 to 47.17 MiB.",
+      "limits": "Neutral residual holds only when target equals low reference, not arbitrary sculpted detail; no VRAM measurement. LOD1/2 still fail angular gate.",
+      "source": {
+        "pr": 4,
+        "sha": "f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec",
+        "path": "docs/endurance-g32-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md"
+      },
+      "reuse": "Retain geometry normals and encode only real detail; check transforms, precision, mip filtering and reference in screen space."
+    },
+    {
+      "id": "END-OPS-11",
+      "title": "Nearest-surface projection with independent oracle",
+      "tags": [
+        "bvh",
+        "projection",
+        "correspondence"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "REV5: C++ BVH restricted by mesh/material, 1247 queries compared to exhaustive float64 oracle; distance difference at most 0.585 nm. Blender BVH differed, including large angular discrepancy.",
+      "limits": "Nearest-point accuracy does not prove correct semantic origin; distances to reference up to 102.24 mm. DV-PROJ-01 gives synthetic same-facing counterexample.",
+      "source": {
+        "pr": 4,
+        "sha": "f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec",
+        "path": "docs/endurance-g32-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md"
+      },
+      "reuse": "Preserve provenance, use orientation and cage limits with explicit abstentions, independent exhaustive oracle and independent artistic validation."
+    },
+    {
+      "id": "END-OPS-12",
+      "title": "Adaptive microchart and absolute-normal counterexamples",
+      "tags": [
+        "microcharts",
+        "normals",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "REV4 absolute normal filtering failed >1 degree on 21.13% of visible LOD0 pixels. REV5 residual microcharts reduced independent holdout errors 1945 to 252 using inset samples; max 3.536 degrees. Vertex samples produced errors near 70 degrees.",
+      "limits": "Still FAIL; some failing faces not selected by training samples; no native microchart/mip certification. Do not use exposed validation as blind data.",
+      "source": {
+        "pr": 4,
+        "sha": "f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec",
+        "path": "docs/endurance-g32-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md"
+      },
+      "reuse": "Keep 1 degree gate, refine with new independent samples and semantic provenance; do not hide worst cases in mean metrics."
+    },
+    {
+      "id": "END-OPS-13",
+      "title": "Matched-camera and native state regression",
+      "tags": [
+        "renders",
+        "silhouette",
+        "articulation",
+        "qa"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "REV1: 16 native renders and four return-to-LOD0 views pixel-identical; REV4 48 and REV5 64 renders reported under fixed conditions. Preserve negative images and separate material and geometry changes.",
+      "limits": "Silhouette equality and software rendering are not artistic reference fidelity or performance evidence; no blind review.",
+      "source": {
+        "pr": 4,
+        "sha": "f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec",
+        "path": "docs/endurance-g32-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md"
+      },
+      "reuse": "Freeze cameras/light, compare per-region appearance and state round trips; inspect clay/reflections and motion separately."
+    },
+    {
+      "id": "END-OPS-14",
+      "title": "Unresolved Endurance production qualification",
+      "tags": [
+        "production",
+        "gpu",
+        "lod",
+        "pbr",
+        "open-gate"
+      ],
+      "status": "OPEN",
+      "evidence": "REV5 still fails high-to-low >1 degree validation and adaptive microcharts. Efficiency, complete PBR, standard compression, continuous suspension, current Factory suite and physical GPU are unresolved.",
+      "limits": "118 historical snapshot tests are not current Factory regressions. No G3.2 production promotion, no artistic homologation.",
+      "source": {
+        "pr": 4,
+        "sha": "f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec",
+        "path": "docs/endurance-g32-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md"
+      },
+      "reuse": "Resume REV6 from exact checkpoints; preserve all old gates, use fresh holdout and actual GPU/current CI where authorized; no automatic promotion."
     }
   ]
 }

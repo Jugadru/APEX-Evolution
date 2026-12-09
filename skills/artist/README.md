@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 166 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 196 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -202,3 +202,23 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | GE-OPS-14 | Genomas geométricos com restrições | INCONCLUSIVE | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md) |
 | GE-OPS-15 | Transferência entre regiões automotivas | PRELIMINARY | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md) |
 | GE-OPS-16 | Catmull-Clark extraordinário não garante G2 | NEGATIVE_CONTROL | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md) |
+
+
+## Endurance G3.2 — LOD, UV and PBR recovery
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| END-OPS-01 | Attribute-aware constrained LOD simplification | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md) |
+| END-OPS-02 | Mechanical counterexample to UV-only acceptance | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md) |
+| END-OPS-03 | Independent mesh buffers per LOD | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md) |
+| END-OPS-04 | Phase-aware UV chart coverage | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md) |
+| END-OPS-05 | Native compression changes UV guarantees | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md) |
+| END-OPS-06 | Independent UV2 local tangent frame | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md) |
+| END-OPS-07 | Isolated constant PBR material encoding | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md) |
+| END-OPS-08 | Independent chart mips and precision-safe filtering | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md) |
+| END-OPS-09 | Float64 rasterized smooth normal reconstruction | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md) |
+| END-OPS-10 | Residual normal mapping and neutral-channel elimination | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md) |
+| END-OPS-11 | Nearest-surface projection with independent oracle | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md) |
+| END-OPS-12 | Adaptive microchart and absolute-normal counterexamples | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md) |
+| END-OPS-13 | Matched-camera and native state regression | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md) |
+| END-OPS-14 | Unresolved Endurance production qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md) |
