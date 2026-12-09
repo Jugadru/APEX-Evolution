@@ -69,6 +69,3 @@ Fontes são estudo, não código incorporado.
 
 ## Próximos gates
 DV26: obter referência real autorizada com escala/câmeras, ajustar somente treino, comparar vistas reservadas e registrar incerteza. DV29: avaliação independente de proporção, continuidade, identidade e acabamento. Antes de produção: auto-interseções, espessura global, folgas reais, UV0/UV2, tangentes, LOD, baking PBR, importação e desempenho. Repetir competências em famílias inéditas, não só superfícies de altura. Não modificar branches de evolução existentes.
-
-## Continuação — DV30 (escopo restrito)
-- [DV30: suporte compacto intrínseco em painel dobrado desenvolvível](experiments/dv30/README.md). 6/6 configurações aprovadas; XY 0/6, XYZ 2/6, gaussiana intrínseca 0/6; 4/4 importações Blender. Não generaliza para malhas arbitrárias; DV26/DV29 continuam pendentes.
