@@ -165,3 +165,7 @@ Complemento a DV30 e DV30-DIR. [Experimento, critérios e reprodução](docs/dv3
 
 ## Endurance G3.2 — accumulated LOD/PBR skills (2026-12-09)
 [Fourteen operational records END-OPS-01–14](docs/endurance-g32-operational-skills.md) added to the central registry. Seven local ZIPs checked (809/809 manifest records, CRC PASS); historical tests recovered, not rerun. Transfer leads cover constrained simplification, per-LOD attributes, adaptive UV coverage, independent frames, isolated PBR/mips, precise normal rasterization, residual normals and independent projection oracles. Preserve negative controls for fender clearance, compressed UV and filtered normals/microcharts. REV5 remains NOT HOMOLOGATED: no relaxation of the 1 degree gate, no physical GPU or current Factory suite, no full production PBR. DV26/DV29 remain open. No weights changed or assets published.
+
+
+## Artistic Critic — competências 0.1–0.7 (2026-12-09)
+[15 cartões CRITIC-OPS-01–15](docs/critic-01-07-operational-skills.md) indexados no [registro central](skills/artist/registry.json). 905/905 hashes do checkpoint 0.7, 92/92 testes Python reexecutados, T01 32/32 pontos e 16/16 transferência com JSON idêntico. Demais matrizes e testes nativos históricos. Recuperar crítica regional, resíduos multiescala, referências semânticas, guardas, anatomia, folga intermediária, silhuetas não convexas, calibração/abstenção, PBR e descritores de identidade. Preservar falhas de cobertura G3, óptica Godot, semântica de detalhes e avaliação humana; DV26/DV29 abertos. No weight changes, promotion or merge.
