@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "2b9da968f75c9cf3277c9e969c53566e6fe5ef74",
+  "snapshot": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task.; AGL archive CRC/SHA verified, full replay timed out; historical reported evidence only."
   },
   "counts": {
-    "SCOPED": 51,
-    "PRELIMINARY": 25,
+    "SCOPED": 60,
+    "PRELIMINARY": 26,
     "INCONCLUSIVE": 5,
-    "NEGATIVE_CONTROL": 4,
+    "NEGATIVE_CONTROL": 6,
     "OPEN": 3
   },
   "records": [
@@ -1645,6 +1645,222 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md"
       },
       "reuse": "Preserve baseline; use integrated curves/cage and fresh regional discriminators."
+    },
+    {
+      "id": "AGL-UV-01",
+      "title": "Atlas por ilha e suporte bilinear certificado",
+      "tags": [
+        "uv",
+        "mipmaps",
+        "textures"
+      ],
+      "status": "SCOPED",
+      "evidence": "5.763 ilhas; 69.156 verificações de suporte base/tail/coverage, margem mínima 3 texels; etapa separable do CI 48191249924 PASS.",
+      "limits": "A prova cobre taps explícitos e UV limitado à caixa certificada, não qualquer filtro de hardware.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Preservar UV original e identidade das ilhas; auditar ocupação, margens, hashes e taps por nível."
+    },
+    {
+      "id": "AGL-PBR-02",
+      "title": "Empacotamento ORM e normal RG8 positiva",
+      "tags": [
+        "pbr",
+        "normal",
+        "tangents"
+      ],
+      "status": "SCOPED",
+      "evidence": "ORM R=AO G=roughness B=metallic; RG8 XY, reconstrução Z positiva; erro adicional máximo de quantização do tail 0,154748°, zero acima de 1,5°.",
+      "limits": "Não implica equivalência de normais em todo domínio, BC7 residente ou VRAM física; RG8 positivo não representa normal de Z negativo.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Validar domínio, espaço linear/sRGB, tangentes, erro angular e leitura nativa; nunca só contar bytes."
+    },
+    {
+      "id": "AGL-FILTER-03",
+      "title": "Quadratura bidimensional anisotrópica isolada",
+      "tags": [
+        "pbr",
+        "shader",
+        "mipmaps"
+      ],
+      "status": "SCOPED",
+      "evidence": "Até 8 taps principais ×2 transversais; eixo menor abs(det)/major; albedo de cobertura da própria ilha; 108/108 PBR, MAE máximo 5,525782, P95 31 no REV8 e etapa independente CI PASS.",
+      "limits": "Aprovação visual não prova ganho de velocidade; antigo filtro 1D 100/108, custo adicional observado.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Conservar baseline, medir footprint e comparar self/cross, máscaras, A/A e IDs antes de aceitar."
+    },
+    {
+      "id": "AGL-COVER-04",
+      "title": "Contaminação convencional e recuperação compacta",
+      "tags": [
+        "atlas",
+        "albedo",
+        "filtering"
+      ],
+      "status": "SCOPED",
+      "evidence": "REV7: mip 6 do 2012 L1 tem média de 23,46% de suporte de outras ilhas inferido; recuperação albedo 512², ORM e normal isolados, 108/108 PBR no CI 48151389239.",
+      "limits": "Estatística de células box, não peso real da GPU; compacta ainda usa textura convencional; não confundir com isolada.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Ablar canais; distinguir vazios, doadores e filtragem; não reproduzir contaminação como objetivo artístico."
+    },
+    {
+      "id": "AGL-INDEX-05",
+      "title": "Geometria indexada e diagnóstico independente",
+      "tags": [
+        "topology",
+        "mesh",
+        "identity"
+      ],
+      "status": "SCOPED",
+      "evidence": "REV11: 113.568→49.387 vértices PBR, 37.856 triângulos inalterados; 108/108 PBR, 708/708 imagens iguais a REV10 e 708/708 A/A; atributos expandidos conferidos no Godot.",
+      "limits": "Malha diagnóstica deindexada permanece residente; redução não é VRAM total nem contagem física de invocações.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Deduplicar por todos os atributos PBR e preservar ordem, UV, tangentes, ilhas, IDs e malha diagnóstica."
+    },
+    {
+      "id": "AGL-MM-06",
+      "title": "Instanciamento por componente articulado",
+      "tags": [
+        "rendering",
+        "articulation",
+        "multimesh"
+      ],
+      "status": "SCOPED",
+      "evidence": "REV10: 40 monopostos 3.000→75 draws, 273.760 triângulos; 39.360 transformações verificadas e 72/72 imagens de movimento iguais.",
+      "limits": "Não equivale a física de suspensão nem ganho de FPS; capacidade persistente não comprova GPU persistent mapped.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Manter hierarquia lógica; sincronizar transforms globais, manter pivôs e comparar passes de IDs e PBR."
+    },
+    {
+      "id": "AGL-CULL-07",
+      "title": "Seleção conservadora e instanciamento adaptativo",
+      "tags": [
+        "visibility",
+        "culling",
+        "multimesh"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "REV11: seis modelos/LOD, 40 carros, 251.816 triângulos; vista restrita 12 selecionados, 75.712 triângulos MM; 270/270 imagens entre rotas iguais.",
+      "limits": "Sombras, reflexos, câmeras arbitrárias não testados; limiar >=3 heurístico; mapa de ID individual tem falha de cobertura.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Atualizar AABB dos componentes articulados, testar planos, validar cada passe, medir custo e fallback."
+    },
+    {
+      "id": "AGL-ID-08",
+      "title": "Identidade conjunta e cobertura diagnóstica",
+      "tags": [
+        "identity",
+        "rasterization",
+        "qa"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "REV11: 1.366.595 pixels comuns sem associação incorreta; um pixel extra em (775,258) na vista intermediária de 40 carros, cinco grupos de captura falhos. PRIMITIVE_ID não reconhecido no Compatibility testado.",
+      "limits": "Igualdade entre duas rotas não garante cobertura correta. Identificação individual BLOCKED.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Exigir igualdade de máscara, unicidade por veículo/ilha/triângulo; não tolerar pixel extra nem remover IDs."
+    },
+    {
+      "id": "AGL-DEPTH-09",
+      "title": "Estabilidade de profundidade e ordem de submissão",
+      "tags": [
+        "depth",
+        "rasterization",
+        "diagnostics"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "REV8: sete pixels de IDs mudaram com reordenação; seis diferenças teóricas abaixo de passo depth24; far 4000→100 eliminou divergências em diagnóstico.",
+      "limits": "Formato depth real não confirmado; mudança da câmera não é correção homologada.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Preservar ordem e câmera de qualificação; isolar projeção e precisão, auditar empates e bordas."
+    },
+    {
+      "id": "AGL-ABBA-10",
+      "title": "Benchmark alternado com controles de carga",
+      "tags": [
+        "performance",
+        "benchmark",
+        "qa"
+      ],
+      "status": "SCOPED",
+      "evidence": "REV11 80 recibos ABBA/BAAB; 40 estáticos 82,5105→77,109 ms, ambos blocos favorecem indexação; articulado 84,074→73,2035 ms agregado, blocos discordam.",
+      "limits": "llvmpipe e cadência de quadro, não GPU física; sem comparação direta compacta; bloqueio de desempenho aberto.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Alternar ordem, preservar carga e imagens, registrar medianas/P95 e razões por bloco; não comparar sessões como pares."
+    },
+    {
+      "id": "AGL-SIMD-11",
+      "title": "SIMD de mipmaps e matrizes",
+      "tags": [
+        "simd",
+        "buffers",
+        "compiler"
+      ],
+      "status": "SCOPED",
+      "evidence": "REV9 AVX2 redução box RGBA8 12/12; REV10/11 SSE2 transposição 39.360 matrizes, 12/12 com fallback escalar, igualdade byte a byte.",
+      "limits": "Microkernels offline, não integrados no runtime, não ganho de FPS.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Verificar referência escalar, sobras, dispatch e fallback; medir integração separadamente."
+    },
+    {
+      "id": "AGL-QA-12",
+      "title": "Proveniência e qualificação independente",
+      "tags": [
+        "qa",
+        "provenance",
+        "regression"
+      ],
+      "status": "SCOPED",
+      "evidence": "CI 48191249924: separable PBR/support PASS nas 3 famílias, comparador direcional antigo FAIL nas 3; REV10/11 pacotes auditados historicamente.",
+      "limits": "CI global vermelho; não homologar produção. Importação e checks matemáticos não são avaliação artística independente.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Fixar SHA, preservar originais, capturas A/A, hashes, relatórios, critérios e negativos; separar gates por estágio."
     }
   ]
 }

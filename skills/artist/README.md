@@ -118,3 +118,23 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | VISION-HULL | Visual hull ortográfico conservador | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
 | VISION-NEURAL | SAM/DINOv2/COLMAP e referências reais | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
 | VISION-DISCIPLINE | Memória e critérios de evidência | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md) |
+
+## AGL graphics — 12 additional records
+[Detailed techniques, evidence and limits](../../docs/agl-001-0033-operational-skills.md). Historical results, archive integrity checked; full audit replay timed out.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| AGL-UV-01 | Atlas por ilha e suporte bilinear certificado | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md) |
+| AGL-PBR-02 | Empacotamento ORM e normal RG8 positiva | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md) |
+| AGL-FILTER-03 | Quadratura bidimensional anisotrópica isolada | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md) |
+| AGL-COVER-04 | Contaminação convencional e recuperação compacta | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md) |
+| AGL-INDEX-05 | Geometria indexada e diagnóstico independente | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md) |
+| AGL-MM-06 | Instanciamento por componente articulado | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md) |
+| AGL-CULL-07 | Seleção conservadora e instanciamento adaptativo | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md) |
+| AGL-ID-08 | Identidade conjunta e cobertura diagnóstica | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md) |
+| AGL-DEPTH-09 | Estabilidade de profundidade e ordem de submissão | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md) |
+| AGL-ABBA-10 | Benchmark alternado com controles de carga | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md) |
+| AGL-SIMD-11 | SIMD de mipmaps e matrizes | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md) |
+| AGL-QA-12 | Proveniência e qualificação independente | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md) |
+
+Updated registry total: 100; {"SCOPED":60,"PRELIMINARY":26,"INCONCLUSIVE":5,"NEGATIVE_CONTROL":6,"OPEN":3}.
