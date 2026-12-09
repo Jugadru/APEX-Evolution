@@ -1,0 +1,926 @@
+{
+  "schema_version": "1.0",
+  "purpose": "External research evidence index, not a model training set or active universal skill library.",
+  "snapshot": "3b7426e368c0336f75111d28577ee2085906a258",
+  "policy": {
+    "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
+    "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
+    "production": "Not authorized; DV26 and DV29 open.",
+    "verification": "Document retrieval and registry checks only; experiment results are historical reports, not rerun in this task."
+  },
+  "counts": {
+    "SCOPED": 34,
+    "PRELIMINARY": 10,
+    "INCONCLUSIVE": 2,
+    "NEGATIVE_CONTROL": 2,
+    "OPEN": 2
+  },
+  "records": [
+    {
+      "id": "DV01",
+      "title": "Parametric surfaces",
+      "tags": [
+        "surfaces",
+        "overhang"
+      ],
+      "status": "SCOPED",
+      "evidence": "Parametrização XYZ(u,v); mesmo XY com diferença Z 127,02 mm. B-splines bicúbica/biquíntica 4/4 em referência analítica.",
+      "limits": "Funções de altura ainda são válidas onde unívocas. Não generalizar a ruído, vincos e dados reais.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV02",
+      "title": "Triple seam diagnostics",
+      "tags": [
+        "seams",
+        "curvature"
+      ],
+      "status": "SCOPED",
+      "evidence": "Junção tripla, comparação de posição, normal e tensor de curvatura; 6/6 diagnósticos.",
+      "limits": "Patches de origem matemática comum; não certifica blend livre ou normais de tesselação.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV03",
+      "title": "Radial and asymmetric trims",
+      "tags": [
+        "trims",
+        "topology"
+      ],
+      "status": "SCOPED",
+      "evidence": "Recorte geométrico anular, elíptico/assimétrico; erros 0,0468/0,1325 mm.",
+      "limits": "Contorno não estrelado exige outro operador.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV04",
+      "title": "Twisted surface interpolation",
+      "tags": [
+        "surfaces",
+        "splines"
+      ],
+      "status": "SCOPED",
+      "evidence": "Superfície torcida; bicúbica falhou erro angular 2,2296°, biquíntica 0,3057° passou limite 2°.",
+      "limits": "Não prova superioridade universal.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV05",
+      "title": "Normal offset panel",
+      "tags": [
+        "thickness",
+        "shell"
+      ],
+      "status": "SCOPED",
+      "evidence": "Offset normal 3 mm e paredes fechadas.",
+      "limits": "Distância de pares não certifica espessura mínima ou interseções.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV06",
+      "title": "Quintic transition",
+      "tags": [
+        "seams",
+        "splines"
+      ],
+      "status": "SCOPED",
+      "evidence": "Hermite quíntico liga equações distintas, 82 estações.",
+      "limits": "Derivadas transversais não são certificação geométrica completa.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV07",
+      "title": "Constrained triangulation",
+      "tags": [
+        "trims",
+        "topology"
+      ],
+      "status": "SCOPED",
+      "evidence": "Triangulação restrita de polígonos côncavos com dois furos, 3 contornos.",
+      "limits": "Testar qualidade de triângulos, mapeamento não injetivo e borda curva.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV08",
+      "title": "SubD control-cage fitting",
+      "tags": [
+        "subd",
+        "surfaces"
+      ],
+      "status": "SCOPED",
+      "evidence": "SubD inicial RMS 4,952 mm, B-spline OCCT 0,075 mm, SubD ajustada 0,045 mm.",
+      "limits": "Fit teve mais amostras, avaliação interna; cantos falharam 29 mm. Não é ranking universal.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV09",
+      "title": "Reference curvature detector",
+      "tags": [
+        "critic",
+        "curvature"
+      ],
+      "status": "SCOPED",
+      "evidence": "Detector de curvatura com referência conhecida, 4/4.",
+      "limits": "Não é detecção cega.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV10",
+      "title": "Hollow duct",
+      "tags": [
+        "duct",
+        "thickness"
+      ],
+      "status": "SCOPED",
+      "evidence": "Duto curvo de paredes fechadas, 3 mm entre pares.",
+      "limits": "Sem certificação de espessura global ou aerodinâmica.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV11",
+      "title": "Non-height-field folded form",
+      "tags": [
+        "surfaces",
+        "overhang"
+      ],
+      "status": "SCOPED",
+      "evidence": "Superfície dobrada assimétrica, mesmo XY com Z separado 282,18 mm.",
+      "limits": "Criatividade artística não demonstrada.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV12",
+      "title": "Wheel arch radial gap",
+      "tags": [
+        "anatomy",
+        "clearance"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "Arco 342 mm, pneu 330 mm, folga radial 12 mm.",
+      "limits": "Sem envelope de movimento 3D.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV13",
+      "title": "Cabin panels",
+      "tags": [
+        "anatomy",
+        "cabin"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "15 painéis de cabine, posição coincidente.",
+      "limits": "G0; aparência de cobertura, sem fidelidade.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV14",
+      "title": "Recessed headlamp housing",
+      "tags": [
+        "anatomy",
+        "trims"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "Recorte assimétrico e alojamento recuado 30 mm.",
+      "limits": "Não é farol óptico completo.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV15",
+      "title": "Integrated wheel spokes",
+      "tags": [
+        "anatomy",
+        "wheel"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "Roda com 10 raios integrados, 11 aberturas.",
+      "limits": "Ainda plana; sem fabricação ou stress.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV16",
+      "title": "SubD corner preservation",
+      "tags": [
+        "subd",
+        "boundaries"
+      ],
+      "status": "SCOPED",
+      "evidence": "PRESERVE_CORNERS + ajuste de gaiola: erro de canto 29,035 → 0,000169 mm; fronteira amostrada 0,250 mm.",
+      "limits": "Caso grafo específico; testar painéis 3D inéditos.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV17",
+      "title": "Cabin landmark variation",
+      "tags": [
+        "vision",
+        "generalization"
+      ],
+      "status": "INCONCLUSIVE",
+      "evidence": "Variação de landmarks, altura muda 140 mm.",
+      "limits": "Não demonstra identidade distinta.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV18",
+      "title": "Editable quad cage",
+      "tags": [
+        "subd",
+        "topology"
+      ],
+      "status": "SCOPED",
+      "evidence": "Gaiola 72 quads → 9216 triângulos, editável.",
+      "limits": "Não confundir quads com arte.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV19",
+      "title": "Support-loop counterexample",
+      "tags": [
+        "subd",
+        "boundaries"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Loops de suporte não reduziram erro do arco (1,733 mm ambos).",
+      "limits": "Alterar linhas internas não muda necessariamente fronteira.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV20",
+      "title": "Cabin structural components",
+      "tags": [
+        "anatomy",
+        "cabin"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "12 rails + 2 soleiras + 5 painéis; corrigido winding dos rails, volume positivo.",
+      "limits": "Cabine ainda genérica; junções/vedações/folgas não certificadas.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV21",
+      "title": "Wheel axial sculpture",
+      "tags": [
+        "anatomy",
+        "wheel"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "Centro 10 raios, 11 aberturas, profundidade 56,536 mm; aro separado.",
+      "limits": "Encaixe, centro de fixação, pneu e FEM pendentes.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV22",
+      "title": "Feature-aligned loops",
+      "tags": [
+        "subd",
+        "topology"
+      ],
+      "status": "SCOPED",
+      "evidence": "Mesmos 96 quads, reposicionar loops reduz RMS 3,195665→2,150399 mm (32,71%).",
+      "limits": "Erro de altura em referência analítica; não distância 3D geral.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV23",
+      "title": "Open versus closed cockpit",
+      "tags": [
+        "anatomy",
+        "generalization"
+      ],
+      "status": "INCONCLUSIVE",
+      "evidence": "Topologias de cabine aberta e fechada diferentes.",
+      "limits": "Identidade ainda inconclusiva, excesso de arredondamento na aberta.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV24",
+      "title": "Compact support brush",
+      "tags": [
+        "sculpt",
+        "locality"
+      ],
+      "status": "SCOPED",
+      "evidence": "Wendland kernel 35 mm; zero sampled displacement outside support, Gaussian leaked 0.641047 mm.",
+      "limits": "XY metric fails on folded layers; no collision guarantee.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV25",
+      "title": "Weighted SubD crease",
+      "tags": [
+        "subd",
+        "crease"
+      ],
+      "status": "SCOPED",
+      "evidence": "Same 24 quads; crease weight 1 preserved 80 mm synthetic peak.",
+      "limits": "Hard crease may harm smooth transitions.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV26",
+      "title": "Calibrated industrial reference fit",
+      "tags": [
+        "vision",
+        "reference"
+      ],
+      "status": "OPEN",
+      "evidence": "Digital roof proxy with 81 training and 162 reserved rays was reported; physical scale unverified.",
+      "limits": "Actual calibrated physical imagery required; proxy is not completion.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV27",
+      "title": "Reference Hessian defect detector",
+      "tags": [
+        "critic",
+        "curvature"
+      ],
+      "status": "SCOPED",
+      "evidence": "4/4 synthetic classifications using error-height Hessian.",
+      "limits": "Known reference; not blind detection or principal curvature.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV28",
+      "title": "Quintic bridge",
+      "tags": [
+        "seams",
+        "splines"
+      ],
+      "status": "SCOPED",
+      "evidence": "Matches transverse boundary position and first/second derivatives.",
+      "limits": "Not full geometric continuity; interior regularity required.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV29",
+      "title": "Independent artistic assessment",
+      "tags": [
+        "critic",
+        "art"
+      ],
+      "status": "OPEN",
+      "evidence": "No independent human assessment completed in this series.",
+      "limits": "Do not approve artistic quality from numerical results.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV30",
+      "title": "Graph-distance localized brush",
+      "tags": [
+        "sculpt",
+        "locality"
+      ],
+      "status": "SCOPED",
+      "evidence": "Weighted edge Dijkstra prevented protected-sheet displacement in synthetic fold.",
+      "limits": "Direction bias, pointwise errors and collision gates remain.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV31",
+      "title": "Hard-anchored Laplacian displacement",
+      "tags": [
+        "sculpt",
+        "constraints"
+      ],
+      "status": "SCOPED",
+      "evidence": "18 mm handle, zero anchor displacement on scalar fixture.",
+      "limits": "Not full vector ARAP or collision solver.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV32",
+      "title": "Coarse edit with detail residual",
+      "tags": [
+        "sculpt",
+        "detail"
+      ],
+      "status": "SCOPED",
+      "evidence": "Synthetic scalar residual retained by construction.",
+      "limits": "Not intrinsic detail transport under rotation.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV33",
+      "title": "Feature-aware parametric sampling",
+      "tags": [
+        "topology",
+        "retopology"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "Same 240 quads; reported RMS 0.766986 to 0.116322 mm.",
+      "limits": "Known parameterization, exploratory gate; not blind retopology.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV34",
+      "title": "Masked polynomial repair",
+      "tags": [
+        "critic",
+        "repair"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "Known damaged mask; quadratic reference recovered with protected region unchanged.",
+      "limits": "Not blind localization or general correction.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV35",
+      "title": "Related-family brush transfer",
+      "tags": [
+        "sculpt",
+        "generalization"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "Second warped sheet: graph brush zero protected leakage.",
+      "limits": "Related synthetic family; not independent art or blind OOD.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV36",
+      "title": "Heat FEM intrinsic brush",
+      "tags": [
+        "sculpt",
+        "locality",
+        "geodesic"
+      ],
+      "status": "SCOPED",
+      "evidence": "Reported 12/12 heat FEM cases versus 2/12 Dijkstra under own gates.",
+      "limits": "Smooth chart oracle, not exact polyhedral geodesic; no universal ranking.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "docs/dv30-heat-transfer-01.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/docs/dv30-heat-transfer-01.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV30-DIR",
+      "title": "Directional graph enrichment",
+      "tags": [
+        "sculpt",
+        "locality"
+      ],
+      "status": "SCOPED",
+      "evidence": "Graph16/32 passed 5/5 scalar gates; graph32 worst max field error 1.590481 mm.",
+      "limits": "Not equivalent to 1 mm max gate. Long chords cannot cross arbitrary barriers.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV28-XYZ-T01",
+      "title": "Vector quintic bridge transfer",
+      "tags": [
+        "seams",
+        "surfaces"
+      ],
+      "status": "SCOPED",
+      "evidence": "Two regular fixtures pass; third matches jets yet fails Jacobian/directional gate.",
+      "limits": "Audit entire interior, not only seam constraints.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "docs/dv28-xyz-transfer-01.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/docs/dv28-xyz-transfer-01.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV30-CHART",
+      "title": "Exact developable chart locality",
+      "tags": [
+        "sculpt",
+        "locality"
+      ],
+      "status": "SCOPED",
+      "evidence": "6/6 controlled chart tests with compact support.",
+      "limits": "Known developable metric only.",
+      "source": {
+        "pr": 4,
+        "sha": "3b7426e368c0336f75111d28577ee2085906a258",
+        "path": "docs/dv30-chart-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3b7426e368c0336f75111d28577ee2085906a258/docs/dv30-chart-transfer.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV24-L1",
+      "title": "Intrinsic unfolded brush",
+      "tags": [
+        "sculpt",
+        "locality"
+      ],
+      "status": "SCOPED",
+      "evidence": "Intrinsic 4/4; edge graph 0/4 overall under max field gate.",
+      "limits": "Known isometric unfolding; graph locality alone insufficient.",
+      "source": {
+        "pr": 5,
+        "sha": "5cdbac2a336cedb553249ee9a8b134cf3b600c8d",
+        "path": "docs/dv24-folded-locality.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5cdbac2a336cedb553249ee9a8b134cf3b600c8d/docs/dv24-folded-locality.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV30-RES",
+      "title": "Graph resolution counterexample",
+      "tags": [
+        "sculpt",
+        "locality"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "12/12 locality but 0/12 distance accuracy on flat grids.",
+      "limits": "Refinement alone does not remove fixed-direction bias.",
+      "source": {
+        "pr": 6,
+        "sha": "ed6fe936ff0e425d20638bc622d94d8345552dec",
+        "path": "ARTISTIC_MEMORY.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ed6fe936ff0e425d20638bc622d94d8345552dec/ARTISTIC_MEMORY.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV24-T01",
+      "title": "Native folded locality transfer",
+      "tags": [
+        "sculpt",
+        "locality"
+      ],
+      "status": "SCOPED",
+      "evidence": "Unfolded 2/2, Graph8 0/2 under field-error gate; native persistence audited.",
+      "limits": "Developable polygonal sheets; no collision or production approval.",
+      "source": {
+        "pr": 7,
+        "sha": "c24d36685a7a484a884d310d3749d4ca3f839c3a",
+        "path": "docs/dv24-intrinsic-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/c24d36685a7a484a884d310d3749d4ca3f839c3a/docs/dv24-intrinsic-transfer.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV30-U-REPL",
+      "title": "Developable compact kernel replication",
+      "tags": [
+        "sculpt",
+        "locality"
+      ],
+      "status": "SCOPED",
+      "evidence": "Intrinsic compact 6/6; intrinsic Gaussian 0/6; XYZ 2/6.",
+      "limits": "Different gates from #5/#7; not a blind discovery.",
+      "source": {
+        "pr": 8,
+        "sha": "0206b8e817fff3a5cd8180a739383d743935d84e",
+        "path": "experiments/dv30/README.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0206b8e817fff3a5cd8180a739383d743935d84e/experiments/dv30/README.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV02-WORLD-T01",
+      "title": "World-frame curvature tensor",
+      "tags": [
+        "seams",
+        "curvature"
+      ],
+      "status": "SCOPED",
+      "evidence": "Six analytic seam classifications; reparameterization matches despite different raw jets.",
+      "limits": "Known correspondence and regular exact charts; no whole-mesh guarantee.",
+      "source": {
+        "pr": 9,
+        "sha": "9b64bc5ff48c84a8c4ad664c5f91e3775af52255",
+        "path": "docs/dv02-world-t01.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9b64bc5ff48c84a8c4ad664c5f91e3775af52255/docs/dv02-world-t01.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV-PROJ-01",
+      "title": "Semantic projection provenance",
+      "tags": [
+        "projection",
+        "lod"
+      ],
+      "status": "SCOPED",
+      "evidence": "Known region plus orientation/envelope 4/4 cases; nearest 0/4.",
+      "limits": "Region supplied, not inferred; abstention is not a valid baked texel.",
+      "source": {
+        "pr": 10,
+        "sha": "ddb71b57ed6804383b36d847006477653c99919a",
+        "path": "docs/dv-proj-01.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ddb71b57ed6804383b36d847006477653c99919a/docs/dv-proj-01.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV30-STEINER",
+      "title": "Within-triangle Steiner paths",
+      "tags": [
+        "sculpt",
+        "locality",
+        "geodesic"
+      ],
+      "status": "SCOPED",
+      "evidence": "Edge-only 0/4; subdivision 4 and 8 each 4/4 under own gates.",
+      "limits": "Cost/accuracy depends on mesh; no ranking against heat with differing gates.",
+      "source": {
+        "pr": 11,
+        "sha": "24ffae459f9201ab9976111b745c7d931025f6ff",
+        "path": "docs/dv30-steiner.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/24ffae459f9201ab9976111b745c7d931025f6ff/docs/dv30-steiner.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "CRITIC-DETAIL-T01",
+      "title": "One-to-one landmark matching",
+      "tags": [
+        "critic",
+        "vision",
+        "details"
+      ],
+      "status": "SCOPED",
+      "evidence": "32/32 point fixtures and 16/16 local transfer; nearest coverage misses Hall-deficient cases.",
+      "limits": "Requires registered semantic centers; not shape, identity or visual quality.",
+      "source": {
+        "pr": 12,
+        "sha": "cefd9acb3908a676694d90f3d364e8f7ad4b75a8",
+        "path": "docs/critic-detail-correspondence-t01.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/cefd9acb3908a676694d90f3d364e8f7ad4b75a8/docs/critic-detail-correspondence-t01.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV-SEAM-COVER-T01",
+      "title": "Bidirectional seam coverage",
+      "tags": [
+        "seams",
+        "projection"
+      ],
+      "status": "SCOPED",
+      "evidence": "Point-to-segment sampling detects truncation that one-way measurement misses.",
+      "limits": "Known region/endpoints; no global continuity or unique correspondence proof.",
+      "source": {
+        "pr": 13,
+        "sha": "9a16381bf0314907b61a30868f57714a96a07cf1",
+        "path": "docs/dv-seam-coverage-t01.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9a16381bf0314907b61a30868f57714a96a07cf1/docs/dv-seam-coverage-t01.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "AA18",
+      "title": "Academy scoped lesson bundle",
+      "tags": [
+        "academy",
+        "anatomy",
+        "topology",
+        "vision"
+      ],
+      "status": "SCOPED",
+      "evidence": "Source reports multiple scoped experiments including locality, feature sampling, visual hull and native BVH screens.",
+      "limits": "Read individual source cards; hidden cavities unresolved; no universal anatomy or collision guarantee.",
+      "source": {
+        "pr": 14,
+        "sha": "99c010793a4006af21fa892966d9443870847335",
+        "path": "docs/ACADEMY_1_8_SCOPED_LESSONS.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/99c010793a4006af21fa892966d9443870847335/docs/ACADEMY_1_8_SCOPED_LESSONS.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "DV07-RF",
+      "title": "Robust fairing research bundle",
+      "tags": [
+        "surfaces",
+        "curvature",
+        "anatomy"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "Source records robust rank-one fairing and failure on nonseparable two-ridge case.",
+      "limits": "Separate checkpoint numbering; inspect individual evidence; no universal reconstruction claim.",
+      "source": {
+        "pr": 15,
+        "sha": "ac980a780f15c046e1e83eda033b8e4d3cef4bcd",
+        "path": "docs/dv07-robust-fairing-checkpoint.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ac980a780f15c046e1e83eda033b8e4d3cef4bcd/docs/dv07-robust-fairing-checkpoint.md"
+      },
+      "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    }
+  ]
+}
