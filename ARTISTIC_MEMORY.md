@@ -69,6 +69,3 @@ Fontes são estudo, não código incorporado.
 
 ## Próximos gates
 DV26: obter referência real autorizada com escala/câmeras, ajustar somente treino, comparar vistas reservadas e registrar incerteza. DV29: avaliação independente de proporção, continuidade, identidade e acabamento. Antes de produção: auto-interseções, espessura global, folgas reais, UV0/UV2, tangentes, LOD, baking PBR, importação e desempenho. Repetir competências em famílias inéditas, não só superfícies de altura. Não modificar branches de evolução existentes.
-
-## Supplemental transfer evidence — DV24-T01
-- [Intrinsic localization on folded developable sheets](docs/dv24-intrinsic-transfer.md): two synthetic native Blender cases; exact unfolded metric 2/2 overall, graph8 locality 2/2 but field fidelity 0/2, ambient XY/3D 0/2. Use only within documented scope; no promotion, no replacement of DV26/DV29, no weight training.
