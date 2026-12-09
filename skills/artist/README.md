@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 467 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 482 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -86,7 +86,7 @@ Public, versioned technical research catalog. 467 records as of 2026-12-09; this
 | G4-OPS-05 | Native multi-view critique and density accounting | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 | G4-OPS-06 | Read-only reference anatomy and provenance | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 
-Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 298; PRELIMINARY 63; INCONCLUSIVE 9; NEGATIVE_CONTROL 79; OPEN 8. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
+Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 314; PRELIMINARY 66; INCONCLUSIVE 9; NEGATIVE_CONTROL 84; OPEN 9. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
 
 ## Leonardo handoff
 DV36 / Heat FEM already has scoped reported evidence; recover its source and compare against Steiner/graph methods under identical new gates rather than renumbering or claiming the same work as new. DV26 physical calibrated reference and DV29 independent art remain open. DV37–45 are future research; no automatic promotion. Prioritize vector edits with protected anchors, self-intersection and clearance screening, detail transport in local frames, retopology, independent defect detection/repair and evidence-based selection of operators. Do not construct a full vehicle without authorization.
@@ -596,3 +596,18 @@ Recover [AM-060–066](../../docs/memory-14-rev6-semantic-skills.md) for dense l
 | GE-OPS-42 | Structural evolution with equal continuous DOF | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/79d458faa441ef70c1e5123290b23cec082a0f8d/docs/ge03h-integrated-shape-intelligence.md) |
 | GE-OPS-43 | Adaptive finite rings and hidden-band counterexample | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/79d458faa441ef70c1e5123290b23cec082a0f8d/docs/ge03h-integrated-shape-intelligence.md) |
 | GE-OPS-44 | Nonoverlapping digital chart transfer and visible negative | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/79d458faa441ef70c1e5123290b23cec082a0f8d/docs/ge03h-integrated-shape-intelligence.md) |
+
+
+## VISION 0.2.9
+[Source, protocols and limitations](../../docs/vision-029-multi-evidence-skills.md). Eight additional cards.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| VISION-MULTICHANNEL-029 | Explicit slope bias and independent evidence | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6537f49dcd241798961b60fbb1c12a8ca71d1371/docs/vision-029-multi-evidence-skills.md) |
+| VISION-COMMON-BIAS-029 | Correlated systematic error negative control | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6537f49dcd241798961b60fbb1c12a8ca71d1371/docs/vision-029-multi-evidence-skills.md) |
+| VISION-RAY-PIXEL-029 | Native ray depth and finite pixel integration | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6537f49dcd241798961b60fbb1c12a8ca71d1371/docs/vision-029-multi-evidence-skills.md) |
+| VISION-REFLECTION-TAIL-029 | Remaining radiometric mismatch | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6537f49dcd241798961b60fbb1c12a8ca71d1371/docs/vision-029-multi-evidence-skills.md) |
+| VISION-THB-ADAPT-029 | Local region selection and acquisition | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6537f49dcd241798961b60fbb1c12a8ca71d1371/docs/vision-029-multi-evidence-skills.md) |
+| VISION-TRIG-G2-029 | Exact envelope and independently fitted patch joins | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6537f49dcd241798961b60fbb1c12a8ca71d1371/docs/vision-029-multi-evidence-skills.md) |
+| VISION-NATIVE-L2-029 | Tight native Euclidean interpolation certificate | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6537f49dcd241798961b60fbb1c12a8ca71d1371/docs/vision-029-multi-evidence-skills.md) |
+| VISION-COMPONENT-SIGN-029 | Common-projection component separation and contact | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6537f49dcd241798961b60fbb1c12a8ca71d1371/docs/vision-029-multi-evidence-skills.md) |
