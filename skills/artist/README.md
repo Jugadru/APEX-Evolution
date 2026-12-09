@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 196 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 233 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -85,7 +85,7 @@ Public, versioned technical research catalog. 196 records as of 2026-12-09; this
 | G4-OPS-05 | Native multi-view critique and density accounting | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 | G4-OPS-06 | Read-only reference anatomy and provenance | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 
-Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 114; PRELIMINARY 29; INCONCLUSIVE 6; NEGATIVE_CONTROL 13; OPEN 4. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
+Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 147; PRELIMINARY 45; INCONCLUSIVE 7; NEGATIVE_CONTROL 27; OPEN 7. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
 
 ## Leonardo handoff
 DV36 / Heat FEM already has scoped reported evidence; recover its source and compare against Steiner/graph methods under identical new gates rather than renumbering or claiming the same work as new. DV26 physical calibrated reference and DV29 independent art remain open. DV37–45 are future research; no automatic promotion. Prioritize vector edits with protected anchors, self-intersection and clearance screening, detail transport in local frames, retopology, independent defect detection/repair and evidence-based selection of operators. Do not construct a full vehicle without authorization.
@@ -222,3 +222,6 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | END-OPS-12 | Adaptive microchart and absolute-normal counterexamples | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md) |
 | END-OPS-13 | Matched-camera and native state regression | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md) |
 | END-OPS-14 | Unresolved Endurance production qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md) |
+
+## MEMORY — quick recovery
+[37 AM cards](../../docs/memory-01-14-rev2-skills.md) through 1.4 REV2, plus [60 habit observations](../../docs/memory-habits-60.md). For profile selection use AM-003/004/017; for surface families AM-018–023/030/034; for curvature AM-024/028/035; for adaptive meshes AM-025/027/031; for information recovery AM-029/033; for post-import error AM-036; for injetividade AM-037. Check the registry for exact current counts and immutable sources. Source checkpoint hashes verified, historical experiments not rerun for cataloging. No private source or assets copied. S13 and R03 negative; DV26/DV29 open.
