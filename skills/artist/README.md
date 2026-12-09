@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 364 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 377 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -86,7 +86,7 @@ Public, versioned technical research catalog. 364 records as of 2026-12-09; this
 | G4-OPS-05 | Native multi-view critique and density accounting | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 | G4-OPS-06 | Read-only reference anatomy and provenance | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 
-Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 227; PRELIMINARY 51; INCONCLUSIVE 8; NEGATIVE_CONTROL 55; OPEN 8. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
+Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 246; PRELIMINARY 54; INCONCLUSIVE 9; NEGATIVE_CONTROL 60; OPEN 8. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
 
 ## Leonardo handoff
 DV36 / Heat FEM already has scoped reported evidence; recover its source and compare against Steiner/graph methods under identical new gates rather than renumbering or claiming the same work as new. DV26 physical calibrated reference and DV29 independent art remain open. DV37–45 are future research; no automatic promotion. Prioritize vector edits with protected anchors, self-intersection and clearance screening, detail transport in local frames, retopology, independent defect detection/repair and evidence-based selection of operators. Do not construct a full vehicle without authorization.
@@ -437,3 +437,16 @@ Local scoped gates pass; external comparison and general production qualificatio
 | GE-OPS-29 | Finite guided rings versus global Hermite interpolation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f/docs/ge03f-curvature-network-repair.md) |
 | GE-OPS-30 | Shared injective rational chart root isolation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f/docs/ge03f-curvature-network-repair.md) |
 | GE-OPS-31 | Equal-control reflection refinement with train-only selection | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f/docs/ge03f-curvature-network-repair.md) |
+
+
+## VISION 0.2.7
+[Source, protocols and limitations](../../docs/vision-027-uncertainty-adaptive-skills.md). Six additional cards.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| VISION-UQ-SCENE-027 | Scene-level conformal calibration | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/99d3be8c807423f4cd6a053e4d3d500b7fff3712/docs/vision-027-uncertainty-adaptive-skills.md) |
+| VISION-UQ-NATIVE-027 | Native scene-level uncertainty pilot | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/99d3be8c807423f4cd6a053e4d3d500b7fff3712/docs/vision-027-uncertainty-adaptive-skills.md) |
+| VISION-UQ-OOD-027 | Uncertainty under distribution shift | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/99d3be8c807423f4cd6a053e4d3d500b7fff3712/docs/vision-027-uncertainty-adaptive-skills.md) |
+| VISION-XYZ-SPLINE-027 | Adaptive tensor spline patch fitting | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/99d3be8c807423f4cd6a053e4d3d500b7fff3712/docs/vision-027-uncertainty-adaptive-skills.md) |
+| VISION-XYZ-BOUNDARY-027 | Acquisition budget and maximum-error counterexample | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/99d3be8c807423f4cd6a053e4d3d500b7fff3712/docs/vision-027-uncertainty-adaptive-skills.md) |
+| VISION-SPATIAL-BRDF-027 | Spatially varying affine material fit | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/99d3be8c807423f4cd6a053e4d3d500b7fff3712/docs/vision-027-uncertainty-adaptive-skills.md) |
