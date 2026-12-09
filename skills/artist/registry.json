@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved."
   },
   "counts": {
-    "SCOPED": 263,
+    "SCOPED": 267,
     "PRELIMINARY": 60,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 67,
+    "NEGATIVE_CONTROL": 68,
     "OPEN": 8
   },
   "records": [
@@ -7919,6 +7919,104 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/ff08eeaf02ff949058308aa49adbfecb466300fd/docs/surface-mastery-16-skills.md"
       },
       "reuse": "Research lead; require calibrated references, global safety and independent art before approval."
+    },
+    {
+      "id": "GE08R1-FACE-CERT",
+      "title": "Continuous per-stored-face chord and normal enclosure",
+      "status": "SCOPED",
+      "tags": [
+        "interval",
+        "trim",
+        "tessellation",
+        "normals"
+      ],
+      "evidence": "Original 53015/53015 and folded 10737/10737 faces; bounds 1.231607mm/.99781058deg and .147677mm/.73239285deg.",
+      "limits": "Analytic exact-decimal charts, IEEE outward rounding assumptions; not exact global UV coverage, generic splines or intersection proof.",
+      "reuse": "Use justified Hessian bounds including mixed term, positive dot and rational angle threshold; refine unresolved faces; revalidate stored geometry.",
+      "source": {
+        "pr": 4,
+        "sha": "ba81bc0db5683a06719c7b33983c4ec6ac44e3e9",
+        "path": "docs/ge08-rev1-continuous-tessellation-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ba81bc0db5683a06719c7b33983c4ec6ac44e3e9/docs/ge08-rev1-continuous-tessellation-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R1-C3-TRANSFER",
+      "title": "Stable factored compact C3 feature fit",
+      "status": "SCOPED",
+      "tags": [
+        "C3",
+        "sculpt",
+        "Legendre",
+        "reconstruction"
+      ],
+      "evidence": "37/48 clean across three forms; oscillatory clean 289 controls curvature .000455484/m; exterior sampled jets zero.",
+      "limits": "Known support/base, exposed fixtures; not noisy or unknown support reconstruction.",
+      "reuse": "Use factored envelope derivatives and stable polynomial evaluation; verify held-out shape and protected region.",
+      "source": {
+        "pr": 4,
+        "sha": "ba81bc0db5683a06719c7b33983c4ec6ac44e3e9",
+        "path": "docs/ge08-rev1-continuous-tessellation-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ba81bc0db5683a06719c7b33983c4ec6ac44e3e9/docs/ge08-rev1-continuous-tessellation-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R1-C3-NOISE",
+      "title": "High-degree compact fit noise counterexample",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "C3",
+        "noise",
+        "reconstruction"
+      ],
+      "evidence": "0/48 noisy positional fits at 1mm, even with tested second derivative penalty.",
+      "limits": "Specific noise, bases and regularization matrix; does not rule out all estimators.",
+      "reuse": "Preserve failures; do not infer noise robustness from clean high-frequency reproduction.",
+      "source": {
+        "pr": 4,
+        "sha": "ba81bc0db5683a06719c7b33983c4ec6ac44e3e9",
+        "path": "docs/ge08-rev1-continuous-tessellation-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ba81bc0db5683a06719c7b33983c4ec6ac44e3e9/docs/ge08-rev1-continuous-tessellation-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R1-WALL",
+      "title": "Paired translation and indexed trim walls",
+      "status": "SCOPED",
+      "tags": [
+        "walls",
+        "trim",
+        "topology"
+      ],
+      "evidence": "4mm X paired translation, 842 wall triangles, zero incorrect directed incidence, watertight positive volume.",
+      "limits": "Not normal offset, minimum global thickness, full functional housing or volumetric safety proof.",
+      "reuse": "Check wall orientation and boundary indices, independently certify clearance and intersections.",
+      "source": {
+        "pr": 4,
+        "sha": "ba81bc0db5683a06719c7b33983c4ec6ac44e3e9",
+        "path": "docs/ge08-rev1-continuous-tessellation-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ba81bc0db5683a06719c7b33983c4ec6ac44e3e9/docs/ge08-rev1-continuous-tessellation-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R1-NATIVE-CERT",
+      "title": "Per-face enclosure on decoded GLB",
+      "status": "SCOPED",
+      "tags": [
+        "Blender",
+        "Godot",
+        "quantization",
+        "interval"
+      ],
+      "evidence": "4 meshes 98868 triangles, 63752/63752 decoded trim faces certified; max vertex error 4.951e-8m.",
+      "limits": "Godot count/import check only; GLB decoder certificate separate. Flat-normal zebras serrated; no wall/feature curvature or artistic proof.",
+      "reuse": "Repeat after quantization, distinguish sampled or mathematical geometry from visual quality and production.",
+      "source": {
+        "pr": 4,
+        "sha": "ba81bc0db5683a06719c7b33983c4ec6ac44e3e9",
+        "path": "docs/ge08-rev1-continuous-tessellation-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ba81bc0db5683a06719c7b33983c4ec6ac44e3e9/docs/ge08-rev1-continuous-tessellation-transfer.md"
+      }
     }
   ]
 }
