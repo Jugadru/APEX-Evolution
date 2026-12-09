@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "1063235166d37fea5801d5e4811c8265a185f319",
+  "snapshot": "eb5650e5def0856045cab75b2e49b488e7ffb689",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical."
   },
   "counts": {
-    "SCOPED": 114,
-    "PRELIMINARY": 29,
-    "INCONCLUSIVE": 6,
-    "NEGATIVE_CONTROL": 13,
+    "SCOPED": 125,
+    "PRELIMINARY": 30,
+    "INCONCLUSIVE": 7,
+    "NEGATIVE_CONTROL": 16,
     "OPEN": 4
   },
   "records": [
@@ -3149,6 +3149,322 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md"
       },
       "reuse": "Research lead only; establish fresh reference and geometry/artistic gates before reuse."
+    },
+    {
+      "id": "GE-OPS-01",
+      "title": "Exploração geométrica Pareto",
+      "tags": [
+        "geometry",
+        "evolution",
+        "pareto"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE01: 80 buscas, 5760 avaliações, 210/210 OBJ auditados; 561 candidatos rejeitados, 366 Pareto reprovados na validação reservada.",
+      "limits": "Fixtures sintéticos; arquivo inicial de diversidade passivo; intenção roteirizada, não humana. Não inferir criatividade de contagem de células.",
+      "source": {
+        "pr": 4,
+        "sha": "eb5650e5def0856045cab75b2e49b488e7ffb689",
+        "path": "docs/geometric-evolution-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md"
+      },
+      "reuse": "Manter objetivos separados de fidelidade, normais, regularidade, landmarks, erro de tesselação e custo; restrições físicas primeiro. GE01 lab.py, geometry.py, protocol.json."
+    },
+    {
+      "id": "GE-OPS-02",
+      "title": "Seleção de arquitetura e inicialização",
+      "tags": [
+        "evolution",
+        "reconstruction",
+        "optimization",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "GE02: 168 buscas, 12096 avaliações, 484 OBJ auditados. Com início aleatório, RMSE reservado mediano: reconstrução .004419342, NSGA-II .007685531, CMA .022052720, aleatório .023520057. NSGA-II melhora seed inicial de treino em 6/16 buscas warm.",
+      "limits": "Operadores adaptados, não conformidade canônica; CMA com orçamento pequeno; reconstrução acessa ajuste inverso; não é comparação pura de otimizadores.",
+      "source": {
+        "pr": 4,
+        "sha": "eb5650e5def0856045cab75b2e49b488e7ffb689",
+        "path": "docs/geometric-evolution-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md"
+      },
+      "reuse": "Começar por reconstrução inversa; avaliar contribuição além da população inicial. Fixar orçamento, seeds, splits, controles aleatórios; preservar alternativas. GE02 evolution.py, cold_start.py, analyze.py."
+    },
+    {
+      "id": "GE-OPS-03",
+      "title": "Retomada verificável de evolução",
+      "tags": [
+        "checkpoint",
+        "reproducibility",
+        "evolution"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE01/02: escrita atômica, checksum, fingerprint de código/configuração, RNG, população, genealogia e arquivo; testes de corrupção e retomada determinística.",
+      "limits": "Não protege contra falha física; tempo por invocação não é limite global entre sessões; alguns checkpoints posteriores usam assert e exigem Python sem -O.",
+      "source": {
+        "pr": 4,
+        "sha": "eb5650e5def0856045cab75b2e49b488e7ffb689",
+        "path": "docs/geometric-evolution-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md"
+      },
+      "reuse": "Recuperar última geração completa, validar fingerprint e orçamento, preservar dados falhos; nunca repetir busca completa sem verificar ledger. GE02 recover.py, test_evolution.py."
+    },
+    {
+      "id": "GE-OPS-04",
+      "title": "Escolha de representação e orçamento de controles",
+      "tags": [
+        "nurbs",
+        "bezier",
+        "bspline",
+        "subd",
+        "reconstruction"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03B: 5 famílias com 36 controles XYZ independentes, 267 amostras. NURBS RMSE .010114 na elevação; híbrida .010936 na crista. Nenhuma vencedora universal.",
+      "limits": "Pesos fixos nesse ensaio; SubD regular e B-spline compartilham espaço funcional; não é malha irregular geral.",
+      "source": {
+        "pr": 4,
+        "sha": "eb5650e5def0856045cab75b2e49b488e7ffb689",
+        "path": "docs/geometric-evolution-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md"
+      },
+      "reuse": "Comparar complexidade efetiva, não só quantidade bruta de pontos. Preferir menor modelo adequado; preservar fronteiras e graus de liberdade. GE03 surface.py, GE03B network.py, hybrid.py."
+    },
+    {
+      "id": "GE-OPS-05",
+      "title": "Junções com continuidade de curvatura",
+      "tags": [
+        "g2",
+        "curvature",
+        "boundary",
+        "surfaces"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03: 3/3 junções C2 em referência ruidosa passam; 0/3 nos modos independentes, C0 e C1. GE03B: 32 interfaces, máximo operador de forma 1.427e-14, 1152 genomas dentro de G2 amostrado.",
+      "limits": "C2 de charts regulares e compatíveis é suficiente; não garante injetividade nem G2 arbitrário. A restrição pode piorar fidelidade.",
+      "source": {
+        "pr": 4,
+        "sha": "eb5650e5def0856045cab75b2e49b488e7ffb689",
+        "path": "docs/geometric-evolution-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md"
+      },
+      "reuse": "Comparar posição, normais e operador de forma ambiente; impor jatos por espaço nulo ou construção compatível. Gates históricos G0 1e-6, G1 .05°, G2 .005 normalizados. GE03 seam_challenge.py, GE03B hybrid.py."
+    },
+    {
+      "id": "GE-OPS-06",
+      "title": "Correspondência de costuras não lineares e B-rep",
+      "tags": [
+        "seam",
+        "parameterization",
+        "occt",
+        "g2"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03C: v=t+.35t(1-t), erro de pareamento ingênuo ~.089; corrigido G2 ~2.05e-16. GE03D: 2 patches com termos cúbicos distintos e jatos comuns, 1 aresta costurada, G2 1.579e-13 em 201 posições.",
+      "limits": "Correspondência conhecida, fronteiras compatíveis por construção; não é solver para redes arbitrárias independentes.",
+      "source": {
+        "pr": 4,
+        "sha": "eb5650e5def0856045cab75b2e49b488e7ffb689",
+        "path": "docs/geometric-evolution-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md"
+      },
+      "reuse": "Resolver correspondência de parâmetros antes de derivar, verificar jatos no espaço físico, contar arestas livres/compartilhadas. GE03C robust.py, GE03D brep_lab.py."
+    },
+    {
+      "id": "GE-OPS-07",
+      "title": "Tesselação local conformante",
+      "tags": [
+        "tessellation",
+        "topology",
+        "mesh"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03B: 10 exercícios, 83417 vs 614400 triângulos do refinamento uniforme de controle; erro local máximo amostrado .00066138, 10/10 auditorias de domínio e importações.",
+      "limits": "Controle uniforme não ótimo; garantia amostrada; UV paramétrico não é UV2 de produção. GE03 por eixos venceu 10 e perdeu 10.",
+      "source": {
+        "pr": 4,
+        "sha": "eb5650e5def0856045cab75b2e49b488e7ffb689",
+        "path": "docs/geometric-evolution-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md"
+      },
+      "reuse": "Refinar arestas com IDs compartilhados e templates conformantes; auditar incidência, cobertura, sobreposição, winding, erro independente e custo; escolher uniforme se mais econômico. GE03B local_tess.py, audit.py."
+    },
+    {
+      "id": "GE-OPS-08",
+      "title": "Recortes racionais e limite conservador",
+      "tags": [
+        "nurbs",
+        "trim",
+        "bernstein",
+        "tessellation",
+        "certificate"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03C: 152/152 avaliações racionais da elipse com resíduo zero. GE03D: 2 loops simples separados, 446 segmentos, 64321 triângulos, limite .000999196 <= .001. Primeira tentativa: limite .043036, inconclusiva.",
+      "limits": "Prova para curvas positivas e domínios específicos; não é booleano de curvas arbitrárias, nem certificação de arredondamento fim a fim. Caso matemático distinto da malha OCCT.",
+      "source": {
+        "pr": 4,
+        "sha": "eb5650e5def0856045cab75b2e49b488e7ffb689",
+        "path": "docs/geometric-evolution-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md"
+      },
+      "reuse": "Usar subdivisão homogênea de Bézier, fecho convexo, limite de distância ao segmento e Hessiana. Preservar falhas e orçamento 150k, 7 refinamentos. GE03C robust.py, GE03D trim_certificate.py."
+    },
+    {
+      "id": "GE-OPS-09",
+      "title": "Certificação suficiente de injetividade",
+      "tags": [
+        "surface",
+        "injectivity",
+        "certificate"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03C: chart racional vetorial com limite ||DR||inf .0816<1; deformação forte 10.2 inconclusiva. GE03D: certificado 17/180<1 para chart específico.",
+      "limits": "Projeção F=I+R em domínio convexo, hipóteses de regularidade; condição suficiente, não necessária; não cobre toda superfície ou malha float.",
+      "source": {
+        "pr": 4,
+        "sha": "eb5650e5def0856045cab75b2e49b488e7ffb689",
+        "path": "docs/geometric-evolution-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md"
+      },
+      "reuse": "Verificar hipóteses e limites racionais de derivadas; classificar falha da condição como inconclusiva, não como prova de colisão. GE03C vector_certificate.py."
+    },
+    {
+      "id": "GE-OPS-10",
+      "title": "Auditoria exata de triângulos",
+      "tags": [
+        "intersection",
+        "mesh",
+        "certificate"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03C: 14915 pares candidatos em duas malhas SubD de nível 2; GE03D: 44896 pares em cinco malhas selecionadas, zero contatos impróprios. Contraexemplos de cruzamento, coplanaridade, contato não indexado e degeneração.",
+      "limits": "Predicado exato para coordenadas armazenadas; não certifica superfície limite ou todos os candidatos, nem malhas densas não auditadas.",
+      "source": {
+        "pr": 4,
+        "sha": "eb5650e5def0856045cab75b2e49b488e7ffb689",
+        "path": "docs/geometric-evolution-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md"
+      },
+      "reuse": "AABB + predicados racionais, distinguir contato topológico legítimo; orçamento esgotado = INCONCLUSIVE. GE03C intersections.py, GE03D audit_d.py."
+    },
+    {
+      "id": "GE-OPS-11",
+      "title": "Preenchimento C2 de polos locais",
+      "tags": [
+        "g2",
+        "pole",
+        "polynomial",
+        "bernstein"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03D: 24 reconstruções em valências 5/6, jatos iguais por construção, mediana RMSE global .00779752 vs setores .01797735. Limite triangular Bernstein reduz pior resolução exigida 1976856→114264; 4 malhas materializadas.",
+      "limits": "Charts de altura regulares sobre polígonos convexos, fronteiras externas livres, não Gregory canônico nem G2 geral de Catmull-Clark. Só 4/24 malhas densas materializadas.",
+      "source": {
+        "pr": 4,
+        "sha": "eb5650e5def0856045cab75b2e49b488e7ffb689",
+        "path": "docs/geometric-evolution-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md"
+      },
+      "reuse": "Usar jato comum e funções locais que anulam até segunda ordem nas fronteiras; testar polinômio global como baseline; derivar limite de Hessiana na base triangular. GE03D cap_lab.py, cap_cert_mesh.py."
+    },
+    {
+      "id": "GE-OPS-12",
+      "title": "Construção CAD nativa e oráculos",
+      "tags": [
+        "occt",
+        "brep",
+        "boolean",
+        "cad"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03D OCP 7.9.3.1: face racional com 2 recortes internos, 1129 triângulos, validade B-rep; 2 booleanos de furos com erro de volume <=3.34e-16 vs tolerância 1e-9.",
+      "limits": "BRepCheck é tolerância do kernel, não prova matemática universal. O certificado de recorte separado não certifica a triangulação OCCT.",
+      "source": {
+        "pr": 4,
+        "sha": "eb5650e5def0856045cab75b2e49b488e7ffb689",
+        "path": "docs/geometric-evolution-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md"
+      },
+      "reuse": "Construir curvas sobre superfície, checar validade e incidências, comparar volume/área com oráculos analíticos quando disponíveis; exportar B-rep separadamente da malha. GE03D brep_lab.py."
+    },
+    {
+      "id": "GE-OPS-13",
+      "title": "Reflexos, normais e crítica de reconstrução",
+      "tags": [
+        "reflection",
+        "normals",
+        "art",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "GE03B: discrepância máxima normal interpolada/analítica 21.84° e 14.79°; normais analíticas melhoram parte dos reflexos. GE03D: supervisão extra de normais piorou RMSE de posição/reflexo nas duas regiões digitais.",
+      "limits": "Referências facetadas reamostradas, não verdade metrológica. Renders CPU e comparação visual não são aprovação humana. Pesos de supervisão específicos.",
+      "source": {
+        "pr": 4,
+        "sha": "eb5650e5def0856045cab75b2e49b488e7ffb689",
+        "path": "docs/geometric-evolution-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md"
+      },
+      "reuse": "Separar erro da forma, da tesselação e das normais; renderizar referência com tesselação própria e câmera/luz fixas, não premiar alisamento automaticamente. GE03B refit.py, GE03D reference_fit.py."
+    },
+    {
+      "id": "GE-OPS-14",
+      "title": "Genomas geométricos com restrições",
+      "tags": [
+        "evolution",
+        "nurbs",
+        "subd",
+        "hybrid"
+      ],
+      "status": "INCONCLUSIVE",
+      "evidence": "GE03C: 48 buscas, 3456 avaliações, 2304/2304 genomas de patches dentro de G2 amostrado; 564 Pareto passam gates reservados. Em gaiolas SubD a busca aleatória tem mediana .045197 vs CMA .046152.",
+      "limits": "6 modos por família, topologia fixa; os alvos SubD são sintéticos e distintos dos charts; G2 não se estende aos polos. Superioridade não demonstrada.",
+      "source": {
+        "pr": 4,
+        "sha": "eb5650e5def0856045cab75b2e49b488e7ffb689",
+        "path": "docs/geometric-evolution-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md"
+      },
+      "reuse": "Evoluir pesos positivos, modos de espaço nulo e deformações de gaiola; controlar amplitude, regularidade e referência; incluir baseline inversa e aleatória; não escolher por volume de Pareto. GE03C evolution_c.py."
+    },
+    {
+      "id": "GE-OPS-15",
+      "title": "Transferência entre regiões automotivas",
+      "tags": [
+        "reference",
+        "automotive",
+        "validation",
+        "art"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "GE03C e GE03D: duas regiões de cada um de dois assets digitais licenciados; 289 pontos de treino e 2000 reservados por região. GE03D 8 reconstruções e 8 renders; NURBS menor RMSE posicional/reflexo nas duas regiões por pequena margem.",
+      "limits": "Seleção de charts locais conhecidos, sem dimensão física certificada, sem referência industrial ou avaliação artística independente; NURBS com modo de peso adicional.",
+      "source": {
+        "pr": 4,
+        "sha": "eb5650e5def0856045cab75b2e49b488e7ffb689",
+        "path": "docs/geometric-evolution-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md"
+      },
+      "reuse": "Usar referências autorizadas, separar observações e vistas, não publicar dados derivados privados, controlar graus de liberdade e preservar identidade. GE03D reference_fit.py, README.md."
+    },
+    {
+      "id": "GE-OPS-16",
+      "title": "Catmull-Clark extraordinário não garante G2",
+      "tags": [
+        "subd",
+        "curvature",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "GE03B: comparação Python/Blender de níveis 1–3, diferença máxima 1.416e-7; GE03C: estimativa de curvatura nos polos de valência 5/6 varia com nível 2–4.",
+      "limits": "Convergência de vértices e validade quad não provam curvatura da superfície limite. Estimativa discreta não é valor analítico.",
+      "source": {
+        "pr": 4,
+        "sha": "eb5650e5def0856045cab75b2e49b488e7ffb689",
+        "path": "docs/geometric-evolution-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md"
+      },
+      "reuse": "Não aumentar subdivisão para mascarar falha G2; selecionar outra representação quando exigir curvatura contínua; Gregory e SubD modificada ainda NOT_RUN. GE03B subd.py, GE03C README.md."
     }
   ]
 }

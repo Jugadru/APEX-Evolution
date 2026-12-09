@@ -179,3 +179,26 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | SM13-09 | Component-pair BVH audit | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
 | SM13-10 | DLT multiview sensitivity | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
 | SM13-11 | Reflection and artistic critique | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1063235166d37fea5801d5e4811c8265a185f319/docs/surface-mastery-10-13-skills.md) |
+
+
+## Geometric Evolution Lab GE01–GE03D
+[Cartões e checkpoints](../../docs/geometric-evolution-operational-skills.md). Evidência histórica, arquivo e manifestos conferidos, sem novo benchmark. Os totais atuais são os de registry.json.
+
+| ID | Técnica | Estado | Fonte |
+|---|---|---|---|
+| GE-OPS-01 | Exploração geométrica Pareto | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md) |
+| GE-OPS-02 | Seleção de arquitetura e inicialização | NEGATIVE_CONTROL | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md) |
+| GE-OPS-03 | Retomada verificável de evolução | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md) |
+| GE-OPS-04 | Escolha de representação e orçamento de controles | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md) |
+| GE-OPS-05 | Junções com continuidade de curvatura | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md) |
+| GE-OPS-06 | Correspondência de costuras não lineares e B-rep | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md) |
+| GE-OPS-07 | Tesselação local conformante | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md) |
+| GE-OPS-08 | Recortes racionais e limite conservador | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md) |
+| GE-OPS-09 | Certificação suficiente de injetividade | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md) |
+| GE-OPS-10 | Auditoria exata de triângulos | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md) |
+| GE-OPS-11 | Preenchimento C2 de polos locais | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md) |
+| GE-OPS-12 | Construção CAD nativa e oráculos | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md) |
+| GE-OPS-13 | Reflexos, normais e crítica de reconstrução | NEGATIVE_CONTROL | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md) |
+| GE-OPS-14 | Genomas geométricos com restrições | INCONCLUSIVE | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md) |
+| GE-OPS-15 | Transferência entre regiões automotivas | PRELIMINARY | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md) |
+| GE-OPS-16 | Catmull-Clark extraordinário não garante G2 | NEGATIVE_CONTROL | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/eb5650e5def0856045cab75b2e49b488e7ffb689/docs/geometric-evolution-operational-skills.md) |
