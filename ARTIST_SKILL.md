@@ -94,3 +94,7 @@ Antes de modelar, recuperar [CRITIC-OPS-01–15](docs/critic-01-07-operational-s
 
 ## CRITIC 0.8 — human alignment
 Recover [CRITIC08-01–04](docs/critic-08-human-review-skills.md). Distinguish visibility from geometric validity, include UNKNOWN and ties separately, counterbalance pairs, never substitute software fixtures for human judgments. Preserve same-bounds shape and coincident-duplicate counterexamples. No promotion without independent evaluation and technical gates.
+
+
+## CRITIC 0.8.1 — deep semantic critique
+Recover [CRITIC081-01–05](docs/critic-081-semantic-perception-skills.md). Match shapes bidirectionally in registered frames; test directed interface vectors, not only lengths. Use fixed-reference close-ups and preserve invisible duplicate and open-winding counterexamples. Absolute and normalized units must not be confused. No human or production qualification.
