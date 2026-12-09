@@ -69,3 +69,6 @@ Fontes são estudo, não código incorporado.
 
 ## Próximos gates
 DV26: obter referência real autorizada com escala/câmeras, ajustar somente treino, comparar vistas reservadas e registrar incerteza. DV29: avaliação independente de proporção, continuidade, identidade e acabamento. Antes de produção: auto-interseções, espessura global, folgas reais, UV0/UV2, tangentes, LOD, baking PBR, importação e desempenho. Repetir competências em famílias inéditas, não só superfícies de altura. Não modificar branches de evolução existentes.
+
+## DV24 extension — DV24-L1 (2026-12-09)
+[Folded-surface locality experiment](docs/dv24-folded-locality.md): intrinsic distance 4/4 on an analytically developable strip; XY/XYZ 0/4; edge graph 0/4 due to shape error despite zero leakage. Scoped skill only; DV26/DV29 remain NOT_RUN. Preserve counterexamples and use the exact domain, not a general geodesic claim.
