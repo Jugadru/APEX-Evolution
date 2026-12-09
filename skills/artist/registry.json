@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun."
   },
   "counts": {
-    "SCOPED": 125,
-    "PRELIMINARY": 40,
+    "SCOPED": 147,
+    "PRELIMINARY": 45,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 19,
-    "OPEN": 5
+    "NEGATIVE_CONTROL": 27,
+    "OPEN": 7
   },
   "records": [
     {
@@ -3738,6 +3738,725 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md"
       },
       "reuse": "Resume REV6 from exact checkpoints; preserve all old gates, use fresh holdout and actual GPU/current CI where authorized; no automatic promotion."
+    },
+    {
+      "id": "AM-001",
+      "title": "Seções elípticas universais",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "silhueta",
+        "cabine",
+        "anatomia"
+      ],
+      "evidence": "Autocrítica histórica: volumes genéricos e cabine flutuante; causa por reutilização de seções é hipótese.",
+      "limits": "Não é prova de continuidade ou causa universal.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Definir cortes e landmarks por região; comparar SubD e patches; elipse local continua válida."
+    },
+    {
+      "id": "AM-002",
+      "title": "Regeneração e hierarquia G3 (rev. 2)",
+      "status": "SCOPED",
+      "tags": [
+        "Blender",
+        "Godot",
+        "articulação"
+      ],
+      "evidence": "Regeneração histórica a partir do Lab2: 152 meshes, 41344 triângulos, 29 objetos com bordas abertas, sem degenerações abaixo de 1e-12 m²; 4/4 pivôs pneus/freios.",
+      "limits": "Não recupera identidade binária do arquivo original; sem folga, suspensão, LOD, UV2, tangentes ou nota artística.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Regenerar fonte e verificar manifesto, hierarquia e transforms locais; preservar peças móveis."
+    },
+    {
+      "id": "AM-003",
+      "title": "Continuidade escalar C2 e intervalo (rev. 2)",
+      "status": "SCOPED",
+      "tags": [
+        "perfil",
+        "PCHIP",
+        "quintic",
+        "C2"
+      ],
+      "evidence": "56 saltos do clamp histórico reproduzidos; PCHIP e quintic sem saltos de inclinação nos perfis testados.",
+      "limits": "PCHIP é C1, não C2 geral; quintic original falha em constante; amostragem escalar.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "PCHIP para limite+C1; quintic restrito para limite+C2; verificar derivadas e extremos."
+    },
+    {
+      "id": "AM-004",
+      "title": "Overshoot cúbico (rev. 2)",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "spline",
+        "overshoot",
+        "perfil"
+      ],
+      "evidence": "Spline cúbica chegou a 23.0644 mm de overshoot; continuidade de derivadas dentro da tolerância.",
+      "limits": "Pode ser candidata quando overshoot é intencional; não condenar todas as splines.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Comparar extrema e restrições por região."
+    },
+    {
+      "id": "AM-005",
+      "title": "Atlas UV2 por triângulo",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "UV2",
+        "atlas",
+        "LOD",
+        "mipmap"
+      ],
+      "evidence": "Relatos históricos: 62404→174000 vértices, 9903 subpixel, cerca de 90% vazio; experimentos distintos, não reexecutados.",
+      "limits": "Não prova causalidade universal; células isoladas podem servir a fixtures.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Comparar ilhas conectadas, LOD antes de UV2 e ocupação; preservar tangentes."
+    },
+    {
+      "id": "AM-006",
+      "title": "LOD preservando fronteiras UV",
+      "status": "PRELIMINARY",
+      "tags": [
+        "LOD",
+        "UV2",
+        "tangentes",
+        "baking"
+      ],
+      "evidence": "Hipótese de colapso de fronteiras/atributos; proposta de simplificação UV-aware.",
+      "limits": "Não testada integralmente.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Auditar degeneração, overlap, mips, pivôs e baking por LOD; não retirar UV2."
+    },
+    {
+      "id": "AM-007",
+      "title": "Silhueta e reflexão primeiro",
+      "status": "PRELIMINARY",
+      "tags": [
+        "clay",
+        "zebra",
+        "landmarks",
+        "arte"
+      ],
+      "evidence": "Diretriz Lab2: vistas calibradas, clay, zebra X/Y e comb.",
+      "limits": "IoU depende de calibração; não prova G2.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Medir proporções e interfaces antes de detalhar; comparar iluminação neutra."
+    },
+    {
+      "id": "AM-008",
+      "title": "Currículo A0–A7",
+      "status": "PRELIMINARY",
+      "tags": [
+        "currículo",
+        "transferência",
+        "treino"
+      ],
+      "evidence": "Calibração, curvas, patches, peças, UV, transferência e integração autorizada.",
+      "limits": "Currículo ainda não executado integralmente.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Separar treino e holdout; avançar por gates."
+    },
+    {
+      "id": "AM-009",
+      "title": "Separação visual, física e render",
+      "status": "PRELIMINARY",
+      "tags": [
+        "pivô",
+        "física",
+        "renderer"
+      ],
+      "evidence": "Diretriz de manter unidades, IDs, pivôs e fontes editáveis.",
+      "limits": "Não é implementação aprovada.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Não fundir peças móveis; testar contratos físicos e visuais separadamente."
+    },
+    {
+      "id": "AM-010",
+      "title": "Crítica artística independente",
+      "status": "OPEN",
+      "tags": [
+        "arte",
+        "crítica",
+        "humana"
+      ],
+      "evidence": "Nenhuma avaliação humana independente recuperada.",
+      "limits": "QA não substitui parecer artístico.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Obter avaliação autorizada por região, versão e vistas reservadas."
+    },
+    {
+      "id": "AM-011",
+      "title": "Memória modular e recuperação textual",
+      "status": "PRELIMINARY",
+      "tags": [
+        "memória",
+        "RAG",
+        "SQLite",
+        "FTS5"
+      ],
+      "evidence": "Referências CoALA, Reflexion, SQLite FTS5; nenhum código externo incorporado.",
+      "limits": "Não transfere os resultados externos nem muda pesos.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Avaliar recuperação com baseline informada e casos inéditos."
+    },
+    {
+      "id": "AM-012",
+      "title": "Importação não prova suspensão",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "Godot",
+        "manifesto",
+        "suspensão"
+      ],
+      "evidence": "Histórico: verificador G2 exigia 132 meshes e não correspondia ao G3; correção de contagem reportada.",
+      "limits": "Contagem não prova geometria física ou suspensão.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Comparar manifesto correto e testar pivôs e envelopes separadamente."
+    },
+    {
+      "id": "AM-013",
+      "title": "Causa da degeneração UV2 G3.2",
+      "status": "OPEN",
+      "tags": [
+        "UV2",
+        "G3",
+        "LOD"
+      ],
+      "evidence": "162 degenerações reportadas, sem reprodução do checkpoint original nesta recuperação.",
+      "limits": "Causa desconhecida.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Recuperar os bytes e executar auditoria por LOD; não aprovar por analogia."
+    },
+    {
+      "id": "AM-014",
+      "title": "Área UV por determinante",
+      "status": "SCOPED",
+      "tags": [
+        "UV",
+        "determinante",
+        "área"
+      ],
+      "evidence": "Fixture 2D com casos colineares e não colineares.",
+      "limits": "Não prova overlap ou importador.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Usar |det|/2 e tolerância definida; combinar com auditoria UV completa."
+    },
+    {
+      "id": "AM-015",
+      "title": "Orientação sob reflexão",
+      "status": "SCOPED",
+      "tags": [
+        "pivô",
+        "reflexão",
+        "determinante"
+      ],
+      "evidence": "Fixture 2D de identidade/reflexão detecta inversão de orientação.",
+      "limits": "Não prova rig 3D.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Verificar sinal do determinante e transformação no motor."
+    },
+    {
+      "id": "AM-016",
+      "title": "Margem ideal de mip",
+      "status": "SCOPED",
+      "tags": [
+        "mipmap",
+        "padding",
+        "UV"
+      ],
+      "evidence": "Fixture ideal de resolução reduzida por 2 em cada nível.",
+      "limits": "Sem filtro, compressão, bleed ou GPU.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Margem base/2^nível é diagnóstico, não certificado mip-safe."
+    },
+    {
+      "id": "AM-017",
+      "title": "Solver quintic constante H12",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "solver",
+        "constante",
+        "quintic"
+      ],
+      "evidence": "SLSQP recebeu restrição vazia no caso constante e falhou; PCHIP/cúbica passaram.",
+      "limits": "Um caso; quase constantes não equivalem a constantes.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Tratar constantes analiticamente e verificar critérios sem chamar solver vazio."
+    },
+    {
+      "id": "AM-018",
+      "title": "Seleção de interpoladores de superfície",
+      "status": "SCOPED",
+      "tags": [
+        "superfície",
+        "baseline",
+        "PCHIP",
+        "C2"
+      ],
+      "evidence": "8 superfícies sintéticas, 49 controles: cúbica 4/8, PCHIP 4/8, memória 7/8, baseline informada 7/8.",
+      "limits": "Sem vantagem causal sobre baseline informada ou avaliação artística.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Escolher pelo contrato, manter métodos competitivos e verificar holdout."
+    },
+    {
+      "id": "AM-019",
+      "title": "Additive C2",
+      "status": "SCOPED",
+      "tags": [
+        "separável",
+        "quintic",
+        "superfície"
+      ],
+      "evidence": "S07 reparado; S09/S10/S12 passam; S11 rejeitado; S13 falha por acoplamento oculto.",
+      "limits": "Só separabilidade estrutural conhecida; não certifica G2, auto-interseção ou estética.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Decompor S=A(u)+B(v), tratar afins/constantes analiticamente, conferir fonte e sondas."
+    },
+    {
+      "id": "AM-020",
+      "title": "Falsa separabilidade amostral",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "S13",
+        "aliasing",
+        "holdout"
+      ],
+      "evidence": "Resíduo nos nós 2.9711e-18; RMS reservado 4.2542%, máximo 15.4795%; três gates falham.",
+      "limits": "Contraexemplo sintético.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Exigir contrato estrutural; abster-se quando só houver amostras insuficientes."
+    },
+    {
+      "id": "AM-021",
+      "title": "Inspeção nativa e reflexão",
+      "status": "SCOPED",
+      "tags": [
+        "Blender",
+        "Godot",
+        "clay",
+        "zebra"
+      ],
+      "evidence": "28/28 meshes importadas, 89600 triângulos, zero degenerações no limiar do teste; três renders CPU.",
+      "limits": "Sem revisão humana, UV2, PBR, articulação ou GPU.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Separar topologia, importação, fidelidade e crítica de reflexos."
+    },
+    {
+      "id": "AM-022",
+      "title": "Tensor Bernstein C2 não separável",
+      "status": "SCOPED",
+      "tags": [
+        "Bernstein",
+        "biquintic",
+        "C2",
+        "S11"
+      ],
+      "evidence": "S11 e S14–S19: 7/7; S13 FAIL; resíduo máximo de interface 7.475e-14, oito gates preservados.",
+      "limits": "Gráficos de altura XY afins regulares; não é operador XYZ geral.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "LP sobre derivadas compartilhadas e hull de Bernstein; auditar interfaces e pontos reservados."
+    },
+    {
+      "id": "AM-023",
+      "title": "Incompatibilidade matemática S13",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "S13",
+        "inviável",
+        "amostragem"
+      ],
+      "evidence": "Distância mínima à caixa de célula: erro máximo ≥15.081%, RMS ≥4.0345%; limites 6.5%/2.5%.",
+      "limits": "Prova para o contrato e conjunto de pontos específicos.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Manter FAIL, adquirir dados e versionar outro contrato; não usar holdout no ajuste."
+    },
+    {
+      "id": "AM-024",
+      "title": "Limite conservador de curvatura",
+      "status": "SCOPED",
+      "tags": [
+        "Hessiana",
+        "Bernstein",
+        "S14",
+        "curvatura"
+      ],
+      "evidence": "Teto 20 m^-1: 6/7 passam formulação inicial; S14 LP inviável.",
+      "limits": "Condição suficiente; não prova inviabilidade geral. Revisar AM-028.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Limitar somas absolutas da Hessiana; comparar formulações sem elevar teto."
+    },
+    {
+      "id": "AM-025",
+      "title": "Arco racional e tesselação conformante",
+      "status": "SCOPED",
+      "tags": [
+        "NURBS",
+        "arco",
+        "tesselação"
+      ],
+      "evidence": "Arco racional: erro radial 2.22e-16 vs polinomial 0.06066; refinamento inicial 18594 vs uniforme amostrada 14686 triângulos, S19 falha.",
+      "limits": "Arco específico; tesselação inicial não limita erro global.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Usar pesos positivos e auditar sondas; recuperar AM-027 para certificado."
+    },
+    {
+      "id": "AM-026",
+      "title": "Reprodução nativa 1.2–1.3",
+      "status": "SCOPED",
+      "tags": [
+        "Blender",
+        "Godot",
+        "malha"
+      ],
+      "evidence": "28/28 anteriores e 32/32 novas importações; 89600/102400 triângulos.",
+      "limits": "Sem arte, UV2, PBR, colisão ou GPU.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Checar contagem, identidade e degeneração inclusive candidatos reprovados."
+    },
+    {
+      "id": "AM-027",
+      "title": "Quadtree conformante intervalar",
+      "status": "SCOPED",
+      "tags": [
+        "S19",
+        "quadtree",
+        "intervalo",
+        "tesselação"
+      ],
+      "evidence": "7/7, 16990 vs 21192 uniforme por patch e 38304 uniforme global; S19 280 triângulos, limite 0.485286 mm; 9/9 auditorias.",
+      "limits": "Superfície congelada binary64 pré-GLB; não prova pós-importação nem costura arbitrária.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Hull de derivadas, subdivisão diádica e vértices compartilhados; arredondar para fora, auditar área e erro."
+    },
+    {
+      "id": "AM-028",
+      "title": "Curvatura direcional subdividida",
+      "status": "SCOPED",
+      "tags": [
+        "S14",
+        "curvatura",
+        "Hessiana",
+        "intervalo"
+      ],
+      "evidence": "Oito gates passam; amostrada 14.5721 m^-1; limite intervalar 19.989654 m^-1 em 129 subdomínios, teto 20.",
+      "limits": "Gráfico ideal XY alinhado; LP anterior inviável não prova impossibilidade; SLSQP só amostrado.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Limitar Rayleigh em oito direções subdivididas, corrigir fator angular, auditar Hessiana."
+    },
+    {
+      "id": "AM-029",
+      "title": "Aquisição de informação S13",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "S13",
+        "aliasing",
+        "aquisição"
+      ],
+      "evidence": "49/169/625/2401 amostras RMS 4.2542/7.9924/1.7695/0.01728%; 7/8 gates originais; 144/2304 midpoints acima de 0.5 mm.",
+      "limits": "Fonte sintética consultável; midpoint sofre aliasing; caixa original continua FAIL.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Comparar orçamento, recuperar novas observações e manter contraexemplo."
+    },
+    {
+      "id": "AM-030",
+      "title": "Rede de Gordon sincronizada",
+      "status": "SCOPED",
+      "tags": [
+        "Gordon",
+        "curvas",
+        "paramétrica",
+        "3D"
+      ],
+      "evidence": "4 superfícies 4/4; resíduo de curva ≤4.49e-16 m; RBF e B-spline também 4/4; rede deslocada 1 mm rejeitada.",
+      "limits": "Contrato separado, sem reparametrização automática ou G2 arbitrário.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Somar dois skinnings e subtrair produto tensorial dos cruzamentos; checar compatibilidade."
+    },
+    {
+      "id": "AM-031",
+      "title": "Toro racional biquadrático",
+      "status": "SCOPED",
+      "tags": [
+        "NURBS",
+        "racional",
+        "toro",
+        "tesselação"
+      ],
+      "evidence": "Erro radial 4.02e-16 m vs 0.041476 m polinomial; 5437 vs 8192 triângulos; limite 0.499893 mm.",
+      "limits": "Um span de pesos positivos; sem trimming geral.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Trabalhar em coordenadas homogêneas e limitar derivadas do quociente."
+    },
+    {
+      "id": "AM-032",
+      "title": "Auditoria nativa separada",
+      "status": "SCOPED",
+      "tags": [
+        "Blender",
+        "Godot",
+        "regressão"
+      ],
+      "evidence": "60/60 anteriores revalidadas; 14/14 novas, 42842 triângulos e 22363 vértices.",
+      "limits": "Importação não demonstra fidelidade, UV2, física ou arte.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Auditar por nome e preservar negativos; combinar gates independentes."
+    },
+    {
+      "id": "AM-033",
+      "title": "Reconstrução espectral e aliasing",
+      "status": "SCOPED",
+      "tags": [
+        "S13",
+        "R03",
+        "espectral",
+        "aquisição"
+      ],
+      "evidence": "2401 ajustes + 900 sondas; S13 desenvolvimento e R01/R02 passam 0.5 mm amostrado; R03 falha.",
+      "limits": "Família escolhida após ver S13; sem certificado global ou vantagem causal.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Comparar famílias, custo total e sondas reservadas; manter R03 e S13 original negativos."
+    },
+    {
+      "id": "AM-034",
+      "title": "Inserção de nós NURBS multi-span",
+      "status": "SCOPED",
+      "tags": [
+        "NURBS",
+        "knots",
+        "trim",
+        "multipatch"
+      ],
+      "evidence": "9 patches; diferença amostrada 8.95e-16 m; 4602 triângulos; trim retangular Euler 0.",
+      "limits": "Pesos positivos, nós compatíveis; não é trim curvo geral.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Inserção homogênea, sincronizar arestas e auditar cobertura/topologia."
+    },
+    {
+      "id": "AM-035",
+      "title": "G2 geométrico e reparametrização",
+      "status": "SCOPED",
+      "tags": [
+        "G2",
+        "curvatura",
+        "parametrização"
+      ],
+      "evidence": "Mesma superfície com cartas distintas: tensor 3.44e-15 m^-1; negativo G1 diferença 0.24 m^-1.",
+      "limits": "Fonte analítica conhecida e verificador amostrado; sem solver geral.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Comparar posição, plano tangente e tensor em referencial físico, regularidade e cobertura."
+    },
+    {
+      "id": "AM-036",
+      "title": "Compressão do Godot e margem geométrica",
+      "status": "SCOPED",
+      "tags": [
+        "Godot",
+        "GLB",
+        "compressão",
+        "certificado"
+      ],
+      "evidence": "1/12 limites com compressão, 12/12 sem; uma NURBS com compressão e +5 triângulos passa 0.464188 mm.",
+      "limits": "Limite superior excedido não prova erro real; RAM/GPU não medidos; margem 25 μm só em um caso.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Orçar erro pré-exportação, medir correspondência e deslocamento pós-importação; custo de compressão separado."
+    },
+    {
+      "id": "AM-037",
+      "title": "Injetividade por projeção monótona",
+      "status": "SCOPED",
+      "tags": [
+        "injetividade",
+        "intervalo",
+        "auto-interseção"
+      ],
+      "evidence": "48 folhas, limite inferior 0.01245275; dobra negativa não certificada com coincidência analítica.",
+      "limits": "Redes homogêneas congeladas, emendas exatas, domínio retangular, pesos positivos.",
+      "source": {
+        "pr": 4,
+        "sha": "387290994da9906118a1452337ecf4419a41dc4c",
+        "path": "docs/memory-01-14-rev2-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/387290994da9906118a1452337ecf4419a41dc4c/docs/memory-01-14-rev2-skills.md"
+      },
+      "reuse": "Certificar projeção fortemente monótona onde aplicável; não substituir teste geral de interseções."
     }
   ]
 }
