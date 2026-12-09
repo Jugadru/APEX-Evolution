@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded."
   },
   "counts": {
-    "SCOPED": 183,
-    "PRELIMINARY": 47,
+    "SCOPED": 188,
+    "PRELIMINARY": 48,
     "INCONCLUSIVE": 8,
-    "NEGATIVE_CONTROL": 39,
+    "NEGATIVE_CONTROL": 40,
     "OPEN": 8
   },
   "records": [
@@ -5483,6 +5483,146 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/0554f38d7b70729570faf505ff79908374b577bf/docs/endurance-g32-rev6-projection-skills.md"
       },
       "reuse": "Keep source scene intact. Investigate selective fallback and compact per-face mapping; measure active vertices, texture reads, VRAM and full PBR before promotion."
+    },
+    {
+      "id": "AM-038",
+      "title": "Anisotropic multiresolution spectral recovery",
+      "status": "SCOPED",
+      "tags": [
+        "acquisition",
+        "spectral",
+        "R03"
+      ],
+      "evidence": "R03 final 5929 fit samples, 9457 distinct accumulated across 3 levels plus 900 probes; 2.951e-15 m reserved max vs same-node quintic 2.8433 mm.",
+      "limits": "Known development case, larger budget, not local adaptive acquisition or global reconstruction certificate.",
+      "reuse": "Report cumulative cost; compare identical sample baselines; retain original 2401 failure.",
+      "source": {
+        "pr": 4,
+        "sha": "1e2580f0f3e4366c30b08c09104b3c7ad5c57005",
+        "path": "docs/memory-14-rev3-geometry-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1e2580f0f3e4366c30b08c09104b3c7ad5c57005/docs/memory-14-rev3-geometry-skills.md"
+      }
+    },
+    {
+      "id": "AM-039",
+      "title": "Aliasing and unstable high-degree interpolation",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "aliasing",
+        "R05",
+        "acquisition"
+      ],
+      "evidence": "R03 still fails at 2401. R05 fails all levels. Chebyshev R04 passes .3511 mm, R05 fails.",
+      "limits": "Synthetic cases not independently blind; unstable equispaced polynomial is not a universal polynomial baseline.",
+      "reuse": "Preserve S13/R05; acquire additional independent evidence or abstain.",
+      "source": {
+        "pr": 4,
+        "sha": "1e2580f0f3e4366c30b08c09104b3c7ad5c57005",
+        "path": "docs/memory-14-rev3-geometry-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1e2580f0f3e4366c30b08c09104b3c7ad5c57005/docs/memory-14-rev3-geometry-skills.md"
+      }
+    },
+    {
+      "id": "AM-040",
+      "title": "Curved trim and conformant NURBS triangulation",
+      "status": "SCOPED",
+      "tags": [
+        "NURBS",
+        "trim",
+        "CDT",
+        "tessellation"
+      ],
+      "evidence": "Two positive-rational multipatch panels; local 3747/1468 vs patch-uniform 4233/1468 tris, Euler 0; initial intake combined estimate .522722 mm FAIL, refined .429592 mm.",
+      "limits": "Outward interval surface bound for polygonal domain only; true-curve estimate not interval-certified; no arbitrary CAD trim or wall thickness.",
+      "reuse": "Clip in parameter space, preserve shared boundaries; audit topology, area and curve/surface budgets separately.",
+      "source": {
+        "pr": 4,
+        "sha": "1e2580f0f3e4366c30b08c09104b3c7ad5c57005",
+        "path": "docs/memory-14-rev3-geometry-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1e2580f0f3e4366c30b08c09104b3c7ad5c57005/docs/memory-14-rev3-geometry-skills.md"
+      }
+    },
+    {
+      "id": "AM-041",
+      "title": "Vector quintic bridge and world curvature audit",
+      "status": "SCOPED",
+      "tags": [
+        "G2",
+        "Hermite",
+        "bridge",
+        "curvature"
+      ],
+      "evidence": "Two independent cubic surfaces, scaled jets: sampled curvature tensor mismatch <=5.646e-15 m^-1; cubic with fewer derivative constraints fails 5.068 m^-1; exaggerated quintic seams pass, interior folds in x direction.",
+      "limits": "Known jets and sampled checks; no general G2 solver or equal-information universal ranking.",
+      "reuse": "Audit world curvature and interior regularity; boundary jets alone insufficient.",
+      "source": {
+        "pr": 4,
+        "sha": "1e2580f0f3e4366c30b08c09104b3c7ad5c57005",
+        "path": "docs/memory-14-rev3-geometry-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1e2580f0f3e4366c30b08c09104b3c7ad5c57005/docs/memory-14-rev3-geometry-skills.md"
+      }
+    },
+    {
+      "id": "AM-042",
+      "title": "Exact triangle contact predicates",
+      "status": "SCOPED",
+      "tags": [
+        "intersection",
+        "exact",
+        "rational",
+        "AABB"
+      ],
+      "evidence": "10/10 analytic controls; 4413 nonadjacent candidate pairs in 3 synthetic meshes, zero hits; 52742 shared-vertex pairs skipped.",
+      "limits": "Finite nondegenerate binary64 inputs; adjacent excess overlap, containment and continuous motion untested.",
+      "reuse": "Use exact narrowphase with AABB, retain explicit contact policy and excluded classes.",
+      "source": {
+        "pr": 4,
+        "sha": "1e2580f0f3e4366c30b08c09104b3c7ad5c57005",
+        "path": "docs/memory-14-rev3-geometry-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1e2580f0f3e4366c30b08c09104b3c7ad5c57005/docs/memory-14-rev3-geometry-skills.md"
+      }
+    },
+    {
+      "id": "AM-043",
+      "title": "Oriented post-import correspondence and compression budget",
+      "status": "SCOPED",
+      "tags": [
+        "Godot",
+        "compression",
+        "bijection",
+        "winding",
+        "certificate"
+      ],
+      "evidence": "Legacy UV test 3/5 compressed, 5/5 uncompressed. Alternate explicit XYZ/UV bijection and reversed cyclic face multiset 5/5 both modes; max compressed polygonal bound .413256 mm, boundary estimate .443424 mm; cache .scn 404619 vs 511593 bytes.",
+      "limits": "Not replacement of legacy negative; no UV2/normals, GPU/RAM or general fixed margin guarantee.",
+      "reuse": "Use actual vertex displacement and oriented correspondence; audit attributes separately.",
+      "source": {
+        "pr": 4,
+        "sha": "1e2580f0f3e4366c30b08c09104b3c7ad5c57005",
+        "path": "docs/memory-14-rev3-geometry-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1e2580f0f3e4366c30b08c09104b3c7ad5c57005/docs/memory-14-rev3-geometry-skills.md"
+      }
+    },
+    {
+      "id": "AM-044",
+      "title": "Geometric QA versus artistic completeness",
+      "status": "PRELIMINARY",
+      "tags": [
+        "clay",
+        "zebra",
+        "anatomy",
+        "Blender",
+        "Godot"
+      ],
+      "evidence": "5 unique meshes, 14052 triangles, 8760 vertices, 12 diagnostic CPU renders. Plain outer silhouettes, no cavity walls/optics; simple shoulder.",
+      "limits": "Self-critique, no calibrated real reference or independent art evaluation.",
+      "reuse": "Develop anatomy and physical sections before interpreting as finished components; keep DV26/DV29 open.",
+      "source": {
+        "pr": 4,
+        "sha": "1e2580f0f3e4366c30b08c09104b3c7ad5c57005",
+        "path": "docs/memory-14-rev3-geometry-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1e2580f0f3e4366c30b08c09104b3c7ad5c57005/docs/memory-14-rev3-geometry-skills.md"
+      }
     }
   ]
 }
