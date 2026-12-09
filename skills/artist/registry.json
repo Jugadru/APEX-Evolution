@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "90ff8678440e28da1bb92923616c5fb2c2d5b461",
+  "snapshot": "a67b853a089b3ff0cee87964fda451db488e46b3",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded."
   },
   "counts": {
-    "SCOPED": 202,
+    "SCOPED": 207,
     "PRELIMINARY": 49,
     "INCONCLUSIVE": 8,
-    "NEGATIVE_CONTROL": 49,
+    "NEGATIVE_CONTROL": 50,
     "OPEN": 8
   },
   "records": [
@@ -6091,6 +6091,126 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/90ff8678440e28da1bb92923616c5fb2c2d5b461/docs/ge03e-boundary-driven-skills.md"
       },
       "reuse": "Match support to chart aspect ratio, bound coefficients, use train-only CV; freeze parameters before fresh observations, retain original failures. reference_regularized.py, reference_evaluate.py."
+    },
+    {
+      "id": "VISION-INTEGRABLE-026",
+      "title": "Integrable global normal field",
+      "tags": [
+        "vision",
+        "normals",
+        "reconstruction",
+        "geometry"
+      ],
+      "status": "SCOPED",
+      "evidence": "P40: known 0.2.5 native coupon, fixed independently calibrated material, metric quartic height graph, P95 5.6832 to 0.02436 deg, 5/49 to 0/49 above 5 deg, held radiometry 12.399 to 1.094%.",
+      "limits": "Known case and additional shape-family prior; no absolute height without anchor, no folds or arbitrary freeform proof.",
+      "source": {
+        "pr": 4,
+        "sha": "a67b853a089b3ff0cee87964fda451db488e46b3",
+        "path": "docs/vision-026-joint-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/a67b853a089b3ff0cee87964fda451db488e46b3/docs/vision-026-joint-skills.md"
+      },
+      "reuse": "Fit normals through surface derivatives, use held spatial and light observations, evaluate tail errors and coverage, choose representation by anatomy."
+    },
+    {
+      "id": "VISION-JOINT-BRDF-026",
+      "title": "Staged joint RGB material and geometry",
+      "tags": [
+        "vision",
+        "brdf",
+        "clearcoat",
+        "normals",
+        "optimization"
+      ],
+      "status": "SCOPED",
+      "evidence": "P41: two new development native coupons, initial case B held error 88.6549%, P95 8.01773 deg FAIL. Staged roughness floors .35,.25,.18,0 and six starts, train-only selection: 2.33096%, P95 .18970 deg, zero bad5. Third new coupon after freeze: .53975%, P95 .07256 deg, max .23366 deg, zero bad5; 14 spatial held points error .84348%.",
+      "limits": "Homogeneous materials, directional calibrated lights, orthographic graph, effective RGB GGX surrogate (not full layered energy-conserving BSDF). Cases A/B now regressions.",
+      "source": {
+        "pr": 4,
+        "sha": "a67b853a089b3ff0cee87964fda451db488e46b3",
+        "path": "docs/vision-026-joint-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/a67b853a089b3ff0cee87964fda451db488e46b3/docs/vision-026-joint-skills.md"
+      },
+      "reuse": "Compare fixed material, effective amplitudes and physical surrogate; broad-to-narrow continuation, never select on held lights; keep first failure and revalidate on new material families."
+    },
+    {
+      "id": "VISION-LIGHT-GAUGE-026",
+      "title": "Radiometric gauge and limited gain fitting",
+      "tags": [
+        "vision",
+        "lighting",
+        "identifiability",
+        "brdf"
+      ],
+      "status": "SCOPED",
+      "evidence": "P42: exact ambiguity effective amplitudes x2 and irradiance /2, max difference 0. Two analytic same-family staged cases held .03236%/.12152%, all 8 gates PASS. Native B restricted gain fit held 7.53048%, P95 .22152 deg, gain RMSE .012182.",
+      "limits": "DC fixed to 1 by hypothesis; gains restricted to four Fourier coefficients; known directions, no unknown environment. Full rank local Jacobian not global uniqueness.",
+      "source": {
+        "pr": 4,
+        "sha": "a67b853a089b3ff0cee87964fda451db488e46b3",
+        "path": "docs/vision-026-joint-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/a67b853a089b3ff0cee87964fda451db488e46b3/docs/vision-026-joint-skills.md"
+      },
+      "reuse": "Independently calibrate radiometric scale, declare gauge and illumination priors, audit condition number, distinguish effective and physical parameters."
+    },
+    {
+      "id": "VISION-UNCERTAINTY-026",
+      "title": "Linearized uncertainty counterexample",
+      "tags": [
+        "vision",
+        "uncertainty",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "P43: fresh native C, rank 21/21 and condition 733.55, nominal local 95% median radius .00293 deg, actual angular coverage only 1/49 (2.04%).",
+      "limits": "IID residual and local linearization assumptions fail for native model discrepancy.",
+      "source": {
+        "pr": 4,
+        "sha": "a67b853a089b3ff0cee87964fda451db488e46b3",
+        "path": "docs/vision-026-joint-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/a67b853a089b3ff0cee87964fda451db488e46b3/docs/vision-026-joint-skills.md"
+      },
+      "reuse": "Never label these intervals calibrated; measure empirical coverage on independent scenes, include model discrepancy and acquisition noise."
+    },
+    {
+      "id": "VISION-XYZ-C2-026",
+      "title": "Shared vector patch jets and world tensors",
+      "tags": [
+        "vision",
+        "surfaces",
+        "seams",
+        "curvature"
+      ],
+      "status": "SCOPED",
+      "evidence": "P44: two original folded charts, 360 noisy samples each; shared quartic XYZ patches pass 5/5 each vs independent 2/5 each. G0=0, G1 <1.5e-6 deg, G2=0, RMS .1480/.7946 mm, min sampled Jacobian .04548/.03363.",
+      "limits": "Maximum interior error worsens to .9218/6.8579 mm vs .5266/2.7302; no global injectivity, arbitrary correspondence, trim, mesh or Class-A guarantee.",
+      "source": {
+        "pr": 4,
+        "sha": "a67b853a089b3ff0cee87964fda451db488e46b3",
+        "path": "docs/vision-026-joint-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/a67b853a089b3ff0cee87964fda451db488e46b3/docs/vision-026-joint-skills.md"
+      },
+      "reuse": "Match common-chart jets; physical tensor J inv(I) II inv(I) J^T; audit max interior, regularity, interfaces and native geometry. Preserve DV28-XYZ-T01 counterexample."
+    },
+    {
+      "id": "VISION-CAMERA-ROLL-026",
+      "title": "Native camera-frame verification",
+      "tags": [
+        "vision",
+        "camera",
+        "calibration",
+        "negative-control"
+      ],
+      "status": "SCOPED",
+      "evidence": "P45: fresh C 15 deg orthographic oblique view, six held lights; initial evaluator 88.2509% relative error FAIL, actual Blender quaternion had 90 deg roll. Correct native basis only, no model refit: 3.18058%, 49/49 samples, depth residual .01287 mm with known origin height.",
+      "limits": "Post-failure camera correction is not blind view validation; exact known camera/anchor, no general novel-view or physical photo claim.",
+      "source": {
+        "pr": 4,
+        "sha": "a67b853a089b3ff0cee87964fda451db488e46b3",
+        "path": "docs/vision-026-joint-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/a67b853a089b3ff0cee87964fda451db488e46b3/docs/vision-026-joint-skills.md"
+      },
+      "reuse": "Read full camera basis from native engine, verify pixel convention/roll/scale before radiometry, preserve initial failure and retest independent cameras."
     }
   ]
 }

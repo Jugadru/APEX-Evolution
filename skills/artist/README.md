@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 308 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 322 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -86,7 +86,7 @@ Public, versioned technical research catalog. 308 records as of 2026-12-09; this
 | G4-OPS-05 | Native multi-view critique and density accounting | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 | G4-OPS-06 | Read-only reference anatomy and provenance | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 
-Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 188; PRELIMINARY 48; INCONCLUSIVE 8; NEGATIVE_CONTROL 40; OPEN 8. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
+Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 207; PRELIMINARY 49; INCONCLUSIVE 8; NEGATIVE_CONTROL 50; OPEN 8. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
 
 ## Leonardo handoff
 DV36 / Heat FEM already has scoped reported evidence; recover its source and compare against Steiner/graph methods under identical new gates rather than renumbering or claiming the same work as new. DV26 physical calibrated reference and DV29 independent art remain open. DV37–45 are future research; no automatic promotion. Prioritize vector edits with protected anchors, self-intersection and clearance screening, detail transport in local frames, retopology, independent defect detection/repair and evidence-based selection of operators. Do not construct a full vehicle without authorization.
@@ -356,3 +356,16 @@ DV38 linear encoded-surface safety certificate implemented; production-scale DV3
 | GE-OPS-22 | Tessellation with outward-rounded vertex error | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/90ff8678440e28da1bb92923616c5fb2c2d5b461/docs/ge03e-boundary-driven-skills.md) |
 | GE-OPS-23 | Evolving CAD interior modes with fixed two-jets | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/90ff8678440e28da1bb92923616c5fb2c2d5b461/docs/ge03e-boundary-driven-skills.md) |
 | GE-OPS-24 | Anisotropic regularized guides for narrow panels | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/90ff8678440e28da1bb92923616c5fb2c2d5b461/docs/ge03e-boundary-driven-skills.md) |
+
+
+## VISION 0.2.6
+[Source, protocols and limitations](../../docs/vision-026-joint-skills.md). Six additional cards.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| VISION-INTEGRABLE-026 | Integrable global normal field | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/a67b853a089b3ff0cee87964fda451db488e46b3/docs/vision-026-joint-skills.md) |
+| VISION-JOINT-BRDF-026 | Staged joint RGB material and geometry | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/a67b853a089b3ff0cee87964fda451db488e46b3/docs/vision-026-joint-skills.md) |
+| VISION-LIGHT-GAUGE-026 | Radiometric gauge and limited gain fitting | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/a67b853a089b3ff0cee87964fda451db488e46b3/docs/vision-026-joint-skills.md) |
+| VISION-UNCERTAINTY-026 | Linearized uncertainty counterexample | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/a67b853a089b3ff0cee87964fda451db488e46b3/docs/vision-026-joint-skills.md) |
+| VISION-XYZ-C2-026 | Shared vector patch jets and world tensors | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/a67b853a089b3ff0cee87964fda451db488e46b3/docs/vision-026-joint-skills.md) |
+| VISION-CAMERA-ROLL-026 | Native camera-frame verification | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/a67b853a089b3ff0cee87964fda451db488e46b3/docs/vision-026-joint-skills.md) |

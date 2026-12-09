@@ -131,3 +131,7 @@ Consult [FORGE-15–17](docs/forge-rev4-curvature-skills.md): check chart condit
 
 ## GE03E boundary-driven transfer
 Recover [GE-OPS-17–24](docs/ge03e-boundary-driven-skills.md) via registry. Choose compatible boundary jets before internal spline editing; inspect corner curvature independent of edge G2. Bicubic Gregory and OCCT filling validity do not guarantee G2. Verify interval separation and actual vertex quantization separately; inconclusive is not safe. Fit inverse baseline before evolutionary refinements; protect outer control rings, use anisotropic bounded guides for narrow charts, freeze before fresh evaluation. Revalidate; no production or independent-art approval.
+
+
+## VISION 0.2.6 — joint geometry/material and uncertainty
+Read [P40–P45](docs/vision-026-joint-skills.md) before reflective reconstruction. Fit a compatible integrable surface rather than independent pixel normals when a registered metric graph is justified; do not force folds into height charts. Recover homogeneous RGB effective material via staged train-only continuation, validate tail error and reserved lights/spatial samples, explicitly constrain and report radiometric gauge. Full Jacobian rank is not global identifiability or calibrated uncertainty. Verify complete native camera transform including roll before comparison. Use XYZ shared jets with interior/max error and world-frame tensor diagnostics; preserve all counterexamples. No physical auto or Class-A approval.
