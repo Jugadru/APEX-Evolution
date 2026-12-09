@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped."
   },
   "counts": {
-    "SCOPED": 221,
-    "PRELIMINARY": 50,
+    "SCOPED": 227,
+    "PRELIMINARY": 51,
     "INCONCLUSIVE": 8,
-    "NEGATIVE_CONTROL": 54,
+    "NEGATIVE_CONTROL": 55,
     "OPEN": 8
   },
   "records": [
@@ -6590,6 +6590,169 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/30e958e4bf39098f981ca45239f79309460e4f90/docs/surface-mastery-15-skills.md"
       },
       "reuse": "Preserve failure as a regression; do not promote based on partial metrics."
+    },
+    {
+      "id": "AM-045",
+      "title": "Nested local spectral acquisition",
+      "status": "SCOPED",
+      "tags": [
+        "acquisition",
+        "spectral",
+        "R05",
+        "multiresolution"
+      ],
+      "evidence": "R05 local and uniform spectral 37249 fit sites +900 probes, reserved max 3.6082e-16 m; same-grid quintic FAIL 1.677806 mm. R06 local 3409 vs uniform 37249 fit sites, both spectral PASS.",
+      "limits": "Known synthetic family, expanded budget, no blind transfer, global guarantee or old-budget recovery.",
+      "reuse": "Count unique fit/probe sites separately; use nested local refinement only where reserved/independent evidence supports it.",
+      "source": {
+        "pr": 4,
+        "sha": "8f902a162e80b0043daba50af42ef9df54bfd01e",
+        "path": "docs/memory-14-rev4-functional-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/8f902a162e80b0043daba50af42ef9df54bfd01e/docs/memory-14-rev4-functional-skills.md"
+      }
+    },
+    {
+      "id": "AM-046",
+      "title": "Hidden localized detail defeats probe-driven stopping",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "aliasing",
+        "R07",
+        "acquisition"
+      ],
+      "evidence": "R07 stops at 2401 fit sites and 900 probes; reserved max 6.457596 mm vs .5 mm gate.",
+      "limits": "Constructed localized bump invisible to fit and probes; not a universal failure rate.",
+      "reuse": "Preserve original negative. Seek additional independent observations or a justified regularity bound; abstain when data insufficient.",
+      "source": {
+        "pr": 4,
+        "sha": "8f902a162e80b0043daba50af42ef9df54bfd01e",
+        "path": "docs/memory-14-rev4-functional-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/8f902a162e80b0043daba50af42ef9df54bfd01e/docs/memory-14-rev4-functional-skills.md"
+      }
+    },
+    {
+      "id": "AM-047",
+      "title": "Closed cavity anatomy and section-normal offset",
+      "status": "SCOPED",
+      "tags": [
+        "duct",
+        "lamp",
+        "cavity",
+        "thickness",
+        "winding"
+      ],
+      "evidence": "Four closed oriented shell variants, 2496 triangles each; initial cap orientation failed. Radial 4 mm offset lamp leaves 197/216 unresolved pairs; normal-to-section offset same 4 mm passes 3 mm opposed-layer threshold. 148/148 sampled rays.",
+      "limits": "Lip/outlet joining faces excluded from opposed-sheet metric; no full analytical thickness, motion, optics or airflow.",
+      "reuse": "Model actual cavity walls and check directed incidence, interior rays and separate material thickness. Paired offset alone insufficient.",
+      "source": {
+        "pr": 4,
+        "sha": "8f902a162e80b0043daba50af42ef9df54bfd01e",
+        "path": "docs/memory-14-rev4-functional-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/8f902a162e80b0043daba50af42ef9df54bfd01e/docs/memory-14-rev4-functional-skills.md"
+      }
+    },
+    {
+      "id": "AM-048",
+      "title": "Exact shared-simplex contact and opposing-sheet separation",
+      "status": "SCOPED",
+      "tags": [
+        "intersection",
+        "adjacent",
+        "exact",
+        "thickness",
+        "projection"
+      ],
+      "evidence": "9/9 controls; 87988 candidate pairs including 63456 shared vertex/edge, no improper contacts. 5534208 opposed-layer pairs screened; 56986 exact rational separating-projection witnesses.",
+      "limits": "Finite binary64 encoded nondegenerate mesh, not analytic CAD or CCD; no separate solid containment test. Sufficient lower bound, unresolved does not imply violation.",
+      "reuse": "Use exact classification beyond shared simplex; outward AABB pruning and verified rational projection axes. Keep excluded contact classes explicit.",
+      "source": {
+        "pr": 4,
+        "sha": "8f902a162e80b0043daba50af42ef9df54bfd01e",
+        "path": "docs/memory-14-rev4-functional-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/8f902a162e80b0043daba50af42ef9df54bfd01e/docs/memory-14-rev4-functional-skills.md"
+      }
+    },
+    {
+      "id": "AM-049",
+      "title": "Outward mapped cubic trim chord bound",
+      "status": "SCOPED",
+      "tags": [
+        "NURBS",
+        "trim",
+        "interval",
+        "Bernstein"
+      ],
+      "evidence": "Frozen two cubic loops, exact rational endpoint/derivative arithmetic and outward rational surface Lipschitz. 12 exact shared homogeneous seams per network, combined 0.429592/0.375763 mm with rechecked polygonal surface bounds.",
+      "limits": "Numerical clipping coverage, not proof of exact curved CAD B-rep topology or arbitrary trims.",
+      "reuse": "Separate curve-to-chord and polygon-domain approximation, verify positive weights and exact seam compatibility.",
+      "source": {
+        "pr": 4,
+        "sha": "8f902a162e80b0043daba50af42ef9df54bfd01e",
+        "path": "docs/memory-14-rev4-functional-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/8f902a162e80b0043daba50af42ef9df54bfd01e/docs/memory-14-rev4-functional-skills.md"
+      }
+    },
+    {
+      "id": "AM-050",
+      "title": "Section jets versus angular-chart regularity",
+      "status": "SCOPED",
+      "tags": [
+        "G2",
+        "section",
+        "quintic",
+        "Jacobian"
+      ],
+      "evidence": "Quintic inner-wall joins to constant-section mathematical reference match sampled position, normal and world tensor, linear fails. Angular-chart minimum Jacobian .0084633/.0023952 < historical .01 gate.",
+      "limits": "Gate FAIL retained, chart-dependent magnitude; no full shell seam or general G2 solver.",
+      "reuse": "Match boundary jets; independently audit interior and parameter scale. Never waive original gate or infer lip G2.",
+      "source": {
+        "pr": 4,
+        "sha": "8f902a162e80b0043daba50af42ef9df54bfd01e",
+        "path": "docs/memory-14-rev4-functional-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/8f902a162e80b0043daba50af42ef9df54bfd01e/docs/memory-14-rev4-functional-skills.md"
+      }
+    },
+    {
+      "id": "AM-051",
+      "title": "Decoded native shell contact and separation audit",
+      "status": "SCOPED",
+      "tags": [
+        "Godot",
+        "Blender",
+        "compression",
+        "bijection",
+        "thickness"
+      ],
+      "evidence": "4/4 Blender and Godot imports, both Godot modes. Max compressed displacement .005068 mm, uncompressed .000008062 mm; oriented bijection and exact contact/opposed-layer 3 mm tests rerun on decoded coordinates, all pass.",
+      "limits": "Position relative to frozen PL mesh, not whole analytic surface error. No UV2, PBR, GPU/RAM, dynamics.",
+      "reuse": "Inspect actual imported vertices and oriented topology; rerun safety predicates after quantization, preserve attribute tests separately.",
+      "source": {
+        "pr": 4,
+        "sha": "8f902a162e80b0043daba50af42ef9df54bfd01e",
+        "path": "docs/memory-14-rev4-functional-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/8f902a162e80b0043daba50af42ef9df54bfd01e/docs/memory-14-rev4-functional-skills.md"
+      }
+    },
+    {
+      "id": "AM-052",
+      "title": "Functional geometry is not finished automotive design",
+      "status": "PRELIMINARY",
+      "tags": [
+        "sculpture",
+        "critique",
+        "clay",
+        "zebra",
+        "anatomy"
+      ],
+      "evidence": "12 CPU diagnostics (8 initial plus 4 revised clay); lighting improved after overexposure, generic tube and bowl forms, harsh lip reflections, absent mounting flange and optics.",
+      "limits": "Same-author critique only; DV26/DV29 open, no production art approval.",
+      "reuse": "Develop calibrated anatomy, mounts, transitions, seals, optical/mechanical assembly; independent multi-view review before promotion.",
+      "source": {
+        "pr": 4,
+        "sha": "8f902a162e80b0043daba50af42ef9df54bfd01e",
+        "path": "docs/memory-14-rev4-functional-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/8f902a162e80b0043daba50af42ef9df54bfd01e/docs/memory-14-rev4-functional-skills.md"
+      }
     }
   ]
 }
