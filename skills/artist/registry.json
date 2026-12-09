@@ -9,7 +9,7 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun."
   },
   "counts": {
-    "SCOPED": 157,
+    "SCOPED": 160,
     "PRELIMINARY": 45,
     "INCONCLUSIVE": 7,
     "NEGATIVE_CONTROL": 30,
@@ -4734,6 +4734,63 @@
         "path": "docs/asl-02-06-operational-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md"
       }
+    },
+    {
+      "id": "DV37",
+      "title": "Anchored vector ARAP editing",
+      "tags": [
+        "sculpt",
+        "constraints",
+        "arap"
+      ],
+      "status": "SCOPED",
+      "evidence": "Three synthetic bend fixtures, baseline and ARAP 3/3; ARAP edge strain RMS 0.152561–0.453342%, zero anchor error, observed nonincreasing energy.",
+      "limits": "Uniform-edge triangulated regular grids, fixed anchors and registered targets; no global optimum, arbitrary triangulation, artistic or collision certificate.",
+      "source": {
+        "pr": 4,
+        "sha": "398185c0c6597653ca981171929b7196e838ebaa",
+        "path": "docs/leonardo-dv37-39.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/398185c0c6597653ca981171929b7196e838ebaa/docs/leonardo-dv37-39.md"
+      },
+      "reuse": "Read frozen protocol, negative controls and limits; match task domain, preserve previous gates, validate on fresh independent fixtures. No production promotion."
+    },
+    {
+      "id": "DV38-PLANE",
+      "title": "Linear swept clearance against fixed plane",
+      "tags": [
+        "sculpt",
+        "collision",
+        "clearance"
+      ],
+      "status": "SCOPED",
+      "evidence": "Three full penetrating edits rejected, partial fractions .4598/.5798/.3998 preserve analytic 3.01 mm plane gap; Blender nonadjacent overlap controls 56/40/56, partial zero.",
+      "limits": "Fixed plane and linear vertex paths only; full DV38 self-contact and general CCD still open. Partial candidate is not fulfillment of full handle request.",
+      "source": {
+        "pr": 4,
+        "sha": "398185c0c6597653ca981171929b7196e838ebaa",
+        "path": "docs/leonardo-dv37-39.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/398185c0c6597653ca981171929b7196e838ebaa/docs/leonardo-dv37-39.md"
+      },
+      "reuse": "Read frozen protocol, negative controls and limits; match task domain, preserve previous gates, validate on fresh independent fixtures. No production promotion."
+    },
+    {
+      "id": "DV39",
+      "title": "Local-frame transport of registered residuals",
+      "tags": [
+        "sculpt",
+        "detail",
+        "frames"
+      ],
+      "status": "SCOPED",
+      "evidence": "Three analytic rotation/bend/twist cases; world residual 0/3, local 3/3, worst local RMS .0000082594 mm and max .0000234214 mm.",
+      "limits": "Registered parameter grid and known analytic oracle; no remeshing, arbitrary strain, learned correspondence, textures or general artistic proof.",
+      "source": {
+        "pr": 4,
+        "sha": "398185c0c6597653ca981171929b7196e838ebaa",
+        "path": "docs/leonardo-dv37-39.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/398185c0c6597653ca981171929b7196e838ebaa/docs/leonardo-dv37-39.md"
+      },
+      "reuse": "Read frozen protocol, negative controls and limits; match task domain, preserve previous gates, validate on fresh independent fixtures. No production promotion."
     }
   ]
 }
