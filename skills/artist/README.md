@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 349 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 354 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -400,3 +400,14 @@ DV38 linear encoded-surface safety certificate implemented; production-scale DV3
 
 ## MEMORY REV4 — functional geometry retrieval
 Recover [AM-045–052](../../docs/memory-14-rev4-functional-skills.md) for nested spectral acquisition, real cavities, opposing layers, adjacent contacts, trim bounds, seam jets and native geometry. Preserve R07, initial winding/radial failures and the angular Jacobian failure. Consult registry for current counts and immutable evidence. No full CAD or independent artistic certification.
+
+
+## Endurance REV7 — shared BVH & AO
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| END-OPS-21 | Shared surface BVH without vertex expansion | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0c8dfa31b79cbc13666414290a6402cdd49ec776/docs/endurance-g32-rev7-bvh-ao-skills.md) |
+| END-OPS-22 | Plane-distance evaluation for thin triangles | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0c8dfa31b79cbc13666414290a6402cdd49ec776/docs/endurance-g32-rev7-bvh-ao-skills.md) |
+| END-OPS-23 | Padded chart lookup with isolated AO mip chains | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0c8dfa31b79cbc13666414290a6402cdd49ec776/docs/endurance-g32-rev7-bvh-ao-skills.md) |
+| END-OPS-24 | Near-edge nearest-projection instability | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0c8dfa31b79cbc13666414290a6402cdd49ec776/docs/endurance-g32-rev7-bvh-ao-skills.md) |
+| END-OPS-25 | Calibrated spatial numeric diagnostics | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0c8dfa31b79cbc13666414290a6402cdd49ec776/docs/endurance-g32-rev7-bvh-ao-skills.md) |

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "30e958e4bf39098f981ca45239f79309460e4f90",
+  "snapshot": "0c8dfa31b79cbc13666414290a6402cdd49ec776",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped."
   },
   "counts": {
-    "SCOPED": 227,
-    "PRELIMINARY": 51,
+    "SCOPED": 229,
+    "PRELIMINARY": 53,
     "INCONCLUSIVE": 8,
-    "NEGATIVE_CONTROL": 55,
+    "NEGATIVE_CONTROL": 56,
     "OPEN": 8
   },
   "records": [
@@ -6753,6 +6753,106 @@
         "path": "docs/memory-14-rev4-functional-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/8f902a162e80b0043daba50af42ef9df54bfd01e/docs/memory-14-rev4-functional-skills.md"
       }
+    },
+    {
+      "id": "END-OPS-21",
+      "title": "Shared surface BVH without vertex expansion",
+      "tags": [
+        "lod",
+        "bvh",
+        "shader",
+        "normals"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "Godot software renderer reused original indexed meshes; active vertices LOD1/2 92160/83904→34520/33000. Shared source index 9806868→1089344 B logical. Eight views, 293838 visible pixel local normals, zero >1° against decoded-position double nearest oracle; max .017119°.",
+      "limits": "315 hit ID differences; no semantic ground truth, physical GPU or serialized production resource. Surface-specific bindings and traversal cost remain.",
+      "source": {
+        "pr": 4,
+        "sha": "0c8dfa31b79cbc13666414290a6402cdd49ec776",
+        "path": "docs/endurance-g32-rev7-bvh-ao-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0c8dfa31b79cbc13666414290a6402cdd49ec776/docs/endurance-g32-rev7-bvh-ao-skills.md"
+      },
+      "reuse": "Retain original vertex/attribute buffers; compare native images and separate angle, semantics, and performance gates."
+    },
+    {
+      "id": "END-OPS-22",
+      "title": "Plane-distance evaluation for thin triangles",
+      "tags": [
+        "precision",
+        "projection",
+        "barycentric",
+        "shader"
+      ],
+      "status": "SCOPED",
+      "evidence": "One new uniform point failed 89.993506° when reconstructing closest interior point. Direct squared signed plane height / squared face-normal length removed failure; 2112768 uniform queries across original, exposed and fresh seeds passed <=1°, max .005259°.",
+      "limits": "Float32, same reference, llvmpipe. Edge-biased failure remains; see END-OPS-24. Not universal numerical robustness.",
+      "source": {
+        "pr": 4,
+        "sha": "0c8dfa31b79cbc13666414290a6402cdd49ec776",
+        "path": "docs/endurance-g32-rev7-bvh-ao-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0c8dfa31b79cbc13666414290a6402cdd49ec776/docs/endurance-g32-rev7-bvh-ao-skills.md"
+      },
+      "reuse": "For interior projection use plane distance, retain stable cross barycentrics, test edge distances and tie cases independently."
+    },
+    {
+      "id": "END-OPS-23",
+      "title": "Padded chart lookup with isolated AO mip chains",
+      "tags": [
+        "uv2",
+        "ao",
+        "pbr",
+        "mipmaps"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "Independent mip reconstruction from prior AO16: 2146 charts, 15638 mip levels, max encoded error 7.629511e-6. 512 unpadded lookup missed edge; 2048 one-cell padded rectangles disjoint. Native 293838 pixel reads, zero invalid IDs or >1e-5 filter error; max 7.798920e-6.",
+      "limits": "Three extrapolated UV samples <=.019043 texel outside exact bounding rectangles, assigned nearest; competing rectangle >=11.3533 px. Mip choice supplied from shader, no independent derivative verification; no original EXR precision or all-transition claim.",
+      "source": {
+        "pr": 4,
+        "sha": "0c8dfa31b79cbc13666414290a6402cdd49ec776",
+        "path": "docs/endurance-g32-rev7-bvh-ao-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0c8dfa31b79cbc13666414290a6402cdd49ec776/docs/endurance-g32-rev7-bvh-ao-skills.md"
+      },
+      "reuse": "Validate padded disjoint bounds and decoded native UV; decode before filtering, clamp within chart, compare independent sampler and record border cases."
+    },
+    {
+      "id": "END-OPS-24",
+      "title": "Near-edge nearest-projection instability",
+      "tags": [
+        "projection",
+        "seams",
+        "precision",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "704256 Dirichlet(.15,.15,.15) edge-biased queries: 5147 >1° vs original double reference (max 125.956°), 2310 vs double at float32 input. Reference changes >1° after roundtrip for 5153. 4984 of 5147 failed queries lie on exact position+UV0 matched faces.",
+      "limits": "Counts may overlap; no claim that all failures caused by quantization or that original nearest is semantic ground truth. No gate relaxation.",
+      "source": {
+        "pr": 4,
+        "sha": "0c8dfa31b79cbc13666414290a6402cdd49ec776",
+        "path": "docs/endurance-g32-rev7-bvh-ao-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0c8dfa31b79cbc13666414290a6402cdd49ec776/docs/endurance-g32-rev7-bvh-ao-skills.md"
+      },
+      "reuse": "Preserve source face lineage and intentional hard seams. Evaluate robust precision and independently justified seam semantics. Do not omit adversarial points."
+    },
+    {
+      "id": "END-OPS-25",
+      "title": "Calibrated spatial numeric diagnostics",
+      "tags": [
+        "renderer",
+        "qa",
+        "precision",
+        "negative"
+      ],
+      "status": "SCOPED",
+      "evidence": "Direct 8-bit RGB data encoding failed due spatial output alteration. 16-symbol palette spaced by 17 decoded correctly on all visible tested pixels (max deviation 4). Multipass 24-bit position and 16-bit local-normal readback; exact float-bit UV/mip capture in AO diagnostic.",
+      "limits": "Only tested renderer and palette, not universal framebuffer behavior. Separate quantization and coordinate transforms from normal semantics.",
+      "source": {
+        "pr": 4,
+        "sha": "0c8dfa31b79cbc13666414290a6402cdd49ec776",
+        "path": "docs/endurance-g32-rev7-bvh-ao-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0c8dfa31b79cbc13666414290a6402cdd49ec776/docs/endurance-g32-rev7-bvh-ao-skills.md"
+      },
+      "reuse": "Calibrate data readback in actual render path, check all masks and symbol decoding; never infer numerical values from arbitrary colors without validation."
     }
   ]
 }

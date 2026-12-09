@@ -245,3 +245,7 @@ Owner authorized return to the GT. Retrieved latest artist memory at 8e5f3f1c423
 
 ## MEMORY 1.4 REV4 — functional shells and exact decoded-mesh audit
 [AM-045–052](docs/memory-14-rev4-functional-skills.md) indexed without replacing prior cards. 143 old checks and 83 imports replayed, 25 new tests, four native shell meshes, 12 CPU renders. R05 recovered under larger budget, R06 local benefit, R07 hidden-detail FAIL. Section-normal offset repaired radial opposed-sheet certificate, exact shared-simplex contacts and rational >=3 mm opposing-layer witnesses repeated on decoded Godot geometry. Curve/chord interval bound scoped to frozen REV3 NURBS and polygonal domains. Quintic inner-wall seam match but angular Jacobian <.01, original failure retained. No full analytic thickness, general G2, CAD trim, physical reference, optical/functional or artistic certification. No production or weights changed.
+
+
+## Endurance REV7 — shared BVH & AO (2026-12-09)
+[END-OPS-21–25](docs/endurance-g32-rev7-bvh-ao-skills.md): eliminate vertex expansion via shared surface BVH; calibrate numeric screen readback, use stable plane distance and padded isolated AO lookup. 293838 visible pixel local-normal outcomes and 2112768 uniform point outcomes <=1°; edge-biased test FAIL (5147/704256 >1°). Preserve seam-provenance negative control; no promotion, no weights changed. New AO native sampled filter passes 1e-5 against encoded source, not full bake/production proof. See original report and limits. DV26/DV29 remain open.

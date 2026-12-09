@@ -150,3 +150,7 @@ Recover [SM15-01–10](docs/surface-mastery-15-skills.md) before sculpting. Sepa
 
 ## MEMORY REV4 — functional sculpture and robust contacts
 Recover [AM-045–052](docs/memory-14-rev4-functional-skills.md) with prior AM cards before cavity and duct work. Build actual walls and backing, protect interior geometry, compare radial vs section-normal offsets, require directed incidence and classify improper contact beyond shared simplices. Certify disjoint opposing layers separately from lip/wall connections, recheck after native quantization. Preserve angular-Jacobian failure despite compatible boundary jets; neither seam G2 nor 4 mm paired offset establishes full-shell safety. Count distinct local acquisition sites, retain hidden R07 counterexample. Use additional section/side views and neutral exposure to reveal shape; a closed tube or bowl is not professional automotive anatomy. DV26/DV29 remain open.
+
+
+## Endurance REV7 — END-OPS-21–25
+Read [REV7 cards](docs/endurance-g32-rev7-bvh-ao-skills.md) before analytic normal transfer or AO integration. Keep indexed buffers, calibrate numeric framebuffer readback, use direct plane distance for interior closest points, and pad only disjoint chart bounds. The edge-biased failure prohibits treating uniform samples or favorable renders as certification. Preserve explicit source provenance and hard seams; do not relax the angular gate or omit adversarial data.
