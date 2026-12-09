@@ -296,3 +296,6 @@ Owner approved visual refinement, explicitly criticized toy-like graphical style
 
 ## Leonardo DV40–42 — chart retopology and local feedback (2026-12-09)
 [Evidence, limits and reproducibility](docs/leonardo-dv40-42.md). 85/85 historical artifact verification tests, 10/10 new checks, 13/13 GLBs in Blender/Godot, 3 editable 768-quad cages. Four-corner harmonic disk remeshing, sparse isolated spike detection and predicted-mask repair demonstrated in scoped synthetic fixtures. Preserve both negative controls (untagged crease, broad smooth bump). DV38 general production, DV26/DV29 and DV43–45 remain open. No merge.
+
+## AGL REV14 — bounded diagnostic pooling and ReflectionProbe
+Read [REV14 skill cards](docs/agl-rev14-bounded-pool-skills.md) and central registry AGL-POOL-17/18, AGL-VIS-19, AGL-ADAPT-20. Use immutable source keys and active/retention budgets, require exact coverage and IDs and positive secondary-pass controls. Do not equate reduced allocations with reduced simultaneous meshes or VRAM. Hysteresis passed transition images but failed latency; keep it as a negative control. Historical AGL cards from PR #27 retained by pinned reference. No promotion.

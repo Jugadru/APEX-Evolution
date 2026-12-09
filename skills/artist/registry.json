@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "ff08eeaf02ff949058308aa49adbfecb466300fd",
+  "snapshot": "37d2d54058f1fc50d492c7ec9e379b98b6266d91",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved.; AGL REV14: fresh scoped native tests and stored evidence audit; mixed CI pending; performance negative control retained."
   },
   "counts": {
-    "SCOPED": 270,
-    "PRELIMINARY": 60,
+    "SCOPED": 285,
+    "PRELIMINARY": 61,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 70,
+    "NEGATIVE_CONTROL": 74,
     "OPEN": 8
   },
   "records": [
@@ -8114,6 +8114,370 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/e9423e2a44e16278e58eb39d54de39685e24ecec/docs/leonardo-dv40-42.md"
       },
       "reuse": "Review frozen protocol, evidence, scope and counterexamples. Verify compatible fresh cases before use. No production promotion."
+    },
+    {
+      "id": "AGL-UV-01",
+      "title": "Atlas por ilha e suporte bilinear certificado",
+      "tags": [
+        "uv",
+        "mipmaps",
+        "textures"
+      ],
+      "status": "SCOPED",
+      "evidence": "5.763 ilhas; 69.156 verificações de suporte base/tail/coverage, margem mínima 3 texels; etapa separable do CI 48191249924 PASS.",
+      "limits": "A prova cobre taps explícitos e UV limitado à caixa certificada, não qualquer filtro de hardware.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Preservar UV original e identidade das ilhas; auditar ocupação, margens, hashes e taps por nível."
+    },
+    {
+      "id": "AGL-PBR-02",
+      "title": "Empacotamento ORM e normal RG8 positiva",
+      "tags": [
+        "pbr",
+        "normal",
+        "tangents"
+      ],
+      "status": "SCOPED",
+      "evidence": "ORM R=AO G=roughness B=metallic; RG8 XY, reconstrução Z positiva; erro adicional máximo de quantização do tail 0,154748°, zero acima de 1,5°.",
+      "limits": "Não implica equivalência de normais em todo domínio, BC7 residente ou VRAM física; RG8 positivo não representa normal de Z negativo.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Validar domínio, espaço linear/sRGB, tangentes, erro angular e leitura nativa; nunca só contar bytes."
+    },
+    {
+      "id": "AGL-FILTER-03",
+      "title": "Quadratura bidimensional anisotrópica isolada",
+      "tags": [
+        "pbr",
+        "shader",
+        "mipmaps"
+      ],
+      "status": "SCOPED",
+      "evidence": "Até 8 taps principais ×2 transversais; eixo menor abs(det)/major; albedo de cobertura da própria ilha; 108/108 PBR, MAE máximo 5,525782, P95 31 no REV8 e etapa independente CI PASS.",
+      "limits": "Aprovação visual não prova ganho de velocidade; antigo filtro 1D 100/108, custo adicional observado.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Conservar baseline, medir footprint e comparar self/cross, máscaras, A/A e IDs antes de aceitar."
+    },
+    {
+      "id": "AGL-COVER-04",
+      "title": "Contaminação convencional e recuperação compacta",
+      "tags": [
+        "atlas",
+        "albedo",
+        "filtering"
+      ],
+      "status": "SCOPED",
+      "evidence": "REV7: mip 6 do 2012 L1 tem média de 23,46% de suporte de outras ilhas inferido; recuperação albedo 512², ORM e normal isolados, 108/108 PBR no CI 48151389239.",
+      "limits": "Estatística de células box, não peso real da GPU; compacta ainda usa textura convencional; não confundir com isolada.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Ablar canais; distinguir vazios, doadores e filtragem; não reproduzir contaminação como objetivo artístico."
+    },
+    {
+      "id": "AGL-INDEX-05",
+      "title": "Geometria indexada e diagnóstico independente",
+      "tags": [
+        "topology",
+        "mesh",
+        "identity"
+      ],
+      "status": "SCOPED",
+      "evidence": "REV11: 113.568→49.387 vértices PBR, 37.856 triângulos inalterados; 108/108 PBR, 708/708 imagens iguais a REV10 e 708/708 A/A; atributos expandidos conferidos no Godot.",
+      "limits": "Malha diagnóstica deindexada permanece residente; redução não é VRAM total nem contagem física de invocações.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Deduplicar por todos os atributos PBR e preservar ordem, UV, tangentes, ilhas, IDs e malha diagnóstica."
+    },
+    {
+      "id": "AGL-MM-06",
+      "title": "Instanciamento por componente articulado",
+      "tags": [
+        "rendering",
+        "articulation",
+        "multimesh"
+      ],
+      "status": "SCOPED",
+      "evidence": "REV10: 40 monopostos 3.000→75 draws, 273.760 triângulos; 39.360 transformações verificadas e 72/72 imagens de movimento iguais.",
+      "limits": "Não equivale a física de suspensão nem ganho de FPS; capacidade persistente não comprova GPU persistent mapped.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Manter hierarquia lógica; sincronizar transforms globais, manter pivôs e comparar passes de IDs e PBR."
+    },
+    {
+      "id": "AGL-CULL-07",
+      "title": "Seleção conservadora e instanciamento adaptativo",
+      "tags": [
+        "visibility",
+        "culling",
+        "multimesh"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "REV11: seis modelos/LOD, 40 carros, 251.816 triângulos; vista restrita 12 selecionados, 75.712 triângulos MM; 270/270 imagens entre rotas iguais.",
+      "limits": "Sombras, reflexos, câmeras arbitrárias não testados; limiar >=3 heurístico; mapa de ID individual tem falha de cobertura.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Atualizar AABB dos componentes articulados, testar planos, validar cada passe, medir custo e fallback."
+    },
+    {
+      "id": "AGL-ID-08",
+      "title": "Identidade conjunta e cobertura diagnóstica",
+      "tags": [
+        "identity",
+        "rasterization",
+        "qa"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "REV11: 1.366.595 pixels comuns sem associação incorreta; um pixel extra em (775,258) na vista intermediária de 40 carros, cinco grupos de captura falhos. PRIMITIVE_ID não reconhecido no Compatibility testado.",
+      "limits": "Igualdade entre duas rotas não garante cobertura correta. Identificação individual BLOCKED.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Exigir igualdade de máscara, unicidade por veículo/ilha/triângulo; não tolerar pixel extra nem remover IDs."
+    },
+    {
+      "id": "AGL-DEPTH-09",
+      "title": "Estabilidade de profundidade e ordem de submissão",
+      "tags": [
+        "depth",
+        "rasterization",
+        "diagnostics"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "REV8: sete pixels de IDs mudaram com reordenação; seis diferenças teóricas abaixo de passo depth24; far 4000→100 eliminou divergências em diagnóstico.",
+      "limits": "Formato depth real não confirmado; mudança da câmera não é correção homologada.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Preservar ordem e câmera de qualificação; isolar projeção e precisão, auditar empates e bordas."
+    },
+    {
+      "id": "AGL-ABBA-10",
+      "title": "Benchmark alternado com controles de carga",
+      "tags": [
+        "performance",
+        "benchmark",
+        "qa"
+      ],
+      "status": "SCOPED",
+      "evidence": "REV11 80 recibos ABBA/BAAB; 40 estáticos 82,5105→77,109 ms, ambos blocos favorecem indexação; articulado 84,074→73,2035 ms agregado, blocos discordam.",
+      "limits": "llvmpipe e cadência de quadro, não GPU física; sem comparação direta compacta; bloqueio de desempenho aberto.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Alternar ordem, preservar carga e imagens, registrar medianas/P95 e razões por bloco; não comparar sessões como pares."
+    },
+    {
+      "id": "AGL-SIMD-11",
+      "title": "SIMD de mipmaps e matrizes",
+      "tags": [
+        "simd",
+        "buffers",
+        "compiler"
+      ],
+      "status": "SCOPED",
+      "evidence": "REV9 AVX2 redução box RGBA8 12/12; REV10/11 SSE2 transposição 39.360 matrizes, 12/12 com fallback escalar, igualdade byte a byte.",
+      "limits": "Microkernels offline, não integrados no runtime, não ganho de FPS.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Verificar referência escalar, sobras, dispatch e fallback; medir integração separadamente."
+    },
+    {
+      "id": "AGL-QA-12",
+      "title": "Proveniência e qualificação independente",
+      "tags": [
+        "qa",
+        "provenance",
+        "regression"
+      ],
+      "status": "SCOPED",
+      "evidence": "CI 48191249924: separable PBR/support PASS nas 3 famílias, comparador direcional antigo FAIL nas 3; REV10/11 pacotes auditados historicamente.",
+      "limits": "CI global vermelho; não homologar produção. Importação e checks matemáticos não são avaliação artística independente.",
+      "source": {
+        "sha": "f87ed95a41f2fdb216a643894feaa9f20a650f3e",
+        "path": "docs/agl-001-0033-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f87ed95a41f2fdb216a643894feaa9f20a650f3e/docs/agl-001-0033-operational-skills.md"
+      },
+      "reuse": "Fixar SHA, preservar originais, capturas A/A, hashes, relatórios, critérios e negativos; separar gates por estágio."
+    },
+    {
+      "id": "AGL-ID-13",
+      "title": "Minimal diagnostic attribute streams with on-demand lifetime",
+      "tags": [
+        "identity",
+        "mesh",
+        "diagnostics",
+        "memory"
+      ],
+      "status": "SCOPED",
+      "evidence": "REV13 actual six-model mixed grids: 27/27 groups, 375243 common ID pixels, zero coverage/mapping differences; 135/135 historical exact and 135/135 A/A. Position, index and CUSTOM0 retained; unused normal/tangent/UV0/UV2/CUSTOM1 dropped from car-ID copies only. Peak logical arrays 57414048 -> 21152544 bytes (-63.16%); 54/54 separate single-model fixture cases, 2115220 pixels.",
+      "limits": "Peak 2202 meshes and 2358 draws still possible; 35.866–185.863 ms setup across two trials; no physical VRAM or allocation-free guarantee. Full mixed CI pending; use on-demand diagnostic only.",
+      "source": {
+        "sha": "73ce240be9e6cedb593d03f04d7b98f70acd63e1",
+        "path": "docs/agl-rev13-diagnostic-visibility.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/73ce240be9e6cedb593d03f04d7b98f70acd63e1/docs/agl-rev13-diagnostic-visibility.md"
+      },
+      "reuse": "Keep original diagnostic shader, native readbacks, exact mask/ID regression and release logical references after capture. Do not alter PBR geometry."
+    },
+    {
+      "id": "AGL-ID-14",
+      "title": "Instance parameter transport is not rasterization equivalence",
+      "tags": [
+        "identity",
+        "rasterization",
+        "multimesh"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "REV13 shared-identity shader: log 8482 ERROR entries; node path 49076 different pixels; MM and adaptive each retained one coverage mismatch although draws reduced to 351.",
+      "limits": "Observed on pinned Compatibility/llvmpipe fixture, not universal failure of Godot instance uniforms. Exit 0 was insufficient.",
+      "source": {
+        "sha": "73ce240be9e6cedb593d03f04d7b98f70acd63e1",
+        "path": "docs/agl-rev13-diagnostic-visibility.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/73ce240be9e6cedb593d03f04d7b98f70acd63e1/docs/agl-rev13-diagnostic-visibility.md"
+      },
+      "reuse": "Require clean native logs, exact coverage and decoded identity, not draw-count improvement or successful process exit."
+    },
+    {
+      "id": "AGL-VIS-15",
+      "title": "Positive controls for secondary-pass visibility",
+      "tags": [
+        "visibility",
+        "shadow",
+        "reflection",
+        "culling"
+      ],
+      "status": "SCOPED",
+      "evidence": "Actual 2012 LOD1 completely outside primary camera: exclusion changed 271442 shadow pixels and 46533 pixels of a planar mirror, 73181 in reflected SubViewport. Both safe restore and repetition exact. ReflectionProbe no measured contribution (INCONCLUSIVE).",
+      "limits": "Controlled reflection camera and mirror, no general clip-plane, arbitrary light, rough reflection or production multipass certificate. ReflectionProbe result cannot be generalized.",
+      "source": {
+        "sha": "73ce240be9e6cedb593d03f04d7b98f70acd63e1",
+        "path": "docs/agl-rev13-diagnostic-visibility.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/73ce240be9e6cedb593d03f04d7b98f70acd63e1/docs/agl-rev13-diagnostic-visibility.md"
+      },
+      "reuse": "For every secondary pass demonstrate an excluded contributor with a positive control before accepting culling; retain conservative inclusion when uncertain."
+    },
+    {
+      "id": "AGL-ABBA-16",
+      "title": "Tail-latency testing across load levels",
+      "tags": [
+        "performance",
+        "benchmark",
+        "buffers"
+      ],
+      "status": "SCOPED",
+      "evidence": "REV13 actual 2012 LOD1 five sizes, 80 receipts and 80 repeat PNG checks; 40-car articulated P95 compact 91.791 -> isolated indexed 84.4065 ms, both blocks favorable. 20-car static P95 59.8995 -> 88.4095 ms, 1-car regressions; 40 wheel medians block directions disagree.",
+      "limits": "12-frame historical P95 is observed maximum; software wall cadence; direct RenderingServer API effect not isolated from renderer architecture. Full performance BLOCKED.",
+      "source": {
+        "sha": "73ce240be9e6cedb593d03f04d7b98f70acd63e1",
+        "path": "docs/agl-rev13-diagnostic-visibility.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/73ce240be9e6cedb593d03f04d7b98f70acd63e1/docs/agl-rev13-diagnostic-visibility.md"
+      },
+      "reuse": "Compare all grid sizes and modes with unchanged load, disclose per-block contradictions and sample size; require physical GPU and independent tests before policy selection."
+    },
+    {
+      "id": "AGL-POOL-17",
+      "title": "Immutable identity pool with active and retention budgets",
+      "tags": [
+        "identity",
+        "memory",
+        "pooling",
+        "mesh"
+      ],
+      "status": "SCOPED",
+      "evidence": "REV14 actual six original models, 40-car nine passes: 2202 misses, 17616 hits, 21152544 logical bytes peak at 24 MiB retention; 8 MiB retention 13258 misses, 6560 hits, 12438 evictions. 24 MiB variant 45/45 exact historical and A/A; 8 MiB trial exact historical.",
+      "limits": "Still 2202 simultaneous copies, not VRAM or GPU allocator proof; 8 MiB trial enclosing call timeout after complete native receipt, no repeat. Valid only with immutable source mesh RID and stable ID.",
+      "source": {
+        "sha": "37d2d54058f1fc50d492c7ec9e379b98b6266d91",
+        "path": "docs/agl-rev14-bounded-pool-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/37d2d54058f1fc50d492c7ec9e379b98b6266d91/docs/agl-rev14-bounded-pool-skills.md"
+      },
+      "reuse": "Pin active entries, evict only unpinned, enforce active and retention budgets separately, compare exact coverage and IDs, invalidate cache on source revision."
+    },
+    {
+      "id": "AGL-POOL-18",
+      "title": "Cache invariant attribute accounting on immutable mesh keys",
+      "tags": [
+        "identity",
+        "cache",
+        "performance"
+      ],
+      "status": "SCOPED",
+      "evidence": "REV14 fast pool on 10/20/40 mixed grids twice, 135/135 historical and 135/135 A/A, 27 groups, 375243 pixels zero coverage or association errors. Warm setup medians 41.167->9.8595 / 75.6985->16.3735 / 151.911->25.9505 ms vs REV13.",
+      "limits": "Timing different sessions, small grids concurrent correctness runs; 20-car warm outlier 165.625 ms; no paired timing or physical GPU claim. Peak count unchanged.",
+      "source": {
+        "sha": "37d2d54058f1fc50d492c7ec9e379b98b6266d91",
+        "path": "docs/agl-rev14-bounded-pool-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/37d2d54058f1fc50d492c7ec9e379b98b6266d91/docs/agl-rev14-bounded-pool-skills.md"
+      },
+      "reuse": "Calculate payload once per immutable source, verify native arrays when constructing, do not perform repeated readbacks on every cache hit; measure cold and warm paths separately."
+    },
+    {
+      "id": "AGL-VIS-19",
+      "title": "ReflectionProbe positive control with explicit capture/receiver masks",
+      "tags": [
+        "visibility",
+        "reflection",
+        "culling"
+      ],
+      "status": "SCOPED",
+      "evidence": "Godot 4.7.2 Compatibility, original 2012 LOD1 outside primary camera, source layer2, receiver layer1, probe cull_mask2 reflection_mask1, fresh UPDATE_ONCE probe. Marker 1781, emissive car 916, original PBR car 869 pixels differ on exclusion; restore/repeat exactly equal.",
+      "limits": "Controlled single probe fixture, no general visibility certificate. Earlier ReflectionProbe null result retained; cannot infer arbitrary reflection or shadow safety.",
+      "source": {
+        "sha": "37d2d54058f1fc50d492c7ec9e379b98b6266d91",
+        "path": "docs/agl-rev14-bounded-pool-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/37d2d54058f1fc50d492c7ec9e379b98b6266d91/docs/agl-rev14-bounded-pool-skills.md"
+      },
+      "reuse": "Use independent pass masks, positive contributor and probe-off controls, wait for capture completion, preserve contributors conservatively when uncertain."
+    },
+    {
+      "id": "AGL-ADAPT-20",
+      "title": "Hysteresis correctness is not performance qualification",
+      "tags": [
+        "performance",
+        "multimesh",
+        "hysteresis",
+        "qa"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Actual 8-step [1,3,4,3,2,3,4,1] enter>=4 exit<=2 16/16 visual comparisons to forced nodes. 8-run five-size ABBA/BAAB 80 receipts/80 repeat images; 20-car articulated P95 64.9495->136.191 ms; 40-car 82.0265->96.917 ms, both blocks worse.",
+      "limits": "Software wall cadence, historical 12 samples P95=max; architecture comparison not isolated hysteresis overhead. No performance approval.",
+      "source": {
+        "sha": "37d2d54058f1fc50d492c7ec9e379b98b6266d91",
+        "path": "docs/agl-rev14-bounded-pool-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/37d2d54058f1fc50d492c7ec9e379b98b6266d91/docs/agl-rev14-bounded-pool-skills.md"
+      },
+      "reuse": "Keep correctness separate from timing; test load transitions and all five loads; do not promote this policy or tune to exposed cases without independent validation."
     }
   ]
 }

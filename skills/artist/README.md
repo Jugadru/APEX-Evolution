@@ -503,3 +503,15 @@ Recover [AM-053–059](../../docs/memory-14-rev5-anatomical-skills.md) for hidde
 | DV41-BROAD-NEG | Broad defect invisible to local residual | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e9423e2a44e16278e58eb39d54de39685e24ecec/docs/leonardo-dv40-42.md) |
 
 DV40–42 scoped synthetic experiments; arbitrary retopology, broad/semantic defects and general collision-constrained repair remain open. Preserve DV38 production block; DV43–45 not executed.
+
+## AGL REV14 — four new cards
+[Evidence](../../docs/agl-rev14-bounded-pool-skills.md). 16 missing historical AGL cards indexed from PR #27.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| AGL-POOL-17 | Immutable identity pool with active and retention budgets | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/37d2d54058f1fc50d492c7ec9e379b98b6266d91/docs/agl-rev14-bounded-pool-skills.md) |
+| AGL-POOL-18 | Cache invariant attribute accounting on immutable mesh keys | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/37d2d54058f1fc50d492c7ec9e379b98b6266d91/docs/agl-rev14-bounded-pool-skills.md) |
+| AGL-VIS-19 | ReflectionProbe positive control with explicit capture/receiver masks | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/37d2d54058f1fc50d492c7ec9e379b98b6266d91/docs/agl-rev14-bounded-pool-skills.md) |
+| AGL-ADAPT-20 | Hysteresis correctness is not performance qualification | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/37d2d54058f1fc50d492c7ec9e379b98b6266d91/docs/agl-rev14-bounded-pool-skills.md) |
+
+Registry total at snapshot: 437.
