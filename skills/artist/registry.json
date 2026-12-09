@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "9d29ce5fba9c05ff3abef88c89a4b52bb8f75460",
+  "snapshot": "49ae4e955b97d5961535ff4b26fd7d4d030d935f",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun."
   },
   "counts": {
-    "SCOPED": 170,
+    "SCOPED": 171,
     "PRELIMINARY": 45,
     "INCONCLUSIVE": 8,
-    "NEGATIVE_CONTROL": 31,
+    "NEGATIVE_CONTROL": 32,
     "OPEN": 8
   },
   "records": [
@@ -5027,6 +5027,45 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/9d29ce5fba9c05ff3abef88c89a4b52bb8f75460/docs/vision-025-reflective-skills.md"
       },
       "reuse": "Carve only confirmed projected background; outside FOV and unknown preserve possibilities; evaluate false positives and cavities."
+    },
+    {
+      "id": "MP4-CROWN-T01",
+      "title": "Protected cavity / compact quintic crown transfer",
+      "tags": [
+        "subd",
+        "cavity",
+        "anchors",
+        "silhouette"
+      ],
+      "status": "SCOPED",
+      "evidence": "G7.4.0 D: +0.0396855 mean conditional regional IoU, worst change 0; 357/357 section checks, three cowling contact sets, 3 isolated native imports.",
+      "limits": "Known MP4 cage, exposed photographs, uncertified cameras; detached hump in clay; no complete model, G2 or production approval.",
+      "reuse": "Keep functional ducts protected, modify semantic outer rails, test evaluated geometry and native import. Reject on artistic failure even with positive silhouette score.",
+      "source": {
+        "pr": 4,
+        "sha": "49ae4e955b97d5961535ff4b26fd7d4d030d935f",
+        "path": "docs/mp427-protected-crown-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/49ae4e955b97d5961535ff4b26fd7d4d030d935f/docs/mp427-protected-crown-transfer.md"
+      }
+    },
+    {
+      "id": "MP4-CROWN-N01",
+      "title": "Silhouette gains conceal duct intrusion",
+      "tags": [
+        "cavity",
+        "silhouette",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "A/B/C all passed G7.4 silhouette screen with mean gains .048001/.054526/.057739; all failed sampled section checks across every LOD.",
+      "limits": "Specific geometry, camera hypotheses and section locations; B/C also shifted section domains.",
+      "reuse": "Do not rank by projected overlap alone; test internal occupancy, interfaces, and source/evaluated geometry separately.",
+      "source": {
+        "pr": 4,
+        "sha": "49ae4e955b97d5961535ff4b26fd7d4d030d935f",
+        "path": "docs/mp427-protected-crown-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/49ae4e955b97d5961535ff4b26fd7d4d030d935f/docs/mp427-protected-crown-transfer.md"
+      }
     }
   ]
 }
