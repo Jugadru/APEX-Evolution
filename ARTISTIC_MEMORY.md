@@ -87,3 +87,36 @@ Previous PR #4 head c00555035d5f0c27626c09901396e79cadd8756c. 45/45 prior verifi
 Reproduction (local package): python experiment.py; blender -b -t 4 --python-exit-code 1 --python build.py; blender -b -t 4 --python-exit-code 1 --python import_blender.py; godot --headless --path . --script verify_godot.gd; python verify.py. Optional reference_probe.py requires local licensed digital reference; not bundled. Initial native render failed from missing World, fixed by explicitly creating world. Initial experiment JSON serialization failed on numpy.bool_, fixed with bool conversion. Reference selection failure recorded. Prior records preserved.
 
 Research references: https://www.cs.cmu.edu/~kmcrane/Projects/HeatMethod/ (future intrinsic geodesic approach, not implemented); https://docs.blender.org/manual/en/5.3/modeling/modifiers/deform/laplacian_deform.html (related method). Next: compare heat-method distance and graph convergence on irregular tessellations, test vector constrained edits with clearance and self-intersection detection; transport detail in local frames; retopology from unparameterized shapes; independently detect defects before repair; complete calibrated physical reference and independent artistic critique. Do not confuse these proxies with completed DV26, DV29, DV33–35 professional gates.
+
+
+## DV30-DIR — directional graph accuracy on folded cylindrical patches (2026-12-09)
+Complement to DV30, not a replacement or a new numbered DV phase. Prior DV30–35 records preserved. Local Python experiment: 3.13.5 / NumPy 2.3.5 / SciPy 1.17.0, OPENBLAS_NUM_THREADS=1. No native modeling or asset publication.
+- Independent oracle: open cylinder P(t,y)=(R sin(t),y,R cos(t)), t in [-0.25,pi+0.25], y in [-0.24,0.24] m. Intrinsic distance hypot(R*(t-t0),y-y0); no periodic seam. Scalar field 0.035*max(1-d/s,0)^4*(4*d/s+1) m for finite d, zero at infinite distance.
+- New scalar-field gates frozen before first run: peak 35 ±0.05 mm, max leakage outside exact support <=0.001 mm, RMS against oracle <=0.8 mm, disconnected component leakage <=0.001 mm. This is NOT the full historical DV24/DV30 deformation gate.
+- Cases (R,s,n_t,n_y,i0,j0), zero-based grid source: (0.08,0.18,121,81,22,40); (0.12,0.21,151,95,37,31); (0.065,0.145,113,87,17,54); (0.095,0.175,133,91,29,42); (0.15,0.245,159,103,44,62). First three exposed in initial run; last two fixed before expanded candidate run, same family. All are now public regression fixtures.
+- Weighted symmetric Dijkstra, chord XYZ weights, only full rectangular parametric grids. Graph4 offsets (1,0),(0,1) plus inverses; graph8 adds (1,±1); graph16 adds (1,±2),(2,±1); graph32 adds (1,±3),(3,±1),(2,±3),(3,±2); connect only valid indices. Long edges must NOT be used automatically over holes, barriers or arbitrary mesh connectivity.
+- Initial run: XY, XYZ chord, graph4 and graph8 all FAIL 0/3 scalar gates; graph8 preserved support but RMS 0.8691–1.0360 mm. Increased directional sampling, not relaxed gates.
+
+| Method | Scalar gates passed | Max leak (mm) | Worst RMS (mm) |
+|---|---:|---:|---:|
+| XY | 0/5 | 35.000000 | 9.299990 |
+| XYZ chord | 0/5 | 0.217984 | 0.272428 |
+| Graph4 | 0/5 | 0 | 2.455978 |
+| Graph8 | 1/5 | 0 | 1.035971 |
+| Graph16 | 5/5 | 0 | 0.480156 |
+| Graph32 | 5/5 | 0 | 0.246891 |
+
+Disconnected test: two planes 41x41, x,y in [-0.2,0.2] m, z=0 and z=0.005 m; first plane center, s=0.12 m. Block diagonal graph. Max unintended displacement on second plane: XY 35 mm, XYZ 34.441433 mm, graph32 0 mm. 7/7 new local unit tests. Post-hoc diagnostic using P+h*N and finite difference normals: graph32 min normal dot 0.892385, worst pointwise field error 1.590481 mm (graph16 2.651169 mm); graph32 therefore does NOT meet a 1 mm maximum-error gate such as the separate DV24 folded locality extension. Do not confuse RMS with maximum error, nor use this experiment to replace that gate. Full mesh deformation remains inconclusive.
+
+**Confirmed scoped lesson:** richer directional graphs reduced sampling anisotropy and RMS error on complete cylindrical grids while retaining observed locality. Protect disconnected surfaces using connectivity; avoid XY or proximity-only brushes on folded layers. Chord graph distances can underestimate true intrinsic distance and cannot establish universal leakage guarantees. Prefer exact intrinsic metric where known or investigate heat/geodesic solvers on arbitrary meshes. Require barrier-aware paths, maximum error, normals, intersections, thickness and clearance in future deformation tests. No Class-A or vehicle approval.
+
+Local evidence SHA-256:
+- experiment.py 87ce432d1b72af2d6491b5ca24cb4d66bb50cda610a53e49ea21b3a962f6af84
+- protocol.json 638eb330ac9db987a31a0461b712a2de575c5581914add4a4ea32c048ef7c1e5
+- results.json 9d41e5f11fe1bceeec1616249e0ededf634786de1ee1cead849026f2883649a4
+- test_experiment.py e3685736914ea87374d71ebd0a26d3699c3da0f069d4bcf9980ae7d47284bc3c
+- results_initial.json 074dd105dc4f5035aba85c95cc4591b53544cd8d74fa622aa51a9b0647026265
+- tests.log ffdbd991fb0eee20c3e3506c9744861703438c808e107798796d0033d821b590
+- posthoc.json c7dd26b8db362404cf41b9cfc240c995c6c37f0696dfb13ce037b484275e11e0
+
+Local checkpoint contains scripts and failed run. Reproduce with python experiment.py and python -m unittest -v. Blender/Godot, E0 and prior Evolution/VISION regression suites NOT_RUN in this mathematical exercise; no weight retraining. DV26/DV29 stay open. No merge.
