@@ -43,3 +43,6 @@ For a new session: fetch this file and ARTISTIC_MEMORY.md from the documented br
 - Allocate control faces by geometric features instead of uniform parameter intervals when the anatomy warrants it. A known parameterization experiment is not general retopology.
 - Repair using independently justified masks and undamaged samples; never claim blind correction merely because an analytic ground truth is recovered.
 - A calibrated camera in a digital scene does not establish real-world scale. Record reference units, camera setup, training/validation separation, and uncertainty. DV26 industrial and DV29 independent art review are still open. Use the latest section of ARTISTIC_MEMORY.md, not just its initial roadmap.
+
+## DV-PROJ-01 — provenance-aware detail projection
+Before LOD transfer, preserve semantic region provenance and intentional boundaries; proximity and normal orientation alone are insufficient for same-facing adjacent or coincident sheets. Check distance/angle and ambiguity, and report abstentions rather than silently accepting. Proven only in supplied-label planar fixtures; real provenance propagation and cage/curved-surface validation remain open. See [DV-PROJ-01](docs/dv-proj-01.md). Do not substitute this fixture for existing angular or production gates.
