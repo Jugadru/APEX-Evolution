@@ -1,0 +1,35 @@
+name: Leonardo DV38 - Tight Inclusion comparison
+on:
+  push:
+    branches: [docs/davinci-artistic-memory-01-29]
+    paths:
+      - '.github/workflows/leonardo-dv38-external.yml'
+      - 'experiments/leonardo_dv38/external/**'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Checkout exact research revision
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build pinned upstream and comparison driver
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y libeigen3-dev libspdlog-dev
+          git clone --no-checkout https://github.com/Continuous-Collision-Detection/Tight-Inclusion.git "$RUNNER_TEMP/tight"
+          git -C "$RUNNER_TEMP/tight" checkout --detach ad973f2f7c8c1eedede754cd8b57e474fbed6d20
+          git -C "$RUNNER_TEMP/tight" rev-parse HEAD
+          cmake -S experiments/leonardo_dv38/external -B "$RUNNER_TEMP/build" -DTIGHT_SOURCE="$RUNNER_TEMP/tight" -DCMAKE_BUILD_TYPE=Release
+          cmake --build "$RUNNER_TEMP/build" -j 2
+      - name: Compare identical analytic parallel trajectories
+        shell: bash
+        run: |
+          set -euo pipefail
+          python experiments/leonardo_dv38/external/queries.py > "$RUNNER_TEMP/queries.txt"
+          "$RUNNER_TEMP/build/compare" < "$RUNNER_TEMP/queries.txt" | tee "$RUNNER_TEMP/compare.log"
