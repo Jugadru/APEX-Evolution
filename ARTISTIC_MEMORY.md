@@ -181,3 +181,7 @@ Complemento a DV30 e DV30-DIR. [Experimento, critérios e reprodução](docs/dv3
 
 ## Artistic Critic 0.8.2 — integrity and corrective reasoning
 [CRITIC082-01–05](docs/critic-082-surface-integrity-skills.md). 141 unit tests (123 previous +18), 33/33 planar fixtures, adaptive 2.333333 mm witness on hidden hole at 2 mm gate, 42/42 native imports per engine and 32/32 relative orientation checks. Four G3 lens/recess reversed copies detected and repaired without original change. Preserve local PASS/swept-contact negative and budget abstentions. Separate add-on; prior full matrices not rerun. Human, optics, DV26/DV29 open. No weight changes or promotion.
+
+
+## Artistic Critic 0.8.3 — causal reconstruction and scoped safety
+[CRITIC083-01–07](docs/critic-083-causal-safety-skills.md). 141 prior +18 new tests, 21+4 curved orientation cases, 12 static and 20 swept cases, 157 independent numerical coplanar comparisons, BMW normalized self-residual diagnosis, 6/6 declared correction scenarios, 20+42 independent separation certificate checks, 21 native imports per engine and 30 readback checks. Preserve initial goal-test error, nested-solid counterexample and all optical/industrial/human/integration gates. No weight training, production or promotion.
