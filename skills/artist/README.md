@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 225 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 232 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -275,3 +275,16 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | CRITIC082-03 | Authorized correction and native orientation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9d8c8dc9a19f79789ad3b41dcc352ab9514628ec/docs/critic-082-surface-integrity-skills.md) |
 | CRITIC082-04 | Local fidelity is not swept clearance | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9d8c8dc9a19f79789ad3b41dcc352ab9514628ec/docs/critic-082-surface-integrity-skills.md) |
 | CRITIC082-05 | Integrated and independent artistic qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9d8c8dc9a19f79789ad3b41dcc352ab9514628ec/docs/critic-082-surface-integrity-skills.md) |
+
+
+## CRITIC 0.8.3
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| CRITIC083-01 | Registered curved orientation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/083528ad751862579a161b8fd22c71115ed3fa45/docs/critic-083-causal-safety-skills.md) |
+| CRITIC083-02 | Rational distance and BMW numerical diagnosis | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/083528ad751862579a161b8fd22c71115ed3fa45/docs/critic-083-causal-safety-skills.md) |
+| CRITIC083-03 | Exact encoded surface contacts | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/083528ad751862579a161b8fd22c71115ed3fa45/docs/critic-083-causal-safety-skills.md) |
+| CRITIC083-04 | Fixed-orientation swept translation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/083528ad751862579a161b8fd22c71115ed3fa45/docs/critic-083-causal-safety-skills.md) |
+| CRITIC083-05 | Supervised counterfactual path comparison | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/083528ad751862579a161b8fd22c71115ed3fa45/docs/critic-083-causal-safety-skills.md) |
+| CRITIC083-06 | Nested solid negative control | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/083528ad751862579a161b8fd22c71115ed3fa45/docs/critic-083-causal-safety-skills.md) |
+| CRITIC083-07 | Integrated safety and independent art | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/083528ad751862579a161b8fd22c71115ed3fa45/docs/critic-083-causal-safety-skills.md) |
