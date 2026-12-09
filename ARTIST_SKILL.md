@@ -93,3 +93,7 @@ Recuperar [AM-001–037](docs/memory-01-14-rev2-skills.md) e [ledger de 60 hábi
 
 ## Shape Language — ASL-OPS-01–14
 Recover [ASL operational skill cards](docs/asl-02-06-operational-skills.md) and registry before surface/functional sculpting. Use semantic dependencies, scaled boundary jets, compact character lines, intent-aware correction, support-aware criticism, conforming local tessellation, seam-compatible directors and anatomy-specific trim/CAD. Preserve fixed-grid and compression failures. Require independent global safety and art gates; 78 Python tests are historical, not rerun here. DV30-STEINER already indexed. No automatic promotion or weight training.
+
+
+## G4 native readiness — recover before automotive continuation
+Consult [G4-R01–05 native evidence](docs/g4-readiness-native-revalidation.md) and registry. Require explicit protected-region manifest; compare editable-source attributes separately from evaluated floats; repeat same-file tests before attributing nondeterministic mismatch to source. Triangulate evaluated copies for n-gon tangent failures, preserve source. UV experiments must inspect decoded native buffers and distinguish per-object charts from global atlases. Confirm recesses with ray and adjacent-control tests, distinguish sampled gap and BVH candidates from continuous clearance. No universal production or art approval. DV26/DV29 and the full-vehicle safety and asset gates remain open.
