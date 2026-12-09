@@ -1,0 +1,75 @@
+{
+  "base": "0908be910bab23215a84159158b54cc9b910caf6",
+  "tests": {
+    "prior": 58,
+    "new": 6,
+    "passed": 64
+  },
+  "artistic_memory": {
+    "sha": "6122bec6fe289f2d1d6119c87a1f0066807e350f",
+    "records": 457
+  },
+  "first": {
+    "seeds": [
+      365996528,
+      529743374,
+      4271009766
+    ],
+    "height_pass": 6,
+    "total": 10,
+    "thb_baseline_pass": 2,
+    "hybrid_pass": 0,
+    "ood_pass": 0,
+    "seam_g2_analytic": 3,
+    "seam_native": 0
+  },
+  "revision": {
+    "seed": 2890916586,
+    "regression_hybrid_native": 2,
+    "fresh_height_pass": 8,
+    "total": 10,
+    "hybrid_pass": 2,
+    "ood_pass": 0,
+    "regression_errors": [
+      1.7763568394002505e-15,
+      8.326672684688674e-15
+    ],
+    "seam_g2_analytic": 3,
+    "seam_native": 1,
+    "negative_native": 0
+  },
+  "noise": {
+    "readings": 768,
+    "each_group": 12,
+    "reversible_same_mean": 0.003511135269558032,
+    "reversible_paired_mean": 0.0003664397697245303,
+    "nonreversing_mean": 0.0035265508765230567,
+    "pass": 0,
+    "total": 24,
+    "ambiguity_delta": 0.0015
+  },
+  "native": {
+    "models": 72,
+    "renders": 216,
+    "rays": 1382400,
+    "seconds": 33.89039419199999,
+    "blender": "5.3.0 Release Candidate",
+    "build": "f78a5e153839"
+  },
+  "oracle": {
+    "legacy_lower": 4.5499465817603895,
+    "narrow_bound": 9.106655983896194e-7
+  },
+  "source_blob_sha": {
+    "representation/fit.py": "d2edccebcd589b6c87e3d6e5fefb93db103b6f7d",
+    "representation/run.py": "7c132e59cfa3977f606fd2df2f433883b57c0b36",
+    "representation/seam.py": "265313ab1a3cb3c9ae5ab987c5e601b98680dcd2",
+    "representation/revision.py": "d3d5313b973644baf823e4cd15bb304b0704139d",
+    "test_representation.py": "50556d1923411a70ddd4106f30c4cf767d1555b7"
+  },
+  "memory_sha256": {
+    "discovery": "024417b0c806c15e7736709542c1f35bff5d0db3ae0db2b58cfc57f97253e6d8",
+    "academy": "c4f2af2b6a5b2f97fc4aaceea076b6777f23734aa1446b9ce15680ebedbf398b"
+  },
+  "status": "BLOCKED"
+}
