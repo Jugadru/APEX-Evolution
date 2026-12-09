@@ -43,3 +43,8 @@ For a new session: fetch this file and ARTISTIC_MEMORY.md from the documented br
 - Allocate control faces by geometric features instead of uniform parameter intervals when the anatomy warrants it. A known parameterization experiment is not general retopology.
 - Repair using independently justified masks and undamaged samples; never claim blind correction merely because an analytic ground truth is recovered.
 - A calibrated camera in a digital scene does not establish real-world scale. Record reference units, camera setup, training/validation separation, and uncertainty. DV26 industrial and DV29 independent art review are still open. Use the latest section of ARTISTIC_MEMORY.md, not just its initial roadmap.
+
+## DV02-WORLD-T01 — continuity preflight
+Match seam points in physical space, compare oriented normals and full world tangent curvature tensor when regular analytic jets are known. Raw chart derivatives and principal curvature values alone are insufficient. See [experiment](docs/dv02-world-t01.md) and limitations.
+
+Consult separately [DV24-L1 PR #5](https://github.com/Jugadru/APEX-Evolution/pull/5), [DV30-RES PR #6](https://github.com/Jugadru/APEX-Evolution/pull/6) and [DV24-T01 PR #7](https://github.com/Jugadru/APEX-Evolution/pull/7); preserve DV30–35 and DV28-XYZ-T01. Graph locality is not distance accuracy, and matching jets does not guarantee interior regularity.
