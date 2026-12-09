@@ -1,0 +1,77 @@
+{
+  "base": "68e906cbd241fe839c89241aba38f4a0eededc97",
+  "local_tests": {
+    "passed": 34,
+    "total": 34,
+    "seconds": 1.578
+  },
+  "tasks": {
+    "train": 6,
+    "validation": 6,
+    "heldout": 6,
+    "regression": 2,
+    "ood": 2
+  },
+  "runtime": {
+    "blender": "5.3.0 Release Candidate",
+    "build_hash": "f78a5e153839",
+    "seconds": 15.420020163999993,
+    "models": 30,
+    "renders": 90,
+    "rays": 576000
+  },
+  "memory": {
+    "episodes": 12,
+    "skills": 3,
+    "integrity": "ok"
+  },
+  "heldout": {
+    "baseline": 0,
+    "adaptive": 6,
+    "silhouette_selection": 5,
+    "multimodal_selection": 6,
+    "discovery_fits": 184,
+    "memory_fits": 6,
+    "discovery_ms": 108.8274929999784,
+    "memory_ms": 4.186510000067756
+  },
+  "legacy": {
+    "new_qa_pass": 2,
+    "legacy_pass": 0,
+    "analytic_reference_c2_estimate": 8.149946581761803,
+    "max_estimate_change": 3.6,
+    "gate": 0.003
+  },
+  "ood": {
+    "pass": 0,
+    "total": 2,
+    "dense_errors": [
+      0.044539536696091564,
+      0.06176250125872029
+    ]
+  },
+  "regularization": [
+    {
+      "lambda": 0,
+      "mean_max_error": 0.019374138721085288
+    },
+    {
+      "lambda": 0.000001,
+      "mean_max_error": 0.019321178489192885
+    },
+    {
+      "lambda": 0.0001,
+      "mean_max_error": 0.01637360592016331
+    }
+  ],
+  "source_blob_sha": {
+    "discovery/protocol.json": "4635a6fb020b8e50db9597f4a0bc97e5e429c951",
+    "discovery/fit.py": "b339a952205f3bad3cef9f71e85d72892181b200",
+    "discovery/fixtures.py": "9f0db9951fbcbdc9e24b39305bdfa94daea65614",
+    "discovery/audit.py": "53c423048b7c7a0581078deaea1e89be41fb1a71",
+    "discovery/run.py": "cc86f1ca73430c05acb6940a1fb0b51b90b9d6a2",
+    "discovery/native.py": "25311afd1a98db7ca1cda09dc204d6bc2434e7d5",
+    "discovery/visual.py": "bc4f275bdb056a998d83f7db3a1231368bed78ef",
+    "test_discovery.py": "c79681572b9b6c50f9b3dc4900cf896e16c065e8"
+  }
+}

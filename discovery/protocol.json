@@ -1,0 +1,1 @@
+{"version":"discovery-021-v1","seed":20261209,"height":0.0001,"continuity":0.003,"silhouette":0.98,"depth_max":0.001,"normal_p95_deg":1.0,"fit_margin":0.00005,"grid_u":30,"grid_v":8,"fit_u":13,"fit_v":9,"validation_u":12,"validation_v":8,"dense_u":121,"dense_v":65,"degrees":[3,5,7,9],"harmonics":[1,2,3,4],"max_knots":7,"ridge":[0.0,0.000001,0.0001],"render_size":80}
