@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec",
+  "snapshot": "6309200f3abdce8ba1708c3c39c8e20fa1ba676a",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 125,
+    "SCOPED": 136,
     "PRELIMINARY": 40,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 19,
-    "OPEN": 5
+    "NEGATIVE_CONTROL": 22,
+    "OPEN": 6
   },
   "records": [
     {
@@ -3738,6 +3738,294 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/f21ea16a7b515166f54ab97fc6cedbcf5e37f2ec/docs/endurance-g32-operational-skills.md"
       },
       "reuse": "Resume REV6 from exact checkpoints; preserve all old gates, use fresh holdout and actual GPU/current CI where authorized; no automatic promotion."
+    },
+    {
+      "id": "CRITIC-OPS-01",
+      "title": "Crítica regional baseada em evidências",
+      "tags": [
+        "critique",
+        "qa",
+        "region"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.1: relatório com observação, evidência, hipótese de causa, gravidade, correção e reteste; 216 decisões de desafio, TP22/FP4/TN188/FN2.",
+      "limits": "Fixtures relacionadas, causas hipotéticas, sem rótulos humanos; não é crítica autônoma de arte.",
+      "source": {
+        "pr": null,
+        "sha": "4f6697fef9c8b05ef00a65c4828ce854113685f3",
+        "path": "docs/critic-01-07-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md"
+      },
+      "reuse": "Registrar região e evidência antes de avaliar; separar hipótese e fato; usar estados explícitos."
+    },
+    {
+      "id": "CRITIC-OPS-02",
+      "title": "Resíduo de superfície multiescala",
+      "tags": [
+        "surface",
+        "curvature",
+        "ripple"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.2: resíduo quadrático em 65/130/260 mm recuperou 2/2 ondulações históricas de 1,5 mm; desafio 10 TP, 2 FP, 0 FN.",
+      "limits": "Vincos intencionais podem produzir alerta; cobertura e densidade importam; não é certificação G2.",
+      "source": {
+        "pr": null,
+        "sha": "4f6697fef9c8b05ef00a65c4828ce854113685f3",
+        "path": "docs/critic-01-07-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md"
+      },
+      "reuse": "Combinar escalas físicas, cobertura e comparação direcional; preservar detector legado."
+    },
+    {
+      "id": "CRITIC-OPS-03",
+      "title": "Referência semântica de linha de caráter",
+      "tags": [
+        "crease",
+        "reference",
+        "curvature"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.3: 51 históricos (21 TP, 6 FP anteriores → 0 FP); 30 novos, 18 TP e 12 TN. Total 81/81 com contratos.",
+      "limits": "Referências do mesmo gerador, intenção fornecida, não inferida.",
+      "source": {
+        "pr": null,
+        "sha": "4f6697fef9c8b05ef00a65c4828ce854113685f3",
+        "path": "docs/critic-01-07-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md"
+      },
+      "reuse": "Comparar com alternativa autorizada; recalcular resíduos no próprio vinco, nunca mascarar região."
+    },
+    {
+      "id": "CRITIC-OPS-04",
+      "title": "Cobertura e conectividade intrínseca",
+      "tags": [
+        "geodesic",
+        "coverage",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "0.3: G3 cobertura por área 10,63/65,87/87,93% em 65/130/260 mm; controle INCONCLUSIVE.",
+      "limits": "Dijkstra por arestas, índice/conectividade compatíveis, <=6000 vértices; não é geodésica exata.",
+      "source": {
+        "pr": null,
+        "sha": "4f6697fef9c8b05ef00a65c4828ce854113685f3",
+        "path": "docs/critic-01-07-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md"
+      },
+      "reuse": "Não aprovar baixa cobertura; recuperar DV30-RES, Heat/Steiner e testar distância máxima, RMS e barreiras."
+    },
+    {
+      "id": "CRITIC-OPS-05",
+      "title": "Proteção regional complementar",
+      "tags": [
+        "regression",
+        "region",
+        "sculpt"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.2: detectada ondulação colateral com máximo amostrado 1,148 mm; 0.3 detector semântico isolado perdeu deslocamento suave de 50 mm que guarda original rejeitou.",
+      "limits": "Amostragem não prova máximo contínuo; não cobre todas as dependências.",
+      "source": {
+        "pr": null,
+        "sha": "4f6697fef9c8b05ef00a65c4828ce854113685f3",
+        "path": "docs/critic-01-07-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md"
+      },
+      "reuse": "Combinar guardas de posição, forma, material e presença; preservar regiões não autorizadas."
+    },
+    {
+      "id": "CRITIC-OPS-06",
+      "title": "Anatomia com contrato funcional",
+      "tags": [
+        "anatomy",
+        "thickness",
+        "clearance"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.4: 48 candidatos, 42 TP/381 TN/9 abstenções previstas; sondas de parede, duto, lente, freio, contato convexo.",
+      "limits": "Famílias relacionadas; parede aberta não mede espessura; raio de freio não certifica folga axial/dinâmica.",
+      "source": {
+        "pr": null,
+        "sha": "4f6697fef9c8b05ef00a65c4828ce854113685f3",
+        "path": "docs/critic-01-07-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md"
+      },
+      "reuse": "Exigir função e interfaces registradas; separar superfície aberta intencional de parede sólida; medir folgas reais."
+    },
+    {
+      "id": "CRITIC-OPS-07",
+      "title": "Folga intermediária contra plano",
+      "tags": [
+        "collision",
+        "motion",
+        "oracle"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.4: 48/48 concordâncias com oráculo analítico restrito; exemplo extremos 14,650/69,650 mm, mínimo -0,704 mm.",
+      "limits": "Rotação rígida contra semiespaço; não CCD geral. Três rótulos iniciais incorretos corrigidos com oráculo, não com limiar.",
+      "source": {
+        "pr": null,
+        "sha": "4f6697fef9c8b05ef00a65c4828ce854113685f3",
+        "path": "docs/critic-01-07-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md"
+      },
+      "reuse": "Auditar intervalo e testemunho; testar extremos intermediários; preservar rótulos e casos iniciais."
+    },
+    {
+      "id": "CRITIC-OPS-08",
+      "title": "Silhueta não convexa e inspeção regional",
+      "tags": [
+        "silhouette",
+        "reference",
+        "region"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.5: preenchimento de concavidade IoU convexo 1, máscara ~.8192–.8223; para-lama G3 100 mm perdido globalmente, região IoU .571854.",
+      "limits": "Projeção não recupera geometria oculta; referência exata é sintética.",
+      "source": {
+        "pr": null,
+        "sha": "4f6697fef9c8b05ef00a65c4828ce854113685f3",
+        "path": "docs/critic-01-07-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md"
+      },
+      "reuse": "Comparar máscaras reais e vistas reservadas, regiões isoladas e profundidade; manter anatomia."
+    },
+    {
+      "id": "CRITIC-OPS-09",
+      "title": "Calibração independente e incerteza",
+      "tags": [
+        "camera",
+        "landmarks",
+        "uncertainty"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.5: 7/7 estados de calibração; RMS reservado .399 px com ruído, ~15 px incompatível; 30/30 exato, 24/30 com incerteza de 1 px.",
+      "limits": "Seis controles válidos abstiveram; observações sintéticas; não física calibrada.",
+      "source": {
+        "pr": null,
+        "sha": "4f6697fef9c8b05ef00a65c4828ce854113685f3",
+        "path": "docs/critic-01-07-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md"
+      },
+      "reuse": "Fixar câmera pela referência, nunca pelo candidato; separar treino/validação; propagar incerteza e abster."
+    },
+    {
+      "id": "CRITIC-OPS-10",
+      "title": "Conformidade PBR e escala de textura",
+      "tags": [
+        "material",
+        "pbr",
+        "texture"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.6: 34 candidatos, 22 defeitos/12 controles; escala do cupom corrigida sem alterar limites; 18 integrais BRDF simplificadas dentro de 1.01.",
+      "limits": "Contratos explícitos; não modelos ópticos completos ou materiais físicos medidos.",
+      "source": {
+        "pr": null,
+        "sha": "4f6697fef9c8b05ef00a65c4828ce854113685f3",
+        "path": "docs/critic-01-07-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md"
+      },
+      "reuse": "Separar parâmetros, escala física UV, cores lineares, canais, aparência e prova nativa; testar iluminação adversarial."
+    },
+    {
+      "id": "CRITIC-OPS-11",
+      "title": "Importação não garante propriedades ópticas",
+      "tags": [
+        "godot",
+        "optics",
+        "pbr",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "0.6: 34/34 importações Blender/Godot; Godot 4/4 casos de verniz positivo e 4/4 de transmissão positiva perderam sinais esperados; editor reproduziu.",
+      "limits": "Caminho de importação testado, não incapacidade do motor; equivalência óptica NOT_RUN.",
+      "source": {
+        "pr": null,
+        "sha": "4f6697fef9c8b05ef00a65c4828ce854113685f3",
+        "path": "docs/critic-01-07-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md"
+      },
+      "reuse": "Bloquear promoção; verificar extensão glTF, adaptador/shader e render nativo sem aceitar perda silenciosa."
+    },
+    {
+      "id": "CRITIC-OPS-12",
+      "title": "Descritores complementares de identidade",
+      "tags": [
+        "identity",
+        "shape",
+        "normals"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.7: 70/96 primeira arquitetura (24 FP, 2 FN); combinação com normais e posição registrada 96/96 + 48/48 novos casos.",
+      "limits": "Perfis sintéticos relacionados, sem classificação autônoma; escala absoluta e reflexão não garantidas.",
+      "source": {
+        "pr": null,
+        "sha": "4f6697fef9c8b05ef00a65c4828ce854113685f3",
+        "path": "docs/critic-01-07-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md"
+      },
+      "reuse": "Comparar formas em frame registrado; usar distribuição de normais junto de D2/posição; proteger repetições funcionais."
+    },
+    {
+      "id": "CRITIC-OPS-13",
+      "title": "Contagem não estabelece semântica de detalhes",
+      "tags": [
+        "detail",
+        "identity",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "0.7: 8/16 desafios adicionais corretos; oito remoções/deslocamentos não detectados. CRITIC-DETAIL-T01, PR #12: 32/32 e 16/16 transferência, reproduzidos nesta recuperação.",
+      "limits": "Landmarks precisam de papéis e tolerâncias conhecidos; correspondência não prova função ou aparência.",
+      "source": {
+        "pr": null,
+        "sha": "4f6697fef9c8b05ef00a65c4828ce854113685f3",
+        "path": "docs/critic-01-07-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md"
+      },
+      "reuse": "Usar CRITIC-DETAIL-T01 já indexado; preservar multiplicidade e validar forma, orientação e função separadamente."
+    },
+    {
+      "id": "CRITIC-OPS-14",
+      "title": "Importação nativa e triangulação independente",
+      "tags": [
+        "blender",
+        "godot",
+        "mesh",
+        "qa"
+      ],
+      "status": "SCOPED",
+      "evidence": "0.7: 13/13 importações em cada motor com contagem igual a Python; G3 41.344 triângulos. 0.4: 49/49 Godot.",
+      "limits": "Headless, não prova UV, aparência, orientação, física, performance ou preservação de materiais.",
+      "source": {
+        "pr": null,
+        "sha": "4f6697fef9c8b05ef00a65c4828ce854113685f3",
+        "path": "docs/critic-01-07-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md"
+      },
+      "reuse": "Comparar buffers reais e atributos, não só status de importação; rerodar testes nativos quando pertinente."
+    },
+    {
+      "id": "CRITIC-OPS-15",
+      "title": "Revisão humana e aparência artificial",
+      "tags": [
+        "human",
+        "art",
+        "identity",
+        "blind"
+      ],
+      "status": "OPEN",
+      "evidence": "0.7: painel anônimo de 16 pares, CSV vazio, gabarito separado; controles sintéticos ainda parecem brinquedos.",
+      "limits": "Nenhum humano independente avaliou, ordem global não randomizada, sem corpus profissional.",
+      "source": {
+        "pr": null,
+        "sha": "4f6697fef9c8b05ef00a65c4828ce854113685f3",
+        "path": "docs/critic-01-07-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md"
+      },
+      "reuse": "Recrutar avaliação independente, usar referências autorizadas, randomizar e registrar divergência; não promover por nota subjetiva."
     }
   ]
 }
