@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 417 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 432 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -86,7 +86,7 @@ Public, versioned technical research catalog. 417 records as of 2026-12-09; this
 | G4-OPS-05 | Native multi-view critique and density accounting | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 | G4-OPS-06 | Read-only reference anatomy and provenance | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 
-Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 257; PRELIMINARY 59; INCONCLUSIVE 9; NEGATIVE_CONTROL 65; OPEN 8. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
+Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 280; PRELIMINARY 61; INCONCLUSIVE 9; NEGATIVE_CONTROL 74; OPEN 8. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
 
 ## Leonardo handoff
 DV36 / Heat FEM already has scoped reported evidence; recover its source and compare against Steiner/graph methods under identical new gates rather than renumbering or claiming the same work as new. DV26 physical calibrated reference and DV29 independent art remain open. DV37–45 are future research; no automatic promotion. Prioritize vector edits with protected anchors, self-intersection and clearance screening, detail transport in local frames, retopology, independent defect detection/repair and evidence-based selection of operators. Do not construct a full vehicle without authorization.
@@ -516,3 +516,19 @@ DV40–42 scoped synthetic experiments; arbitrary retopology, broad/semantic def
 | GE-OPS-35 | Equal-mode character guidance on protected Gregory/CAD bases | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5b15d1090f16a69965c33558d6548e5bb43c05d2/docs/ge03g-boundary-feasibility-artistic-reconstruction.md) |
 | GE-OPS-36 | Nested guide-ring sampling tradeoff | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5b15d1090f16a69965c33558d6548e5bb43c05d2/docs/ge03g-boundary-feasibility-artistic-reconstruction.md) |
 | GE-OPS-37 | Character guide digital transfer with negative control | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5b15d1090f16a69965c33558d6548e5bb43c05d2/docs/ge03g-boundary-feasibility-artistic-reconstruction.md) |
+
+
+## VISION 0.2.8
+[Source, protocols and limitations](../../docs/vision-028-distribution-certified-skills.md). Nine additional cards.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| VISION-SELECTIVE-028 | Scene-selective conformal calibration | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/cc40bfdeeb1d931838bea6c40d017e6b82f26605/docs/vision-028-distribution-certified-skills.md) |
+| VISION-OOD-INVISIBLE-028 | Residual-invisible bias | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/cc40bfdeeb1d931838bea6c40d017e6b82f26605/docs/vision-028-distribution-certified-skills.md) |
+| VISION-SPATIAL-METAL-028 | Spatial metallic and coat fields | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/cc40bfdeeb1d931838bea6c40d017e6b82f26605/docs/vision-028-distribution-certified-skills.md) |
+| VISION-AUX-LIGHT-028 | Auxiliary geometric observations and directed light acquisition | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/cc40bfdeeb1d931838bea6c40d017e6b82f26605/docs/vision-028-distribution-certified-skills.md) |
+| VISION-AUX-SELECT-028 | Internal strategy selection still incomplete | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/cc40bfdeeb1d931838bea6c40d017e6b82f26605/docs/vision-028-distribution-certified-skills.md) |
+| VISION-ACTIVE-CHART-028 | Acquisition in registered chart | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/cc40bfdeeb1d931838bea6c40d017e6b82f26605/docs/vision-028-distribution-certified-skills.md) |
+| VISION-THB-028 | Two-level THB basis and fit counterexample | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/cc40bfdeeb1d931838bea6c40d017e6b82f26605/docs/vision-028-distribution-certified-skills.md) |
+| VISION-RATIONAL-CERT-028 | Exact rational chart certificate and G2 split | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/cc40bfdeeb1d931838bea6c40d017e6b82f26605/docs/vision-028-distribution-certified-skills.md) |
+| VISION-NATIVE-PL-CERT-028 | Exact stored native mesh certificate | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/cc40bfdeeb1d931838bea6c40d017e6b82f26605/docs/vision-028-distribution-certified-skills.md) |
