@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "2cd0527a6006b5b4e0921915eeab6675b4762578",
+  "snapshot": "9d29ce5fba9c05ff3abef88c89a4b52bb8f75460",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun."
   },
   "counts": {
-    "SCOPED": 165,
+    "SCOPED": 170,
     "PRELIMINARY": 45,
-    "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 30,
+    "INCONCLUSIVE": 8,
+    "NEGATIVE_CONTROL": 31,
     "OPEN": 8
   },
   "records": [
@@ -4887,6 +4887,146 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/860627f98451c80557cfcee62159b18f5fa26da9/docs/g4-readiness-native-revalidation.md"
       },
       "reuse": "Recover native report; match domain and units, preserve original failed controls, validate anew. No automatic production promotion."
+    },
+    {
+      "id": "VISION-GGX-025",
+      "title": "Controlled GGX inverse normal estimation",
+      "tags": [
+        "vision",
+        "brdf",
+        "normals",
+        "reflection"
+      ],
+      "status": "SCOPED",
+      "evidence": "P34/P39: independent scalar oracle of same effective two-lobe family; 18 fit + 6 held lights. Initial single start held error 28.717% FAIL, multistart 1.606%, median 0.03367 deg, P95 0.09625 deg. Fresh 24 normals same family seed 2506: median 0.04459 deg, held 1.280%, 2/2.",
+      "limits": "Known light/view and lobe widths; effective weights, not complete energy-conserving multilayer BSDF or physical material fit.",
+      "source": {
+        "pr": 4,
+        "sha": "9d29ce5fba9c05ff3abef88c89a4b52bb8f75460",
+        "path": "docs/vision-025-reflective-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9d29ce5fba9c05ff3abef88c89a4b52bb8f75460/docs/vision-025-reflective-skills.md"
+      },
+      "reuse": "Select multistart by training residual, not reserved lights; compare tail errors, held radiometry and coverage; keep first failure."
+    },
+    {
+      "id": "VISION-COAT-FREE",
+      "title": "Free material inverse-rendering counterexample",
+      "tags": [
+        "vision",
+        "brdf",
+        "reflection",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "P34/P35: first native Principled coupon, free two-lobe amplitudes: median 1.290 deg but held relative RMSE 59.328%, FAIL 15% gate. New coupon free coat 1.238 deg and 61.127%; calibrated widths with free amplitudes 1.185 deg and 52.203%.",
+      "limits": "Accurate orientation does not establish accurate reflection; narrow lobes and ambiguity.",
+      "source": {
+        "pr": 4,
+        "sha": "9d29ce5fba9c05ff3abef88c89a4b52bb8f75460",
+        "path": "docs/vision-025-reflective-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9d29ce5fba9c05ff3abef88c89a4b52bb8f75460/docs/vision-025-reflective-skills.md"
+      },
+      "reuse": "Never approve BRDF by median normal angle alone. Require radiometric reserved test and preserve negative controls."
+    },
+    {
+      "id": "VISION-COAT-CAL",
+      "title": "Shared material calibration across coupons",
+      "tags": [
+        "vision",
+        "brdf",
+        "clearcoat",
+        "normals"
+      ],
+      "status": "SCOPED",
+      "evidence": "P35: 49 points on known coupon, 18 training lights; effective widths and amplitudes globally fit, train relative RMSE 0.494%. New original geometry, same native material and lights: 49 points; median 0.01251 deg, held 12.399%, 100% coverage; both original gates pass. Legacy 0.2.4 robust median 18.2766 deg, held 92.7218%.",
+      "limits": "Additional prior material information; P95 5.6832 deg and 5/49 points >5 deg; free amplitudes better tail angles. Not general inverse rendering or actual paint.",
+      "source": {
+        "pr": 4,
+        "sha": "9d29ce5fba9c05ff3abef88c89a4b52bb8f75460",
+        "path": "docs/vision-025-reflective-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9d29ce5fba9c05ff3abef88c89a4b52bb8f75460/docs/vision-025-reflective-skills.md"
+      },
+      "reuse": "Calibrate homogeneous material separately, then solve normals only without oracle normals on new geometry. Audit tails and report information budgets."
+    },
+    {
+      "id": "VISION-DEPTH-JOINT",
+      "title": "Anchored joint integration of normals and depth",
+      "tags": [
+        "vision",
+        "depth",
+        "normals",
+        "reconstruction"
+      ],
+      "status": "SCOPED",
+      "evidence": "P36: noisy synthetic sinusoidal cross-term graph; 1705 points depth RMSE 2.96587 to 0.15294 mm. Components without anchor and gaps remain NaN. Perspective log-depth integration plane unit test passed.",
+      "limits": "Noise controlled, not calibrated confidence; chart regularity, known camera and normal orientation required.",
+      "source": {
+        "pr": 4,
+        "sha": "9d29ce5fba9c05ff3abef88c89a4b52bb8f75460",
+        "path": "docs/vision-025-reflective-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9d29ce5fba9c05ff3abef88c89a4b52bb8f75460/docs/vision-025-reflective-skills.md"
+      },
+      "reuse": "Integrate gradients with metric anchors and uncertainty weights; for pinhole use log optical depth and n dot ray; never bridge missing regions."
+    },
+    {
+      "id": "VISION-DEPTH-REAL",
+      "title": "Same-source stereo regularization",
+      "tags": [
+        "vision",
+        "stereo",
+        "depth",
+        "uncertainty"
+      ],
+      "status": "INCONCLUSIVE",
+      "evidence": "P36: known Middlebury Motorcycle crop, 17837 common pixels; SGBM depth MAE 14.9027 to 14.6963 mm; coverage 94.10% to 85.30%.",
+      "limits": "Normals derived from same disparity, not independent sensor fusion; one crop, no dominance.",
+      "source": {
+        "pr": 4,
+        "sha": "9d29ce5fba9c05ff3abef88c89a4b52bb8f75460",
+        "path": "docs/vision-025-reflective-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9d29ce5fba9c05ff3abef88c89a4b52bb8f75460/docs/vision-025-reflective-skills.md"
+      },
+      "reuse": "Compare common and fixed reference support, preserve baseline; no automotive accuracy claim."
+    },
+    {
+      "id": "VISION-PATCH-C2",
+      "title": "Shared boundary jets for metric height patches",
+      "tags": [
+        "vision",
+        "surfaces",
+        "seams",
+        "curvature"
+      ],
+      "status": "SCOPED",
+      "evidence": "P37: 200 equal noisy samples, two quartic graph patches; independent 30 vs shared 18 free parameters. Held RMSE 0.15608 to 0.12010 mm; independent G0 0.91180 mm, G1 1.76405 deg, G2 world tensor gap 0.98989 m^-1; shared 0 mm, 1.48e-6 deg, 0 m^-1, 4/4 vs 1/4.",
+      "limits": "Max height error slightly worse 0.61341 to 0.62320 mm; shared registered graph only, not arbitrary parametric G2, trim, tessellation or Class-A.",
+      "source": {
+        "pr": 4,
+        "sha": "9d29ce5fba9c05ff3abef88c89a4b52bb8f75460",
+        "path": "docs/vision-025-reflective-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9d29ce5fba9c05ff3abef88c89a4b52bb8f75460/docs/vision-025-reflective-skills.md"
+      },
+      "reuse": "Match jets in common metric chart, audit interior/max error and native geometry separately, preserve DV28-XYZ-T01 counterexample."
+    },
+    {
+      "id": "VISION-HULL-PINHOLE",
+      "title": "Perspective visual hull with unknown regions",
+      "tags": [
+        "vision",
+        "camera",
+        "multiview",
+        "reconstruction"
+      ],
+      "status": "SCOPED",
+      "evidence": "P38: analytic ray/ellipsoid masks, 65^3 center samples, 1px dilation; IoU 79.26/86.68/89.74% at 3/6/12 views; zero sampled FN, 1863 cavity samples retained.",
+      "limits": "Center sample result, not certified voxel volumes; no cavity recovery, real mask noise or automotive benchmark.",
+      "source": {
+        "pr": 4,
+        "sha": "9d29ce5fba9c05ff3abef88c89a4b52bb8f75460",
+        "path": "docs/vision-025-reflective-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9d29ce5fba9c05ff3abef88c89a4b52bb8f75460/docs/vision-025-reflective-skills.md"
+      },
+      "reuse": "Carve only confirmed projected background; outside FOV and unknown preserve possibilities; evaluate false positives and cavities."
     }
   ]
 }

@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 255 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 262 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -86,7 +86,7 @@ Public, versioned technical research catalog. 255 records as of 2026-12-09; this
 | G4-OPS-05 | Native multi-view critique and density accounting | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 | G4-OPS-06 | Read-only reference anatomy and provenance | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 
-Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 147; PRELIMINARY 45; INCONCLUSIVE 7; NEGATIVE_CONTROL 27; OPEN 7. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
+Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 170; PRELIMINARY 45; INCONCLUSIVE 8; NEGATIVE_CONTROL 31; OPEN 8. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
 
 ## Leonardo handoff
 DV36 / Heat FEM already has scoped reported evidence; recover its source and compare against Steiner/graph methods under identical new gates rather than renumbering or claiming the same work as new. DV26 physical calibrated reference and DV29 independent art remain open. DV37–45 are future research; no automatic promotion. Prioritize vector edits with protected anchors, self-intersection and clearance screening, detail transport in local frames, retopology, independent defect detection/repair and evidence-based selection of operators. Do not construct a full vehicle without authorization.
@@ -270,3 +270,17 @@ Full DV38, DV40–45 and DV26/DV29 remain open. DV36 is earlier scoped evidence,
 | G4-R05 | Read-only native reference density audit | SCOPED |
 
 [Pinned aggregate evidence](https://github.com/Jugadru/APEX-Evolution/blob/860627f98451c80557cfcee62159b18f5fa26da9/docs/g4-readiness-native-revalidation.md). Current total 255: 165 SCOPED, 45 PRELIMINARY, 7 INCONCLUSIVE, 30 NEGATIVE_CONTROL, 8 OPEN. Original G4-OPS parent cards and unresolved gates preserved.
+
+
+## VISION 0.2.5
+[Source evidence and protocols](../../docs/vision-025-reflective-skills.md). Seven new scoped and negative/inconclusive cards; all old gates preserved.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| VISION-GGX-025 | Controlled GGX inverse normal estimation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9d29ce5fba9c05ff3abef88c89a4b52bb8f75460/docs/vision-025-reflective-skills.md) |
+| VISION-COAT-FREE | Free material inverse-rendering counterexample | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9d29ce5fba9c05ff3abef88c89a4b52bb8f75460/docs/vision-025-reflective-skills.md) |
+| VISION-COAT-CAL | Shared material calibration across coupons | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9d29ce5fba9c05ff3abef88c89a4b52bb8f75460/docs/vision-025-reflective-skills.md) |
+| VISION-DEPTH-JOINT | Anchored joint integration of normals and depth | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9d29ce5fba9c05ff3abef88c89a4b52bb8f75460/docs/vision-025-reflective-skills.md) |
+| VISION-DEPTH-REAL | Same-source stereo regularization | INCONCLUSIVE | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9d29ce5fba9c05ff3abef88c89a4b52bb8f75460/docs/vision-025-reflective-skills.md) |
+| VISION-PATCH-C2 | Shared boundary jets for metric height patches | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9d29ce5fba9c05ff3abef88c89a4b52bb8f75460/docs/vision-025-reflective-skills.md) |
+| VISION-HULL-PINHOLE | Perspective visual hull with unknown regions | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9d29ce5fba9c05ff3abef88c89a4b52bb8f75460/docs/vision-025-reflective-skills.md) |
