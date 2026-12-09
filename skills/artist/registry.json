@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded."
   },
   "counts": {
-    "SCOPED": 195,
+    "SCOPED": 198,
     "PRELIMINARY": 48,
     "INCONCLUSIVE": 8,
-    "NEGATIVE_CONTROL": 45,
+    "NEGATIVE_CONTROL": 46,
     "OPEN": 8
   },
   "records": [
@@ -5853,6 +5853,83 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/ae10f980939454e577ae5b4021889db907b5b4ce/docs/forge-rev4-curvature-skills.md"
       },
       "reuse": "Manter fonte e controles; comparar métodos locais conformantes em vez de só remover linhas inteiras; investigar empates de nearest-face com oráculo independente e validar antes de promover."
+    },
+    {
+      "id": "DV38-CCD-LINEAR",
+      "title": "Exact interval separation for linear triangle paths",
+      "tags": [
+        "sculpt",
+        "collision",
+        "clearance",
+        "ccd"
+      ],
+      "status": "SCOPED",
+      "evidence": "85/85 expected classifications on controlled fixtures: 39 full certificates, 41 nonempty partial, 5 no-motion rejections; 3010 um nonincident clearance, exact integer signs. 60 parallel analytic cases 0 observed false accepts/rejects.",
+      "limits": "Encoded micrometre positions, fixed topology, linear trajectories, small fixtures, conservative blocking. Not production-scale collision optimization, solid containment or nonlinear/native float replay.",
+      "source": {
+        "pr": 4,
+        "sha": "10980611d8bdfe22d14edac8f5886d2f3fb75d3a",
+        "path": "docs/leonardo-dv38-ccd-linear.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/10980611d8bdfe22d14edac8f5886d2f3fb75d3a/docs/leonardo-dv38-ccd-linear.md"
+      },
+      "reuse": "Read frozen protocol, counterexamples and input contract. Use only compatible domains, preserve existing gates, independently validate actual target. No production promotion."
+    },
+    {
+      "id": "DV38-ADJACENCY",
+      "title": "Continuous shared-simplex and area certificates",
+      "tags": [
+        "collision",
+        "topology",
+        "ccd"
+      ],
+      "status": "SCOPED",
+      "evidence": "Strict separating signs for shared vertex and moving edge plane; two overlap controls without area collapse blocked, safe hinge/grid accepted. Quadratic Bernstein area gate.",
+      "limits": "Permits intentional shared simplex only; not a complete manifold or solid validator; conservative margin on nonincident faces.",
+      "source": {
+        "pr": 4,
+        "sha": "10980611d8bdfe22d14edac8f5886d2f3fb75d3a",
+        "path": "docs/leonardo-dv38-ccd-linear.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/10980611d8bdfe22d14edac8f5886d2f3fb75d3a/docs/leonardo-dv38-ccd-linear.md"
+      },
+      "reuse": "Read frozen protocol, counterexamples and input contract. Use only compatible domains, preserve existing gates, independently validate actual target. No production promotion."
+    },
+    {
+      "id": "DV38-PROOF",
+      "title": "Independent exact rational witness verification",
+      "tags": [
+        "collision",
+        "verification",
+        "ccd"
+      ],
+      "status": "SCOPED",
+      "evidence": "80 nonempty certificates independently checked; four tampered controls rejected. Generator and verifier source blobs match tested local files.",
+      "limits": "Checks submitted certificates, not completeness of rejection decisions; zero prefix authorizes no motion; does not validate float export.",
+      "source": {
+        "pr": 4,
+        "sha": "10980611d8bdfe22d14edac8f5886d2f3fb75d3a",
+        "path": "docs/leonardo-dv38-ccd-linear.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/10980611d8bdfe22d14edac8f5886d2f3fb75d3a/docs/leonardo-dv38-ccd-linear.md"
+      },
+      "reuse": "Read frozen protocol, counterexamples and input contract. Use only compatible domains, preserve existing gates, independently validate actual target. No production promotion."
+    },
+    {
+      "id": "DV38-BVH-COPLANAR",
+      "title": "Coplanar BVH false-negative control",
+      "tags": [
+        "collision",
+        "critic",
+        "bvh"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Blender BVH nonadjacent overlap screen returned zero pairs on explicit coincident triangles; curved crossing control returned four.",
+      "limits": "Specific native diagnostic, not a general ranking of BVH implementations. Do not substitute endpoint sampling or BVH screen for continuous certificate.",
+      "source": {
+        "pr": 4,
+        "sha": "10980611d8bdfe22d14edac8f5886d2f3fb75d3a",
+        "path": "docs/leonardo-dv38-ccd-linear.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/10980611d8bdfe22d14edac8f5886d2f3fb75d3a/docs/leonardo-dv38-ccd-linear.md"
+      },
+      "reuse": "Read frozen protocol, counterexamples and input contract. Use only compatible domains, preserve existing gates, independently validate actual target. No production promotion."
     }
   ]
 }
