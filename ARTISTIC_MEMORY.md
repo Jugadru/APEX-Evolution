@@ -126,3 +126,7 @@ Local checkpoint contains scripts and failed run. Reproduce with python experime
 - Confirmed in a synthetic experiment: vector-valued quintic Hermite bridges matched position, first and second derivative boundary jets in two 3D fixtures, with second-derivative residual <= 2.746e-10 and sampled regularity gates passing. Cubic bridges using only position/tangent failed the second-derivative gate; not an equal-information ranking.
 - Counterexample: a third quintic matched jets (second residual 1.740e-10) but minimum sampled Jacobian 0.000758 m²/parameter² and longitudinal derivative -0.373 m/parameter failed frozen gates. Boundary continuity alone is insufficient; audit the interior and neighboring interfaces. Directional monotonicity is fixture-specific, not universal.
 - [Reproduction, criteria and observed results](docs/dv28-xyz-transfer-01.md). Three assertion groups passed; six candidates evaluated, two passed. No native tests, no new vehicle geometry, no Class-A or DV26/DV29 claim. G7.4 MP4-27 remains unchanged. Preserve the counterexample. No weights changed.
+
+
+## CRITIC-DETAIL-T01 — semantic detail correspondence
+- [Scoped experiment and reproduction](docs/critic-detail-correspondence-t01.md): one-to-one thresholded matching 32/32 synthetic point cases and 16/16 local CRITIC 0.7 transfer checks. Count and nearest coverage can miss defects; preserve reference multiplicity and fixed semantic coordinates. No autonomous recognition or aesthetic certification. DV26/DV29 and CRITIC promotion gates remain open. No weight changes.
