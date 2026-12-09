@@ -21,11 +21,14 @@ jobs:
         run: |
           set -euo pipefail
           sudo apt-get update -qq
-          sudo apt-get install -y libeigen3-dev libspdlog-dev
+          sudo apt-get install -y libeigen3-dev
           git clone --no-checkout https://github.com/Continuous-Collision-Detection/Tight-Inclusion.git "$RUNNER_TEMP/tight"
           git -C "$RUNNER_TEMP/tight" checkout --detach ad973f2f7c8c1eedede754cd8b57e474fbed6d20
           git -C "$RUNNER_TEMP/tight" rev-parse HEAD
-          cmake -S experiments/leonardo_dv38/external -B "$RUNNER_TEMP/build" -DTIGHT_SOURCE="$RUNNER_TEMP/tight" -DCMAKE_BUILD_TYPE=Release
+          git clone --no-checkout https://github.com/gabime/spdlog.git "$RUNNER_TEMP/spdlog"
+          git -C "$RUNNER_TEMP/spdlog" checkout --detach ad0e89cbfb4d0c1ce4d097e134eb7be67baebb36
+          git -C "$RUNNER_TEMP/spdlog" rev-parse HEAD
+          cmake -S experiments/leonardo_dv38/external -B "$RUNNER_TEMP/build" -DTIGHT_SOURCE="$RUNNER_TEMP/tight" -DSPDLOG_SOURCE="$RUNNER_TEMP/spdlog" -DCMAKE_BUILD_TYPE=Release
           cmake --build "$RUNNER_TEMP/build" -j 2
       - name: Compare identical analytic parallel trajectories
         shell: bash
