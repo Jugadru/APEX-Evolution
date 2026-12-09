@@ -1,0 +1,94 @@
+{
+  "base": "4f1d05ec21ab0916a9b6a64fafca90c3296c2f1b",
+  "artistic_memory": "3b247c8c97a051ef37169f715549a859bdd93780",
+  "tests": {
+    "prior": 41,
+    "new": 7,
+    "passed": 48
+  },
+  "certificate": {
+    "reference": 8.149946581760389,
+    "uncertainty": 2.304e-45,
+    "pi_bound": 5.82097496253517e-51,
+    "lower": 4.5499465817603895,
+    "limit": 0.003
+  },
+  "historical_narrow": {
+    "prior_dense": 0.0895776243092119,
+    "multistart_same_budget_dense": 0.09111505784513041,
+    "acquired_dense": 5.551115123125783e-16,
+    "raw_observations": 672,
+    "pass_native": true
+  },
+  "noisy": {
+    "distribution": "iid normal sigma .001 plus 1% signed .02 outliers; new noise draws, not previous realization",
+    "at4096": {
+      "historical_math": 3,
+      "historical_native": 2,
+      "historical_total": 3,
+      "fresh_math": 4,
+      "fresh_native": 2,
+      "fresh_total": 4
+    },
+    "at16384": {
+      "historical_native": 3,
+      "historical_total": 3,
+      "all_math": 6,
+      "all_native": 6,
+      "total": 7,
+      "linear_native": 5,
+      "union_retrospective": 7,
+      "bias_pass": 0,
+      "bias_total": 7,
+      "raw_per_task": 3489792
+    }
+  },
+  "fresh": {
+    "seed": 2501109582,
+    "height_math": 5,
+    "height_native": 3,
+    "height_total": 6,
+    "baseline_native": 0,
+    "narrow_dense_both": 2,
+    "narrow_native": 1,
+    "narrow_reference_coarse_c2": 0.003204927500945587,
+    "narrow_candidate_coarse_c2": 0.0032049381590937287,
+    "xyz": 3,
+    "xyz_total": 3,
+    "xyz_baseline": 0
+  },
+  "budget_seed": 3550720196,
+  "thb": {
+    "levels": 2,
+    "columns": 58,
+    "rank": 58,
+    "full_fine": 121,
+    "partition_error": 3.3306690738754696e-16,
+    "derivative_partition": 7.105427357601002e-14,
+    "fit_pass": 0,
+    "fit_total": 5
+  },
+  "native": {
+    "models": 60,
+    "renders": 180,
+    "rays": 1152000,
+    "seconds": 26.035643076999804,
+    "version": "5.3.0 Release Candidate",
+    "build": "f78a5e153839"
+  },
+  "source_blob_sha": {
+    "robust/bench.py": "6dbbb7cefe744fb445e872c91aa79f802650d083",
+    "robust/model.py": "bb46bbd7073313a115681bfc1118f2b64d7bd384",
+    "robust/noise_budget.py": "a616bfe3e79c5fbb36483270ca1ed2151a48bcfb",
+    "robust/thb.py": "b7c6046154de5461db118a60dcb42daf13d58228",
+    "robust/xyz.py": "a2cb46bb1ec5ee7c9c89064064c93f601206a991",
+    "test_robust.py": "cda203203ce6ffc3e8e1b92252ffc2188db709d7"
+  },
+  "memory_sha256": {
+    "discovery": "024417b0c806c15e7736709542c1f35bff5d0db3ae0db2b58cfc57f97253e6d8",
+    "academy": "c4f2af2b6a5b2f97fc4aaceea076b6777f23734aa1446b9ce15680ebedbf398b"
+  },
+  "raw_summary_sha256": "8092c04be0782fc3e152dba85e0dd2e5af58aa0741741907501fa32b83faa27b",
+  "archive_sha256": "ea814c82a98d69799e366dd0a446e27a6203e38ac35eaa191d309e784f93c9a4",
+  "status": "BLOCKED"
+}
