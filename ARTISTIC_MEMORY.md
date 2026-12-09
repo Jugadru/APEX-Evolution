@@ -218,3 +218,7 @@ Complemento a DV30 e DV30-DIR. [Experimento, critérios e reprodução](docs/dv3
 
 ## Leonardo DV38 — continuous exact certificate (2026-12-09)
 [Protocol, results, proof and portable code](docs/leonardo-dv38-ccd-linear.md). 85/85 expected controlled classifications, 39 full and 41 nonempty partial certificates independently checked, 5 no-motion rejections. 12/12 new and 61/61 historical artifact checks, 67/67 native snapshot imports per engine. Exact linear encoded geometry only; full production DV38 remains open. Preserve DV38-PLANE and the coplanar BVH false-negative control. No new numbered phase, no merge.
+
+
+## GE03E Boundary-Driven Surface Intelligence — GE-OPS-17–24
+[Eight new operational cards](docs/ge03e-boundary-driven-skills.md): 100/100 Python, 87/87 native Blender geometry checks (historical reruns included); ten scoped mesh certificates incl. rounding/native readback; independent edge-ribbon blend fails near corners 3/6, Gregory bicubic G2 and native OCCT G2 failures preserved. Exact positive-weight separation is scoped, general intersection remains open. Anisotropic guides repaired sampled tessellation on two digital charts but did not prove artistic fidelity. Recover original checkpoint and gates; GE04/full vehicle blocked, DV26/DV29 open. No weights or assets published.

@@ -127,3 +127,7 @@ Before curved trimming, G2 bridge construction, high-frequency acquisition or Go
 
 ## FORGE REV4 — curvature before adaptive reduction
 Consult [FORGE-15–17](docs/forge-rev4-curvature-skills.md): check chart conditioning, analytic regularity, physical-frame tensor and actual geometry separately. Do not treat curvature-weighted density, low displacement or zero intersection as sufficient to pass normal/visual gates. Coarsen conforming flat regions only after verifying attributes and shared boundaries; investigate nearest-face ties without lowering gates. Preserve the 37 negative candidates and original REV3 baseline; no artistic or production certification.
+
+
+## GE03E boundary-driven transfer
+Recover [GE-OPS-17–24](docs/ge03e-boundary-driven-skills.md) via registry. Choose compatible boundary jets before internal spline editing; inspect corner curvature independent of edge G2. Bicubic Gregory and OCCT filling validity do not guarantee G2. Verify interval separation and actual vertex quantization separately; inconclusive is not safe. Fit inverse baseline before evolutionary refinements; protect outer control rings, use anisotropic bounded guides for narrow charts, freeze before fresh evaluation. Revalidate; no production or independent-art approval.

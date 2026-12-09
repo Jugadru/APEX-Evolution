@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "ae10f980939454e577ae5b4021889db907b5b4ce",
+  "snapshot": "90ff8678440e28da1bb92923616c5fb2c2d5b461",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded."
   },
   "counts": {
-    "SCOPED": 198,
-    "PRELIMINARY": 48,
+    "SCOPED": 202,
+    "PRELIMINARY": 49,
     "INCONCLUSIVE": 8,
-    "NEGATIVE_CONTROL": 46,
+    "NEGATIVE_CONTROL": 49,
     "OPEN": 8
   },
   "records": [
@@ -5930,6 +5930,167 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/10980611d8bdfe22d14edac8f5886d2f3fb75d3a/docs/leonardo-dv38-ccd-linear.md"
       },
       "reuse": "Read frozen protocol, counterexamples and input contract. Use only compatible domains, preserve existing gates, independently validate actual target. No production promotion."
+    },
+    {
+      "id": "GE-OPS-17",
+      "title": "Boundary jets and compact spline guidance",
+      "tags": [
+        "boundary",
+        "g2",
+        "spline",
+        "sculpting"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03E: 24/24 compatible fits across 3–8 sides, 12/12 incompatible second-jet fixtures rejected; max G2 1.10e-15. Six guide supports proved strictly internal by rational halfspace checks.",
+      "limits": "Local graph charts; synthetic compatible ribbons, same-family target, 15 versus 21 controls. Not arbitrary independent 3D networks or canonical guided rings.",
+      "source": {
+        "pr": 4,
+        "sha": "90ff8678440e28da1bb92923616c5fb2c2d5b461",
+        "path": "docs/ge03e-boundary-driven-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/90ff8678440e28da1bb92923616c5fb2c2d5b461/docs/ge03e-boundary-driven-skills.md"
+      },
+      "reuse": "Recover boundary jets before fitting interior; constrain support of C2 corrections; test incompatible input and actual world-space shape operator. boundary.py, interval.py."
+    },
+    {
+      "id": "GE-OPS-18",
+      "title": "Transfinite ribbons and corner fairness",
+      "tags": [
+        "transfinite",
+        "g2",
+        "corner",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "GE03E: six convex polygons with distinct edge profiles and compatible corner jets; 6/6 sampled edge G2; 3/6 near-corner gate, valence 6–8 fail at fixed r=1e-4 (max .046689 vs .005).",
+      "limits": "Ideal rational blend C2 argument is scoped to compatible jets; finite denominator, arbitrary boundaries and conservative tessellation not certified. No human art review.",
+      "source": {
+        "pr": 4,
+        "sha": "90ff8678440e28da1bb92923616c5fb2c2d5b461",
+        "path": "docs/ge03e-boundary-driven-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/90ff8678440e28da1bb92923616c5fb2c2d5b461/docs/ge03e-boundary-driven-skills.md"
+      },
+      "reuse": "Do not infer fair reflections from G2 seams; audit curvature near vertices, not merely the seam, and retain failed cases. transfinite.py."
+    },
+    {
+      "id": "GE-OPS-19",
+      "title": "Bicubic Gregory evaluator and G2 counterexample",
+      "tags": [
+        "gregory",
+        "g1",
+        "g2",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "GE03E: 20-control rational bicubic evaluator reduces to Bézier within 1.388e-17; split controls preserve G0/G1 but G2 .565917 versus .005 at h/2.",
+      "limits": "Finite differences away from corners; no biquintic Gregory G2 or canonical guided-ring implementation.",
+      "source": {
+        "pr": 4,
+        "sha": "90ff8678440e28da1bb92923616c5fb2c2d5b461",
+        "path": "docs/ge03e-boundary-driven-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/90ff8678440e28da1bb92923616c5fb2c2d5b461/docs/ge03e-boundary-driven-skills.md"
+      },
+      "reuse": "Use Gregory bicubic only after intended continuity verified; separate G1 and G2 and test two step sizes/analytic jets. gregory.py."
+    },
+    {
+      "id": "GE-OPS-20",
+      "title": "OCCT filling validity is not curvature continuity",
+      "tags": [
+        "occt",
+        "brep",
+        "filling",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "GE03E OCP 7.9.3.1: 6 nominal G2 requests fail with continuity exception; order-2 retry valid B-rep yet G0 .000575439, G1 1.07510°, G2 2.18273; six C0 quadratic controls pass sampled gates.",
+      "limits": "Version-specific API/order behavior; supporting-surface projection not full edge correspondence. C0 controls do not prove general G2.",
+      "source": {
+        "pr": 4,
+        "sha": "90ff8678440e28da1bb92923616c5fb2c2d5b461",
+        "path": "docs/ge03e-boundary-driven-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/90ff8678440e28da1bb92923616c5fb2c2d5b461/docs/ge03e-boundary-driven-skills.md"
+      },
+      "reuse": "Keep kernel exceptions, validate independent position, normals and shape operator on real boundaries. No tolerance relaxation or promotion. cad_e.py."
+    },
+    {
+      "id": "GE-OPS-21",
+      "title": "Exact positive-weight rational surface separation",
+      "tags": [
+        "rational",
+        "intersection",
+        "interval",
+        "certificate"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03E: exact homogeneous Fraction subdivision gives separation after 651 pairs, exact contact witness at origin, near case inconclusive at 3000 pairs; OCCT reports 0/1/0 lines.",
+      "limits": "Sufficient disjoint hull proof, exact point witness only, not complete root isolation or universal intersection detection. Positive weights required.",
+      "source": {
+        "pr": 4,
+        "sha": "90ff8678440e28da1bb92923616c5fb2c2d5b461",
+        "path": "docs/ge03e-boundary-driven-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/90ff8678440e28da1bb92923616c5fb2c2d5b461/docs/ge03e-boundary-driven-skills.md"
+      },
+      "reuse": "Use positive homogeneous control hulls, finite subdivision budget and explicit unresolved boxes; zero native curves is not proof. rational_intersection.py."
+    },
+    {
+      "id": "GE-OPS-22",
+      "title": "Tessellation with outward-rounded vertex error",
+      "tags": [
+        "tessellation",
+        "interval",
+        "rounding",
+        "certificate",
+        "blender"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03E: six guided and four Bézier CAD meshes, 448494 triangles; combined ideal interpolation + outward-rounded binary64 vertex error + float32 quantization <=.000998749885216, threshold .001. Native readback within bounds.",
+      "limits": "Restricted graph and polynomial tensor charts; ideal parameter grid; no certificate for normals, arbitrary trims, rational transfinite singular denominators or all kernel operations.",
+      "source": {
+        "pr": 4,
+        "sha": "90ff8678440e28da1bb92923616c5fb2c2d5b461",
+        "path": "docs/ge03e-boundary-driven-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/90ff8678440e28da1bb92923616c5fb2c2d5b461/docs/ge03e-boundary-driven-skills.md"
+      },
+      "reuse": "Reserve quantization headroom; compute exact Hessian/edge bounds, evaluate ideal vertices by outward interval arithmetic, read back actual native coordinates. boundary.py, interval.py, rounding_audit.py, cad_genomes.py."
+    },
+    {
+      "id": "GE-OPS-23",
+      "title": "Evolving CAD interior modes with fixed two-jets",
+      "tags": [
+        "cad",
+        "g2",
+        "evolution",
+        "negative"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03E: 32 searches, 2304 candidates, 784 Pareto numerically validated; 38 rejected. Four selected native degree-8 CAD surfaces, max G2 2.611e-13, certified meshes. Direct fit best 32/32.",
+      "limits": "6 modes, same-family synthetic targets, topology fixed; no superiority of evolutionary operators, generic B-rep genotype or arbitrary boundary solver. Initial failed adapter call preserved.",
+      "source": {
+        "pr": 4,
+        "sha": "90ff8678440e28da1bb92923616c5fb2c2d5b461",
+        "path": "docs/ge03e-boundary-driven-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/90ff8678440e28da1bb92923616c5fb2c2d5b461/docs/ge03e-boundary-driven-skills.md"
+      },
+      "reuse": "Protect three outer Bézier control rings; evolve interior coefficients with displacement limits. Compare direct inverse fit and matched initial population, retain fairness/fidelity trade-off. evolution_e.py, cad_genomes.py."
+    },
+    {
+      "id": "GE-OPS-24",
+      "title": "Anisotropic regularized guides for narrow panels",
+      "tags": [
+        "reconstruction",
+        "reflection",
+        "spline",
+        "reference"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "GE03E: two licensed digital lateral charts; original isotropic guides failed mesh gate, revised 21-parameter anisotropic bounded regularized fit 2/2 passes fresh 2000 reserved points per region. 36-control B-spline lower position/reflection error; reflection ring persists.",
+      "limits": "Same known digital sources, fresh observations only; not blind new vehicles, calibrated industrial references or independent art approval. No data or derivative geometry public.",
+      "source": {
+        "pr": 4,
+        "sha": "90ff8678440e28da1bb92923616c5fb2c2d5b461",
+        "path": "docs/ge03e-boundary-driven-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/90ff8678440e28da1bb92923616c5fb2c2d5b461/docs/ge03e-boundary-driven-skills.md"
+      },
+      "reuse": "Match support to chart aspect ratio, bound coefficients, use train-only CV; freeze parameters before fresh observations, retain original failures. reference_regularized.py, reference_evaluate.py."
     }
   ]
 }

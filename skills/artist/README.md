@@ -341,3 +341,18 @@ Recover [AM-038–044](../../docs/memory-14-rev3-geometry-skills.md) for anisotr
 | DV38-BVH-COPLANAR | Coplanar BVH false-negative control | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/10980611d8bdfe22d14edac8f5886d2f3fb75d3a/docs/leonardo-dv38-ccd-linear.md) |
 
 DV38 linear encoded-surface safety certificate implemented; production-scale DV38 remains open (broad phase, external benchmark, containment, semantic clearance, nonlinear and native replay, constrained optimization). Prior DV38-PLANE preserved. No DV40+ advance.
+
+
+## GE03E Boundary-Driven Surface Intelligence
+[Operational evidence](../../docs/ge03e-boundary-driven-skills.md). Current counts in registry.json; no merge or production promotion.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| GE-OPS-17 | Boundary jets and compact spline guidance | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/90ff8678440e28da1bb92923616c5fb2c2d5b461/docs/ge03e-boundary-driven-skills.md) |
+| GE-OPS-18 | Transfinite ribbons and corner fairness | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/90ff8678440e28da1bb92923616c5fb2c2d5b461/docs/ge03e-boundary-driven-skills.md) |
+| GE-OPS-19 | Bicubic Gregory evaluator and G2 counterexample | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/90ff8678440e28da1bb92923616c5fb2c2d5b461/docs/ge03e-boundary-driven-skills.md) |
+| GE-OPS-20 | OCCT filling validity is not curvature continuity | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/90ff8678440e28da1bb92923616c5fb2c2d5b461/docs/ge03e-boundary-driven-skills.md) |
+| GE-OPS-21 | Exact positive-weight rational surface separation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/90ff8678440e28da1bb92923616c5fb2c2d5b461/docs/ge03e-boundary-driven-skills.md) |
+| GE-OPS-22 | Tessellation with outward-rounded vertex error | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/90ff8678440e28da1bb92923616c5fb2c2d5b461/docs/ge03e-boundary-driven-skills.md) |
+| GE-OPS-23 | Evolving CAD interior modes with fixed two-jets | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/90ff8678440e28da1bb92923616c5fb2c2d5b461/docs/ge03e-boundary-driven-skills.md) |
+| GE-OPS-24 | Anisotropic regularized guides for narrow panels | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/90ff8678440e28da1bb92923616c5fb2c2d5b461/docs/ge03e-boundary-driven-skills.md) |
