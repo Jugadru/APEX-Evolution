@@ -38,3 +38,6 @@ Consulte [CREATIVITY_9.md](CREATIVITY_9.md) para os experimentos de observação
 
 ## Atualização C10
 Consulte [CREATIVITY_10.md](CREATIVITY_10.md). O gatilho de cancelamento do QuadriFlow em Carapace foi reproduzido: tolerância absoluta de arestas curtas; escalar coordenadas temporariamente antes da operação e restaurar escala depois. Não alterar tolerâncias, reauditar saída e medir desvio. O documento também registra os limites das novas técnicas.
+
+## Atualização C11
+Consulte [CREATIVITY_11.md](CREATIVITY_11.md). O replay QuadriFlow de Carapace é idêntico byte a byte. O detector temporal bloqueia resultados indeterminados; a emissão dual recursiva e a mistura racional de jatos avançaram em casos específicos, sem garantia geral. Não confundir gates experimentais com homologação.
