@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "ff08eeaf02ff949058308aa49adbfecb466300fd",
+  "snapshot": "5b15d1090f16a69965c33558d6548e5bb43c05d2",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved."
   },
   "counts": {
-    "SCOPED": 270,
-    "PRELIMINARY": 60,
+    "SCOPED": 274,
+    "PRELIMINARY": 61,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 70,
+    "NEGATIVE_CONTROL": 71,
     "OPEN": 8
   },
   "records": [
@@ -8114,6 +8114,126 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/e9423e2a44e16278e58eb39d54de39685e24ecec/docs/leonardo-dv40-42.md"
       },
       "reuse": "Review frozen protocol, evidence, scope and counterexamples. Verify compatible fresh cases before use. No production promotion."
+    },
+    {
+      "id": "GE-OPS-32",
+      "title": "Landmark-preserving boundary redesign",
+      "tags": [
+        "boundary",
+        "g2",
+        "corner",
+        "landmark"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03G: multiplier 1-(1-s)(2t-1)^4, single scalar per network, 21 grid values. n6/7/8 original dense FAIL; redesigned 3/3 sampled G2 corner gates pass at .00482210/.00491070/.00469016. Endpoint and midpoint two-jets unchanged to 4.5e-15; additional 257 and 401 direction probes pass.",
+      "limits": "Exposed convex polygon graph fixtures, not independent shapes; modifies prescribed boundary between landmarks. Not global rational tessellation certificate, not general immutable-boundary repair.",
+      "source": {
+        "pr": 4,
+        "sha": "5b15d1090f16a69965c33558d6548e5bb43c05d2",
+        "path": "docs/ge03g-boundary-feasibility-artistic-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5b15d1090f16a69965c33558d6548e5bb43c05d2/docs/ge03g-boundary-feasibility-artistic-reconstruction.md"
+      },
+      "reuse": "Use vanishing endpoint factors and multiplier with zero first/second derivatives at midpoint; optimize bounded changes, separately verify original and dense corner, seam and mesh gates. boundary_g.py."
+    },
+    {
+      "id": "GE-OPS-33",
+      "title": "Bounded ribbon extension and interior drift",
+      "tags": [
+        "boundary",
+        "rational",
+        "fairing",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "GE03G: polynomial p6 n8 FAIL .043263 curvature and .004512 sampled mesh. p4 passes corners but n8 interior drift .131154. Posthoc bounded factor 1-(1-s)*2y/(1+y), y=(2t-1)^4, reduces n8 drift to .014933, still FAIL added .01 gate; n6/n7 pass. All 3 bounded pass old sampled corner/seam/tess gates.",
+      "limits": "Interior bound measured on stored lattice; not global guarantee. Bounded multiplier selected by existing boundary criteria before additional interior audit; not exhaustive feasibility optimization. Extra boundary shifts .000104452/.000667501/.001140117.",
+      "source": {
+        "pr": 4,
+        "sha": "5b15d1090f16a69965c33558d6548e5bb43c05d2",
+        "path": "docs/ge03g-boundary-feasibility-artistic-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5b15d1090f16a69965c33558d6548e5bb43c05d2/docs/ge03g-boundary-feasibility-artistic-reconstruction.md"
+      },
+      "reuse": "Beware side extension t outside [0,1]; bounded multipliers reduce high-degree extrapolation. Audit interior drift and actual reflections separately. Keep n8 blocked, original/p6 controls. bounded_g.py."
+    },
+    {
+      "id": "GE-OPS-34",
+      "title": "Exact multiplicity isolation in shared rational chart",
+      "tags": [
+        "intersection",
+        "rational",
+        "sturm",
+        "tangency"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03G: recover historical tangent u=2/7 double and 4/5 simple exactly; native OCCT only one curve. Five nontrivial cases, 12 distinct roots including endpoint, nearby and irrational double roots; rational interval width <=1e-8 and exact square-free/Sturm counts; coincident and zero-root controls.",
+      "limits": "Only univariate rational numerator in shared proven injective chart. Irrational control polynomial only, no arbitrary multivariate contact, clearance or native tangency completeness.",
+      "source": {
+        "pr": 4,
+        "sha": "5b15d1090f16a69965c33558d6548e5bb43c05d2",
+        "path": "docs/ge03g-boundary-feasibility-artistic-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5b15d1090f16a69965c33558d6548e5bb43c05d2/docs/ge03g-boundary-feasibility-artistic-reconstruction.md"
+      },
+      "reuse": "Square-free factorization over QQ then exact isolation and independent Sturm count, preserve multiplicity; distinguish even touch from odd crossing, explicitly report coincidence and unresolved general cases. roots_g.py."
+    },
+    {
+      "id": "GE-OPS-35",
+      "title": "Equal-mode character guidance on protected Gregory/CAD bases",
+      "tags": [
+        "gregory",
+        "cad",
+        "evolution",
+        "character"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03G: equal six interior modes; 289 train, two 1000-point reserved splits, 32 searches, 2304 evaluations, 303 rejects, 956 Pareto pass numeric reserves. Direct guide RMSE .00012599/.00012706 vs tensor .00180417/.00173094; none of 32 searches beats direct fit on train position. Native CAD polynomial valid, error 6.37e-15.",
+      "limits": "Known analytic ridge family, fixed base, not evolution of arbitrary split controls/topology or blind creative discovery; Pareto numerical validation not full mesh certification. Analytic guide not exact CAD conversion.",
+      "source": {
+        "pr": 4,
+        "sha": "5b15d1090f16a69965c33558d6548e5bb43c05d2",
+        "path": "docs/ge03g-boundary-feasibility-artistic-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5b15d1090f16a69965c33558d6548e5bb43c05d2/docs/ge03g-boundary-feasibility-artistic-reconstruction.md"
+      },
+      "reuse": "Use compact-to-boundary u^3(1-u)^3 v^3(1-v)^3 envelope, compare same independent modes and observations, direct fit/random baselines; audit jets and separately materialize native meshes. evolve_g.py."
+    },
+    {
+      "id": "GE-OPS-36",
+      "title": "Nested guide-ring sampling tradeoff",
+      "tags": [
+        "guided",
+        "rings",
+        "curvature",
+        "negative"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03G: 20 comparisons, 2 cases, 5 levels, equal independent jet observations. Level6 48 values each; nested pole curvature errors 3.50e-10/2.39e-10 vs uniform 1.87e-6/5.38e-5, global RMSE .00032587/.00149893 vs uniform 1.96e-7/1.18e-6. All numeric position/normal/seam gates pass.",
+      "limits": "Finite concentric interpolation on smooth graph in squared radius, not canonical guided subdivision or arbitrary extraordinary topology. No new native ring mesh or continuous certificate.",
+      "source": {
+        "pr": 4,
+        "sha": "5b15d1090f16a69965c33558d6548e5bb43c05d2",
+        "path": "docs/ge03g-boundary-feasibility-artistic-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5b15d1090f16a69965c33558d6548e5bb43c05d2/docs/ge03g-boundary-feasibility-artistic-reconstruction.md"
+      },
+      "reuse": "Nested sampling prioritizes pole but leaves outer interval approximation; balance local/global error, retain equal data budget. rings_g.py."
+    },
+    {
+      "id": "GE-OPS-37",
+      "title": "Character guide digital transfer with negative control",
+      "tags": [
+        "character",
+        "reflection",
+        "reference",
+        "automotive"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "GE03G: 289 training samples/region, 4000 fresh native rays after frozen fit. 30 tensor+6 guide linear coefficients vs 36 B-spline, rank36; 4/4 pass legacy numeric/sampled tess gates. Spectral reflection .197263/.194509→.181467/.182758 and lower RMSE; BMW mixed reflection .266999/.283939→.265690/.284562 and worse position.",
+      "limits": "Guide adds 3 data-derived coefficients so not strictly equal effective complexity. Same digital charts, not blind vehicle or physically calibrated reference; new digital candidate meshes evaluated in Python, not native imported/rendered. No independent art approval.",
+      "source": {
+        "pr": 4,
+        "sha": "5b15d1090f16a69965c33558d6548e5bb43c05d2",
+        "path": "docs/ge03g-boundary-feasibility-artistic-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5b15d1090f16a69965c33558d6548e5bb43c05d2/docs/ge03g-boundary-feasibility-artistic-reconstruction.md"
+      },
+      "reuse": "Infer guide from train-only normal changes, freeze before new source rays, preserve BMW negative and compare geometry/reflection separately; never promote solely from favorable metric. digital_g.py."
     }
   ]
 }

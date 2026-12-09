@@ -503,3 +503,16 @@ Recover [AM-053–059](../../docs/memory-14-rev5-anatomical-skills.md) for hidde
 | DV41-BROAD-NEG | Broad defect invisible to local residual | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e9423e2a44e16278e58eb39d54de39685e24ecec/docs/leonardo-dv40-42.md) |
 
 DV40–42 scoped synthetic experiments; arbitrary retopology, broad/semantic defects and general collision-constrained repair remain open. Preserve DV38 production block; DV43–45 not executed.
+
+
+## GE03G Boundary Feasibility & Artistic Reconstruction
+[Operational evidence](../../docs/ge03g-boundary-feasibility-artistic-reconstruction.md). Current totals in registry.json; no promotion or merge.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| GE-OPS-32 | Landmark-preserving boundary redesign | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5b15d1090f16a69965c33558d6548e5bb43c05d2/docs/ge03g-boundary-feasibility-artistic-reconstruction.md) |
+| GE-OPS-33 | Bounded ribbon extension and interior drift | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5b15d1090f16a69965c33558d6548e5bb43c05d2/docs/ge03g-boundary-feasibility-artistic-reconstruction.md) |
+| GE-OPS-34 | Exact multiplicity isolation in shared rational chart | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5b15d1090f16a69965c33558d6548e5bb43c05d2/docs/ge03g-boundary-feasibility-artistic-reconstruction.md) |
+| GE-OPS-35 | Equal-mode character guidance on protected Gregory/CAD bases | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5b15d1090f16a69965c33558d6548e5bb43c05d2/docs/ge03g-boundary-feasibility-artistic-reconstruction.md) |
+| GE-OPS-36 | Nested guide-ring sampling tradeoff | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5b15d1090f16a69965c33558d6548e5bb43c05d2/docs/ge03g-boundary-feasibility-artistic-reconstruction.md) |
+| GE-OPS-37 | Character guide digital transfer with negative control | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5b15d1090f16a69965c33558d6548e5bb43c05d2/docs/ge03g-boundary-feasibility-artistic-reconstruction.md) |

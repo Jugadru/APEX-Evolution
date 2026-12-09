@@ -296,3 +296,7 @@ Owner approved visual refinement, explicitly criticized toy-like graphical style
 
 ## Leonardo DV40–42 — chart retopology and local feedback (2026-12-09)
 [Evidence, limits and reproducibility](docs/leonardo-dv40-42.md). 85/85 historical artifact verification tests, 10/10 new checks, 13/13 GLBs in Blender/Godot, 3 editable 768-quad cages. Four-corner harmonic disk remeshing, sparse isolated spike detection and predicted-mask repair demonstrated in scoped synthetic fixtures. Preserve both negative controls (untagged crease, broad smooth bump). DV38 general production, DV26/DV29 and DV43–45 remain open. No merge.
+
+
+## GE03G Boundary Feasibility & Artistic Reconstruction — GE-OPS-32–37
+[Six operational cards and counterexamples](docs/ge03g-boundary-feasibility-artistic-reconstruction.md). 1764 prior manifest entries, 114+18 Python and 115+18 native Blender geometry checks PASS. Landmark-preserving redesigned n6/7/8 pass sampled corner gates; bounded multiplier still n8 FAIL extra interior drift guard .014933 > .01. Exact square-free/Sturm isolation recovers historical double contact under shared injective chart. Equal six-mode character guide wins synthetic comparison, evolutionary search does not beat direct fit; finite nested rings trade global fidelity for pole convergence. Digital Spectral improves, BMW mixed/worse position, no independent art. Preserve original negative controls and all gates; GE04/full vehicle blocked, DV26/DV29 open. No assets, merge, production or model weights changed.
