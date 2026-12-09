@@ -1,0 +1,24 @@
+# Academy 1.9 REV1 — native recovery, scoped evidence only
+2026-12-09. Companion to PR #19, not a replacement for its JS fixtures. Memory PR #4 f442be1869b16d1fe25f8b641998741c1b8f1339, PR #14 and DV37–39 recovered; PR #20 metadata reviewed. Preserve 208 behaviors and all prior operators and rejected candidates. Original 1.8 ZIP SHA256 8100bb87b1860386b4c39419a7b324bd527180ae9d5aa01d8f4d0b86460b4085, 83/83 manifest entries and CRC passed. Python 3.13.5 / NumPy 2.3.5 / SciPy 1.17.0 / Blender 5.3 RC f78a5e153839. No assets or model-weight changes, merge, or production approval.
+
+## Scoped lessons
+- AA19-R01: On a warped 165-vertex grid, common hard anchors, 120 iterations, rigid rotation 30/65/100 degrees: fixed-world differential 0/3, iterated rotation-aware differential 3/3, 3D ARAP 3/3. Frozen edge strain <=.001, free RMS <=.001, anchor <=1e-10. Worst ARAP strain 7.167425e-6. Exploratory bend 100 degrees free RMS .08111794 fixed / .06286606 rotlap / .02769043 ARAP, max ARAP strain .06876606. No general ranking or anatomy.
+- AA19-R02: Transport residual using estimated SVD rotations, rigid cases. Rotation-aware Laplacian 3/3 at RMS <=1e-10, ARAP 0/3 at this stricter tolerance (worst 1.013454e-6, improved over world-axis baseline .03264108). Not native multires sculpt. Need measure accuracy separately from apparent preservation.
+- AA19-R03: Hand-authored masked modifications of existing 1.8 ear/nose; protected regions exactly unchanged, peak displacements .045/.044966 scene units, Euler 2, one closed component each. Four organic BVH screens zero nonadjacent overlap; nasal five occupancy samples and 30 cavity points retained. Edits visually modest, thick ridges and wedge-like nose remain. No real measured anatomy, retopology or global safety certificate. IHA CC BY-NC-SA dataset acquisition failed DNS.
+- AA19-R04: Synthetic 24 landmarks, four known pinhole views, noise .2 px. Two to three fitting views decreased 3D RMS .00420734 to .00385605 but increased reserved-view RMS .364833 to .373138 px. More views not universally better. No real calibration.
+- AA19-R05: Historical 1.7 whole cloth two original configurations rerun, worst strain 2.63211397% and 2.48400028%, unchanged 3% limit. New two-moving-sheet 50-vertex/64-triangle fixture, 100 steps at 1/180 s, four pins. Signed dihedral analytical gradient matched numerical gradient on 20 hinges, worst discrepancy 5.134382e-10 (1e-6 gate); finite-difference solver initially timed out. No-contact FAIL gap -.931400; distance+contact FAIL strain 145.609%; combined 24 and 48 iterations FAIL gaps .03715494/.03820540 vs .039 threshold. 24 structural iterations plus 24 final contact sweeps PASS sampled gap .04, max strain 7.801608e-5, max angle .02100689 rad, zero pin error. Frozen strain .03, angle .12 rad, gap .039, pins 1e-10. Known sheet ordering, VF contact between layers only, no same-sheet, friction, edge-edge or continuous guarantee. Do not promote as complete self-collision or full 1.7 cloth integration.
+- AA19-R06: Restricted swept orthogonal-segment fixture: 6/6 expected cases vs independent linear intersection solve; 3 crossings missed at both endpoints. One segment moves vertically; not general CCD or integrated contact.
+
+## Verification and provenance
+1.4: 16 unit tests, 36 checks, 7 policy cases; 1.5: 15 gates, 73 critic examples; 1.6: 12 tests, 26 build gates, 10 stored artifact checks; 1.7/1.8: 20 unit tests, 1.8 stored artifact validator, 2/2 historical cloth configs. New 29/29 Blender mesh checks, 4/4 selected BVH screens (shared vertex pairs excluded), 8/8 diagnostic render margins, 10/10 artifact audit methods. Historical native suites not fully rerun. Initial invisible wireframe and framing failure corrected; rejected renders and failed candidates retained locally. No Godot, DV26, DV29 or artistic approval. All exposed cases now regressions.
+
+SHA256 local files:
+- results.json 9bc1c1ba6b1a021c1034c39597f5b8b7aece23460e8e09ffdb3b70a3e562f0ca
+- cloth_contact.json 90d55943cc97795b1ee792cbd546810fadb84270878b16b36e0d9c80614e675e
+- native.json a1eaf0fc63911f80b8ee23359106ece683c8fc51350f20edffa12f5d089ffc2c
+- gradient.json ed99dbed08eb66aecca0121e4aa7f8f1cb284320169b0d97dba183621316cb2b
+- ccd_micro.json 1cde235ca30208b9654a6308f81057c241bfe4b192d9d46df05e2a2e2f805079
+- experiment.py 430a2447d4dee94aa27024808e45706fe7b22e23a96ddf7ab33e40b650e6ef43
+- cloth_contact.py 67358cf85216031619bdb85bcdedef22792bb762ff8a65dc55075343c8b21ecd
+
+Local package has executable source, criteria, original nested ZIP, native models, logs and rejected results. Hashes identify local evidence; this public PR contains technical summary only. No public mesh, image or external scan. Sources DOI 10.2312/SGP/SGP07/109-116; 10.1145/2994258.2994272; https://zenodo.org/records/5528766 and https://zenodo.org/records/16949997. Keep DV26/DV29, calibrated anatomy, general self-collision and native multires/retopology gates open.
