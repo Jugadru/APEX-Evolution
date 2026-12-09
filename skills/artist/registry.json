@@ -9,9 +9,9 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped."
   },
   "counts": {
-    "SCOPED": 232,
+    "SCOPED": 236,
     "PRELIMINARY": 53,
-    "INCONCLUSIVE": 8,
+    "INCONCLUSIVE": 9,
     "NEGATIVE_CONTROL": 58,
     "OPEN": 8
   },
@@ -6950,6 +6950,101 @@
         "path": "docs/ge08-adaptive-trim-c3-transfer.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/7da40e7ee29b8f7977756b262f289a016661d2e4/docs/ge08-adaptive-trim-c3-transfer.md"
       }
+    },
+    {
+      "id": "DV38-BVH-SWEPT",
+      "title": "Conservative swept Bernstein BVH",
+      "tags": [
+        "collision",
+        "ccd",
+        "bvh"
+      ],
+      "status": "SCOPED",
+      "evidence": "2048/4608 faces certified; 16648/38024 maximum candidate pairs; exhaustive candidate oracle agreed in tested intervals.",
+      "limits": "Integer encoded fixed topology, degree 1/2, synthetic grids; no arbitrary vehicle or real-time claim.",
+      "source": {
+        "pr": 4,
+        "sha": "019acce8d2677a04e39d5b364131ba774f8e4fe3",
+        "path": "docs/leonardo-dv38-integrated.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/019acce8d2677a04e39d5b364131ba774f8e4fe3/docs/leonardo-dv38-integrated.md"
+      },
+      "reuse": "Read frozen protocol, evidence and limitations; preserve prior gates and verify fresh compatible fixtures. No automatic production promotion."
+    },
+    {
+      "id": "DV38-SOLID-STATIC",
+      "title": "Closed-shell containment and manifold link audit",
+      "tags": [
+        "collision",
+        "solid",
+        "topology"
+      ],
+      "status": "SCOPED",
+      "evidence": "6/6 expected controls; exact ray parity after surface certification detected nested cubes.",
+      "limits": "Single connected closed oriented embedded shell; no arbitrary CSG or swept-volume semantics.",
+      "source": {
+        "pr": 4,
+        "sha": "019acce8d2677a04e39d5b364131ba774f8e4fe3",
+        "path": "docs/leonardo-dv38-integrated.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/019acce8d2677a04e39d5b364131ba774f8e4fe3/docs/leonardo-dv38-integrated.md"
+      },
+      "reuse": "Read frozen protocol, evidence and limitations; preserve prior gates and verify fresh compatible fixtures. No automatic production promotion."
+    },
+    {
+      "id": "DV38-ARAP-HALFSPACE",
+      "title": "Hard-anchored ARAP with fixed halfspace constraint",
+      "tags": [
+        "sculpt",
+        "arap",
+        "collision"
+      ],
+      "status": "SCOPED",
+      "evidence": "3/3 bounded solve cases, active case min gap -2.32622376 to 3.011 mm, 5 active vertices, zero anchor error; encoded path certified.",
+      "limits": "Fixed plane, numerical local/global solve; no arbitrary curved contact or global optimum.",
+      "source": {
+        "pr": 4,
+        "sha": "019acce8d2677a04e39d5b364131ba774f8e4fe3",
+        "path": "docs/leonardo-dv38-integrated.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/019acce8d2677a04e39d5b364131ba774f8e4fe3/docs/leonardo-dv38-integrated.md"
+      },
+      "reuse": "Read frozen protocol, evidence and limitations; preserve prior gates and verify fresh compatible fixtures. No automatic production promotion."
+    },
+    {
+      "id": "DV38-BEZIER2",
+      "title": "Exact quadratic motion interval certificate",
+      "tags": [
+        "ccd",
+        "collision",
+        "bernstein"
+      ],
+      "status": "SCOPED",
+      "evidence": "5/5 quadratic controls, five independent rational proof checks and four tamper rejections.",
+      "limits": "Degree-two integer control trajectories only; no arbitrary nonlinear motion or native replay proof.",
+      "source": {
+        "pr": 4,
+        "sha": "019acce8d2677a04e39d5b364131ba774f8e4fe3",
+        "path": "docs/leonardo-dv38-integrated.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/019acce8d2677a04e39d5b364131ba774f8e4fe3/docs/leonardo-dv38-integrated.md"
+      },
+      "reuse": "Read frozen protocol, evidence and limitations; preserve prior gates and verify fresh compatible fixtures. No automatic production promotion."
+    },
+    {
+      "id": "DV38-TIGHT-COMPARE",
+      "title": "External Tight Inclusion comparison gate",
+      "tags": [
+        "ccd",
+        "benchmark",
+        "external"
+      ],
+      "status": "INCONCLUSIVE",
+      "evidence": "Pinned upstream compiled in CI 48365942767 after logging dependency correction; comparison not verified at report cutoff.",
+      "limits": "No numerical external result claimed; sixty related synthetic regressions not full independent benchmark.",
+      "source": {
+        "pr": 4,
+        "sha": "019acce8d2677a04e39d5b364131ba774f8e4fe3",
+        "path": "docs/leonardo-dv38-integrated.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/019acce8d2677a04e39d5b364131ba774f8e4fe3/docs/leonardo-dv38-integrated.md"
+      },
+      "reuse": "Read frozen protocol, evidence and limitations; preserve prior gates and verify fresh compatible fixtures. No automatic production promotion."
     }
   ]
 }

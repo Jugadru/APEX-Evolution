@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 354 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 364 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -411,3 +411,15 @@ Recover [AM-045–052](../../docs/memory-14-rev4-functional-skills.md) for neste
 | END-OPS-23 | Padded chart lookup with isolated AO mip chains | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0c8dfa31b79cbc13666414290a6402cdd49ec776/docs/endurance-g32-rev7-bvh-ao-skills.md) |
 | END-OPS-24 | Near-edge nearest-projection instability | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0c8dfa31b79cbc13666414290a6402cdd49ec776/docs/endurance-g32-rev7-bvh-ao-skills.md) |
 | END-OPS-25 | Calibrated spatial numeric diagnostics | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0c8dfa31b79cbc13666414290a6402cdd49ec776/docs/endurance-g32-rev7-bvh-ao-skills.md) |
+
+## Leonardo DV38 integrated checkpoint
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| DV38-BVH-SWEPT | Conservative swept Bernstein BVH | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/019acce8d2677a04e39d5b364131ba774f8e4fe3/docs/leonardo-dv38-integrated.md) |
+| DV38-SOLID-STATIC | Closed-shell containment and manifold link audit | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/019acce8d2677a04e39d5b364131ba774f8e4fe3/docs/leonardo-dv38-integrated.md) |
+| DV38-ARAP-HALFSPACE | Hard-anchored ARAP with fixed halfspace constraint | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/019acce8d2677a04e39d5b364131ba774f8e4fe3/docs/leonardo-dv38-integrated.md) |
+| DV38-BEZIER2 | Exact quadratic motion interval certificate | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/019acce8d2677a04e39d5b364131ba774f8e4fe3/docs/leonardo-dv38-integrated.md) |
+| DV38-TIGHT-COMPARE | External Tight Inclusion comparison gate | INCONCLUSIVE | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/019acce8d2677a04e39d5b364131ba774f8e4fe3/docs/leonardo-dv38-integrated.md) |
+
+Local scoped gates pass; external comparison and general production qualification remain open. No DV40 implementation in this checkpoint.
