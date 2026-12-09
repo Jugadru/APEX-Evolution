@@ -55,3 +55,7 @@ For a new session: fetch this file and ARTISTIC_MEMORY.md from the documented br
 ## Central discovery index
 
 Start at [skills/artist/README.md](skills/artist/README.md) and its [registry.json](skills/artist/registry.json). This catalog links the independent research PRs #5–15 with immutable evidence references, without merging them. Filter by domain and status, inspect original evidence and current gates before reuse. The index is not training memory or proof of general competence. Leonardo must recover the existing DV36 heat study and unresolved DV26/DV29 first.
+
+
+## Practical automotive modeling — G4 recovery
+Read [G4 operational modeling skills](docs/g4-operational-modeling-skills.md) and recover G4-OPS-01–06 through the central registry when relevant: editable surface cages, panel cutouts and recessed anatomy, protected-region geometry regression, anatomical blockout, native multi-view critique/density accounting, and read-only reference/provenance audit. These are PRELIMINARY transfer leads from archived G4 checkpoints, not general validated operators. Archive and report integrity was checked; native tests were not rerun in this catalog update. Use the original DV counterexamples and freeze new gates. Keep the front protected by explicit IDs when authorized; hash geometry and check attributes/function separately. DV26/DV29 stay open.
