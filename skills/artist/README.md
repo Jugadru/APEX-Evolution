@@ -411,3 +411,15 @@ Recover [AM-045–052](../../docs/memory-14-rev4-functional-skills.md) for neste
 | END-OPS-23 | Padded chart lookup with isolated AO mip chains | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0c8dfa31b79cbc13666414290a6402cdd49ec776/docs/endurance-g32-rev7-bvh-ao-skills.md) |
 | END-OPS-24 | Near-edge nearest-projection instability | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0c8dfa31b79cbc13666414290a6402cdd49ec776/docs/endurance-g32-rev7-bvh-ao-skills.md) |
 | END-OPS-25 | Calibrated spatial numeric diagnostics | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0c8dfa31b79cbc13666414290a6402cdd49ec776/docs/endurance-g32-rev7-bvh-ao-skills.md) |
+
+## AGL graphics — REV13 transfer
+[New evidence](../../docs/agl-rev13-diagnostic-visibility.md). 12 missing historical AGL cards copied by immutable reference from PR #17, four new records. All earlier records retained.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| AGL-ID-13 | Minimal diagnostic attribute streams with on-demand lifetime | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/73ce240be9e6cedb593d03f04d7b98f70acd63e1/docs/agl-rev13-diagnostic-visibility.md) |
+| AGL-ID-14 | Instance parameter transport is not rasterization equivalence | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/73ce240be9e6cedb593d03f04d7b98f70acd63e1/docs/agl-rev13-diagnostic-visibility.md) |
+| AGL-VIS-15 | Positive controls for secondary-pass visibility | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/73ce240be9e6cedb593d03f04d7b98f70acd63e1/docs/agl-rev13-diagnostic-visibility.md) |
+| AGL-ABBA-16 | Tail-latency testing across load levels | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/73ce240be9e6cedb593d03f04d7b98f70acd63e1/docs/agl-rev13-diagnostic-visibility.md) |
+
+Registry total at this snapshot: 375.
