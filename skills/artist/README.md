@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 398 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 407 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -475,3 +475,19 @@ Local scoped gates pass; external comparison and general production qualificatio
 
 ## MEMORY REV5 — anatomical assembly retrieval
 Recover [AM-053–059](../../docs/memory-14-rev5-anatomical-skills.md) for hidden-detail sampling, regularity, exact UV-loop topology, integrated flanges, lens seating and static native pair gaps. Preserve R08, angular gate and initial seating/thickness failures. No general CAD, optical, sealing or independent art certification.
+
+
+## Surface Mastery 1.6
+[Evidence and reproduction](../../docs/surface-mastery-16-skills.md). Nine new records. Current registry: 407 records (SCOPED 263; PRELIMINARY 60; INCONCLUSIVE 9; NEGATIVE_CONTROL 67; OPEN 8).
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| SM16-01 | Seeded local anisotropic tessellation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ff08eeaf02ff949058308aa49adbfecb466300fd/docs/surface-mastery-16-skills.md) |
+| SM16-02 | Shared anatomical trim partition | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ff08eeaf02ff949058308aa49adbfecb466300fd/docs/surface-mastery-16-skills.md) |
+| SM16-03 | Directional closed inserts | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ff08eeaf02ff949058308aa49adbfecb466300fd/docs/surface-mastery-16-skills.md) |
+| SM16-04 | Anatomy-local Gordon curves | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ff08eeaf02ff949058308aa49adbfecb466300fd/docs/surface-mastery-16-skills.md) |
+| SM16-05 | Native inverse anatomy cage fit | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ff08eeaf02ff949058308aa49adbfecb466300fd/docs/surface-mastery-16-skills.md) |
+| SM16-06 | Updated-metric nonlinear fairing negative | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ff08eeaf02ff949058308aa49adbfecb466300fd/docs/surface-mastery-16-skills.md) |
+| SM16-07 | Local boundary-preserving diagonal correction | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ff08eeaf02ff949058308aa49adbfecb466300fd/docs/surface-mastery-16-skills.md) |
+| SM16-08 | Remaining headlamp normal failures | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ff08eeaf02ff949058308aa49adbfecb466300fd/docs/surface-mastery-16-skills.md) |
+| SM16-09 | Integrated exterior anatomy | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ff08eeaf02ff949058308aa49adbfecb466300fd/docs/surface-mastery-16-skills.md) |
