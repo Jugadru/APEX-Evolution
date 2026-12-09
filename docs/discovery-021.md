@@ -25,3 +25,10 @@ The old C2 estimator extrapolates cubics using four samples on either side of le
 Scientific sources: https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.generate_knots.html ; https://docs.scipy.org/doc/scipy/tutorial/interpolate/smoothing_splines.html ; https://rgl.epfl.ch/publications/Vicini2022SDF . No external code copied beyond use of installed libraries. No LLM/VLM weight update, no paid APIs, no personal runner, no Godot.
 
 CI dependencies added to inherited workflows only on this branch, retaining unit suite and E0 equality. Native evidence is local, not CI. Separate evidence archive contains raw logs, images, native mesh buffers, ray maps and SQLite.
+
+## Post-freeze audit (supersedes the original holdout interpretation)
+The first reserved cases were inspected during knot-search refinement; treat the original six as development regression, not a blinded final evaluation. After freezing the core in commit 35f1a67786a2a82de639a229b61695d4e29b73b3, generated eight new examples using seed 74209163, no change to fitter, QA, criteria or memory. Readonly SQLite SHA256 unchanged. Fresh: 6/6 known-family cases pass native geometry and three views, bicubic baseline 0/6, 184 evaluated fits without memory vs 6 with memory. Both Gaussian OOD cases fail (0/2). Silhouette and multimodal selection both 6/6 on the fresh known families; multimodal does not always select a better failed OOD candidate. 24 meshes, 72 native renders, 460800 BVH rays, 13.9982 s. These are new parameter samples from known generators, not arbitrary new topologies. All publicly exposed examples become regressions.
+
+    python -m discovery.fresh prepare out/fresh021 out/discovery021/discovery.sqlite
+    blender -b -t 2 --python-exit-code 1 --python discovery/native.py -- "$PWD/out/fresh021"
+    python -m discovery.fresh evaluate out/fresh021

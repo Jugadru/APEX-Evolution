@@ -72,6 +72,24 @@
     "discovery/run.py": "cc86f1ca73430c05acb6940a1fb0b51b90b9d6a2",
     "discovery/native.py": "25311afd1a98db7ca1cda09dc204d6bc2434e7d5",
     "discovery/visual.py": "bc4f275bdb056a998d83f7db3a1231368bed78ef",
-    "test_discovery.py": "c79681572b9b6c50f9b3dc4900cf896e16c065e8"
+    "test_discovery.py": "c79681572b9b6c50f9b3dc4900cf896e16c065e8",
+    "discovery/fresh.py": "a8ad87e5218fa62b2a9b041a3d1501e8caf5c330"
+  },
+  "initial_holdout_exposed_during_development": true,
+  "fresh": {
+    "seed": 74209163,
+    "frozen_base": "35f1a67786a2a82de639a229b61695d4e29b73b3",
+    "known_total": 6,
+    "known_baseline": 0,
+    "known_adaptive": 6,
+    "known_discovery_fits": 184,
+    "known_memory_fits": 6,
+    "ood_total": 2,
+    "ood_pass": 0,
+    "memory_sha_unchanged": true,
+    "models": 24,
+    "renders": 72,
+    "rays": 460800,
+    "native_seconds": 13.998221537999939
   }
 }
