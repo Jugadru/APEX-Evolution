@@ -135,3 +135,7 @@ Recover [GE-OPS-17–24](docs/ge03e-boundary-driven-skills.md) via registry. Cho
 
 ## VISION 0.2.6 — joint geometry/material and uncertainty
 Read [P40–P45](docs/vision-026-joint-skills.md) before reflective reconstruction. Fit a compatible integrable surface rather than independent pixel normals when a registered metric graph is justified; do not force folds into height charts. Recover homogeneous RGB effective material via staged train-only continuation, validate tail error and reserved lights/spatial samples, explicitly constrain and report radiometric gauge. Full Jacobian rank is not global identifiability or calibrated uncertainty. Verify complete native camera transform including roll before comparison. Use XYZ shared jets with interior/max error and world-frame tensor diagnostics; preserve all counterexamples. No physical auto or Class-A approval.
+
+
+## Academy R08 — interval certificates and structural exploration
+Recover [ACA-L-031–035](docs/academy-aca01-r08-skills.md) for related noncollinear algebraic cusps, axis-aligned arrangements, local native topology and active contour exploration. Certify reduced derivatives and interval Bernstein on actual stored chords; check edge collapse even if area is exact. Preserve original endpoints, junctions and genuine microholes, and prove any coalescence. Compare point-only acquisition separately from noisy tangent channels; fresh thin slots remain a counterexample. Voronoi proxy is not certified local feature size. Physical calibration and independent art gates remain open; no automatic promotion.
