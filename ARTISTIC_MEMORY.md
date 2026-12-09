@@ -234,3 +234,7 @@ Owner authorized return to the GT. Retrieved latest artist memory at 8e5f3f1c423
 
 ## Automotive Academy ACA.01 R08 — algebraic curves and structural reconstruction
 [ACA-L-031–035](docs/academy-aca01-r08-skills.md) indexed in registry. 4/4 rational interval certificates on degree 6/9 related noncollinear family; 0/4 unsplit. Exact rectilinear face ownership 94/94, 20/20 cycles and two isolated vertices exact after eliminating 41 artificial grid subdivisions; retain 10 collapsed-edge initial failure and true microhole. Point-only active exploration 7/7 development, 2/3 fresh (thin double notch FAIL); clipped Crust 3/7 and noise-sensitive Voronoi LFS proxy negative control. R08 CRC and 594 hashes verified. Physical reference and CGAL blocked; P1 INCONCLUSIVE, level 2 LOCKED, DV26/DV29 open. No production or weights changed.
+
+
+## ASL 0.6.1-B — polygonal trims and exact stored-mesh safety
+[Four scoped records and counterexample](docs/asl-061b-advanced-trimming.md). 87/87 prior + 13/13 new Python tests, 8/8 native imports, 4/4 polygonal shells with directed seams. 8 coarse failures retained. 1228965 candidate pairs audited for improper contacts; 858878 for opposing layer >=1.9 mm rational bound. Encoded binary64 meshes only, not analytic limit or native decoded certification. No industrial/artistic approval, production or weight changes.

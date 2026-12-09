@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "a67b853a089b3ff0cee87964fda451db488e46b3",
+  "snapshot": "20de7816faca8b464e122166e74d46b5b9958512",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped."
   },
   "counts": {
-    "SCOPED": 211,
+    "SCOPED": 214,
     "PRELIMINARY": 49,
     "INCONCLUSIVE": 8,
-    "NEGATIVE_CONTROL": 51,
+    "NEGATIVE_CONTROL": 52,
     "OPEN": 8
   },
   "records": [
@@ -6307,6 +6307,89 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/26e01a92c350725ce61f60018a6d5095e061e20f/docs/academy-aca01-r08-skills.md"
       },
       "reuse": "Reabrir R08, preservar falhas e critérios, revalidar em nova família e sensor pertinente. Sem promoção automática ou prova cega retroativa."
+    },
+    {
+      "id": "ASL-061B-CDT",
+      "title": "Polygonal multi-patch constrained trimming",
+      "tags": [
+        "asl",
+        "cdt",
+        "trim",
+        "seam",
+        "coverage"
+      ],
+      "status": "SCOPED",
+      "evidence": "Four synthetic original surface-family fixtures; one concave cutout or two holes crossing front/blend/rear interfaces. Per-cell GEOS CDT, shared UV IDs, boundary and seam coverage. Four 64-grid models pass 0.5 mm/8 degree gates; 14416/45728 triangles, walls <=0.350 mm, seam gap <=1.111e-16 m and C2 jet gap <=4.127e-15. Ray and topology gates pass.",
+      "limits": "Polygonal chart intent, uniform grid, directed chains only, UV coordinates rounded to 13 decimals and audited. No arbitrary curved trim, local adaptation, physical CAD or art approval.",
+      "reuse": "Clip per semantic patch and grid, use constrained triangulation and shared seam IDs; check bidirectional coverage, incidence and no artificial seam walls. Test arbitrary cases and native geometry separately.",
+      "source": {
+        "pr": 4,
+        "sha": "20de7816faca8b464e122166e74d46b5b9958512",
+        "path": "docs/asl-061b-advanced-trimming.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/20de7816faca8b464e122166e74d46b5b9958512/docs/asl-061b-advanced-trimming.md"
+      }
+    },
+    {
+      "id": "ASL-061B-GRID-FAIL",
+      "title": "Coarse constrained triangulation still misses surface precision",
+      "tags": [
+        "asl",
+        "trim",
+        "negative-control",
+        "tessellation"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Eight 16/32-grid candidates all fail position <=0.5 mm despite correct topology and openings; 64-grid 4/4 pass. Coarse position errors 1.116–5.671 mm.",
+      "limits": "Synthetic polygon cuts, unequal density; not direct performance comparison with 0.6.1-A elliptical single-patch meshes.",
+      "reuse": "Preserve rejected resolutions; use interior and wall error probes, not topological validity alone; investigate localized refinement with identical gates.",
+      "source": {
+        "pr": 4,
+        "sha": "20de7816faca8b464e122166e74d46b5b9958512",
+        "path": "docs/asl-061b-advanced-trimming.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/20de7816faca8b464e122166e74d46b5b9958512/docs/asl-061b-advanced-trimming.md"
+      }
+    },
+    {
+      "id": "ASL-061B-EXACT",
+      "title": "Exact stored-triangle improper contact classification",
+      "tags": [
+        "asl",
+        "intersection",
+        "exact",
+        "mesh",
+        "topology"
+      ],
+      "status": "SCOPED",
+      "evidence": "All 1228965 AABB candidates (722056 incident) checked with exact dyadic integers and homogeneous rational intersections; 4/4 stored binary64 meshes have zero improper contacts. 11 controls, random coplanar oracle comparison against GEOS, 3 affected tests rerun after duplicate-face guard.",
+      "limits": "Exact arithmetic on encoded vertices, not analytic surface or decoded engine geometry; not independently formally verified; arbitrary 3D oracle coverage limited; no containment of separate solids.",
+      "reuse": "Sweep exact-coordinate AABBs; classify legal common indexed simplex vs extra intersection using both directions including coplanar cases. Reject duplicate indexed face before legal-contact shortcut. Repeat on actual target geometry.",
+      "source": {
+        "pr": 4,
+        "sha": "20de7816faca8b464e122166e74d46b5b9958512",
+        "path": "docs/asl-061b-advanced-trimming.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/20de7816faca8b464e122166e74d46b5b9958512/docs/asl-061b-advanced-trimming.md"
+      }
+    },
+    {
+      "id": "ASL-061B-THICKNESS",
+      "title": "Rational lower bound for opposing triangle layers",
+      "tags": [
+        "asl",
+        "shell",
+        "thickness",
+        "clearance",
+        "exact"
+      ],
+      "status": "SCOPED",
+      "evidence": "Paired normal offset 2 mm; exact squared vertex-face and edge-edge distance tests plus outward-rounded AABB pruning verify >=1.9 mm between stored opposing triangle layers, all 4 models, 858878 candidates, 6 controls.",
+      "limits": "Requires disjoint nondegenerate triangle layers; conservative threshold, not exact minimum, wall thickness, post-import or continuous surface bound; exploratory not a new nominal acceptance gate.",
+      "reuse": "Use rational thresholds, conservative broad phase and exact feature comparisons; include parallel, skew and endpoint cases. Separate stored-mesh proof from analytic and native precision.",
+      "source": {
+        "pr": 4,
+        "sha": "20de7816faca8b464e122166e74d46b5b9958512",
+        "path": "docs/asl-061b-advanced-trimming.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/20de7816faca8b464e122166e74d46b5b9958512/docs/asl-061b-advanced-trimming.md"
+      }
     }
   ]
 }

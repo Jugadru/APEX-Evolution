@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 322 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 331 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -369,3 +369,14 @@ DV38 linear encoded-surface safety certificate implemented; production-scale DV3
 | VISION-UNCERTAINTY-026 | Linearized uncertainty counterexample | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/a67b853a089b3ff0cee87964fda451db488e46b3/docs/vision-026-joint-skills.md) |
 | VISION-XYZ-C2-026 | Shared vector patch jets and world tensors | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/a67b853a089b3ff0cee87964fda451db488e46b3/docs/vision-026-joint-skills.md) |
 | VISION-CAMERA-ROLL-026 | Native camera-frame verification | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/a67b853a089b3ff0cee87964fda451db488e46b3/docs/vision-026-joint-skills.md) |
+
+
+## ASL 0.6.1-B
+[Scoped evidence](../../docs/asl-061b-advanced-trimming.md).
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| ASL-061B-CDT | Polygonal multi-patch constrained trimming | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/20de7816faca8b464e122166e74d46b5b9958512/docs/asl-061b-advanced-trimming.md) |
+| ASL-061B-GRID-FAIL | Coarse constrained triangulation still misses surface precision | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/20de7816faca8b464e122166e74d46b5b9958512/docs/asl-061b-advanced-trimming.md) |
+| ASL-061B-EXACT | Exact stored-triangle improper contact classification | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/20de7816faca8b464e122166e74d46b5b9958512/docs/asl-061b-advanced-trimming.md) |
+| ASL-061B-THICKNESS | Rational lower bound for opposing triangle layers | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/20de7816faca8b464e122166e74d46b5b9958512/docs/asl-061b-advanced-trimming.md) |

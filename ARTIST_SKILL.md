@@ -139,3 +139,7 @@ Read [P40–P45](docs/vision-026-joint-skills.md) before reflective reconstructi
 
 ## Academy R08 — interval certificates and structural exploration
 Recover [ACA-L-031–035](docs/academy-aca01-r08-skills.md) for related noncollinear algebraic cusps, axis-aligned arrangements, local native topology and active contour exploration. Certify reduced derivatives and interval Bernstein on actual stored chords; check edge collapse even if area is exact. Preserve original endpoints, junctions and genuine microholes, and prove any coalescence. Compare point-only acquisition separately from noisy tangent channels; fresh thin slots remain a counterexample. Voronoi proxy is not certified local feature size. Physical calibration and independent art gates remain open; no automatic promotion.
+
+
+## ASL 0.6.1-B — advanced trims and safety
+Recover [ASL-061B cards](docs/asl-061b-advanced-trimming.md) for concave and multipatch polygonal trimming. Audit seam incidence, geometry approximation and wall coverage separately. Exact dyadic triangle contact distinguishes shared simplex and improper overlap, including coplanar and duplicate controls; exact distance lower bound for disjoint stored layers is not analytic or native certification. Preserve coarse-grid failures, revalidate on actual geometry, no promotion.
