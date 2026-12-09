@@ -34,3 +34,12 @@ Fix criteria prior to experiment, maintain original baseline and rejected candid
 
 ## Recovery
 For a new session: fetch this file and ARTISTIC_MEMORY.md from the documented branch or immutable commit; read the destination repository rules and relevant checkpoint reports; confirm local binaries and source availability; resume the open gate instead of restarting the program. The next gates are DV26 (industrial reference fit) and DV29 (independent visual evaluation).
+
+
+## Additional verified techniques — DV30–35
+- For folded or closely spaced sheets, prefer intrinsic/graph-distance support over world-distance brushes. Weighted edge Dijkstra is an approximation; test mesh-resolution sensitivity, curvature and self-intersections. Preserve disconnected or geodesically distant parts.
+- For constrained local edits, solve displacement fairing with hard anchors and specified handles; validate actual output, normals and protected region. Scalar displacement is not a universal deformation operator.
+- Preserve detail residuals across coarse edits where the coordinate system remains valid; do not claim detail transport for arbitrary 3D rotation.
+- Allocate control faces by geometric features instead of uniform parameter intervals when the anatomy warrants it. A known parameterization experiment is not general retopology.
+- Repair using independently justified masks and undamaged samples; never claim blind correction merely because an analytic ground truth is recovered.
+- A calibrated camera in a digital scene does not establish real-world scale. Record reference units, camera setup, training/validation separation, and uncertainty. DV26 industrial and DV29 independent art review are still open. Use the latest section of ARTISTIC_MEMORY.md, not just its initial roadmap.
