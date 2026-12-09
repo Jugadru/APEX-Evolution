@@ -154,3 +154,6 @@ Recover [AM-045–052](docs/memory-14-rev4-functional-skills.md) with prior AM c
 
 ## Endurance REV7 — END-OPS-21–25
 Read [REV7 cards](docs/endurance-g32-rev7-bvh-ao-skills.md) before analytic normal transfer or AO integration. Keep indexed buffers, calibrate numeric framebuffer readback, use direct plane distance for interior closest points, and pad only disjoint chart bounds. The edge-biased failure prohibits treating uniform samples or favorable renders as certification. Preserve explicit source provenance and hard seams; do not relax the angular gate or omit adversarial data.
+
+## AGL REV13 — diagnostics and visibility
+Read [AGL REV13 skill cards](docs/agl-rev13-diagnostic-visibility.md) and filter the central registry for AGL-ID-13, AGL-ID-14, AGL-VIS-15, AGL-ABBA-16. Keep the original PBR and diagnostic gates, use minimal diagnostic streams only where validated, require positive off-camera shadow/reflection controls, and benchmark all loads. Preserve failed instance transport and inconclusive ReflectionProbe. Do not equate payload with VRAM, or one improved grid with full performance. Prior AGL PR #17 indexed by immutable references when absent.
