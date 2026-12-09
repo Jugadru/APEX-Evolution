@@ -214,3 +214,7 @@ Complemento a DV30 e DV30-DIR. [Experimento, critérios e reprodução](docs/dv3
 
 ## FORGE REV4 — curvature and coarsening (2026-12-09)
 [FORGE-15–17](docs/forge-rev4-curvature-skills.md) indexed in central registry. Two scoped cards for physical-frame curvature tensors and analytic recipe regularity, one negative control: 37 tested reduction candidates, 33 passed 2 mm, none passed all gates; flat-only coarsening preserved curved geometry but nearest-face metrics failed. Preserve original baseline, FORGE-14, DV26/DV29. New actual experiments, no private source/assets or model-weight changes.
+
+
+## Leonardo DV38 — continuous exact certificate (2026-12-09)
+[Protocol, results, proof and portable code](docs/leonardo-dv38-ccd-linear.md). 85/85 expected controlled classifications, 39 full and 41 nonempty partial certificates independently checked, 5 no-motion rejections. 12/12 new and 61/61 historical artifact checks, 67/67 native snapshot imports per engine. Exact linear encoded geometry only; full production DV38 remains open. Preserve DV38-PLANE and the coplanar BVH false-negative control. No new numbered phase, no merge.
