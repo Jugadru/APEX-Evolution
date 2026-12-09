@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "cc40bfdeeb1d931838bea6c40d017e6b82f26605",
+  "snapshot": "89474a3b9a81d2573cca1c0882c59d11875532b4",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved."
   },
   "counts": {
-    "SCOPED": 280,
+    "SCOPED": 282,
     "PRELIMINARY": 61,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 74,
+    "NEGATIVE_CONTROL": 75,
     "OPEN": 8
   },
   "records": [
@@ -8416,6 +8416,64 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/cc40bfdeeb1d931838bea6c40d017e6b82f26605/docs/vision-028-distribution-certified-skills.md"
       },
       "reuse": "Reverify actual native coordinates and topology; separate analytic and tessellated guarantees."
+    },
+    {
+      "id": "FORGE-18",
+      "title": "Oráculo de vizinhança com múltiplas faces",
+      "tags": [
+        "nearest",
+        "normals",
+        "bvh",
+        "qa"
+      ],
+      "status": "SCOPED",
+      "evidence": "Experimento Blender 5.3 RC, 4225 consultas por superfície, quatro malhas sintéticas. Inverter a ordem dos triângulos sem alterar geometria mudou 45/74 faces retornadas em duas referências e 32/34 erros angulares; distância independente concordou até 5.9605e-8 m. Consulta exaustiva binary64 com projeção interior e segmentos, conjunto de minimizadores aproximados a 1e-12 m; P95 pior normal igual antes/depois de simplificar regiões planas, 2.945652/2.111403 graus.",
+      "limits": "Não demonstra empate exato em todos os casos, nem causalidade universal; arredondamento de entrada e degenerações podem alterar o resultado. Sem limite intervalar; não substitui gate histórico.",
+      "source": {
+        "pr": 4,
+        "sha": "89474a3b9a81d2573cca1c0882c59d11875532b4",
+        "path": "docs/forge-rev5-adaptive-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/89474a3b9a81d2573cca1c0882c59d11875532b4/docs/forge-rev5-adaptive-skills.md"
+      },
+      "reuse": "Testar permutação de faces, preservar conjunto de minimizadores e proveniência; separar distância, normal geométrica e normal interpolada. Acelerar com enumeração conservadora e certificar empates antes de migração de gate."
+    },
+    {
+      "id": "FORGE-19",
+      "title": "Quadtree com estações de fronteira compartilhadas",
+      "tags": [
+        "tessellation",
+        "quadtree",
+        "topology"
+      ],
+      "status": "SCOPED",
+      "evidence": "Partição de grade inteira 48x48, nove raízes 16x16, estações unitárias preservadas em toda borda de folha, triangulação com área assinada inteira e incidência dirigida; dez candidatos corrigidos passaram 2 mm amostrados e 192 bordas externas. Cena conservadora 20118 triângulos, 171372 pares auditados, zero interseções inválidas.",
+      "limits": "Domínio e construção específicos; não prova injetividade global de superfícies arbitrárias nem qualidade visual. Todos os dez candidatos falharam algum gate anterior de normal; não promovidos.",
+      "source": {
+        "pr": 4,
+        "sha": "89474a3b9a81d2573cca1c0882c59d11875532b4",
+        "path": "docs/forge-rev5-adaptive-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/89474a3b9a81d2573cca1c0882c59d11875532b4/docs/forge-rev5-adaptive-skills.md"
+      },
+      "reuse": "Usar tesselação conformante, copiar posições de controles retidos, auditar área/incidência e geometria nativa; testar atributos, paredes, interfaces e normais independentemente."
+    },
+    {
+      "id": "FORGE-20",
+      "title": "Estimativa sobre gaiola não deformada e redução por curvatura",
+      "tags": [
+        "curvature",
+        "shape-keys",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Primeira avaliação de normais na gaiola-base ignorava shape keys, aceitou blocos enormes e falhou distância 8/10. Corrigir para malha nativa avaliada recuperou 10/10 no gate de 2 mm; 0/10 passam todos os gates. Variante mais agressiva reduziu peles em 24.48/29.17%, com piora normal. Render conservador mostrou alteração na borda; RMS 2.896877/255.",
+      "limits": "Curvatura por diferença de normais amostradas é heurística, não limite de erro contínuo. Não é equivalência artística nem autorização de redução.",
+      "source": {
+        "pr": 4,
+        "sha": "89474a3b9a81d2573cca1c0882c59d11875532b4",
+        "path": "docs/forge-rev5-adaptive-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/89474a3b9a81d2573cca1c0882c59d11875532b4/docs/forge-rev5-adaptive-skills.md"
+      },
+      "reuse": "Calcular métrica na mistura realmente avaliada, preservar o negativo original e validar normais, fronteiras, reflexos e espessura antes de promover. Manter gates e baseline."
     }
   ]
 }
