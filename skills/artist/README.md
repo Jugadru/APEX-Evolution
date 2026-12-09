@@ -611,3 +611,15 @@ Recover [AM-060–066](../../docs/memory-14-rev6-semantic-skills.md) for dense l
 | VISION-TRIG-G2-029 | Exact envelope and independently fitted patch joins | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6537f49dcd241798961b60fbb1c12a8ca71d1371/docs/vision-029-multi-evidence-skills.md) |
 | VISION-NATIVE-L2-029 | Tight native Euclidean interpolation certificate | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6537f49dcd241798961b60fbb1c12a8ca71d1371/docs/vision-029-multi-evidence-skills.md) |
 | VISION-COMPONENT-SIGN-029 | Common-projection component separation and contact | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6537f49dcd241798961b60fbb1c12a8ca71d1371/docs/vision-029-multi-evidence-skills.md) |
+
+## AGL REV15 — four new records
+[Evidence and limits](../../docs/agl-rev15-shared-diagnostic-native-abi.md). 20 missing earlier AGL records copied by immutable reference from PR #33.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| AGL-ID-21 | Shared diagnostic geometry with fragment-only material identity | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5ed8db4e3832e66a98a6edc2c8ca2a26a00f2bc2/docs/agl-rev15-shared-diagnostic-native-abi.md) |
+| AGL-ABI-22 | Version-pinned C++ GDExtension RenderingServer transform transport | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5ed8db4e3832e66a98a6edc2c8ca2a26a00f2bc2/docs/agl-rev15-shared-diagnostic-native-abi.md) |
+| AGL-FILTER-23 | Two-axis filtering without owned-chart albedo coverage is insufficient | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5ed8db4e3832e66a98a6edc2c8ca2a26a00f2bc2/docs/agl-rev15-shared-diagnostic-native-abi.md) |
+| AGL-LATENCY-24 | Direct per-instance writes versus bulk transport and frame tails | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5ed8db4e3832e66a98a6edc2c8ca2a26a00f2bc2/docs/agl-rev15-shared-diagnostic-native-abi.md) |
+
+Registry total at this snapshot: 506.
