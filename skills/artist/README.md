@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 247 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 250 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -18,7 +18,8 @@ Public, versioned technical research catalog. 247 records as of 2026-12-09; this
 | Arbitrary openings and walls | DV03, DV05, DV07, DV10, DV14 |
 | Editable subdivision | DV08, DV16, DV18, DV19, DV22, DV25 |
 | Local sculpting / folds | DV24, DV30, DV30-DIR, DV30-RES, DV30-CHART, DV24-L1, DV24-T01, DV30-U-REPL, DV30-STEINER, DV36 |
-| Constrained edits and details | DV31, DV32, DV33, DV34 |
+| Constrained edits and details | DV31, DV32, DV33, DV34, DV37, DV39 |
+| Swept clearance against fixed plane | DV38-PLANE (general self-contact open) |
 | Anatomy and reference | DV12–15, DV17, DV20–21, DV23, DV26, AA18 |
 | Critique and correspondence | DV09, DV27, CRITIC-DETAIL-T01, DV-PROJ-01, DV29 |
 | Fairing / reconstruction | DV07-RF |
@@ -246,3 +247,13 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | ASL-OPS-12 | Backend selection by anatomy | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md) |
 | ASL-OPS-13 | Static coaxial fit and interference | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md) |
 | ASL-OPS-14 | Unresolved ASL safety and art gates | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2cd0527a6006b5b4e0921915eeab6675b4762578/docs/asl-02-06-operational-skills.md) |
+
+## Leonardo DV37–39
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| DV37 | Anchored vector ARAP editing | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/398185c0c6597653ca981171929b7196e838ebaa/docs/leonardo-dv37-39.md) |
+| DV38-PLANE | Linear swept clearance against fixed plane | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/398185c0c6597653ca981171929b7196e838ebaa/docs/leonardo-dv37-39.md) |
+| DV39 | Local-frame transport of registered residuals | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/398185c0c6597653ca981171929b7196e838ebaa/docs/leonardo-dv37-39.md) |
+
+Full DV38, DV40–45 and DV26/DV29 remain open. DV36 is earlier scoped evidence, not rerun in this checkpoint.
