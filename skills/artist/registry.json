@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "2b9da968f75c9cf3277c9e969c53566e6fe5ef74",
+  "snapshot": "dcceeed041d3829d9e03d2c82f2cea96c52e9c37",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging."
   },
   "counts": {
-    "SCOPED": 72,
+    "SCOPED": 85,
     "PRELIMINARY": 25,
     "INCONCLUSIVE": 6,
     "NEGATIVE_CONTROL": 7,
-    "OPEN": 3
+    "OPEN": 4
   },
   "records": [
     {
@@ -2110,6 +2110,273 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
       },
       "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "FORGE-01",
+      "title": "Escultura e gaiolas editáveis",
+      "tags": [
+        "sculpt",
+        "cage",
+        "shape-keys"
+      ],
+      "status": "SCOPED",
+      "evidence": "Ensaios nativos confirmaram edição reversível, preservação do original e reabertura; três shape keys de escultura preservadas na revisão de uma superfície sintética.",
+      "limits": "Não equivale a anatomia humana, escultura geodésica ou transporte intrínseco de detalhes.",
+      "source": {
+        "pr": 4,
+        "sha": "dcceeed041d3829d9e03d2c82f2cea96c52e9c37",
+        "path": "docs/forge-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dcceeed041d3829d9e03d2c82f2cea96c52e9c37/docs/forge-operational-skills.md"
+      },
+      "reuse": "Guardar gaiola e controles, medir regiões protegidas e validar edição após reabrir."
+    },
+    {
+      "id": "FORGE-02",
+      "title": "Suavização com máscara estrita",
+      "tags": [
+        "sculpt",
+        "fairing",
+        "mask"
+      ],
+      "status": "SCOPED",
+      "evidence": "Compensação global de volume deslocou vértices fora da máscara em teste nativo; desligá-la no modo mascarado eliminou a regressão.",
+      "limits": "Não garante volume global no modo mascarado; não é G2.",
+      "source": {
+        "pr": 4,
+        "sha": "dcceeed041d3829d9e03d2c82f2cea96c52e9c37",
+        "path": "docs/forge-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dcceeed041d3829d9e03d2c82f2cea96c52e9c37/docs/forge-operational-skills.md"
+      },
+      "reuse": "Validar vértices internos e externos à máscara; adicionar restrições explícitas se volume também for requisito."
+    },
+    {
+      "id": "FORGE-03",
+      "title": "Orientação de dutos e paredes",
+      "tags": [
+        "duct",
+        "normals",
+        "thickness"
+      ],
+      "status": "SCOPED",
+      "evidence": "Um duto reto de raio externo 200 mm e parede 10 mm tinha envelope aproximado de 210,34 mm; orientação exterior corrigida manteve raio <=200,001 mm.",
+      "limits": "Mudança de fase angular exige migração de receitas; não certifica espessura mínima global.",
+      "source": {
+        "pr": 4,
+        "sha": "dcceeed041d3829d9e03d2c82f2cea96c52e9c37",
+        "path": "docs/forge-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dcceeed041d3829d9e03d2c82f2cea96c52e9c37/docs/forge-operational-skills.md"
+      },
+      "reuse": "Verificar winding, radial, volume assinado e envelope antes de solidificar; medir folga e interseções separadamente."
+    },
+    {
+      "id": "FORGE-04",
+      "title": "Reparo sem perda semântica",
+      "tags": [
+        "repair",
+        "attributes",
+        "topology"
+      ],
+      "status": "SCOPED",
+      "evidence": "Soldagem com atributos personalizados conflitantes foi reproduzida; rejeição explícita evita perda silenciosa no fixture.",
+      "limits": "Não resolve conflitos de atributos nem reparo universal.",
+      "source": {
+        "pr": 4,
+        "sha": "dcceeed041d3829d9e03d2c82f2cea96c52e9c37",
+        "path": "docs/forge-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dcceeed041d3829d9e03d2c82f2cea96c52e9c37/docs/forge-operational-skills.md"
+      },
+      "reuse": "Definir política por atributo, preservar fonte e recusar operações ambíguas."
+    },
+    {
+      "id": "FORGE-05",
+      "title": "Booleanas, cavidades e espessura reais",
+      "tags": [
+        "boolean",
+        "cavity",
+        "cad"
+      ],
+      "status": "SCOPED",
+      "evidence": "Carcaça sintética: volume analítico 0,2442 m³, CAD 0,2442 e malha Blender 0,244200005; 48 triângulos, fechamento e orientação aprovados.",
+      "limits": "Caso planar sem bevel; não certifica sólidos curvos, fabricação ou desempenho geral.",
+      "source": {
+        "pr": 4,
+        "sha": "dcceeed041d3829d9e03d2c82f2cea96c52e9c37",
+        "path": "docs/forge-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dcceeed041d3829d9e03d2c82f2cea96c52e9c37/docs/forge-operational-skills.md"
+      },
+      "reuse": "Comparar volume, seção, paredes, abertura, fechamento e preservação do histórico CAD; não simular rebaixo por cor."
+    },
+    {
+      "id": "FORGE-06",
+      "title": "Tesselação adaptativa para superfícies",
+      "tags": [
+        "tessellation",
+        "surfaces",
+        "optimization"
+      ],
+      "status": "SCOPED",
+      "evidence": "Em dois casos sintéticos, 2304→200 e 2304→660 quads, erros amostrados 1,771 e 1,851 mm sob limite 2 mm; grade uniforme mais precisa.",
+      "limits": "Redução de custo específica; sem limite contínuo global, equivalência visual ou LOD de produção.",
+      "source": {
+        "pr": 4,
+        "sha": "dcceeed041d3829d9e03d2c82f2cea96c52e9c37",
+        "path": "docs/forge-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dcceeed041d3829d9e03d2c82f2cea96c52e9c37/docs/forge-operational-skills.md"
+      },
+      "reuse": "Congelar tolerância e referências; medir erro, normais, bordas e custo; manter alternativa uniforme."
+    },
+    {
+      "id": "FORGE-07",
+      "title": "CAD refinado versus representação híbrida",
+      "tags": [
+        "cad",
+        "tessellation",
+        "surfaces"
+      ],
+      "status": "SCOPED",
+      "evidence": "CAD inicial 5,678/4,087 mm falhou limite 2 mm; refinado 1,097/0,630 mm passou. Híbrido 1,515/1,587 mm passou com 400/1320 triângulos versus 1427/59127 do CAD refinado.",
+      "limits": "Comparação bidirecional amostrada contra referência densa, não ranking universal; CAD refinado mais preciso.",
+      "source": {
+        "pr": 4,
+        "sha": "dcceeed041d3829d9e03d2c82f2cea96c52e9c37",
+        "path": "docs/forge-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dcceeed041d3829d9e03d2c82f2cea96c52e9c37/docs/forge-operational-skills.md"
+      },
+      "reuse": "Comparar critérios iguais, preservar representação paramétrica e STEP; não tratar tolerância configurada como erro medido."
+    },
+    {
+      "id": "FORGE-08",
+      "title": "Auditoria racional de interseção",
+      "tags": [
+        "intersection",
+        "topology",
+        "qa"
+      ],
+      "status": "SCOPED",
+      "evidence": "Auditoria de triângulos com aritmética racional, coplanares e adjacências: 14 testes dirigidos; concordância histórica em 1200 casos LP, 200 verificações GEOS de subconjunto e 294 casos racionais, incluindo 84 próximos de contato.",
+      "limits": "Entradas representadas e não degeneradas; não prova contenção, distância mínima, movimento ou universalidade. GEOS é subconjunto, não somar como casos distintos.",
+      "source": {
+        "pr": 4,
+        "sha": "dcceeed041d3829d9e03d2c82f2cea96c52e9c37",
+        "path": "docs/forge-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dcceeed041d3829d9e03d2c82f2cea96c52e9c37/docs/forge-operational-skills.md"
+      },
+      "reuse": "Testar predicados por oráculos independentes, separar adjacência legítima, rejeitar entradas inválidas e orçamento excedido."
+    },
+    {
+      "id": "FORGE-09",
+      "title": "Reconstrução de gaiola em vez de SubD indiscriminado",
+      "tags": [
+        "sculpt",
+        "subdivision",
+        "silhouette"
+      ],
+      "status": "SCOPED",
+      "evidence": "Desvio de superfície sintética original 8,070 mm; SubD 20,418 mm; 24/36/48 grades 3,790/2,555/1,192 mm. Apenas 48 atingiu 2 mm mantendo pico e controles.",
+      "limits": "Mais polígonos; resultado dependente da receita conhecida; não é recomendação universal de grade densa.",
+      "source": {
+        "pr": 4,
+        "sha": "dcceeed041d3829d9e03d2c82f2cea96c52e9c37",
+        "path": "docs/forge-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dcceeed041d3829d9e03d2c82f2cea96c52e9c37/docs/forge-operational-skills.md"
+      },
+      "reuse": "Preservar landmarks, comparar contorno e normais com mesma referência, considerar adaptação de loops antes de densificar."
+    },
+    {
+      "id": "FORGE-10",
+      "title": "Correspondência paramétrica e projeção",
+      "tags": [
+        "retopology",
+        "projection",
+        "surfaces"
+      ],
+      "status": "SCOPED",
+      "evidence": "Projeções nativas refinadas ficaram ~29,9 mm da referência de afastamento suave; correspondência estruturada 0,428 mm, bordas coincidentes e simetria preservada.",
+      "limits": "Mudança explícita de intenção/contrato em relação à projeção original; não offset constante ou retopologia genérica; requer regeneração ao mudar alvo.",
+      "source": {
+        "pr": 4,
+        "sha": "dcceeed041d3829d9e03d2c82f2cea96c52e9c37",
+        "path": "docs/forge-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dcceeed041d3829d9e03d2c82f2cea96c52e9c37/docs/forge-operational-skills.md"
+      },
+      "reuse": "Definir correspondência e afastamento antes de escolher Shrinkwrap; arquivar receita anterior, validar bordas e alvo."
+    },
+    {
+      "id": "FORGE-11",
+      "title": "Reflexos e variação das normais",
+      "tags": [
+        "zebra",
+        "wireframe",
+        "curvature",
+        "vision"
+      ],
+      "status": "SCOPED",
+      "evidence": "Diagnósticos zebra e wireframe comparáveis revelaram irregularidades mesmo com topologia aprovada. Variação RMS de normais suaves 1,1894→0,4141 e 1,2387→0,08894 em dois estudos.",
+      "limits": "Derivadas por parâmetro, não curvatura principal nem G2; não avaliação artística independente.",
+      "source": {
+        "pr": 4,
+        "sha": "dcceeed041d3829d9e03d2c82f2cea96c52e9c37",
+        "path": "docs/forge-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dcceeed041d3829d9e03d2c82f2cea96c52e9c37/docs/forge-operational-skills.md"
+      },
+      "reuse": "Renderizar vistas idênticas antes/depois, separar normais suaves/geometria, medir desvio nos dois sentidos e inspecionar bordas."
+    },
+    {
+      "id": "FORGE-12",
+      "title": "Diagnóstico numérico em precisão dupla",
+      "tags": [
+        "numerics",
+        "normals",
+        "curvature"
+      ],
+      "status": "SCOPED",
+      "evidence": "Diferenças finitas aninhadas em precisão simples produziram ângulo espúrio próximo de 180°; recomputar referência em dupla precisão corrigiu a medição.",
+      "limits": "Não garante estabilidade em qualquer escala ou chart singular.",
+      "source": {
+        "pr": 4,
+        "sha": "dcceeed041d3829d9e03d2c82f2cea96c52e9c37",
+        "path": "docs/forge-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dcceeed041d3829d9e03d2c82f2cea96c52e9c37/docs/forge-operational-skills.md"
+      },
+      "reuse": "Verificar convergência e condicionamento; distinguir defeito da malha de defeito do instrumento."
+    },
+    {
+      "id": "FORGE-13",
+      "title": "Provas de editabilidade e regressão",
+      "tags": [
+        "qa",
+        "memory",
+        "blender"
+      ],
+      "status": "SCOPED",
+      "evidence": "Histórico de 21 operadores exercitados, 50 testes dirigidos e 7 adicionais de reabertura. Auditoria de cena sintética revisada: 20734 triângulos visíveis, 0 interseções inválidas detectadas.",
+      "limits": "Não é homologação integral, execução nova ou prova de ausência de defeitos em produção; testes históricos de outros componentes e avaliação humana permanecem gates.",
+      "source": {
+        "pr": 4,
+        "sha": "dcceeed041d3829d9e03d2c82f2cea96c52e9c37",
+        "path": "docs/forge-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dcceeed041d3829d9e03d2c82f2cea96c52e9c37/docs/forge-operational-skills.md"
+      },
+      "reuse": "Reabrir arquivo, editar controles, comparar baseline, validar atributos e referências; separar PASS local de CI e gates nativos."
+    },
+    {
+      "id": "FORGE-14",
+      "title": "Certificação artística e G2 pendentes",
+      "tags": [
+        "curvature",
+        "seams",
+        "artistic-review"
+      ],
+      "status": "OPEN",
+      "evidence": "Provas analíticas de continuidade em memória Da Vinci e diagnósticos FORGE são complementares; inspeção visual independente e certificação de junções arbitrárias não demonstradas.",
+      "limits": "DV26/DV29 e FORGE integral permanecem abertos; sem aprovação Class-A.",
+      "source": {
+        "pr": 4,
+        "sha": "dcceeed041d3829d9e03d2c82f2cea96c52e9c37",
+        "path": "docs/forge-operational-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dcceeed041d3829d9e03d2c82f2cea96c52e9c37/docs/forge-operational-skills.md"
+      },
+      "reuse": "Consultar DV02, DV28, DV02-WORLD-T01 (PR #9); exigir referência calibrada, tensor em referencial físico, regularidade interior e revisão independente."
     }
   ]
 }
