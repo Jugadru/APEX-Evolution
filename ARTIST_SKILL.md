@@ -222,3 +222,7 @@ Recover [P58–P62](docs/vision-029-multi-evidence-skills.md). Independent obser
 
 ## FORGE REV6 — exact closest-point sets and semantic limits
 Consult [FORGE-21–23](docs/forge-rev6-certified-nearest-skills.md). For represented binary coordinates, compare exact rational squared distances and prune strictly above the incumbent; keep all minimizers. Distinguish exact ties, near-ties and quantization of native queries. Track face IDs and corner ordering; geometric IDs are not semantic ancestry. Local chord/normal refinement and border preservation do not ensure global normal/variation gates. Preserve all six failed candidates and earlier gates; no automatic promotion or weight training.
+
+
+## Academy R11 — exact chart decoding and honest uncertainty
+Recover [ACA-L-046–050](docs/academy-aca01-r11-skills.md) for rational chart identity, multiscale edge storage, visibility planning and medial models. Encode exact integer limbs with explicit origin/denominator and verify native readback; do not infer ordinary welded mesh or delete microholes. A hypothesis bank can omit the true topology, so low entropy and agreement are not calibrated confidence. Count all rays and misses; distinguish observed free ray, boundary hit and unknown, never assume interior behind hit. Use conservative noiseless hit-distance intervals only with stated assumptions; preserve wide bounds and failed shape/SDF cases. Select corner-aware medial models from observation residuals, revalidate beyond simple families. No automatic artistic approval or weight training.
