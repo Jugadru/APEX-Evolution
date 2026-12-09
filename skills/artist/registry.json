@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls."
   },
   "counts": {
-    "SCOPED": 301,
+    "SCOPED": 304,
     "PRELIMINARY": 64,
     "INCONCLUSIVE": 9,
     "NEGATIVE_CONTROL": 81,
-    "OPEN": 8
+    "OPEN": 9
   },
   "records": [
     {
@@ -9039,6 +9039,86 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/3370d9f216f3885ad033fc6f34b73681087c0774/docs/surface-mastery-17-skills.md"
       },
       "reuse": "Research lead only; require calibrated references and independent art evaluation."
+    },
+    {
+      "id": "DV43-CONTRACT-ROUTE",
+      "title": "Explicit contract-based operator routing",
+      "tags": [
+        "selection",
+        "operators",
+        "geometry"
+      ],
+      "status": "SCOPED",
+      "evidence": "Five supported requests routed and executed; four unsupported requests refused before edit.",
+      "limits": "Caller-supplied prerequisites trusted; no autonomous anatomy inference or universal optimal choice.",
+      "source": {
+        "pr": 4,
+        "sha": "71d0cfb8c07e9e41e70b52f97f03abe92ec8f29d",
+        "path": "docs/leonardo-dv43-45.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/71d0cfb8c07e9e41e70b52f97f03abe92ec8f29d/docs/leonardo-dv43-45.md"
+      },
+      "reuse": "Review frozen protocol, evidence, scope and counterexamples. Verify compatible fresh cases before use. No production promotion."
+    },
+    {
+      "id": "DV44-OPERATOR-LIB",
+      "title": "Reusable five-operator dispatch library",
+      "tags": [
+        "operators",
+        "sculpt",
+        "retopology",
+        "repair",
+        "splines"
+      ],
+      "status": "SCOPED",
+      "evidence": "Five executable operators; exact tested source blobs preserved in experiments/leonardo_dv43_45; 10/10 checks.",
+      "limits": "Partial experimental toolkit. Not a native plugin or comprehensive validator; no CAD/SubD universal backend ranking.",
+      "source": {
+        "pr": 4,
+        "sha": "71d0cfb8c07e9e41e70b52f97f03abe92ec8f29d",
+        "path": "docs/leonardo-dv43-45.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/71d0cfb8c07e9e41e70b52f97f03abe92ec8f29d/docs/leonardo-dv43-45.md"
+      },
+      "reuse": "Review frozen protocol, evidence, scope and counterexamples. Verify compatible fresh cases before use. No production promotion."
+    },
+    {
+      "id": "DV45-FIT-TRIM",
+      "title": "Composition of constrained trim and XYZ spline",
+      "tags": [
+        "operators",
+        "surface",
+        "trims",
+        "splines"
+      ],
+      "status": "SCOPED",
+      "evidence": "Separate folded surface with concave opening; 13312 triangles, two loops, sampled RMS .13136975 mm, max .42191005 mm, normal P95 5.20484 deg.",
+      "limits": "Known chart and explicit trim polygon; no thickness, global intersection, professional artistic or Class-A proof.",
+      "source": {
+        "pr": 4,
+        "sha": "71d0cfb8c07e9e41e70b52f97f03abe92ec8f29d",
+        "path": "docs/leonardo-dv43-45.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/71d0cfb8c07e9e41e70b52f97f03abe92ec8f29d/docs/leonardo-dv43-45.md"
+      },
+      "reuse": "Review frozen protocol, evidence, scope and counterexamples. Verify compatible fresh cases before use. No production promotion."
+    },
+    {
+      "id": "DV45-ART-GATE",
+      "title": "Independent industrial artistic competence",
+      "tags": [
+        "art",
+        "vision",
+        "critic",
+        "reference"
+      ],
+      "status": "OPEN",
+      "evidence": "Six controlled synthetic numerical exercises pass. Independent professional art review not executed.",
+      "limits": "DV26/DV29 remain open; retain general DV38 and broader DV40–42 limitations. No production promotion.",
+      "source": {
+        "pr": 4,
+        "sha": "71d0cfb8c07e9e41e70b52f97f03abe92ec8f29d",
+        "path": "docs/leonardo-dv43-45.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/71d0cfb8c07e9e41e70b52f97f03abe92ec8f29d/docs/leonardo-dv43-45.md"
+      },
+      "reuse": "Review frozen protocol, evidence, scope and counterexamples. Verify compatible fresh cases before use. No production promotion."
     }
   ]
 }
