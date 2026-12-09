@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "779227ef693cbdc948acc6d249c7ca8c7765da99",
+  "snapshot": "240b041270ad8752c48f85f215090abee05bfa4c",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only."
   },
   "counts": {
-    "SCOPED": 323,
-    "PRELIMINARY": 67,
+    "SCOPED": 325,
+    "PRELIMINARY": 68,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 87,
+    "NEGATIVE_CONTROL": 88,
     "OPEN": 9
   },
   "records": [
@@ -9686,6 +9686,86 @@
         "path": "docs/asl-061c-rev2-integrated-surface.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/779227ef693cbdc948acc6d249c7ca8c7765da99/docs/asl-061c-rev2-integrated-surface.md"
       }
+    },
+    {
+      "id": "END-OPS-36",
+      "title": "Exact dyadic closest-point sets with certified AABB pruning",
+      "tags": [
+        "projection",
+        "exact-predicates",
+        "bvh",
+        "precision"
+      ],
+      "status": "SCOPED",
+      "evidence": "13522 original + 13522 repeated-family fresh queries, exact rational interior and segment distances, prune strict lower-bound exceedance; retain all minimizers. 28730 nodes and 42496 triangle IDs verified. 317364/317102 triangle evaluations vs 7278612 each exhaustive. 76 reverse exhaustive controls per set, 8 unit methods incl 256 random integer fixtures x 6 permutations.",
+      "limits": "Exact only for stored binary input positions; normals evaluated floating. CPU preprocessing, not GPU exact traversal. Fresh shares 250 exposed witness queries; no blind vehicle.",
+      "source": {
+        "pr": 4,
+        "sha": "240b041270ad8752c48f85f215090abee05bfa4c",
+        "path": "docs/endurance-g32-rev10-certified-seam-predicates.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/240b041270ad8752c48f85f215090abee05bfa4c/docs/endurance-g32-rev10-certified-seam-predicates.md"
+      },
+      "reuse": "Use exact rational squared distances, audit all tree enclosures and coverage, retain tied minimizers; compare with independent exhaustive formulation."
+    },
+    {
+      "id": "END-OPS-37",
+      "title": "Historical nearest oracle nonminimum and normal ambiguity",
+      "tags": [
+        "projection",
+        "seams",
+        "precision",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "5717/5713 exact tie queries, 5689/5692 span >2 degrees; max 125.979/126.022 degrees. 17/11 unique-minimum outcomes have no exact minimum normal within 1 degree of historical target. Independent exhaustive Fraction projection confirms historical face strictly farther for all 28 outcomes.",
+      "limits": "Outcomes not independent geometries. Exact rational distances do not identify artist-intended side; historical oracle remains frozen, no replacement of 1 degree gate.",
+      "source": {
+        "pr": 4,
+        "sha": "240b041270ad8752c48f85f215090abee05bfa4c",
+        "path": "docs/endurance-g32-rev10-certified-seam-predicates.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/240b041270ad8752c48f85f215090abee05bfa4c/docs/endurance-g32-rev10-certified-seam-predicates.md"
+      },
+      "reuse": "Keep exact witnesses, separate mathematical nearest set from semantic target. Do not claim more precision alone guarantees compatibility or silently change reference."
+    },
+    {
+      "id": "END-OPS-38",
+      "title": "Native point transfer of exact CPU candidates",
+      "tags": [
+        "shader",
+        "normals",
+        "projection",
+        "lod"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "27044 native canvas queries supplied CPU exact minimum face ID (smallest ID in tie) and weights: zero >1 degree vs exact canonical target, max .001492162 degrees. Historical errors original 2270 archived canonical shader to 743 exact+native; fresh 2233 native to 712. Both fail historical gate.",
+      "limits": "No runtime face selection or spatial PBR; not physical GPU or performance measurement. Canonical smallest ID arbitrary; no semantic certification.",
+      "source": {
+        "pr": 4,
+        "sha": "240b041270ad8752c48f85f215090abee05bfa4c",
+        "path": "docs/endurance-g32-rev10-certified-seam-predicates.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/240b041270ad8752c48f85f215090abee05bfa4c/docs/endurance-g32-rev10-certified-seam-predicates.md"
+      },
+      "reuse": "Use as independent diagnostic; carry local coordinates and source provenance. Preserve old target and investigate certified spatial selection before promotion."
+    },
+    {
+      "id": "END-OPS-39",
+      "title": "Known-side rational hard-edge transport",
+      "tags": [
+        "seams",
+        "provenance",
+        "barycentric",
+        "shader"
+      ],
+      "status": "SCOPED",
+      "evidence": "3318 same-primitive hard edges, three rational positions per edge, both incident faces. Exact reconstruction equals same edge point (distance zero); 9588/9954 pairs span >2 degrees, max126.181508 degrees. Godot point shader 19908/19908 within 1 degree of supplied-side reference, max .001463604 degrees.",
+      "limits": "Side ID and weights supplied externally, not inferred from geometry or pixel. No spatial interpolation or new historical gate. Software renderer only.",
+      "source": {
+        "pr": 4,
+        "sha": "240b041270ad8752c48f85f215090abee05bfa4c",
+        "path": "docs/endurance-g32-rev10-certified-seam-predicates.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/240b041270ad8752c48f85f215090abee05bfa4c/docs/endurance-g32-rev10-certified-seam-predicates.md"
+      },
+      "reuse": "Keep face-side identity at hard joins, verify both sides and barycentric position equality; separate representational transport from automatic semantic correspondence."
     }
   ]
 }

@@ -353,3 +353,7 @@ Owner approved close visual study of Ferrari 296 GT3; manufacturer photos studie
 
 ## ASL 0.6.1-C REV2 — integrated exterior surface
 [Five new records](docs/asl-061c-rev2-integrated-surface.md). Periodic contour and coordinated exterior elevation, eight CAD pieces byte-identical. 127 prior + 13 new checks; 691078 stored-triangle candidates, zero improper contacts. Uniform fine tessellation raises total 25426→96506. Godot default 37 degenerates, selective precision exception recovers 10/10. Preserve coarse and native failures; no projector, general DSL, independent art or full REV2/0.7 approval. No weight or production changes.
+
+
+## Endurance REV10 — certified seam predicates (2026-12-09)
+[END-OPS-36–39](docs/endurance-g32-rev10-certified-seam-predicates.md). 27044 exact stored-coordinate nearest-set queries; 28 unique-minimum outcomes independently confirm historical face strictly farther, no exact minimum within original 1 degree. Native point interpolation of exact canonical candidates passes separate exact target, historical 743/712 FAIL. Known-side hard-edge transport 19908/19908 passes supplied ID target. Eight new unit methods, 7488 sampled clearances and 118 historical Factory tests rerun. No spatial or physical GPU qualification. Retain original gates and all counterexamples; no production or weights changed.

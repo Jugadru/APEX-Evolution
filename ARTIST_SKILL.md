@@ -230,3 +230,7 @@ Recover [ACA-L-046–050](docs/academy-aca01-r11-skills.md) for rational chart i
 
 ## ASL 061C REV2 — coordinated skin and trim
 Read [the REV2 cards](docs/asl-061c-rev2-integrated-surface.md) before integrated lens/body work. Separate styled outer contour and physical seat, use common surface reference where appropriate, audit actual coverage and gap. Preserve coarse angular tails and native compression failures; a shared analytic reference does not certify optical quality or a welded seam. Density, reflective fairness, optical anatomy, generic DSL and DV26/DV29 remain separate gates.
+
+
+## Endurance REV10 — END-OPS-36–39
+Recover [REV10 evidence](docs/endurance-g32-rev10-certified-seam-predicates.md) before robust normal transfer. Use rational squared distance and strict AABB pruning for represented inputs; verify all enclosures and independent exact exhaustive witnesses. Retain equal-distance minimizers, do not equate smallest ID with semantic side. Historical double oracle can choose a strictly farther face, yet original 1 degree gate remains unchanged. Known-side native transport does not infer fragment face identity. Preserve all negative controls; no promotion or weight training.

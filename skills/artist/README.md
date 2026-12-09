@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 495 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 499 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -623,3 +623,13 @@ Recover [AM-060–066](../../docs/memory-14-rev6-semantic-skills.md) for dense l
 | ASL-061CR2-DENSITY | Curved integration increases mesh cost and exposes angular tails | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/779227ef693cbdc948acc6d249c7ca8c7765da99/docs/asl-061c-rev2-integrated-surface.md) |
 | ASL-061CR2-NATIVE | Native compression exception for curved boundary slivers | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/779227ef693cbdc948acc6d249c7ca8c7765da99/docs/asl-061c-rev2-integrated-surface.md) |
 | ASL-061CR2-ART | Integrated surface prototype still lacks convincing optical anatomy | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/779227ef693cbdc948acc6d249c7ca8c7765da99/docs/asl-061c-rev2-integrated-surface.md) |
+
+
+## Endurance REV10 — certified seam predicates
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| END-OPS-36 | Exact dyadic closest-point sets with certified AABB pruning | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/240b041270ad8752c48f85f215090abee05bfa4c/docs/endurance-g32-rev10-certified-seam-predicates.md) |
+| END-OPS-37 | Historical nearest oracle nonminimum and normal ambiguity | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/240b041270ad8752c48f85f215090abee05bfa4c/docs/endurance-g32-rev10-certified-seam-predicates.md) |
+| END-OPS-38 | Native point transfer of exact CPU candidates | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/240b041270ad8752c48f85f215090abee05bfa4c/docs/endurance-g32-rev10-certified-seam-predicates.md) |
+| END-OPS-39 | Known-side rational hard-edge transport | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/240b041270ad8752c48f85f215090abee05bfa4c/docs/endurance-g32-rev10-certified-seam-predicates.md) |
