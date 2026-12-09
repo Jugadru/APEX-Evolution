@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "902ab67f8c442ed587e5b927113bac034debcd6f",
+  "snapshot": "2b9da968f75c9cf3277c9e969c53566e6fe5ef74",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -10,9 +10,9 @@
   },
   "counts": {
     "SCOPED": 51,
-    "PRELIMINARY": 16,
+    "PRELIMINARY": 25,
     "INCONCLUSIVE": 5,
-    "NEGATIVE_CONTROL": 3,
+    "NEGATIVE_CONTROL": 4,
     "OPEN": 3
   },
   "records": [
@@ -1455,6 +1455,196 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/902ab67f8c442ed587e5b927113bac034debcd6f/docs/vision-01-024-skills.md"
       },
       "reuse": "Recuperar checkpoint, verificar manifesto, fixar gates, executar suites em cópia, separar evidência histórica de novos testes e registrar contraexemplos."
+    },
+    {
+      "id": "MP4-OPS-01",
+      "title": "Editable SubD and cockpit recess",
+      "tags": [
+        "subd",
+        "cage",
+        "cockpit"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "G7.3.2 66 control vertices/64 quads; G7.3.3 closed monocoque with cockpit recess, 125 unchanged other parts.",
+      "limits": "No exact limit surface, OpenSubdiv parity or reference tangents.",
+      "source": {
+        "pr": 4,
+        "sha": "2b9da968f75c9cf3277c9e969c53566e6fe5ef74",
+        "path": "docs/mp427-operational-modeling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md"
+      },
+      "reuse": "Fit evaluated surfaces; test cavity, attachments and protected geometry."
+    },
+    {
+      "id": "MP4-OPS-02",
+      "title": "Sculpted hollow ducts and section audits",
+      "tags": [
+        "duct",
+        "subd",
+        "clearance"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "G7.3.4 126 sections; G7.3.6 231 sections reported.",
+      "limits": "Separate solids, sampled SAT, no continuous clearance or Boolean union certificate.",
+      "source": {
+        "pr": 4,
+        "sha": "2b9da968f75c9cf3277c9e969c53566e6fe5ef74",
+        "path": "docs/mp427-operational-modeling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md"
+      },
+      "reuse": "Audit actual bores and internal intrusion; distinguish numerical oracle failures."
+    },
+    {
+      "id": "MP4-OPS-03",
+      "title": "Multi-element airfoil assembly",
+      "tags": [
+        "airfoil",
+        "anatomy",
+        "assembly"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "G7.3.5 nine independent profiles, 29 assembly parts, 13588 LOD0 wing triangles.",
+      "limits": "No CFD; supports/endplates artistically insufficient.",
+      "source": {
+        "pr": 4,
+        "sha": "2b9da968f75c9cf3277c9e969c53566e6fe5ef74",
+        "path": "docs/mp427-operational-modeling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md"
+      },
+      "reuse": "Test connectivity and gaps, not just component counts."
+    },
+    {
+      "id": "MP4-OPS-04",
+      "title": "Slotted wing and visual DRS",
+      "tags": [
+        "articulation",
+        "drs",
+        "trim"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "G7.3.7 30 native poses, max transform error 1.33463e-7 m.",
+      "limits": "Sampled clearance; visual actuator only; assumed 18 degrees.",
+      "source": {
+        "pr": 4,
+        "sha": "2b9da968f75c9cf3277c9e969c53566e6fe5ef74",
+        "path": "docs/mp427-operational-modeling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md"
+      },
+      "reuse": "Test hinge after import and inspect protrusions."
+    },
+    {
+      "id": "MP4-OPS-05",
+      "title": "Mechanical hierarchy and rigid links",
+      "tags": [
+        "mechanics",
+        "articulation",
+        "clearance"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "G7.3.8 120 native poses and 1200 endpoint checks, max error 1.49012e-7 m.",
+      "limits": "Simplified parallelogram and extensible visual links, no force model.",
+      "source": {
+        "pr": 4,
+        "sha": "2b9da968f75c9cf3277c9e969c53566e6fe5ef74",
+        "path": "docs/mp427-operational-modeling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md"
+      },
+      "reuse": "Separate fixed calipers from spin, test chassis anchors and inspect coplanar contacts."
+    },
+    {
+      "id": "MP4-OPS-06",
+      "title": "Functional cockpit anatomy",
+      "tags": [
+        "cockpit",
+        "anatomy",
+        "trim"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "G7.3.9 60 new meshes across 3 LODs, 157 components preserved per LOD.",
+      "limits": "Static pose, no occupant safety or OEM fidelity.",
+      "source": {
+        "pr": 4,
+        "sha": "2b9da968f75c9cf3277c9e969c53566e6fe5ef74",
+        "path": "docs/mp427-operational-modeling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md"
+      },
+      "reuse": "Inspect close-up and clay; verify attachments and actual grip holes."
+    },
+    {
+      "id": "MP4-OPS-07",
+      "title": "Fragment livery and reflection diagnostics",
+      "tags": [
+        "materials",
+        "pbr",
+        "zebra"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "G7.3.10 native assignment: 13 paint, 49 carbon, 17 metal, 4 rubber components per LOD.",
+      "limits": "Godot adapter, LDR studio, no full portable GLB or G2 certification.",
+      "source": {
+        "pr": 4,
+        "sha": "2b9da968f75c9cf3277c9e969c53566e6fe5ef74",
+        "path": "docs/mp427-operational-modeling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md"
+      },
+      "reuse": "Compare same geometry/camera/light; inspect multiple reflections."
+    },
+    {
+      "id": "MP4-OPS-08",
+      "title": "Shape-aware UV2 packing and native audit",
+      "tags": [
+        "uv2",
+        "atlas",
+        "compression"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "G7.3.10 LOD0 619 charts without shrinking; native min areas 4.03864/3.91031/4.00006 px².",
+      "limits": "LOD1/2 shape packing failed; reservation definitions differ; no full mip-safe claim.",
+      "source": {
+        "pr": 4,
+        "sha": "2b9da968f75c9cf3277c9e969c53566e6fe5ef74",
+        "path": "docs/mp427-operational-modeling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md"
+      },
+      "reuse": "Audit chart distances, overlaps and minimum area after native import; preserve other buffers."
+    },
+    {
+      "id": "MP4-OPS-09",
+      "title": "Hybrid reference and frozen-camera audit",
+      "tags": [
+        "vision",
+        "silhouette",
+        "reference"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "G7.4 four views and two frozen camera hypotheses; 7 auditor tests reported.",
+      "limits": "Uncertified cameras, no independent view, provisional scale.",
+      "source": {
+        "pr": 4,
+        "sha": "2b9da968f75c9cf3277c9e969c53566e6fe5ef74",
+        "path": "docs/mp427-operational-modeling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md"
+      },
+      "reuse": "Record uncertainty and crop semantics; compare regional and global shape."
+    },
+    {
+      "id": "MP4-OPS-10",
+      "title": "Isolated cowling/airbox warp failure",
+      "tags": [
+        "surface",
+        "silhouette",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "G7.4 three alternatives failed frozen regional/whole-view screen; mean gains 0.005793/0.006643/-0.000576.",
+      "limits": "No candidate native export; saturated top ROI; conditional cameras.",
+      "source": {
+        "pr": 4,
+        "sha": "2b9da968f75c9cf3277c9e969c53566e6fe5ef74",
+        "path": "docs/mp427-operational-modeling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md"
+      },
+      "reuse": "Preserve baseline; use integrated curves/cage and fresh regional discriminators."
     }
   ]
 }
