@@ -1,0 +1,9 @@
+# EVOLUTION 0.2.1.1 — technical skill cards
+
+Research cards, not automatically active training memory. Source: freeform/ code, frozen seeds and reports/freeform-0211-summary.json in this PR. Prior catalog/PRs unchanged. Revalidate within destination domain before reuse. Never ingest exposed cases as blind training.
+
+- EVO-ORACLE-RATIONAL (SCOPED): derive stencil weights independently with rational Lagrange polynomials, bound truncation and input perturbations before diagnosing an oracle. Academy sine witness 4.54994658 lower bound vs .003 gate, proven conflict. Preserve gate and negative controls; no universal oracle replacement.
+- EVO-RBF-ANISO (SCOPED): fit centers, widths and amplitudes with bounded nonlinear least squares and a quadratic trend; select one/two terms and penalty on validation only. Four historical Gaussian regressions and 7/8 new samples pass native QA, including mixtures. One narrow sample fails .08957762, all same-budget noisy cases fail dense gate; model selection is not unrestricted geometry invention. Use only on compatible height charts, compare alternate bases and sample/initialization adequacy.
+- EVO-SPLINE-HIER-ADD (PRELIMINARY): additive local residual-enrichment of nested cubic B-spline bases reduced mean historic Gaussian dense error .18678 to .04670 but 0/4 passed. Not a formal THB implementation; do not promote.
+- EVO-ACQ-NOISE (PRELIMINARY): 256 repeats improve dense error but 1/3 native passes, increased acquisition budget and ideal noise. Two other narrow examples pass both coarse and dense; no evidence of solving failed narrow case. Preserve both failures and depth gate.
+- EVO-ORACLE-DEPTH (NEGATIVE_CONTROL): noisy candidate passed dense height with .000086469 yet failed depth .00107336 vs .001. Do not infer ray-depth gate from height alone. Use independent native views, grazing-ray diagnostics and actual geometry, never only silhouette.

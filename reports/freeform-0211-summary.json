@@ -1,0 +1,92 @@
+{
+  "base": "b3094e41816ee50c1f37df05c9a3af960d5ac97f",
+  "source_blob_sha": {
+    "freeform/oracle.py": "973700b90cc5487a4fea5816bd1e0abc2ed96319",
+    "freeform/learn.py": "7f2498c22bae2f32d910c7dea675b5ecfc6dd54c",
+    "freeform/bench.py": "02321f287a7992beb22393a29b86d278e3a139d6",
+    "freeform/acquire.py": "d12dbbb36a8c9bd0a575e85b241e7a3984a64fa9",
+    "test_freeform.py": "5c0a89fcb04290f4d8f4cabcc49171bb28f3c6c8",
+    "freeform/legacy_check.py": "9b834e65eb879993d28be411c7de0822bfd0697c"
+  },
+  "local_tests": {
+    "passed": 41,
+    "total": 41,
+    "prior": 34,
+    "new": 7,
+    "seconds": 1.748
+  },
+  "certificate": {
+    "reference": 8.149946581760389,
+    "uncertainty": 2.304e-45,
+    "pi_error_bound": 5.82097496253517e-51,
+    "max_change": 3.6,
+    "lower": 4.5499465817603895,
+    "limit": 0.003,
+    "academy_legacy_pass": 0,
+    "total": 2,
+    "discovery_stencil_pass": 14,
+    "discovery_stencil_total": 14
+  },
+  "historical": {
+    "gaussian_pass": 4,
+    "total": 4,
+    "baseline": 0,
+    "wave_new_pass": 2,
+    "wave_legacy_pass": 0,
+    "mean_dense_errors": {
+      "bicubic": 0.1867847326601226,
+      "additive_hierarchy": 0.04670469253740642,
+      "fixed_rbf": 0.010160571633627158,
+      "learned_radial": 1.1379786002407855e-15,
+      "previous": 0.05785480666570339
+    },
+    "models": 18,
+    "renders": 54,
+    "rays": 345600,
+    "seconds": 7.59183897500003
+  },
+  "fresh": {
+    "seed": 3149875982,
+    "aborted_seed": 65668262,
+    "total": 8,
+    "baseline": 0,
+    "adaptive": 7,
+    "single": 3,
+    "mixture": 3,
+    "narrow": 1,
+    "narrow_failure_dense": 0.08957762098034261,
+    "models": 24,
+    "renders": 72,
+    "rays": 460800,
+    "seconds": 10.89248066600004
+  },
+  "noise": {
+    "single_observation_dense_pass": 0,
+    "total": 12,
+    "repeat_seed": 3882708899,
+    "repeats": 256,
+    "baseline_native": 0,
+    "repeat_dense_pass": 2,
+    "repeat_native_pass": 1,
+    "repeat_total": 3,
+    "repeat_dense_errors": [
+      0.00008646906728593251,
+      0.00010369135986676437,
+      0.00008128438493903989
+    ],
+    "narrow_coarse_pass": 2,
+    "narrow_dense_pass": 2,
+    "narrow_total": 2,
+    "models": 15,
+    "renders": 45,
+    "rays": 288000,
+    "seconds": 7.062464035999994
+  },
+  "memory": {
+    "academy_sha256": "c4f2af2b6a5b2f97fc4aaceea076b6777f23734aa1446b9ce15680ebedbf398b",
+    "discovery_sha256": "024417b0c806c15e7736709542c1f35bff5d0db3ae0db2b58cfc57f97253e6d8",
+    "unchanged": true,
+    "new_promotions": 0
+  },
+  "status": "BLOCKED"
+}

@@ -1,0 +1,31 @@
+name: Freeform Oracle
+on:
+  pull_request:
+    branches: [feat/evolution-adaptive-discovery-021]
+  push:
+    branches: [feat/evolution-freeform-oracle-0211]
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install -r discovery/requirements.txt
+      - run: .venv/bin/python -m unittest -v
+      - run: |
+          node experiments/e0.js > /tmp/e0.json
+          .venv/bin/python -c 'import json; assert json.load(open("/tmp/e0.json")) == json.load(open("reports/e0-reproduced.json"))'
+      - run: |
+          .venv/bin/python -m discovery.run /tmp/discovery021
+          .venv/bin/python -c 'import json; r=json.load(open("/tmp/discovery021/math.json")); assert r["episodes"]==12 and all(r["promoted"].values()); assert all(x["policies"]["memory"]["qa"]["pass_geometry"] for x in r["records"] if x["split"]=="heldout"); assert all(not x["policies"]["memory"]["qa"]["legacy_pass"] for x in r["records"] if x["split"]=="regression"); assert all(not x["policies"]["memory"]["qa"]["pass_geometry"] for x in r["records"] if x["split"]=="ood")'
+      - run: |
+          .venv/bin/python -m freeform.bench prepare /tmp/freeform-reg regression
+          .venv/bin/python -m freeform.bench prepare /tmp/freeform-fresh 3149875982
+          .venv/bin/python -m freeform.legacy_check /tmp/freeform-reg /tmp/freeform-fresh > /tmp/freeform-oracle.json
+          .venv/bin/python -c 'import json; r=json.load(open("/tmp/freeform-reg/math.json")); f=json.load(open("/tmp/freeform-fresh/math.json")); assert r["certificate"]["lower"]>4.54; assert all(x["adaptive"]["pass_math"] for x in r["records"]); assert all(not x["adaptive"]["legacy_pass"] for x in r["records"][:2]); assert all(x["adaptive"]["pass_math"] for x in f["records"][:6]); assert not f["records"][-1]["adaptive"]["pass_math"]; assert all(y["pass_original_stencil"] for x in json.load(open("/tmp/freeform-oracle.json"))["runs"] for y in x["rows"])'
