@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped."
   },
   "counts": {
-    "SCOPED": 229,
+    "SCOPED": 232,
     "PRELIMINARY": 53,
     "INCONCLUSIVE": 8,
-    "NEGATIVE_CONTROL": 56,
+    "NEGATIVE_CONTROL": 58,
     "OPEN": 8
   },
   "records": [
@@ -6853,6 +6853,103 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/0c8dfa31b79cbc13666414290a6402cdd49ec776/docs/endurance-g32-rev7-bvh-ao-skills.md"
       },
       "reuse": "Calibrate data readback in actual render path, check all masks and symbol decoding; never infer numerical values from arbitrary colors without validation."
+    },
+    {
+      "id": "GE08-TRIM-EDGE",
+      "title": "Geometry-weighted conforming trim refinement",
+      "status": "SCOPED",
+      "tags": [
+        "trim",
+        "tessellation",
+        "normals"
+      ],
+      "evidence": "27942 triangles, 1229448 reserve probes, chord 1.466346 mm, max normal .999990713 degrees, UV coverage zero, two loops.",
+      "limits": "Exposed polygonal trim and analytic chart; tiny angular margin; sampled not continuous.",
+      "reuse": "Check wider face probes and readback, preserve boundaries, validate shape quality and intersections separately.",
+      "source": {
+        "pr": 4,
+        "sha": "7da40e7ee29b8f7977756b262f289a016661d2e4",
+        "path": "docs/ge08-adaptive-trim-c3-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7da40e7ee29b8f7977756b262f289a016661d2e4/docs/ge08-adaptive-trim-c3-transfer.md"
+      }
+    },
+    {
+      "id": "GE08-TRIM-CENTROID",
+      "title": "Centroid-only normal acceptance counterexample",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "trim",
+        "tessellation",
+        "normals"
+      ],
+      "evidence": "3352 triangles pass original centroid gate but max 4.25773 degrees on extended probes; local multiple-edge also fails.",
+      "limits": "Uniform cap overshoot and timeout, no fully audited uniform pass.",
+      "reuse": "Do not infer whole-face fidelity from centroid. Keep cap and independent audit.",
+      "source": {
+        "pr": 4,
+        "sha": "7da40e7ee29b8f7977756b262f289a016661d2e4",
+        "path": "docs/ge08-adaptive-trim-c3-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7da40e7ee29b8f7977756b262f289a016661d2e4/docs/ge08-adaptive-trim-c3-transfer.md"
+      }
+    },
+    {
+      "id": "GE08-THB-JETS",
+      "title": "Differential THB fit counterexample",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "THB",
+        "curvature",
+        "sculpt"
+      ],
+      "evidence": "0/9, best original curvature .2258845/m, exterior jets zero.",
+      "limits": "Additional exact jets are extra information, exposed clean fixture.",
+      "reuse": "Keep baseline and compare feature-specific bases; no automatic superiority.",
+      "source": {
+        "pr": 4,
+        "sha": "7da40e7ee29b8f7977756b262f289a016661d2e4",
+        "path": "docs/ge08-adaptive-trim-c3-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7da40e7ee29b8f7977756b262f289a016661d2e4/docs/ge08-adaptive-trim-c3-transfer.md"
+      }
+    },
+    {
+      "id": "GE08-C3-ENVELOPE",
+      "title": "Compact polynomial feature reconstruction",
+      "status": "SCOPED",
+      "tags": [
+        "sculpt",
+        "C3",
+        "local",
+        "reconstruction"
+      ],
+      "evidence": "3/4 pass; 25 controls extended .022905 mm, .049986 degrees, .0386831/m; exterior jets zero.",
+      "limits": "Known rectangular support, order of vanishing and compatible clean shape; not generic or noisy reconstruction.",
+      "reuse": "Verify support and derivative continuity, revalidate other geometries independently.",
+      "source": {
+        "pr": 4,
+        "sha": "7da40e7ee29b8f7977756b262f289a016661d2e4",
+        "path": "docs/ge08-adaptive-trim-c3-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7da40e7ee29b8f7977756b262f289a016661d2e4/docs/ge08-adaptive-trim-c3-transfer.md"
+      }
+    },
+    {
+      "id": "GE08-NATIVE-READBACK",
+      "title": "Trim oriented native readback",
+      "status": "SCOPED",
+      "tags": [
+        "Blender",
+        "Godot",
+        "trim",
+        "quantization"
+      ],
+      "evidence": "2 meshes 40742 triangles; oriented triangle multiset matches, max vertex error 6.3281e-8 m; decoded trim reserve .999908724 degrees.",
+      "limits": "No independent feature curvature native gate, no global intersection/production, tiny angular margin.",
+      "reuse": "Compare decoded coordinates, orientation, and geometry error; retain native limitations.",
+      "source": {
+        "pr": 4,
+        "sha": "7da40e7ee29b8f7977756b262f289a016661d2e4",
+        "path": "docs/ge08-adaptive-trim-c3-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7da40e7ee29b8f7977756b262f289a016661d2e4/docs/ge08-adaptive-trim-c3-transfer.md"
+      }
     }
   ]
 }
