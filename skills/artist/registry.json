@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun."
   },
   "counts": {
-    "SCOPED": 171,
+    "SCOPED": 175,
     "PRELIMINARY": 45,
     "INCONCLUSIVE": 8,
-    "NEGATIVE_CONTROL": 32,
+    "NEGATIVE_CONTROL": 33,
     "OPEN": 8
   },
   "records": [
@@ -5066,6 +5066,104 @@
         "path": "docs/mp427-protected-crown-transfer.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/49ae4e955b97d5961535ff4b26fd7d4d030d935f/docs/mp427-protected-crown-transfer.md"
       }
+    },
+    {
+      "id": "ACA-L-026",
+      "title": "Raízes algébricas e orientação contínua",
+      "tags": [
+        "curves",
+        "singularity",
+        "exact",
+        "certification"
+      ],
+      "status": "SCOPED",
+      "evidence": "4/4 split, 0/4 unsplit; 3 irrational and 1 rational case; max bound .441349 mm.",
+      "limits": "Rational collinear cubic scope; initial shifted certificate FAIL, generator tightened, general algebraic curves unproved.",
+      "source": {
+        "pr": 4,
+        "sha": "68636cdac4fe2339f8cb1d5ffea20047f06e1fb0",
+        "path": "docs/academy-aca01-r07-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/68636cdac4fe2339f8cb1d5ffea20047f06e1fb0/docs/academy-aca01-r07-skills.md"
+      },
+      "reuse": "Reabrir checkpoint R07, preservar falhas e critérios, repetir em nova família; resultados expostos são regressões, não provas cegas. Nenhuma promoção automática."
+    },
+    {
+      "id": "ACA-L-027",
+      "title": "Ciclos ramificados por meias-arestas",
+      "tags": [
+        "topology",
+        "dcel",
+        "exact"
+      ],
+      "status": "SCOPED",
+      "evidence": "4/4 new rectilinear fixtures versus independent rational occupancy; 3 archived traversals; 856 halfedges.",
+      "limits": "Boundary walk only, not full DCEL face association; CGAL unavailable.",
+      "source": {
+        "pr": 4,
+        "sha": "68636cdac4fe2339f8cb1d5ffea20047f06e1fb0",
+        "path": "docs/academy-aca01-r07-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/68636cdac4fe2339f8cb1d5ffea20047f06e1fb0/docs/academy-aca01-r07-skills.md"
+      },
+      "reuse": "Reabrir checkpoint R07, preservar falhas e critérios, repetir em nova família; resultados expostos são regressões, não provas cegas. Nenhuma promoção automática."
+    },
+    {
+      "id": "ACA-L-028",
+      "title": "Persistência local e contatos exatos",
+      "tags": [
+        "topology",
+        "precision",
+        "holes",
+        "mesh"
+      ],
+      "status": "SCOPED",
+      "evidence": "17/17 saved rings; 7/7 contact signatures; true microholes exact area retained.",
+      "limits": "Exact sidecar origin required; not global native float32 or filled surface certification.",
+      "source": {
+        "pr": 4,
+        "sha": "68636cdac4fe2339f8cb1d5ffea20047f06e1fb0",
+        "path": "docs/academy-aca01-r07-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/68636cdac4fe2339f8cb1d5ffea20047f06e1fb0/docs/academy-aca01-r07-skills.md"
+      },
+      "reuse": "Reabrir checkpoint R07, preservar falhas e critérios, repetir em nova família; resultados expostos são regressões, não provas cegas. Nenhuma promoção automática."
+    },
+    {
+      "id": "ACA-L-029",
+      "title": "Percepção estrutural orientada",
+      "tags": [
+        "vision",
+        "contours",
+        "tangent",
+        "occlusion"
+      ],
+      "status": "SCOPED",
+      "evidence": "5/5 oriented linear and Hermite; C IoU 99.628%, 12 queries; Crust 0/5.",
+      "limits": "Extra simulated directed tangent information, not equal-information R06; no real sensor; blocked cases abstain by supplied flag.",
+      "source": {
+        "pr": 4,
+        "sha": "68636cdac4fe2339f8cb1d5ffea20047f06e1fb0",
+        "path": "docs/academy-aca01-r07-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/68636cdac4fe2339f8cb1d5ffea20047f06e1fb0/docs/academy-aca01-r07-skills.md"
+      },
+      "reuse": "Reabrir checkpoint R07, preservar falhas e critérios, repetir em nova família; resultados expostos são regressões, não provas cegas. Nenhuma promoção automática."
+    },
+    {
+      "id": "ACA-L-030",
+      "title": "Disponibilidade não equivale a calibração",
+      "tags": [
+        "reference",
+        "calibration",
+        "qa"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Official and dataset sources located but runtime download failed.",
+      "limits": "Physical calibration FAIL; no metric evidence from blob access; CGAL and Power Crust not run.",
+      "source": {
+        "pr": 4,
+        "sha": "68636cdac4fe2339f8cb1d5ffea20047f06e1fb0",
+        "path": "docs/academy-aca01-r07-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/68636cdac4fe2339f8cb1d5ffea20047f06e1fb0/docs/academy-aca01-r07-skills.md"
+      },
+      "reuse": "Reabrir checkpoint R07, preservar falhas e critérios, repetir em nova família; resultados expostos são regressões, não provas cegas. Nenhuma promoção automática."
     }
   ]
 }
