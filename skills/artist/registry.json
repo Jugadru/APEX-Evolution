@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "6537f49dcd241798961b60fbb1c12a8ca71d1371",
+  "snapshot": "48cdccbd510243a15075f21bea7ddba809b7610f",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls."
   },
   "counts": {
-    "SCOPED": 314,
+    "SCOPED": 316,
     "PRELIMINARY": 66,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 84,
+    "NEGATIVE_CONTROL": 85,
     "OPEN": 9
   },
   "records": [
@@ -9422,6 +9422,66 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/6537f49dcd241798961b60fbb1c12a8ca71d1371/docs/vision-029-multi-evidence-skills.md"
       },
       "reuse": "Check identical projection/topology and injectivity before scalar sign certificate; unresolved zero/range or unmatched projections remain inconclusive."
+    },
+    {
+      "id": "FORGE-21",
+      "title": "Busca racional conservadora de faces minimizadoras",
+      "tags": [
+        "nearest",
+        "bvh",
+        "exact-arithmetic",
+        "qa"
+      ],
+      "status": "SCOPED",
+      "evidence": "Coordenadas binárias finitas representadas em grade diádica inteira, distâncias quadráticas e baricêntricas racionais, projeção interior ou mínimo nos segmentos. Hierarquia AABB com poda estritamente acima da melhor distância. 11 testes, incluindo condição independente de projeção convexa, escalas 2^±400 e 50 comparações exaustivas. 25.350 consultas nativas em seis peles sintéticas, 258.760 avaliações de triângulo versus 113.939.800 oportunidades exaustivas; 99,773% menos avaliações.",
+      "limits": "Não equivale a ganho de tempo de 440x, erro contínuo ou certificação da superfície antes de quantização. Rejeitar degenerações, usar IDs únicos e entradas finitas. Ângulos ainda calculados numericamente.",
+      "source": {
+        "pr": 4,
+        "sha": "48cdccbd510243a15075f21bea7ddba809b7610f",
+        "path": "docs/forge-rev6-certified-nearest-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/48cdccbd510243a15075f21bea7ddba809b7610f/docs/forge-rev6-certified-nearest-skills.md"
+      },
+      "reuse": "Usar limites inferiores exatos e podar somente estritamente acima do melhor valor; recuperar todos os minimizadores, validar pesos e condição convexa de otimalidade."
+    },
+    {
+      "id": "FORGE-22",
+      "title": "Proveniência orientada e quantização das consultas",
+      "tags": [
+        "nearest",
+        "provenance",
+        "normals",
+        "quantization"
+      ],
+      "status": "SCOPED",
+      "evidence": "Em 25.350 consultas das coordenadas efetivamente armazenadas, 4.145 empates exatos e 543 faces BVH fora dos conjuntos exatos minimizadores; diferença de distância <=5,9605e-8 m. 486 permutações verificadas, 210 mudanças de conjunto ao comparar query analítica e native. P95 pior normal geométrica igual nas três variantes A/E, 2,971637/2,178737 graus; pior normal suave .654390/.395460 graus.",
+      "limits": "Identidade por tripla de coordenadas orientada, única nos fixtures; não prova ancestralidade semântica, nem invariância de pesos sob permutação dos cantos. Distância pequena não garante normal única. Não migrar critérios retrospectivamente.",
+      "source": {
+        "pr": 4,
+        "sha": "48cdccbd510243a15075f21bea7ddba809b7610f",
+        "path": "docs/forge-rev6-certified-nearest-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/48cdccbd510243a15075f21bea7ddba809b7610f/docs/forge-rev6-certified-nearest-skills.md"
+      },
+      "reuse": "Guardar bits da consulta e IDs de faces e ordem de cantos; separar conjuntos minimizadores exatos, próximos e correspondência semântica; usar baricêntricas para interpolação de normais e testar permutações."
+    },
+    {
+      "id": "FORGE-23",
+      "title": "Refinamento local por normal e corda com borda protegida",
+      "tags": [
+        "quadtree",
+        "tessellation",
+        "normals",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Seis variantes de coarsening/refinamento adaptativo com limiares locais 1,5°/.4mm, 2°/.7mm, 2,5°/1mm e faixa externa protegida. 6/6 passam 2mm e incidência paramétrica, 0/6 passam gates globais de normais. Cena conservadora 20.082 triângulos, 652 a menos, zero interseções inválidas detectadas em 169.944 pares candidatos; dois renders zebra, RMS .451898/1.510119 em escala 0–255.",
+      "limits": "Sondagens locais não certificam erro contínuo; sem equivalência visual, espessura global, colisão geral ou aprovação artística. Não substitui a malha de referência.",
+      "source": {
+        "pr": 4,
+        "sha": "48cdccbd510243a15075f21bea7ddba809b7610f",
+        "path": "docs/forge-rev6-certified-nearest-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/48cdccbd510243a15075f21bea7ddba809b7610f/docs/forge-rev6-certified-nearest-skills.md"
+      },
+      "reuse": "Refinar onde erro local falha, preservar bordas e shape keys, mas medir normais geométricas e suaves globais e variação; preservar candidatos rejeitados e buscar otimização de triangulação com proveniência."
     }
   ]
 }
