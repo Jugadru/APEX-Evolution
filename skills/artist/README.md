@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 50 records as of 2026-12-09; this is not a collection of 50 independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 56 records as of 2026-12-09; this is not a collection of 56 independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -22,6 +22,7 @@ Public, versioned technical research catalog. 50 records as of 2026-12-09; this 
 | Anatomy and reference | DV12–15, DV17, DV20–21, DV23, DV26, AA18 |
 | Critique and correspondence | DV09, DV27, CRITIC-DETAIL-T01, DV-PROJ-01, DV29 |
 | Fairing / reconstruction | DV07-RF |
+| Practical automotive modeling / G4 | G4-OPS-01–06 |
 
 ## Individual records
 | ID | Technique | Status | Source |
@@ -77,7 +78,14 @@ Public, versioned technical research catalog. 50 records as of 2026-12-09; this 
 | AA18 | Academy scoped lesson bundle | SCOPED | [PR #14, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/99c010793a4006af21fa892966d9443870847335/docs/ACADEMY_1_8_SCOPED_LESSONS.md) |
 | DV07-RF | Robust fairing research bundle | PRELIMINARY | [PR #15, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ac980a780f15c046e1e83eda033b8e4d3cef4bcd/docs/dv07-robust-fairing-checkpoint.md) |
 
-Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 34; PRELIMINARY 10; INCONCLUSIVE 2; NEGATIVE_CONTROL 2; OPEN 2. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
+| G4-OPS-01 | Editable automotive surface cages | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
+| G4-OPS-02 | Panel cutouts and recessed anatomy | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
+| G4-OPS-03 | Protected-region evaluated mesh regression | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
+| G4-OPS-04 | Anatomical modular blockout | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
+| G4-OPS-05 | Native multi-view critique and density accounting | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
+| G4-OPS-06 | Read-only reference anatomy and provenance | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
+
+Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 34; PRELIMINARY 16; INCONCLUSIVE 2; NEGATIVE_CONTROL 2; OPEN 2. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
 
 ## Leonardo handoff
 DV36 / Heat FEM already has scoped reported evidence; recover its source and compare against Steiner/graph methods under identical new gates rather than renumbering or claiming the same work as new. DV26 physical calibrated reference and DV29 independent art remain open. DV37–45 are future research; no automatic promotion. Prioritize vector edits with protected anchors, self-intersection and clearance screening, detail transport in local frames, retopology, independent defect detection/repair and evidence-based selection of operators. Do not construct a full vehicle without authorization.
