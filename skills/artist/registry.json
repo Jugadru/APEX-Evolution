@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task."
   },
   "counts": {
-    "SCOPED": 51,
+    "SCOPED": 72,
     "PRELIMINARY": 25,
-    "INCONCLUSIVE": 5,
-    "NEGATIVE_CONTROL": 4,
+    "INCONCLUSIVE": 6,
+    "NEGATIVE_CONTROL": 7,
     "OPEN": 3
   },
   "records": [
@@ -1645,6 +1645,471 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/2b9da968f75c9cf3277c9e969c53566e6fe5ef74/docs/mp427-operational-modeling-skills.md"
       },
       "reuse": "Preserve baseline; use integrated curves/cage and fresh regional discriminators."
+    },
+    {
+      "id": "ACA-L-001",
+      "title": "Família geométrica antes do refinamento",
+      "tags": [
+        "profiles",
+        "geometry",
+        "silhouette"
+      ],
+      "status": "SCOPED",
+      "evidence": "Choose geometry family before refining. Rounded rectangle 68 vertices vs 128-vertex ellipse; native R1 reproduced A/B and tested C/D within 1 mm and 0.1% area.",
+      "limits": "Original foundation execution not established; R1 is separate evidence. Not arbitrary 3D sculpture.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-002",
+      "title": "Calibração por marcos e controle de viés",
+      "tags": [
+        "calibration",
+        "reference",
+        "qa"
+      ],
+      "status": "SCOPED",
+      "evidence": "Calibrate using measured landmarks; test biased scale and independent dimensions. R02 rejected deliberate 5% bias, corrected cases below 1%.",
+      "limits": "Initial fixed-scale case passed by coincidence; not real camera calibration.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-003",
+      "title": "Silhueta semântica",
+      "tags": [
+        "silhouette",
+        "contours",
+        "vision"
+      ],
+      "status": "SCOPED",
+      "evidence": "Preserve semantic shoulders and concavities; assess polygon silhouette IoU against reference. Two synthetic contours pass 95%; ellipses fail.",
+      "limits": "Matching envelope alone insufficient; silhouette not 3D fidelity.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-004",
+      "title": "Convenção explícita de eixos locais",
+      "tags": [
+        "transforms",
+        "geometry"
+      ],
+      "status": "SCOPED",
+      "evidence": "Declare local basis convention; independent matrix oracle catches transpose.",
+      "limits": "Tested two synthetic orientations, not mechanical assemblies.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-005",
+      "title": "Tangentes além da posição",
+      "tags": [
+        "curves",
+        "tessellation"
+      ],
+      "status": "SCOPED",
+      "evidence": "Evaluate endpoint tangent errors separately from position; 256 segments pass 1 degree on two curves.",
+      "limits": "Fixed density not universal; samples alone insufficient.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-006",
+      "title": "Validação independente de desenho oficial",
+      "tags": [
+        "reference",
+        "calibration"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Validate official drawing scale on independent axes and dimensions.",
+      "limits": "Physical calibration FAIL; do not fit and validate same dimension.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-007",
+      "title": "Aquisição adicional de contornos",
+      "tags": [
+        "vision",
+        "contours",
+        "occlusion"
+      ],
+      "status": "SCOPED",
+      "evidence": "Request missing observations rather than fabricate recesses; R03b passed two contours with extra samples.",
+      "limits": "Known sampling interface, not unseen shape inference.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-008",
+      "title": "Composição espacial de transformações",
+      "tags": [
+        "transforms",
+        "geometry"
+      ],
+      "status": "SCOPED",
+      "evidence": "Compose explicit rotations, nonuniform scale, translation and reflection; two synthetic cases pass.",
+      "limits": "Polyline evidence, not winding or mechanical hierarchies.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-009",
+      "title": "Subdivisão adaptativa de Bézier",
+      "tags": [
+        "curves",
+        "tessellation"
+      ],
+      "status": "SCOPED",
+      "evidence": "Subdivide cubic Bézier by chord and tangent errors; 3/3 adaptive cases pass.",
+      "limits": "Coarse nearly straight control can pass legitimately; not all singularities.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-010",
+      "title": "Perfis assimétricos e côncavos",
+      "tags": [
+        "profiles",
+        "contours"
+      ],
+      "status": "SCOPED",
+      "evidence": "Use asymmetric/concave profile families when anatomy warrants; two harmonic profiles pass.",
+      "limits": "Discrete approximate Hausdorff; no general surface certification.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-011",
+      "title": "Homografia e calibração por eixo",
+      "tags": [
+        "calibration",
+        "camera"
+      ],
+      "status": "SCOPED",
+      "evidence": "Separate axis calibration from planar projective homography; 2/2 synthetic holdouts pass.",
+      "limits": "BMW physical calibration FAIL; no real photo or independent vertical truth.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-012",
+      "title": "Ambiguidade sob oclusão",
+      "tags": [
+        "vision",
+        "occlusion",
+        "uncertainty"
+      ],
+      "status": "SCOPED",
+      "evidence": "Identical visible samples can hide distinct notches; acquire observations or abstain.",
+      "limits": "Uncertainty heuristic not superior to gap baseline; blocked cases fail.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-013",
+      "title": "Guarda de inversão por quantização",
+      "tags": [
+        "transforms",
+        "precision"
+      ],
+      "status": "SCOPED",
+      "evidence": "Guard inverse by quantization of persisted geometry. Four policy tests pass.",
+      "limits": "Refusal is not successful inversion of an ill-conditioned transform.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-014",
+      "title": "Tangentes laterais em singularidades",
+      "tags": [
+        "curves",
+        "singularity"
+      ],
+      "status": "SCOPED",
+      "evidence": "Split stationary points, use first nonzero one-sided derivative; 3 adaptive fixtures pass, constant rejected.",
+      "limits": "Roots known in this revision, no general cusp guarantee.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-015",
+      "title": "Seleção de forma pela função",
+      "tags": [
+        "profiles",
+        "anatomy"
+      ],
+      "status": "SCOPED",
+      "evidence": "Select circular geometry for circular mechanical interfaces, irregular family for complex outlines.",
+      "limits": "Only outer circles and digital outer silhouette tested; not full component or physical scan.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-016",
+      "title": "RANSAC e incerteza condicional",
+      "tags": [
+        "calibration",
+        "uncertainty"
+      ],
+      "status": "SCOPED",
+      "evidence": "Robust planar calibration with RANSAC: 10/12 inliers, 3/3 synthetic cases pass vs 0/3 least squares.",
+      "limits": "Conditional Monte Carlo coverage 45/48 coordinates; not real calibrated uncertainty.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-017",
+      "title": "Separar aquisição de interpolação",
+      "tags": [
+        "contours",
+        "splines",
+        "vision"
+      ],
+      "status": "SCOPED",
+      "evidence": "Treat acquisition and interpolation separately: periodic cubic passes all six combinations with unchanged observations.",
+      "limits": "Linear fails; gap+cubic slightly better mean than uncertainty+cubic. Corrections not blind.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-018",
+      "title": "Preservação local e cópia transformada",
+      "tags": [
+        "transforms",
+        "precision",
+        "mesh"
+      ],
+      "status": "SCOPED",
+      "evidence": "Preserve local source plus explicit transformed companion; 4/4 cases pass after singular TRS failure.",
+      "limits": "No inverse of singular matrix; synchronization and regeneration contracts pending.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-019",
+      "title": "Certificado contínuo Bernstein",
+      "tags": [
+        "curves",
+        "certification",
+        "tessellation"
+      ],
+      "status": "SCOPED",
+      "evidence": "Rational Bernstein difference and derivative cone certify continuous chord error on persisted vertices. Four adaptive cases pass.",
+      "limits": "Equal-parameter bound conservative; known split parameters. Failed sufficient certificate is not proof of actual Hausdorff violation.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-020",
+      "title": "Proveniência topológica de microfuros",
+      "tags": [
+        "topology",
+        "holes",
+        "precision"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Audit topology provenance; two-hole synthetic simplification preserves holes, digital micro-rings collapse and change count with precision grid.",
+      "limits": "Original digital comparator FAIL. No blanket microhole deletion.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-021",
+      "title": "Arranjo racional e testemunhos de cobertura",
+      "tags": [
+        "topology",
+        "holes",
+        "exact"
+      ],
+      "status": "SCOPED",
+      "evidence": "Exact integer/rational planar triangle arrangement before classifying holes. 491 sampled rational cuts match; 10 float-union witnesses covered; true microhole preserved.",
+      "limits": "Dyadic input, binary64 broad phase, sampled oracle; no universal proof, no CGAL run, no physical function inference. Point-contact branch detected, not reconstructed.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-022",
+      "title": "Coordenadas locais de fronteira",
+      "tags": [
+        "topology",
+        "precision",
+        "mesh"
+      ],
+      "status": "SCOPED",
+      "evidence": "Local ring coordinates + exact origin metadata; exact collinear coalescence only with proof. 7/7 rings, 4/4 nesting/disjoint cases pass.",
+      "limits": "Not native world-coordinate float32 preservation or filled 3D mesh; never remove whole rings arbitrarily.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-023",
+      "title": "Raízes estacionárias e passo certificado",
+      "tags": [
+        "curves",
+        "singularity",
+        "tessellation",
+        "certification"
+      ],
+      "status": "SCOPED",
+      "evidence": "Polynomial gcd discovers stationary parameters; 10/10 classifications, 24/24 rational certificates. Direct step uses 511 vs 687 segments.",
+      "limits": "Irrational root split BLOCKED; 2^15 grid failed near cusp, 2^24 corrected; slower single-run generation, no global optimum.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-024",
+      "title": "Conectividade de contorno não ordenado",
+      "tags": [
+        "contours",
+        "vision",
+        "topology"
+      ],
+      "status": "INCONCLUSIVE",
+      "evidence": "Unordered contour connectivity is distinct from interpolation; radial cases >98% IoU with 12 requests.",
+      "limits": "Non-star C ~50%; alpha alternative 66.95% still fails 95%; no blind sensor or known hidden truth.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
+    },
+    {
+      "id": "ACA-L-025",
+      "title": "Cotas de screenshot não são calibração física",
+      "tags": [
+        "reference",
+        "calibration",
+        "uncertainty"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Distinguish screenshot cotas from physical calibration; point estimates improve but rear track/mirror width exceed 1%.",
+      "limits": "Hypothetical pixel uncertainty not measured; vector PDF/photos BLOCKED.",
+      "source": {
+        "pr": 4,
+        "sha": "b68d653473a1972d92386c62a5bf6a3b53312e2b",
+        "path": "docs/academy-aca01-r06-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/b68d653473a1972d92386c62a5bf6a3b53312e2b/docs/academy-aca01-r06-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R06 e lição original, verificar escopo/unidades e critérios; testar em novos casos. Resultados históricos não são prova cega, nem aprovação artística ou de produção."
     }
   ]
 }
