@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 211 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 215 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -243,3 +243,13 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | CRITIC-OPS-13 | Contagem não estabelece semântica de detalhes | NEGATIVE_CONTROL | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md) |
 | CRITIC-OPS-14 | Importação nativa e triangulação independente | SCOPED | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md) |
 | CRITIC-OPS-15 | Revisão humana e aparência artificial | OPEN | [Evidência fixada](https://github.com/Jugadru/APEX-Evolution/blob/4f6697fef9c8b05ef00a65c4828ce854113685f3/docs/critic-01-07-operational-skills.md) |
+
+
+## CRITIC 0.8
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| CRITIC08-01 | Registered detail multiplicity and size | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/14382e44091f2fe91bc83d271d558c3548490307/docs/critic-08-human-review-skills.md) |
+| CRITIC08-02 | Visible versus measurable defects | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/14382e44091f2fe91bc83d271d558c3548490307/docs/critic-08-human-review-skills.md) |
+| CRITIC08-03 | Counterbalanced anonymous review software | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/14382e44091f2fe91bc83d271d558c3548490307/docs/critic-08-human-review-skills.md) |
+| CRITIC08-04 | Independent human and reference calibration | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/14382e44091f2fe91bc83d271d558c3548490307/docs/critic-08-human-review-skills.md) |
