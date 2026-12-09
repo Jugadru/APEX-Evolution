@@ -9,8 +9,8 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only."
   },
   "counts": {
-    "SCOPED": 292,
-    "PRELIMINARY": 62,
+    "SCOPED": 298,
+    "PRELIMINARY": 63,
     "INCONCLUSIVE": 9,
     "NEGATIVE_CONTROL": 79,
     "OPEN": 8
@@ -8778,6 +8778,147 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/d9d68b29bb420fb41760d88279f9d48430d768c6/docs/endurance-g32-rev9-topology-correspondence-skills.md"
       },
       "reuse": "Canonicalize shared edge arithmetic, retain all hard-edge and float32 counterexamples; resolve independently justified seam semantics and preserve old gates."
+    },
+    {
+      "id": "AM-060",
+      "title": "Local dense recovery of known narrow detail",
+      "status": "SCOPED",
+      "tags": [
+        "acquisition",
+        "R08",
+        "aliasing",
+        "spline"
+      ],
+      "evidence": "Known R08 failing cell only, 256/512/1024 nested divisions. 66049/263169/1050625 local fit sites; two shifted 513 grids. At 512 direct and residual cubic max .152195 mm, residual quintic .116346 mm, all pass .5 mm; 256 all fail.",
+      "limits": "Known exposed location and increased budget, not full-domain validation, automatic discovery or global recovery guarantee.",
+      "reuse": "Compare same-node methods; retain original R08 failure and count complete acquisition cost.",
+      "source": {
+        "pr": 4,
+        "sha": "935e836848a300d4239b61d4f9e6e4a3092ec5d0",
+        "path": "docs/memory-14-rev6-semantic-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/935e836848a300d4239b61d4f9e6e4a3092ec5d0/docs/memory-14-rev6-semantic-skills.md"
+      }
+    },
+    {
+      "id": "AM-061",
+      "title": "Anatomical Gordon guide refinement",
+      "status": "SCOPED",
+      "tags": [
+        "Gordon",
+        "character-lines",
+        "curve-network",
+        "RBF"
+      ],
+      "evidence": "Gordon and RBF use same 330/600/1208 observations: 0/2 both, 1/2 both, final 2/2 vs 1/2. Final Gordon max .051684/.168097 mm, max normal .178345/1.786884 deg. RBF max .090085/1.982076 mm. Incompatible network rejected.",
+      "limits": "Synthetic known panels, guide budgets refined after failures; not blind or arbitrary G2. Crossing-only spline has fewer observations.",
+      "reuse": "Synchronize guides, test interiors and normals as well as guide fit; preserve 600-sample narrow normal FAIL 2.06636 deg.",
+      "source": {
+        "pr": 4,
+        "sha": "935e836848a300d4239b61d4f9e6e4a3092ec5d0",
+        "path": "docs/memory-14-rev6-semantic-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/935e836848a300d4239b61d4f9e6e4a3092ec5d0/docs/memory-14-rev6-semantic-skills.md"
+      }
+    },
+    {
+      "id": "AM-062",
+      "title": "Native inverse SubD stencils and narrow crease limit",
+      "status": "SCOPED",
+      "tags": [
+        "SubD",
+        "inverse",
+        "stencil",
+        "crease"
+      ],
+      "evidence": "81 controls all 6 fail; 289 broad inverse and regularized pass .5mm/2deg. Broad naive max 1.363598mm vs inverse .032807mm, .967deg max face normal. Narrow inverse 1.779725mm/17.342deg fails; stencil replay <=1.183e-8m.",
+      "limits": "Native level3 regular rectangular cages; inverse vs reg same 8321 train sites, naive only cage-node data, 8320 reserved vertices plus 53x53 shifted ref-to-mesh. Not general crease inverse or global G2.",
+      "reuse": "Retain both position and angle gates; try feature-aligned support loops rather than indiscriminate density or smoothing.",
+      "source": {
+        "pr": 4,
+        "sha": "935e836848a300d4239b61d4f9e6e4a3092ec5d0",
+        "path": "docs/memory-14-rev6-semantic-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/935e836848a300d4239b61d4f9e6e4a3092ec5d0/docs/memory-14-rev6-semantic-skills.md"
+      }
+    },
+    {
+      "id": "AM-063",
+      "title": "Exact compact C2 character-line jets",
+      "status": "SCOPED",
+      "tags": [
+        "C2",
+        "G2",
+        "character-line",
+        "support"
+      ],
+      "evidence": "Symbolic derivatives through order two vanish on all four support boundaries of compact polynomial ridge; ideal physical XZ graph Jacobian >=1. Gaussian same peak nonzero .109894mm at nominal support boundary.",
+      "limits": "Analytic graph feature, no general G2 of trim or assembled interfaces, no old angular Jacobian rescue.",
+      "reuse": "Use compact supported deformation with protected regions; verify mapped derivatives, actual native normals, reflection and intersections separately.",
+      "source": {
+        "pr": 4,
+        "sha": "935e836848a300d4239b61d4f9e6e4a3092ec5d0",
+        "path": "docs/memory-14-rev6-semantic-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/935e836848a300d4239b61d4f9e6e4a3092ec5d0/docs/memory-14-rev6-semantic-skills.md"
+      }
+    },
+    {
+      "id": "AM-064",
+      "title": "Two-hole fascia with locally refined character line",
+      "status": "SCOPED",
+      "tags": [
+        "fascia",
+        "trim",
+        "assembly",
+        "tessellation",
+        "anatomy"
+      ],
+      "evidence": "Open fascia skin Euler -1, same 5825 triangles per candidate; four existing components identical source JSON. Numeric projected gap >=4.85611mm. Local band refinement 3099->5825 tris, sampled chord .971404->.049333mm. Support separated from footprints.",
+      "limits": "Numerical GEOS polygon clipping and distance, open skin not solid, no exact curved CAD, continuous certificate, optical or dynamic function.",
+      "reuse": "Model real openings, preserve protected parts, compare same triangulation for feature/no-feature and refine high curvature locally.",
+      "source": {
+        "pr": 4,
+        "sha": "935e836848a300d4239b61d4f9e6e4a3092ec5d0",
+        "path": "docs/memory-14-rev6-semantic-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/935e836848a300d4239b61d4f9e6e4a3092ec5d0/docs/memory-14-rev6-semantic-skills.md"
+      }
+    },
+    {
+      "id": "AM-065",
+      "title": "Native quantization sliver failure and grid selection",
+      "status": "SCOPED",
+      "tags": [
+        "Godot",
+        "compression",
+        "sliver",
+        "bijection"
+      ],
+      "evidence": "Original compressed 6/8, three faces below 1e-10 m² across panels, uncompressed 8/8. Grid sweep selects best source min area 48, then local band refine; final 8/8 both. Oriented bijection 8/8 each; max drift .010084/.000014851mm. Decoded projected gap >=4.856115mm; six old rational axis gaps >=.5mm.",
+      "limits": "PL relative positions, no universal compression guarantee, exact whole assembly contact or prior thickness rerun, no UV2 or PBR.",
+      "reuse": "Preserve initial negative and audit actual decoded faces, identity and functional interfaces; do not use source area alone.",
+      "source": {
+        "pr": 4,
+        "sha": "935e836848a300d4239b61d4f9e6e4a3092ec5d0",
+        "path": "docs/memory-14-rev6-semantic-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/935e836848a300d4239b61d4f9e6e4a3092ec5d0/docs/memory-14-rev6-semantic-skills.md"
+      }
+    },
+    {
+      "id": "AM-066",
+      "title": "Visual critique of integrated character-line panel",
+      "status": "PRELIMINARY",
+      "tags": [
+        "sculpture",
+        "reflection",
+        "zebra",
+        "critique"
+      ],
+      "evidence": "Five actual Cycles CPU renders compare front/oblique, no-feature baseline and X/Z zebra. Ridge visible but concentrated reflection bands, generic faceted outline, opaque lens proxy and lack of side integration.",
+      "limits": "Same-author critique only, no calibrated industrial reference, independent art or finished vehicle.",
+      "reuse": "Evaluate primary volumes and semantic lines against real calibrated references; reject generic geometry despite passing numerical local gates.",
+      "source": {
+        "pr": 4,
+        "sha": "935e836848a300d4239b61d4f9e6e4a3092ec5d0",
+        "path": "docs/memory-14-rev6-semantic-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/935e836848a300d4239b61d4f9e6e4a3092ec5d0/docs/memory-14-rev6-semantic-skills.md"
+      }
     }
   ]
 }
