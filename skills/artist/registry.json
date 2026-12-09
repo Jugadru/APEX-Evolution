@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 141,
+    "SCOPED": 144,
     "PRELIMINARY": 40,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 24,
-    "OPEN": 8
+    "NEGATIVE_CONTROL": 25,
+    "OPEN": 9
   },
   "records": [
     {
@@ -4196,6 +4196,101 @@
         "sha": "ddc12837e33776ecacfe0472a1b8a8852dad84cc",
         "path": "docs/critic-081-semantic-perception-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/ddc12837e33776ecacfe0472a1b8a8852dad84cc/docs/critic-081-semantic-perception-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC082-01",
+      "title": "Registered oriented surface and topology",
+      "status": "SCOPED",
+      "tags": [
+        "surface",
+        "orientation",
+        "topology"
+      ],
+      "evidence": "33/33 related planar fixtures vs 18/33 isolated old comparator; 21 defects, 9 controls, 3 abstentions.",
+      "limits": "Sampled normals, exact positional welding, known registered topology; not universal.",
+      "reuse": "Preserve orientation in fixed frame, compare incidence and boundary signatures; invalid reference abstains.",
+      "source": {
+        "pr": null,
+        "sha": "9d8c8dc9a19f79789ad3b41dcc352ab9514628ec",
+        "path": "docs/critic-082-surface-integrity-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9d8c8dc9a19f79789ad3b41dcc352ab9514628ec/docs/critic-082-surface-integrity-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC082-02",
+      "title": "Adaptive surface distance",
+      "status": "SCOPED",
+      "tags": [
+        "distance",
+        "adaptive",
+        "geometry"
+      ],
+      "evidence": "6mm hole: 2.333333mm witness vs previous ~0; 1792 cells; one-cell budget INCONCLUSIVE; 100 analytic square point tests.",
+      "limits": "Floating-point bounds with margin, not exact numerical certificate or general continuous normal proof.",
+      "reuse": "Keep 2mm limit, refine unresolved cells, preserve budget abstention and bidirectionality.",
+      "source": {
+        "pr": null,
+        "sha": "9d8c8dc9a19f79789ad3b41dcc352ab9514628ec",
+        "path": "docs/critic-082-surface-integrity-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9d8c8dc9a19f79789ad3b41dcc352ab9514628ec/docs/critic-082-surface-integrity-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC082-03",
+      "title": "Authorized correction and native orientation",
+      "status": "SCOPED",
+      "tags": [
+        "repair",
+        "blender",
+        "godot"
+      ],
+      "evidence": "12/12 synthetic and 4/4 G3 repairs; 42/42 imports each engine, 32/32 relative face orientation checks.",
+      "limits": "Exact indexed correspondence or existing source copy only; not general reconstruction or shading.",
+      "reuse": "Audit after targeted repair, preserve neighbors, check native face buffers.",
+      "source": {
+        "pr": null,
+        "sha": "9d8c8dc9a19f79789ad3b41dcc352ab9514628ec",
+        "path": "docs/critic-082-surface-integrity-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9d8c8dc9a19f79789ad3b41dcc352ab9514628ec/docs/critic-082-surface-integrity-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC082-04",
+      "title": "Local fidelity is not swept clearance",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "clearance",
+        "motion",
+        "negative"
+      ],
+      "evidence": "Local PASS while plane crosses from +0.5 to -0.5mm; unchanged neighbor.",
+      "limits": "Analytic parallel plane example only, not general CCD.",
+      "reuse": "Independent motion and clearance gates mandatory; distinguish cause from observed symptom.",
+      "source": {
+        "pr": null,
+        "sha": "9d8c8dc9a19f79789ad3b41dcc352ab9514628ec",
+        "path": "docs/critic-082-surface-integrity-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9d8c8dc9a19f79789ad3b41dcc352ab9514628ec/docs/critic-082-surface-integrity-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC082-05",
+      "title": "Integrated and independent artistic qualification",
+      "status": "OPEN",
+      "tags": [
+        "human",
+        "optics",
+        "validation"
+      ],
+      "evidence": "141 unit tests; isolated add-on; no independent human evaluation or optical revalidation.",
+      "limits": "No arbitrary contact, full matrix or production integration.",
+      "reuse": "Preserve optical, G3 coverage, DV26/DV29 and 0.9 gates.",
+      "source": {
+        "pr": null,
+        "sha": "9d8c8dc9a19f79789ad3b41dcc352ab9514628ec",
+        "path": "docs/critic-082-surface-integrity-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9d8c8dc9a19f79789ad3b41dcc352ab9514628ec/docs/critic-082-surface-integrity-skills.md"
       }
     }
   ]
