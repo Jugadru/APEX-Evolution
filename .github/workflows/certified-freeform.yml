@@ -1,0 +1,26 @@
+name: Certified Freeform
+on:
+  pull_request:
+    branches: [feat/evolution-robust-acquisition-0211]
+  push:
+    branches: [feat/evolution-certified-freeform-0211]
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install -r discovery/requirements.txt
+      - run: .venv/bin/python -m unittest -v
+      - run: |
+          node experiments/e0.js > /tmp/e0.json
+          .venv/bin/python -c 'import json; assert json.load(open("/tmp/e0.json")) == json.load(open("reports/e0-reproduced.json"))'
+      - run: |
+          .venv/bin/python -m certified.reproduce prepare /tmp/certified 1203623807 924515147 1530740642
+          .venv/bin/python -c 'import json; p="/tmp/certified/"; o=json.load(open(p+"oracle.json")); t=json.load(open(p+"thb.json")); s=json.load(open(p+"selection.json")); x=json.load(open(p+"xyz/xyz.json")); assert o["legacy"]["lower"]>4.54 and o["max_abs_bound"]<.003 and o["contains_zero"]; assert t["rank"]==t["columns"] and t["partition"]<=1e-12 and all(r["error"]>1e-4 for r in t["fits"]); assert all(r["raw"]<=768 for r in s["rows"]) and s["selected_pass"]==0 and s["shift_coverage"]==0; assert all(r["adaptive"]["error"]<=1e-4 and r["adaptive"]["min_jacobian"]>.1 and r["baseline"]["seam_C2_jump"]>.003 for r in x)'
