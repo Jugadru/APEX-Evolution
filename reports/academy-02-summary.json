@@ -1,0 +1,90 @@
+{
+  "runtime": {
+    "blender": "5.3.0 Release Candidate",
+    "build_hash": "f78a5e153839",
+    "wall_seconds": 21.229591576000075,
+    "models": 48,
+    "renders": 144
+  },
+  "promoted": {
+    "global": false,
+    "local": true
+  },
+  "memory_rows": 16,
+  "summary": {
+    "heldout": {
+      "baseline": {
+        "n": 6,
+        "passed": 3,
+        "attempts": 6,
+        "mean_error": 0.020055393488077927,
+        "mean_reserved_iou": 0.9940740526375901
+      },
+      "memory": {
+        "n": 6,
+        "passed": 6,
+        "attempts": 6,
+        "mean_error": 6.402216184975273e-8,
+        "mean_reserved_iou": 1
+      },
+      "visual": {
+        "n": 6,
+        "passed": 6,
+        "attempts": 12,
+        "mean_error": 6.402216184975273e-8,
+        "mean_reserved_iou": 1
+      },
+      "qa": {
+        "n": 6,
+        "passed": 6,
+        "attempts": 9,
+        "mean_error": 6.402216184975273e-8,
+        "mean_reserved_iou": 1
+      },
+      "memory+qa": {
+        "n": 6,
+        "passed": 6,
+        "attempts": 6,
+        "mean_error": 6.402216184975273e-8,
+        "mean_reserved_iou": 1
+      }
+    },
+    "ood": {
+      "baseline": {
+        "n": 2,
+        "passed": 0,
+        "attempts": 2,
+        "mean_error": 0.1592453235418292,
+        "mean_reserved_iou": 0.945039451602047
+      },
+      "memory": {
+        "n": 2,
+        "passed": 0,
+        "attempts": 2,
+        "mean_error": 0.1592453235418292,
+        "mean_reserved_iou": 0.945039451602047
+      },
+      "visual": {
+        "n": 2,
+        "passed": 0,
+        "attempts": 4,
+        "mean_error": 0.03791771843900138,
+        "mean_reserved_iou": 0.9882749849495177
+      },
+      "qa": {
+        "n": 2,
+        "passed": 0,
+        "attempts": 4,
+        "mean_error": 0.1592453235418292,
+        "mean_reserved_iou": 0.945039451602047
+      },
+      "memory+qa": {
+        "n": 2,
+        "passed": 0,
+        "attempts": 4,
+        "mean_error": 0.1592453235418292,
+        "mean_reserved_iou": 0.945039451602047
+      }
+    }
+  }
+}
