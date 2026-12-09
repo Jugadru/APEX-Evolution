@@ -10,7 +10,7 @@
   },
   "counts": {
     "SCOPED": 34,
-    "PRELIMINARY": 10,
+    "PRELIMINARY": 16,
     "INCONCLUSIVE": 2,
     "NEGATIVE_CONTROL": 2,
     "OPEN": 2
@@ -921,6 +921,120 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/ac980a780f15c046e1e83eda033b8e4d3cef4bcd/docs/dv07-robust-fairing-checkpoint.md"
       },
       "reuse": "Read original protocol and counterexamples; match domain and units; freeze new gates and independently validate. No automatic production approval."
+    },
+    {
+      "id": "G4-OPS-01",
+      "title": "Editable automotive surface cages",
+      "tags": [
+        "subd",
+        "surfaces",
+        "topology"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "Recovered front study audit: 4813 source quads, 91256 evaluated triangles; historical native beauty and cage renders.",
+      "limits": "No native rerun, continuity, global thickness or visual certification.",
+      "source": {
+        "pr": 4,
+        "sha": "7d26ece09a35260c4f5ade677eba8b6d5c435bab",
+        "path": "docs/g4-operational-modeling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md"
+      },
+      "reuse": "Recover private checkpoint by documented hash, review DV counterparts and counterexamples, freeze new gates and rerun native validation. No automatic production approval."
+    },
+    {
+      "id": "G4-OPS-02",
+      "title": "Panel cutouts and recessed anatomy",
+      "tags": [
+        "trims",
+        "anatomy",
+        "panels"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "G4.2 historical native report: two door panels, duct wall/back assemblies, lamp pockets.",
+      "limits": "Object existence is not a functional aperture or clearance certificate.",
+      "source": {
+        "pr": 4,
+        "sha": "7d26ece09a35260c4f5ade677eba8b6d5c435bab",
+        "path": "docs/g4-operational-modeling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md"
+      },
+      "reuse": "Recover private checkpoint by documented hash, review DV counterparts and counterexamples, freeze new gates and rerun native validation. No automatic production approval."
+    },
+    {
+      "id": "G4-OPS-03",
+      "title": "Protected-region evaluated mesh regression",
+      "tags": [
+        "regression",
+        "geometry",
+        "protection"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "G4.2 historical native report: 59/59 selected front world-position/connectivity hashes unchanged.",
+      "limits": "Name-prefix selection, no material/UV/tangent or functional equivalence; script exit alone is insufficient.",
+      "source": {
+        "pr": 4,
+        "sha": "7d26ece09a35260c4f5ade677eba8b6d5c435bab",
+        "path": "docs/g4-operational-modeling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md"
+      },
+      "reuse": "Recover private checkpoint by documented hash, review DV counterparts and counterexamples, freeze new gates and rerun native validation. No automatic production approval."
+    },
+    {
+      "id": "G4-OPS-04",
+      "title": "Anatomical modular blockout",
+      "tags": [
+        "anatomy",
+        "silhouette",
+        "mechanical"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "Original front study extended to full G4.1 shell and independent wheel assemblies.",
+      "limits": "No calibrated silhouette, suspension or rig proof; cabin seams and door outlines remain weak.",
+      "source": {
+        "pr": 4,
+        "sha": "7d26ece09a35260c4f5ade677eba8b6d5c435bab",
+        "path": "docs/g4-operational-modeling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md"
+      },
+      "reuse": "Recover private checkpoint by documented hash, review DV counterparts and counterexamples, freeze new gates and rerun native validation. No automatic production approval."
+    },
+    {
+      "id": "G4-OPS-05",
+      "title": "Native multi-view critique and density accounting",
+      "tags": [
+        "critic",
+        "render",
+        "density"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "Historical three views each in G4.1 and G4.2; triangle count +31.75%; initial G4.1 timeout recorded.",
+      "limits": "No native rerun, matched calibrated views, independent artistic review or runtime performance.",
+      "source": {
+        "pr": 4,
+        "sha": "7d26ece09a35260c4f5ade677eba8b6d5c435bab",
+        "path": "docs/g4-operational-modeling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md"
+      },
+      "reuse": "Recover private checkpoint by documented hash, review DV counterparts and counterexamples, freeze new gates and rerun native validation. No automatic production approval."
+    },
+    {
+      "id": "G4-OPS-06",
+      "title": "Read-only reference anatomy and provenance",
+      "tags": [
+        "reference",
+        "license",
+        "topology"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "Recovered Spectral modifier and topology audit; BMW27 and DrivAer inventory only.",
+      "limits": "No new license verification, no third-party mesh reuse, no professional certification.",
+      "source": {
+        "pr": 4,
+        "sha": "7d26ece09a35260c4f5ade677eba8b6d5c435bab",
+        "path": "docs/g4-operational-modeling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md"
+      },
+      "reuse": "Recover private checkpoint by documented hash, review DV counterparts and counterexamples, freeze new gates and rerun native validation. No automatic production approval."
     }
   ]
 }
