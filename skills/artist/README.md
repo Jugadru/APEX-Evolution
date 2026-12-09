@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 220 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 225 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -264,3 +264,14 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | CRITIC081-03 | Fixed-camera regional visibility | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ddc12837e33776ecacfe0472a1b8a8852dad84cc/docs/critic-081-semantic-perception-skills.md) |
 | CRITIC081-04 | Open-winding and thin-axis counterexamples | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ddc12837e33776ecacfe0472a1b8a8852dad84cc/docs/critic-081-semantic-perception-skills.md) |
 | CRITIC081-05 | Native and independent artistic qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ddc12837e33776ecacfe0472a1b8a8852dad84cc/docs/critic-081-semantic-perception-skills.md) |
+
+
+## CRITIC 0.8.2
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| CRITIC082-01 | Registered oriented surface and topology | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9d8c8dc9a19f79789ad3b41dcc352ab9514628ec/docs/critic-082-surface-integrity-skills.md) |
+| CRITIC082-02 | Adaptive surface distance | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9d8c8dc9a19f79789ad3b41dcc352ab9514628ec/docs/critic-082-surface-integrity-skills.md) |
+| CRITIC082-03 | Authorized correction and native orientation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9d8c8dc9a19f79789ad3b41dcc352ab9514628ec/docs/critic-082-surface-integrity-skills.md) |
+| CRITIC082-04 | Local fidelity is not swept clearance | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9d8c8dc9a19f79789ad3b41dcc352ab9514628ec/docs/critic-082-surface-integrity-skills.md) |
+| CRITIC082-05 | Integrated and independent artistic qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9d8c8dc9a19f79789ad3b41dcc352ab9514628ec/docs/critic-082-surface-integrity-skills.md) |

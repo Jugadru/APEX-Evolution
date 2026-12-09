@@ -177,3 +177,7 @@ Complemento a DV30 e DV30-DIR. [Experimento, critérios e reprodução](docs/dv3
 
 ## Artistic Critic 0.8.1 — semantic shape and regional visibility
 [CRITIC081-01–05](docs/critic-081-semantic-perception-skills.md): 123 unit tests, 192 legacy and 44 new classifications, 24+12 abstract port cases, 216 visibility comparisons and 17/17 imports per engine. Retain open-winding and external thin-axis counterexamples, initial 5/6 external result, no human or optical qualification. No promotion or weight changes.
+
+
+## Artistic Critic 0.8.2 — integrity and corrective reasoning
+[CRITIC082-01–05](docs/critic-082-surface-integrity-skills.md). 141 unit tests (123 previous +18), 33/33 planar fixtures, adaptive 2.333333 mm witness on hidden hole at 2 mm gate, 42/42 native imports per engine and 32/32 relative orientation checks. Four G3 lens/recess reversed copies detected and repaired without original change. Preserve local PASS/swept-contact negative and budget abstentions. Separate add-on; prior full matrices not rerun. Human, optics, DV26/DV29 open. No weight changes or promotion.
