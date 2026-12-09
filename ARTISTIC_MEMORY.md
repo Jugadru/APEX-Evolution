@@ -307,3 +307,7 @@ Owner approved visual refinement, explicitly criticized toy-like graphical style
 
 ## FORGE REV5 — nearest-face and conforming quadtree (2026-12-09)
 [FORGE-18–20](docs/forge-rev5-adaptive-skills.md) indexed. Two scoped techniques and one negative control. 86 directed tests and prior independent oracles rerun; order-sensitive BVH normals demonstrated, exhaustive double-precision tie diagnostic, exact integer boundary incidence. 10/10 corrected candidates meet sampled 2 mm, 0/10 all gates. Preserve base-cage estimation failure and REV3 authoring baseline. Full native regression and independent art open; no model weights or private assets.
+
+
+## Automotive Academy ACA.01 R10 — exact connectivity and visibility-aware perception
+[ACA-L-041–045](docs/academy-aca01-r10-skills.md) indexed in registry. Canonical shared vertex identity removes six R09 junction mismatches; 4/4 historical local native graphs pass contact/area/order, 6/6 high+low decoded, raw local 5/6. Two distant microholes exact in decoder and local charts, raw collapse retained; DCEL metadata 18/18. Opposite slots 99.3713% with 12 privileged nearest-boundary queries; fresh multi 2/3, revised 1/3. Visibility 25 initial exterior casts + 12 new, all misses counted; multiview 0/4 IoU and implicit proxy 0/4, 36/36 sensor/budget audit. Medial persistence 12/12 circle/stadium, rectangle 0/6. R10 archive CRC and 718 hashes verified. Physical calibration FAIL, P1 INCONCLUSIVE, level 2 LOCKED, DV26/DV29 open. No assets, production, merge or weights changed.
