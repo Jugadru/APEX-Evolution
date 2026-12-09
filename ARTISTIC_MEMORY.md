@@ -173,3 +173,7 @@ Complemento a DV30 e DV30-DIR. [Experimento, critérios e reprodução](docs/dv3
 
 ## Artistic Critic 0.8 — human alignment and visibility
 [Scoped CRITIC08-01–04 evidence](docs/critic-08-human-review-skills.md). 92/92 prior unit tests, 17/17 new, 144/144 historical classifications, 16/16 adversarial, 32/32 related additions. Registered one-to-one detail matching plus extents resolves prior misses within contracts; same-bounds shape change can escape. Exact coincident duplication changes zero diagnostic pixels; geometry and human review remain separate. 32 pairs, 2 counterbalanced forms, zero human responses. DV26/DV29, optical gate and promotion remain BLOCKED. No weight updates or assets published.
+
+
+## Artistic Critic 0.8.1 — semantic shape and regional visibility
+[CRITIC081-01–05](docs/critic-081-semantic-perception-skills.md): 123 unit tests, 192 legacy and 44 new classifications, 24+12 abstract port cases, 216 visibility comparisons and 17/17 imports per engine. Retain open-winding and external thin-axis counterexamples, initial 5/6 external result, no human or optical qualification. No promotion or weight changes.
