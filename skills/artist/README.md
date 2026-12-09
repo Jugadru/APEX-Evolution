@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 232 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 239 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -288,3 +288,16 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | CRITIC083-05 | Supervised counterfactual path comparison | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/083528ad751862579a161b8fd22c71115ed3fa45/docs/critic-083-causal-safety-skills.md) |
 | CRITIC083-06 | Nested solid negative control | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/083528ad751862579a161b8fd22c71115ed3fa45/docs/critic-083-causal-safety-skills.md) |
 | CRITIC083-07 | Integrated safety and independent art | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/083528ad751862579a161b8fd22c71115ed3fa45/docs/critic-083-causal-safety-skills.md) |
+
+
+## CRITIC 0.8.4
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| CRITIC084-01 | Validated single-shell occupancy | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/abb22cd753d9d16cca071f0a07d76668c1c265f0/docs/critic-084-volumetric-reconstruction-skills.md) |
+| CRITIC084-02 | Affine deforming pair separation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/abb22cd753d9d16cca071f0a07d76668c1c265f0/docs/critic-084-volumetric-reconstruction-skills.md) |
+| CRITIC084-03 | Separate swept regularity | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/abb22cd753d9d16cca071f0a07d76668c1c265f0/docs/critic-084-volumetric-reconstruction-skills.md) |
+| CRITIC084-04 | Constrained scalar reconstruction | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/abb22cd753d9d16cca071f0a07d76668c1c265f0/docs/critic-084-volumetric-reconstruction-skills.md) |
+| CRITIC084-05 | Hidden-feature nonidentifiability | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/abb22cd753d9d16cca071f0a07d76668c1c265f0/docs/critic-084-volumetric-reconstruction-skills.md) |
+| CRITIC084-06 | Native occupancy readback | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/abb22cd753d9d16cca071f0a07d76668c1c265f0/docs/critic-084-volumetric-reconstruction-skills.md) |
+| CRITIC084-07 | Integrated volumetric and artistic qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/abb22cd753d9d16cca071f0a07d76668c1c265f0/docs/critic-084-volumetric-reconstruction-skills.md) |
