@@ -330,3 +330,7 @@ Owner approved close visual study of Ferrari 296 GT3; manufacturer photos studie
 
 ## Surface Mastery 1.7 — sculptural identity and reflection control (2026-12-09)
 [SM17-01–06 evidence](docs/surface-mastery-17-skills.md) indexed in registry. 923 prior manifest entries; 84 prior +10 new distinct tests. Three SCOPED, two NEGATIVE_CONTROL, one PRELIMINARY. Both END headlamp defects recovered: move only two interior parametric vertices, native max 3.468411 deg, 0/1774 over 5, no topology increase or interface movement. Canonical float32 shared input resolves mixed-precision unmatched edges; 6096/6096 edges, 34 closed directional-gauge inserts. Explicit constrained fairing 0/4, A/B chord FAIL, B three GT angular failures; C sampled geometry passes but toy-like appearance and reflection concentrations remain. No Class-A, global thickness/contact, DV26/DV29 or production approval. Local ZIP SHA-256 291a89871699c915e13cf54a365396fcc66b634b8baaaa6857b38bb1148ab1c6. No assets, weights or merge.
+
+
+## Leonardo DV43–45 — scoped operator integration (2026-12-09)
+[Evidence, source and reproduction](docs/leonardo-dv43-45.md). 95/95 historical artifact checks, 10/10 new, 9/9 GLBs per engine, five executable operators, four explicit refusals and six numerical exercises passed. Composition of trim and XYZ spline demonstrated on folded skin. Source hashes match local tested files. Independent artistic competency not run; DV26/DV29, general DV38 and broader DV40–42 gates remain open. No promotion or merge.
