@@ -230,3 +230,7 @@ Owner authorized return to the GT. Retrieved latest artist memory at 8e5f3f1c423
 
 ## VISION 0.2.6 — joint geometry and material
 [Six scoped/negative cards and P40–P45](docs/vision-026-joint-skills.md). 187 historical unit tests and 51 checks rerun, 18 new unit tests, 78 native Blender EXRs. Integrable graph normals reduced known 0.2.5 tail P95 5.683° to .02436°; staged RGB GGX new material transfer passed frozen median, tail and radiometry criteria in fresh coupon. Preserve initial free/unstaged failures, exact radiometric gauge, nominal 95% uncertainty coverage only 1/49, shared XYZ patch worse maximum error, and oblique camera roll correction. All claims scoped; DV26/DV29, physically calibrated paint, arbitrary illumination and uncertainty remain open. No weights or production change.
+
+
+## Automotive Academy ACA.01 R08 — algebraic curves and structural reconstruction
+[ACA-L-031–035](docs/academy-aca01-r08-skills.md) indexed in registry. 4/4 rational interval certificates on degree 6/9 related noncollinear family; 0/4 unsplit. Exact rectilinear face ownership 94/94, 20/20 cycles and two isolated vertices exact after eliminating 41 artificial grid subdivisions; retain 10 collapsed-edge initial failure and true microhole. Point-only active exploration 7/7 development, 2/3 fresh (thin double notch FAIL); clipped Crust 3/7 and noise-sensitive Voronoi LFS proxy negative control. R08 CRC and 594 hashes verified. Physical reference and CGAL blocked; P1 INCONCLUSIVE, level 2 LOCKED, DV26/DV29 open. No production or weights changed.
