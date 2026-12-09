@@ -87,3 +87,28 @@ Previous PR #4 head c00555035d5f0c27626c09901396e79cadd8756c. 45/45 prior verifi
 Reproduction (local package): python experiment.py; blender -b -t 4 --python-exit-code 1 --python build.py; blender -b -t 4 --python-exit-code 1 --python import_blender.py; godot --headless --path . --script verify_godot.gd; python verify.py. Optional reference_probe.py requires local licensed digital reference; not bundled. Initial native render failed from missing World, fixed by explicitly creating world. Initial experiment JSON serialization failed on numpy.bool_, fixed with bool conversion. Reference selection failure recorded. Prior records preserved.
 
 Research references: https://www.cs.cmu.edu/~kmcrane/Projects/HeatMethod/ (future intrinsic geodesic approach, not implemented); https://docs.blender.org/manual/en/5.3/modeling/modifiers/deform/laplacian_deform.html (related method). Next: compare heat-method distance and graph convergence on irregular tessellations, test vector constrained edits with clearance and self-intersection detection; transport detail in local frames; retopology from unparameterized shapes; independently detect defects before repair; complete calibrated physical reference and independent artistic critique. Do not confuse these proxies with completed DV26, DV29, DV33–35 professional gates.
+
+## DV36 candidate — Intrinsic brush support with within-triangle Steiner paths (2026-12-09)
+
+Baseline PR #4 head 8eea9f3af7306ff619b9541b27a6576df808ab1e; complementary DV24 code at 7746d6b48bb82c59ceb941a0070fde6b5cc4c400 consulted without merging. Related skills DV24/DV30/DV35. Original synthetic fixtures only.
+
+Frozen gates: peak 35 mm, intrinsic support 230 mm, leakage <=0.001 mm, peak error <=0.05 mm, sampled normal dot >=0.8, maximum displacement error <=1 mm versus exact unfolding of the faceted developable strip; distance underestimation <=1e-8 m. Four fixed cases, including irregular seed 7301. XY/XYZ world distance, edge-only Dijkstra and enriched graphs with shared edge samples and in-face segments compared.
+
+Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0. Oracle controls 4/4; 10/10 post-experiment report checks (including expected failures, not ten modeling successes).
+
+| Method | Cases passing | Worst displacement error (mm) | Worst observed elapsed (s) | Max nodes/edges |
+|---|---:|---:|---:|---|
+| XY | 0/4 | 35.0 | — | — |
+| XYZ | 0/4 | 15.14107 | — | — |
+| Edge-only | 0/4 | 8.169343 | 0.01639 | 798/2273 |
+| Edge subdivisions 2 | 3/4 | 1.241470 | 0.07272 | 3071/15675 |
+| Edge subdivisions 4 | 4/4 | 0.414850 | 0.28414 | 7617/75866 |
+| Edge subdivisions 8 | 4/4 | 0.091466 | 1.09956 | 16709/329796 |
+
+Graph construction + distance single timings, not repeated benchmark. All graph candidates have zero leakage at original vertices, zero peak error. Subdivision 4 min sampled normal dot 0.963538. Graph distance underestimation <3e-12 mm. Subdivision 2 fails on irregular fixture. Nested refinement improves sampled displacement error in each case. Subdivision 4 is the least expensive tested passing choice, not a universal constant.
+
+Confirmed scoped lesson: zero cross-layer leakage alone does not guarantee faithful brush shape; edge anisotropy can distort the profile. Shared edge samples and within-face segments are a viable approximation on these fixtures. Compare cost and error; retain failures. Exact unfolding only applies to the developable faceted fixture; no global self-intersection, clearance, arbitrary surface certificate, native execution or independent art review. The fourth fixture is related synthetic transfer, not a blind industrial test.
+
+Reproduce: python experiments/dv36_intrinsic_steiner.py > results.json. Executed local script SHA256 b66e4f0416be5fb2793f7b2fd18dfc63b4199ed7fd5e080b99e18c909eb4fd4b; Git blob 9609b463c00688583005478cc77aae5170c50b5b. Raw local results SHA256 1fc5ac7bacd4730bf846ba4b5fdabd8a52620ab09794aa5540d56a7340fcbdfb (timings vary). Local report checks SHA256 d8e6b2d59b940d15a2ae07b078b38fd52325cffb88627807fc305b54e9defabc.
+
+ASL transfer: DV07 for irregular constrained trims, not universal radial grids; DV05/DV10 normal-offset safety limitations; DV02/DV06/DV28 seam preservation; DV30/DV36 intrinsic brush support where needed. ASL 0.6.1 remains unimplemented here. DV26 industrial and DV29 independent review remain open. No assets or binaries published; no merge.

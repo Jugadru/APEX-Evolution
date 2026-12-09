@@ -43,3 +43,9 @@ For a new session: fetch this file and ARTISTIC_MEMORY.md from the documented br
 - Allocate control faces by geometric features instead of uniform parameter intervals when the anatomy warrants it. A known parameterization experiment is not general retopology.
 - Repair using independently justified masks and undamaged samples; never claim blind correction merely because an analytic ground truth is recovered.
 - A calibrated camera in a digital scene does not establish real-world scale. Record reference units, camera setup, training/validation separation, and uncertainty. DV26 industrial and DV29 independent art review are still open. Use the latest section of ARTISTIC_MEMORY.md, not just its initial roadmap.
+
+## Additional operational lesson — intrinsic brush path fidelity (DV36 candidate)
+- On folded surfaces compare both leakage and brush-profile fidelity against a justified intrinsic reference. Edge-only Dijkstra may preserve locality but distort the artistic profile.
+- Shared edge samples and paths within each face passed four synthetic developable fixtures with four subdivisions (worst displacement error 0.415 mm); two subdivisions failed the irregular fixture. More subdivisions increase cost; do not prescribe fixed density universally.
+- Retain rejected world-distance and edge-only cases. Geometry, normals, boundaries, performance, global intersections and visual quality require independent validation. DV26/DV29 remain open.
+- For ASL functional sculpting use DV07 for irregular trims, DV05/DV10 for offset safety limitations, DV02/DV06/DV28 for seam preservation. Use intrinsic support only where required.
