@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 292 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 308 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -330,3 +330,14 @@ Full DV38, DV40–45 and DV26/DV29 remain open. DV36 is earlier scoped evidence,
 
 ## MEMORY REV3 — geometry kernel
 Recover [AM-038–044](../../docs/memory-14-rev3-geometry-skills.md) for anisotropic acquisition, curved trim, vector Hermite bridges, exact triangle contact and oriented post-import bounds. Consult registry for current counts and immutable references. Retain S13/R05 and the old correspondence failure; no general CAD or artistic certification.
+
+## Leonardo DV38 — continuous surface certificates
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| DV38-CCD-LINEAR | Exact interval separation for linear triangle paths | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/10980611d8bdfe22d14edac8f5886d2f3fb75d3a/docs/leonardo-dv38-ccd-linear.md) |
+| DV38-ADJACENCY | Continuous shared-simplex and area certificates | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/10980611d8bdfe22d14edac8f5886d2f3fb75d3a/docs/leonardo-dv38-ccd-linear.md) |
+| DV38-PROOF | Independent exact rational witness verification | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/10980611d8bdfe22d14edac8f5886d2f3fb75d3a/docs/leonardo-dv38-ccd-linear.md) |
+| DV38-BVH-COPLANAR | Coplanar BVH false-negative control | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/10980611d8bdfe22d14edac8f5886d2f3fb75d3a/docs/leonardo-dv38-ccd-linear.md) |
+
+DV38 linear encoded-surface safety certificate implemented; production-scale DV38 remains open (broad phase, external benchmark, containment, semantic clearance, nonlinear and native replay, constrained optimization). Prior DV38-PLANE preserved. No DV40+ advance.
