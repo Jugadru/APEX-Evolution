@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 463 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 467 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -571,3 +571,14 @@ Recover [AM-060–066](../../docs/memory-14-rev6-semantic-skills.md) for dense l
 | SM17-04 | Dual fairing epigraph negative | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3370d9f216f3885ad033fc6f34b73681087c0774/docs/surface-mastery-17-skills.md) |
 | SM17-05 | Same-topology primary-volume deformation negative | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3370d9f216f3885ad033fc6f34b73681087c0774/docs/surface-mastery-17-skills.md) |
 | SM17-06 | Comparative reflection and multiview critique | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3370d9f216f3885ad033fc6f34b73681087c0774/docs/surface-mastery-17-skills.md) |
+
+## Leonardo DV43–45 — operator integration
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| DV43-CONTRACT-ROUTE | Explicit contract-based operator routing | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/71d0cfb8c07e9e41e70b52f97f03abe92ec8f29d/docs/leonardo-dv43-45.md) |
+| DV44-OPERATOR-LIB | Reusable five-operator dispatch library | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/71d0cfb8c07e9e41e70b52f97f03abe92ec8f29d/docs/leonardo-dv43-45.md) |
+| DV45-FIT-TRIM | Composition of constrained trim and XYZ spline | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/71d0cfb8c07e9e41e70b52f97f03abe92ec8f29d/docs/leonardo-dv43-45.md) |
+| DV45-ART-GATE | Independent industrial artistic competence | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/71d0cfb8c07e9e41e70b52f97f03abe92ec8f29d/docs/leonardo-dv43-45.md) |
+
+[Executable library](../../experiments/leonardo_dv43_45/operators.py) and [helpers](../../experiments/leonardo_dv43_45/prior_operators.py). Scoped integration PASS; independent artistic competence remains open. The rule router is not learned or universal.
