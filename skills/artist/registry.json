@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "0c8dfa31b79cbc13666414290a6402cdd49ec776",
+  "snapshot": "6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped."
   },
   "counts": {
-    "SCOPED": 236,
-    "PRELIMINARY": 53,
+    "SCOPED": 241,
+    "PRELIMINARY": 54,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 58,
+    "NEGATIVE_CONTROL": 59,
     "OPEN": 8
   },
   "records": [
@@ -7045,6 +7045,149 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/019acce8d2677a04e39d5b364131ba774f8e4fe3/docs/leonardo-dv38-integrated.md"
       },
       "reuse": "Read frozen protocol, evidence and limitations; preserve prior gates and verify fresh compatible fixtures. No automatic production promotion."
+    },
+    {
+      "id": "GE-OPS-25",
+      "title": "Fixed-boundary corner fairness and feasibility",
+      "tags": [
+        "surface",
+        "corner",
+        "g2",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "GE03F: four fixed-boundary methods x six polygon valences. Damped weights legacy 5/6; n6 .00384576, n7 .00497933, n8 .00669630 vs .00631529/.02429423/.04668902. Expanded 101-direction audit: prescribed edge deltas .00507539/.00701039/.00936502 > .005.",
+      "limits": "Exposed synthetic fixtures; damping scale developed on these cases. Exact preservation of the prescribed edge curvatures conflicts with the expanded criterion on the tested cross-section. Not a universal symbolic impossibility theorem; n8 legacy remains failed.",
+      "source": {
+        "pr": 4,
+        "sha": "6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f",
+        "path": "docs/ge03f-curvature-network-repair.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f/docs/ge03f-curvature-network-repair.md"
+      },
+      "reuse": "Audit prescribed jets before optimizing interior; separate original probes and dense including edges. Do not alter boundary or tolerances silently. GE03F corner_f.py, probe_corner.py."
+    },
+    {
+      "id": "GE-OPS-26",
+      "title": "Quadratic-split biquintic Gregory-type patch",
+      "tags": [
+        "gregory",
+        "g2",
+        "surface",
+        "boundary"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03F: 3/3 compatible degree-5 split patches match independent side two-jets; max G2 8.45e-15, FD 4.16e-6, corner probe max .003487; 3/3 incompatible mixed pairs rejected, ordinary unsplit G2 up to .369432.",
+      "limits": "Original rational construction, not canonical Hermann arbitrary network. Graph chart, compatible data by construction. 48 effective scalar controls vs 36 ordinary; not equal-complexity ranking.",
+      "source": {
+        "pr": 4,
+        "sha": "6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f",
+        "path": "docs/ge03f-curvature-network-repair.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f/docs/ge03f-curvature-network-repair.md"
+      },
+      "reuse": "Use w=a²/(a²+b²); force split pair agreement at local (1,1), all remaining nonzero corner terms vanish to order >=3. Audit regularity and independent boundaries. GE03F gregory_f.py."
+    },
+    {
+      "id": "GE-OPS-27",
+      "title": "Interval tessellation at a rational corner singularity",
+      "tags": [
+        "interval",
+        "bernstein",
+        "gregory",
+        "tessellation",
+        "certificate"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03F: 3 meshes, 62500 triangles, maximum combined error .000980161725865067 <= .001 including outward rounding and float32 quantization; native readback 3/3. Exact Hessian bounds for base, interval cells and local singular factor bound.",
+      "limits": "Only the compatible split rational graph class with ideal uniform parameter lattice; no general polygonal transfinite mesh, normal or CAD kernel certification.",
+      "source": {
+        "pr": 4,
+        "sha": "6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f",
+        "path": "docs/ge03f-curvature-network-repair.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f/docs/ge03f-curvature-network-repair.md"
+      },
+      "reuse": "Factor vanishing orders; bound w' and w'' by 2/r and 10/r², r=max(a,b), and use outward interval jets elsewhere. Include quantization and cost. Preserve initial reverse-division adapter failure. GE03F rational_cert_f.py."
+    },
+    {
+      "id": "GE-OPS-28",
+      "title": "Independent biquintic CAD filling from native boundary jets",
+      "tags": [
+        "occt",
+        "brep",
+        "g2",
+        "boundary"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03F: 3/3 rectangular 5-face sewn B-reps; 4 shared and 12 free edges; G2 <=2.92e-13 at 101 stations/edge. Native D2 scaled to physical chart, fit rank36; incompatible fixtures rejected. Position-only rank20, G2 up to 1.0153.",
+      "limits": "Four exterior polynomial surfaces compatible by construction, known graph charts. No arbitrary 3–8 sided solver or repaired native G2 filling API. Position-only baseline receives less jet information.",
+      "source": {
+        "pr": 4,
+        "sha": "6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f",
+        "path": "docs/ge03f-curvature-network-repair.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f/docs/ge03f-curvature-network-repair.md"
+      },
+      "reuse": "Recover and scale native D2 observations; solve coefficients, test compatibility, audit native sewn topology and world curvature independently. GE03F cad_f.py."
+    },
+    {
+      "id": "GE-OPS-29",
+      "title": "Finite guided rings versus global Hermite interpolation",
+      "tags": [
+        "guided",
+        "rings",
+        "curvature",
+        "spline",
+        "negative"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03F: 2 cases, 2 methods, same 24 independent scalar data/DOF; all 4 numeric and mesh checks pass, ring G2 <=1.04e-14. Global degree11 RMSE 1.55e-6/1.84e-6 vs rings 3.13e-4/4.01e-4, global power basis condition 1.34e10.",
+      "limits": "Finite circular graph rings in squared radius, not canonical guided subdivision or generic extraordinary topology; sampled mesh audit only.",
+      "source": {
+        "pr": 4,
+        "sha": "6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f",
+        "path": "docs/ge03f-curvature-network-repair.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f/docs/ge03f-curvature-network-repair.md"
+      },
+      "reuse": "Match radial two-jets and keep regular cap; compare global high-order interpolation before selecting rings, monitor conditioning and local behavior. GE03F rings_f.py."
+    },
+    {
+      "id": "GE-OPS-30",
+      "title": "Shared injective rational chart root isolation",
+      "tags": [
+        "intersection",
+        "rational",
+        "interval",
+        "certificate",
+        "negative"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03F: prior near case separated, vertical gap lower 1/2000000, contraction <=5/16. Three simple-root intervals <=1e-8, 157 pairs, exact oracle coverage 3/3 and native OCCT three lines. Tangent double root INCONCLUSIVE, native reports only other simple line.",
+      "limits": "Common positive-weight homogeneous XY net and independently proved injective chart. Numerator independent of v in crossing fixture; no arbitrary 4-parameter solver, no Euclidean clearance certificate.",
+      "source": {
+        "pr": 4,
+        "sha": "6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f",
+        "path": "docs/ge03f-curvature-network-repair.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f/docs/ge03f-curvature-network-repair.md"
+      },
+      "reuse": "Check shared chart/injectivity, sign bounds on vertical difference, Bernstein subdivision + strict derivative monotonicity and exact bracket; preserve unresolved double roots. GE03F isolate_f.py."
+    },
+    {
+      "id": "GE-OPS-31",
+      "title": "Equal-control reflection refinement with train-only selection",
+      "tags": [
+        "reflection",
+        "normals",
+        "reconstruction",
+        "reference"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "GE03F: 36 B-spline coefficients both methods, 289 training observations/region, 28 CV combinations and 4000 fresh reserved observations across two known digital sources. Reflection BMW .257521/.248070→.251509/.239827, Spectral .200140/.198729→.182646/.179012; position RMSE increases within added 10% cap. 2/2 beneficial by fixed criterion, old gates pass.",
+      "limits": "Known lateral digital charts, face normals and reprojected source, fresh points not blind new vehicle. Native render still loses BMW highlights; no independent art/industrial fidelity. Different training objectives with same observations.",
+      "source": {
+        "pr": 4,
+        "sha": "6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f",
+        "path": "docs/ge03f-curvature-network-repair.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f/docs/ge03f-curvature-network-repair.md"
+      },
+      "reuse": "Scale normal-slope supervision by chart size and n_z, select regularization with train-only folds; freeze coefficients before fresh sample extraction. Retain geometry/reflection trade-offs, not generic smoothing. GE03F reflection_f.py."
     }
   ]
 }

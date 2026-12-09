@@ -154,3 +154,7 @@ Recover [AM-045–052](docs/memory-14-rev4-functional-skills.md) with prior AM c
 
 ## Endurance REV7 — END-OPS-21–25
 Read [REV7 cards](docs/endurance-g32-rev7-bvh-ao-skills.md) before analytic normal transfer or AO integration. Keep indexed buffers, calibrate numeric framebuffer readback, use direct plane distance for interior closest points, and pad only disjoint chart bounds. The edge-biased failure prohibits treating uniform samples or favorable renders as certification. Preserve explicit source provenance and hard seams; do not relax the angular gate or omit adversarial data.
+
+
+## GE03F curvature and network repair transfer
+Recover [GE-OPS-25–31](docs/ge03f-curvature-network-repair.md) before corner, Gregory, CAD or reflection work. Diagnose prescribed boundary curvature feasibility separately from interior G2; retain dense edge probes. For compatible split rational charts enforce mixed jet agreement and bound singular factors with vanishing orders, interval Hessian and native quantization. Recover scaled native jets and test topology independently; finite rings are not canonical guided subdivision. Root isolation requires proof of shared injective projection and monotonic brackets; unresolved tangency is not safe. Compare equal-control reflection objectives on train-only selection and fresh reserved observations, preserve position trade-offs and visible negative evidence. No automatic artistic approval or weight retraining.

@@ -261,3 +261,7 @@ Owner approved visual refinement, explicitly criticized toy-like graphical style
 
 ## Leonardo DV38.1–7 — integrated research (2026-12-09)
 [One checkpoint, evidence and limits](docs/leonardo-dv38-integrated.md). 73/73 historical artifact checks, 85/85 original CCD reexecutions with exact identical prefixes, 12/12 new checks, 21/21 native snapshots per engine. Swept BVH, static shell containment, hard-anchor halfspace ARAP, exact quadratic certificates demonstrated on controlled fixtures. External original backend compiled; comparison not verified at cutoff. Production gate remains blocked. Do not erase prior records or treat these exposed fixtures as blind validation. No merge.
+
+
+## GE03F Curvature & Network Repair — GE-OPS-25–31
+[Seven operational cards and preserved counterexamples](docs/ge03f-curvature-network-repair.md). 1682 prior manifest entries; 100+14 Python tests and 87+28 native Blender checks pass. Damped ribbon blend corrects legacy n6/n7 probes, n8 FAIL; dense boundary conflict remains. Compatible degree5 Gregory-type rational evaluator and singular-corner tessellation certificates 3/3; independent rectangular CAD jet reconstruction 3/3; finite guided rings lose fidelity to equal-DOF global control. Near rational pair separated under shared chart, three simple roots isolated, tangent unresolved. Equal-36-control reflection improves reserved metrics with positional trade-off; no art certification. GE04/full vehicle blocked, DV26/DV29 open. No assets, model weights, merge or production changes.

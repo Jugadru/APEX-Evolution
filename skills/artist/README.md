@@ -423,3 +423,17 @@ Recover [AM-045–052](../../docs/memory-14-rev4-functional-skills.md) for neste
 | DV38-TIGHT-COMPARE | External Tight Inclusion comparison gate | INCONCLUSIVE | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/019acce8d2677a04e39d5b364131ba774f8e4fe3/docs/leonardo-dv38-integrated.md) |
 
 Local scoped gates pass; external comparison and general production qualification remain open. No DV40 implementation in this checkpoint.
+
+
+## GE03F Curvature & Network Repair
+[Operational evidence](../../docs/ge03f-curvature-network-repair.md). Current totals in registry.json; no promotion or merge.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| GE-OPS-25 | Fixed-boundary corner fairness and feasibility | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f/docs/ge03f-curvature-network-repair.md) |
+| GE-OPS-26 | Quadratic-split biquintic Gregory-type patch | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f/docs/ge03f-curvature-network-repair.md) |
+| GE-OPS-27 | Interval tessellation at a rational corner singularity | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f/docs/ge03f-curvature-network-repair.md) |
+| GE-OPS-28 | Independent biquintic CAD filling from native boundary jets | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f/docs/ge03f-curvature-network-repair.md) |
+| GE-OPS-29 | Finite guided rings versus global Hermite interpolation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f/docs/ge03f-curvature-network-repair.md) |
+| GE-OPS-30 | Shared injective rational chart root isolation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f/docs/ge03f-curvature-network-repair.md) |
+| GE-OPS-31 | Equal-control reflection refinement with train-only selection | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/6310f1241eb59a3c9c8a3daf512f6a9ba8c05f9f/docs/ge03f-curvature-network-repair.md) |
