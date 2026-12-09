@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls."
   },
   "counts": {
-    "SCOPED": 316,
+    "SCOPED": 320,
     "PRELIMINARY": 66,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 85,
+    "NEGATIVE_CONTROL": 86,
     "OPEN": 9
   },
   "records": [
@@ -9482,6 +9482,104 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/48cdccbd510243a15075f21bea7ddba809b7610f/docs/forge-rev6-certified-nearest-skills.md"
       },
       "reuse": "Refinar onde erro local falha, preservar bordas e shape keys, mas medir normais geométricas e suaves globais e variação; preservar candidatos rejeitados e buscar otimização de triangulação com proveniência."
+    },
+    {
+      "id": "ACA-L-046",
+      "title": "Decodificação racional por blocos inteiros",
+      "tags": [
+        "topology",
+        "dcel",
+        "exact",
+        "mesh",
+        "precision"
+      ],
+      "status": "SCOPED",
+      "evidence": "8/8 finite graphs, 83/83 exact vertices, 104 edges, 107 charts, 211 incidences, zero shared-ID or contact mismatches.",
+      "limits": "Integer origin and denominator metadata required; no welded global mesh, scalability untested.",
+      "source": {
+        "pr": 4,
+        "sha": "ed41222065c37062dbea6657e67eb50c6e4abca9",
+        "path": "docs/academy-aca01-r11-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ed41222065c37062dbea6657e67eb50c6e4abca9/docs/academy-aca01-r11-skills.md"
+      },
+      "reuse": "Recuperar R11, revalidar em nova família e representação; preservar critérios, falhas e limitações. Sem promoção automática ou treino de pesos."
+    },
+    {
+      "id": "ACA-L-047",
+      "title": "Microestruturas distantes e cartas exatas",
+      "tags": [
+        "topology",
+        "holes",
+        "precision"
+      ],
+      "status": "SCOPED",
+      "evidence": "Two 2^-44 m squares, 2^-88 m² each, 10 exact microedges; 25 raw global collapses vs 0 local across eight graphs.",
+      "limits": "Artificial extreme stress; no production, full manifold or unlimited native precision.",
+      "source": {
+        "pr": 4,
+        "sha": "ed41222065c37062dbea6657e67eb50c6e4abca9",
+        "path": "docs/academy-aca01-r11-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ed41222065c37062dbea6657e67eb50c6e4abca9/docs/academy-aca01-r11-skills.md"
+      },
+      "reuse": "Recuperar R11, revalidar em nova família e representação; preservar critérios, falhas e limitações. Sem promoção automática ou treino de pesos."
+    },
+    {
+      "id": "ACA-L-048",
+      "title": "Ambiguidade e limites do ganho de informação",
+      "tags": [
+        "vision",
+        "occlusion",
+        "acquisition",
+        "uncertainty"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "22/22 sensor and budget audits, 25+12 each; 3/22 IoU, zero after additional post-hoc visibility screen; double notch and rectangle identical fixed 37-ray responses, pair IoU 93.4373%.",
+      "limits": "Finite hypothesis family, no universal impossibility proof, no blind test; revised operator worsened development.",
+      "source": {
+        "pr": 4,
+        "sha": "ed41222065c37062dbea6657e67eb50c6e4abca9",
+        "path": "docs/academy-aca01-r11-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ed41222065c37062dbea6657e67eb50c6e4abca9/docs/academy-aca01-r11-skills.md"
+      },
+      "reuse": "Recuperar R11, revalidar em nova família e representação; preservar critérios, falhas e limitações. Sem promoção automática ou treino de pesos."
+    },
+    {
+      "id": "ACA-L-049",
+      "title": "Intervalos SDF conservadores condicionados à visibilidade",
+      "tags": [
+        "vision",
+        "sdf",
+        "uncertainty"
+      ],
+      "status": "SCOPED",
+      "evidence": "Noiseless distance bound from measured hits, 501622/501622 grid and 82214/82214 free-ray probes covered.",
+      "limits": "Very wide intervals, no certified interior; model consensus coverage 5.381–98.399%; no precise SDF or physical calibration.",
+      "source": {
+        "pr": 4,
+        "sha": "ed41222065c37062dbea6657e67eb50c6e4abca9",
+        "path": "docs/academy-aca01-r11-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ed41222065c37062dbea6657e67eb50c6e4abca9/docs/academy-aca01-r11-skills.md"
+      },
+      "reuse": "Recuperar R11, revalidar em nova família e representação; preservar critérios, falhas e limitações. Sem promoção automática ou treino de pesos."
+    },
+    {
+      "id": "ACA-L-050",
+      "title": "Seleção medial consciente de cantos",
+      "tags": [
+        "vision",
+        "medial_axis",
+        "geometry"
+      ],
+      "status": "SCOPED",
+      "evidence": "24/24 max LFS <=20mm, rectangle worst 1.7553mm, rotated square 4.255mm; preserves circle/stadium.",
+      "limits": "Known cyclic order and simple synthetic families; same-session test, not arbitrary corner reconstruction.",
+      "source": {
+        "pr": 4,
+        "sha": "ed41222065c37062dbea6657e67eb50c6e4abca9",
+        "path": "docs/academy-aca01-r11-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ed41222065c37062dbea6657e67eb50c6e4abca9/docs/academy-aca01-r11-skills.md"
+      },
+      "reuse": "Recuperar R11, revalidar em nova família e representação; preservar critérios, falhas e limitações. Sem promoção automática ou treino de pesos."
     }
   ]
 }
