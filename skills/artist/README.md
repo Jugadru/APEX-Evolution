@@ -772,3 +772,16 @@ Controlled numerical integration passed; independent artistic assessment and phy
 | VISION-THB-MULTIFEATURE-0292 | Narrow multifamily counterexamples | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md) |
 | VISION-REPARAM-G2-0292 | Exact physical jets across different parameter charts | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md) |
 | VISION-CLEARANCE-PATCH-0292 | Exact continuous patch separation and witnesses | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md) |
+
+
+## GE03J Multiscale Sculptural Intelligence
+[Operational evidence](../../docs/ge03j-multiscale-sculptural-intelligence.md). Current totals in registry.json; no promotion or merge.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| GE-OPS-51 | Signed multiscale curvature with robust background separation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7e4911b9a65612bf58dc767b8efa32d0bdc2ebc3/docs/ge03j-multiscale-sculptural-intelligence.md) |
+| GE-OPS-52 | Eight-station disagreement acquisition and invisible detail | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7e4911b9a65612bf58dc767b8efa32d0bdc2ebc3/docs/ge03j-multiscale-sculptural-intelligence.md) |
+| GE-OPS-53 | Corner blow-up factorization of historical singular polygon | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7e4911b9a65612bf58dc767b8efa32d0bdc2ebc3/docs/ge03j-multiscale-sculptural-intelligence.md) |
+| GE-OPS-54 | Exact critical sections for nonlinear bivariate factors | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7e4911b9a65612bf58dc767b8efa32d0bdc2ebc3/docs/ge03j-multiscale-sculptural-intelligence.md) |
+| GE-OPS-55 | Equal-budget two-level local spline and directional acquisition | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7e4911b9a65612bf58dc767b8efa32d0bdc2ebc3/docs/ge03j-multiscale-sculptural-intelligence.md) |
+| GE-OPS-56 | Narrow curved Gaussian guide recovers BMW highlight with position trade-off | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7e4911b9a65612bf58dc767b8efa32d0bdc2ebc3/docs/ge03j-multiscale-sculptural-intelligence.md) |

@@ -275,3 +275,7 @@ Read [dual refinement and reflection cards](docs/asl-061c-rev2c1-reflection-inte
 
 ## VISION 0.2.9.2 — integrity and adaptive precision
 Recover [P69–P74](docs/vision-0292-reference-precision-skills.md). Verify independent metric and absolute reference, preserve rigid gauge failure. Freeze scene-level calibration policy before captures; report OOD and ID failures. Keep case39 original FAIL. THB conditioning and structural prior require direct-fit baseline and double/ridge controls. Transform exact jets in physical coordinates, align native seams, certify separation by rational enclosure or exact witness; unresolved abstain. No general SSI, Class-A or production qualification.
+
+
+## GE03J multiscale sculptural transfer
+Recover [GE-OPS-51–56](docs/ge03j-multiscale-sculptural-intelligence.md). Use background-conditioned signed curvature responses, retain curved-background and topology negatives; precision is not coverage. Count equal acquisition budgets and preserve exact invisible compact bump. Factor vanishing radial order at historical singular polygon corners, distinguish finite ideal Hessian bound from feasible conforming/native tessellation. Critical nonlinear sections require shared injective chart; zero native curves may miss contact. Compare equal-DOF local enrichment and bounded feature-path fit, freeze before fresh rays; BMW highlight improved but position deteriorated beyond the 10% guard. Do not trade artistic identity for favorable aggregate or relax prior gates. No automatic production or weight changes.
