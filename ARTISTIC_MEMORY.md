@@ -434,3 +434,7 @@ Owner explicitly requested native Blender and application of localized deformati
 
 ## Renaissance DV51–55 — 2026-12-10
 [Evidence and reproducibility](docs/renaissance-dv51-55.md). 123/123 historical artifact checks, 12/12 new, 24/24 native GLB imports per engine. Three equal-budget feature-aligned retopologies, three calibrated synthetic reconstructions, digital roof proxy and constrained repair demonstrated. Preserve failed taper; optimized edit reduces neighbor displacement differences but increases residual vs direct replacement. DV55 independent art NOT_RUN, production BLOCKED; DV26/DV29/general DV38 remain open. No merge.
+
+
+## VISION 0.2.9.2 — reference integrity and adaptive precision (2026-12-10)
+[Nine cards P69–P74 and archived counterexamples](docs/vision-0292-reference-precision-skills.md). 301 prior tests/51 checks rerun, 21 new tests, 23 recomputed historical JSON identical, 720 native EXRs. Independent affine targets recover common sensor corruption30/30; rigid gauge remains FAIL. Fresh native calibration16/16 then15/16 ID; OOD remains partial. Original39 all FAIL. Feature-guided regularized THB10/10 historical and3/3 new single-bump cases at778 observations, worst .490255mm; direct fit better; double/ridge FAIL. Distinct chart physical jets18/18, continuous6/6 .236745mm max, native6/6 .511579mm and63 seam pairs. Exact clearance/witness controls7/7 analytic/native. No production/weight change, DV26/DV29 remain open.
