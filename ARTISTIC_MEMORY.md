@@ -426,3 +426,7 @@ Owner explicitly requested native Blender and application of localized deformati
 
 ## ASL 0.6.1-C REV2-C1 — Reflection Intelligence
 [Five scoped and negative cards](docs/asl-061c-rev2c1-reflection-intelligence.md). 152 prior +12 new verification methods; 44670 triangles. Same analytic source; dual geometric/shading gates pass after midpoint failures; 270212 exact stored pair candidates. Default Godot corner transport passes; Blender OBJ wall fails .5deg, explicit native authoring/reopen recovers separate path. Fairing 0/12, no shape redesign. DV26/DV29, optical/DSL/global gates remain open. No weights or production changes.
+
+
+## GE08 REV3 — mixed spline and continuous rational cylinder certificates (2026-12-10)
+[Evidence and limits](docs/ge08-rev3-mixed-spline-network-certificates.md). 1866 manifest entries, 108 prior and 9 new tests PASS. Mixed degree3/4 and knots: 27/27 spans plus genuine rational cylinder 51 terminal cells certified; max curvature bound .07739585/m. Exact affine-chart polynomial seam controls 5/5, two C3 network seams. Cylinder 1024/1024 faces at 64 angle-spaced strips, post-GLB .352808073mm/.720428571deg; coarse 32 strips inconclusive. Native Blender/Godot 2 meshes, 10624 triangles, 8 diagnostic renders. Unknown-UV noisy reconstruction, THB, wall/skin safety and extraordinary curvature NOT_RUN in REV3; no general spline tessellation, independent art or production approval. Local ZIP SHA256 b4bced8421d9050d3ccc9100e8d055c041410cf9532c176c8b77d88a7df33c16. No GE09, merge or weights changed.
