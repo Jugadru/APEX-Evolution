@@ -650,3 +650,14 @@ Geometric regions are not semantic anatomy. Multiscale scores are inspection sig
 
 ## MEMORY REV7 — feature-aligned sculpture retrieval
 Recover [AM-067–072](../../docs/memory-14-rev7-feature-aligned-skills.md) for aligned support loops, dense reserve normals, whole-domain R08 sampled recovery, dual fairness negative, redesign/fidelity separation and exact decoded assembly tests. Preserve historical negatives and independent art/production gates.
+
+
+## ASL REV2-B
+[Scoped evidence](../../docs/asl-061c-rev2b-adaptive-precision.md). Current registry: 516 records.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| ASL-061CR2B-REFINE | Semantic-domain Delaunay with geometry-driven edge insertion | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ea7296f0688d14a188a9ffd285ba40be6bfb18d0/docs/asl-061c-rev2b-adaptive-precision.md) |
+| ASL-061CR2B-COLLINEAR | Near-collinear candidates can defeat adaptive refinement | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ea7296f0688d14a188a9ffd285ba40be6bfb18d0/docs/asl-061c-rev2b-adaptive-precision.md) |
+| ASL-061CR2B-DEFAULT | Default native import recovered through source tessellation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ea7296f0688d14a188a9ffd285ba40be6bfb18d0/docs/asl-061c-rev2b-adaptive-precision.md) |
+| ASL-061CR2B-ART | Density optimization does not establish reflective fairness | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ea7296f0688d14a188a9ffd285ba40be6bfb18d0/docs/asl-061c-rev2b-adaptive-precision.md) |

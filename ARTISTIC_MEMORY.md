@@ -364,3 +364,7 @@ Owner approved close visual study of Ferrari 296 GT3; manufacturer photos studie
 
 ## MEMORY 1.4 REV7 — feature-aligned SubD and reflection-controlled sculpture
 [AM-067–072](docs/memory-14-rev7-feature-aligned-skills.md) indexed; prior cards preserved. 211 old software checks, 98 unique historical meshes replayed, 22 new checks, 9 new-session native objects (5 preserved/4 new), nine CPU renders. Equal-information 425-control feature-aligned narrow inverse/regularized SubD passes position and angle, uniform and 289 narrow failures preserved. R08 all 36 cells pass sampled with enlarged budget and probe-driven policy; exposed fixture. Dual fairness 0/12, wider ridge is exploratory redesign exceeding old fidelity gate. Exact decoded static contact/opposing-layer checks on assembly family only, no whole analytic safety. General G2, DV26/DV29 and production remain open; no merge or weights changed.
+
+
+## ASL 0.6.1-C REV2-B — adaptive precision
+[Four operational cards](docs/asl-061c-rev2b-adaptive-precision.md). 140 prior +12 new Python methods, 20 default native imports, 26514 vs 96506 triangles, unchanged design and eight protected CAD parts. 2062676 dense probes pass .5mm/8 degrees; 140907 stored triangle candidates, zero improper contacts. Initial near-collinear lens failure retained; Godot default 37 prior degenerates now zero. Visible rim artifacts and flat-face zebra remain; no fairness, optics, generic DSL, DV26/DV29 or production approval.

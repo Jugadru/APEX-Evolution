@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "240b041270ad8752c48f85f215090abee05bfa4c",
+  "snapshot": "ea7296f0688d14a188a9ffd285ba40be6bfb18d0",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open."
   },
   "counts": {
-    "SCOPED": 332,
-    "PRELIMINARY": 70,
+    "SCOPED": 334,
+    "PRELIMINARY": 71,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 92,
+    "NEGATIVE_CONTROL": 93,
     "OPEN": 9
   },
   "records": [
@@ -10020,6 +10020,89 @@
         "sha": "c7a7042d0b946403f6ad22f32a7c84d6df828873",
         "path": "docs/memory-14-rev7-feature-aligned-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/c7a7042d0b946403f6ad22f32a7c84d6df828873/docs/memory-14-rev7-feature-aligned-skills.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2B-REFINE",
+      "title": "Semantic-domain Delaunay with geometry-driven edge insertion",
+      "tags": [
+        "asl",
+        "trim",
+        "tessellation",
+        "seam",
+        "adaptive"
+      ],
+      "status": "SCOPED",
+      "evidence": "Same REV2 graphs and polygonal boundaries; independent region Delaunay with required edge recovery, shared rounded IDs, midpoint refinement. 6 mm seeds: lens 7352 vs 42496, panel 10316 vs 45164; 4 mm seeds 10992/15508. Total 26514 vs 96506, ~72.53% reduction. 259 additional probes per top face: 2062676 total, max .204346 mm and 7.383935 degrees; original .5mm/8 degree limits maintained. Domain coverage <2e-8 mm² each, actual seat uncovered 3.5953e-8 mm². 140 old +12 new methods, both mesh arrays deterministic on replay, eight CAD parts preserved.",
+      "limits": "Two exposed graph fixtures, global retriangulation of each region, not general CDT, incremental cache or continuous error certificate. Same analytic shape and discrete contour, not new artistic sculpture.",
+      "reuse": "Preserve semantic boundaries and actual mesh coverage, compare seed densities under common gates, refine failing edges rather than globally densify. Check original and fresh edge/corner probes, topology and native readback.",
+      "source": {
+        "pr": 4,
+        "sha": "ea7296f0688d14a188a9ffd285ba40be6bfb18d0",
+        "path": "docs/asl-061c-rev2b-adaptive-precision.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ea7296f0688d14a188a9ffd285ba40be6bfb18d0/docs/asl-061c-rev2b-adaptive-precision.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2B-COLLINEAR",
+      "title": "Near-collinear candidates can defeat adaptive refinement",
+      "tags": [
+        "asl",
+        "delaunay",
+        "negative-control",
+        "precision"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Initial 6 and 4 mm lens candidates produce nonfinite normals and hit 12-iteration budget. Final candidate rejects UV determinant magnitude <=1e-8 mm² before required-edge recovery; coverage and seam checks rerun, final physical area gate unchanged at 1e-12 m². Both lens candidates recover.",
+      "limits": "Filter alone not a topology repair or safe arbitrary triangle deletion. Requires independent domain union, overlap, boundary, incidence and full mesh validation; 10 decimal mm coordinate IDs are fixture-specific.",
+      "reuse": "Treat nonfinite normals as failure, preserve original candidate log. Reject or recover numerically degenerate chart candidates; never discard geometry without independent coverage and topology checks.",
+      "source": {
+        "pr": 4,
+        "sha": "ea7296f0688d14a188a9ffd285ba40be6bfb18d0",
+        "path": "docs/asl-061c-rev2b-adaptive-precision.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ea7296f0688d14a188a9ffd285ba40be6bfb18d0/docs/asl-061c-rev2b-adaptive-precision.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2B-DEFAULT",
+      "title": "Default native import recovered through source tessellation",
+      "tags": [
+        "asl",
+        "godot",
+        "native",
+        "precision",
+        "compression"
+      ],
+      "status": "SCOPED",
+      "evidence": "Fresh default OBJ import with no compression override: Godot 4.7.2 10/10 zero degenerates, vs previous lens 19/body 18. Blender 5.3 RC 10/10. Selected source min triangle areas lens 3.7706243e-7 m², body 1.7573218e-8 m². Exact stored contact audit 54017+86890 pairs, zero improper contacts. 28 STEP CAD pair checks pass.",
+      "limits": "Only selected synthetic meshes and default OBJ import configuration; no decoded exact triangle contact, continuous analytic clearance, memory/VRAM benchmark or production asset approval.",
+      "reuse": "Avoid clipping tiny boundary fragments with unrelated grid; measure actual native buffers, preserve failed baseline, require default settings when applicable; do not equate count and degeneracy tests with full native fidelity.",
+      "source": {
+        "pr": 4,
+        "sha": "ea7296f0688d14a188a9ffd285ba40be6bfb18d0",
+        "path": "docs/asl-061c-rev2b-adaptive-precision.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ea7296f0688d14a188a9ffd285ba40be6bfb18d0/docs/asl-061c-rev2b-adaptive-precision.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2B-ART",
+      "title": "Density optimization does not establish reflective fairness",
+      "tags": [
+        "asl",
+        "art",
+        "reflection",
+        "negative-control",
+        "critic"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "Five actual Blender Workbench diagnostics. Despite passing numeric and default native import gates, coarse flat-face zebra is visibly serrated, assembled lens shows rim shading artifacts; silhouette, rectangular panel and opaque lens unchanged.",
+      "limits": "Same-author visual critique, no measured reflection equivalence or independent art assessment. No projector, general assembly DSL, full 0.6.1 or 0.7 promotion.",
+      "reuse": "Evaluate reflection and shape fairness separately from tessellation efficiency. Compare analytic versus face-normal diagnostics and smooth normals with protected interfaces; do not promote based on polygon count.",
+      "source": {
+        "pr": 4,
+        "sha": "ea7296f0688d14a188a9ffd285ba40be6bfb18d0",
+        "path": "docs/asl-061c-rev2b-adaptive-precision.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ea7296f0688d14a188a9ffd285ba40be6bfb18d0/docs/asl-061c-rev2b-adaptive-precision.md"
       }
     }
   ]

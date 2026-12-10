@@ -237,3 +237,7 @@ Recover [REV10 evidence](docs/endurance-g32-rev10-certified-seam-predicates.md) 
 
 ## MEMORY REV7 — aligned loops and reflection discipline
 Recover [AM-067–072](docs/memory-14-rev7-feature-aligned-skills.md) before sculpting narrow character lines. Align support loops to justified semantic guide, compare equal-control/equal-observation uniform inverse fits; verify dense reserved native face normals as well as positional error. 289 narrow failures remain; 425 aligned passes scoped fixture. Preserve R08 old failures, count all probes, never infer arbitrary hidden detail recovery. Require both fixed and updated metric gains, displacement, normal and protected-line gates; solver success does not approve fairness. Treat intentional shape redesign separately from fidelity. Preserve functional parts, test decoded contacts and opposed-layer bounds, compare controlled clay/zebra; reduced reflection proxy is not art approval. DV26/DV29 remain open, no weight retraining or automatic promotion.
+
+
+## ASL REV2-B — adaptive precision
+Read [the REV2-B cards](docs/asl-061c-rev2b-adaptive-precision.md) before remeshing curved trims. Keep required semantic edges and actual domain coverage, reject nonfinite normals, refine geometry-driven edges and compare native default imports. Reject numerical slivers only with independent coverage and topology gates. Preserve original failures and evaluate visual fairness separately. No promotion.
