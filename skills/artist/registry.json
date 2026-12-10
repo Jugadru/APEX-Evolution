@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "c072570ab11dbb9d6c2a1b7f4ada4bcf107906d2",
+  "snapshot": "d2145844865244fa582d5aafa0e44e6ee7ce9d74",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open."
   },
   "counts": {
-    "SCOPED": 338,
-    "PRELIMINARY": 72,
+    "SCOPED": 344,
+    "PRELIMINARY": 73,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 94,
+    "NEGATIVE_CONTROL": 96,
     "OPEN": 9
   },
   "records": [
@@ -10226,6 +10226,189 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/c072570ab11dbb9d6c2a1b7f4ada4bcf107906d2/docs/ge03i-semantic-surface-intelligence.md"
       },
       "reuse": "Separate normal/reflection and position metrics; freeze before fresh native reference extraction; inspect actual narrow highlight and reject favorable aggregate metric as artistic proof. digital_i.py, reference_i.py."
+    },
+    {
+      "id": "VISION-TARGET-0291",
+      "title": "Independent reference artifact correction",
+      "tags": [
+        "vision",
+        "calibration",
+        "depth",
+        "normals",
+        "ood"
+      ],
+      "status": "SCOPED",
+      "evidence": "P63: synthetic 60 cal/100 ID/30 common/30 drift/30 corrupted target. Common max-angle median 4.874893→.105232deg, 26/30 covered; drift 30/30 rejected. Native three known plane captures (18 EXRs), 2 fit/1 postcheck, injected (.06,-.06) tilt and .24mm offset. On 20 exposed scenes median max 4.851157→.01198385deg, third target depth residual .000203405mm, drift rejected 5.800041mm.",
+      "limits": "Additive bias only, simulated corruption, external geometry known, same renderer; not physical independent sensor calibration or new probabilistic guarantee.",
+      "source": {
+        "pr": 4,
+        "sha": "d2145844865244fa582d5aafa0e44e6ee7ce9d74",
+        "path": "docs/vision-0291-robust-evidence-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md"
+      },
+      "reuse": "Calibrate external reference and verify a separate target before and after acquisition; do not let all channels share an unverified coordinate frame."
+    },
+    {
+      "id": "VISION-TARGET-COMMON-0291",
+      "title": "Corrupted external frame control",
+      "tags": [
+        "vision",
+        "calibration",
+        "ood",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "P63: target shares bias, 30/30 accepted and 0 covered; ID 92/100 and common 26/30 covered at q .168994232deg.",
+      "limits": "Cannot identify arbitrary common error even with an apparent external target.",
+      "source": {
+        "pr": 4,
+        "sha": "d2145844865244fa582d5aafa0e44e6ee7ce9d74",
+        "path": "docs/vision-0291-robust-evidence-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md"
+      },
+      "reuse": "Verify target provenance and uncertainty independently, preserve failed coverage and do not claim universal recovery."
+    },
+    {
+      "id": "VISION-NATIVE-UQ-FAMILY-0291",
+      "title": "Scene-wise native multichannel family calibration",
+      "tags": [
+        "vision",
+        "uncertainty",
+        "calibration",
+        "depth",
+        "normals"
+      ],
+      "status": "SCOPED",
+      "evidence": "P64: 81 coupons, 486 EXRs and 289 native depth rays/coupon, 19 cal+20 test+3 OOD smooth bank, 19 cal+20 test high-frequency bank. q .033508159/.123836393deg, 20/20 scenes and 980/980 points each. Smooth q 0/3 OOD; high q retrospectively 3/3 old OOD.",
+      "limits": "Known family not automated OOD classification; 20/20 not proof of 95% empirical coverage. Synthetic matte privileged modality and mesh ray depth; no physical sensor or complete reflective BRDF UQ.",
+      "source": {
+        "pr": 4,
+        "sha": "d2145844865244fa582d5aafa0e44e6ee7ce9d74",
+        "path": "docs/vision-0291-robust-evidence-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md"
+      },
+      "reuse": "Calibrate at scene level on independent scenes, stratify with justified family and uncertainty, preserve old shift failure."
+    },
+    {
+      "id": "VISION-BRDF-SAMPLING-0291",
+      "title": "Native sampling discrepancy and new narrow-reflection coupon",
+      "tags": [
+        "vision",
+        "brdf",
+        "reflection",
+        "acquisition"
+      ],
+      "status": "SCOPED",
+      "evidence": "P65: 24 256spp rerenders of 39 with original lights/material, separate from 16spp originals. Original/high held difference 8.416203%; high additive held 8.379294%, approximate coat 8.398300%, effective lobes 8.859384%. New 24-image 256spp coupon seed292991 held 2.674730%, max .030149deg, original gates pass.",
+      "limits": "Higher sampling/changed observations, not replacement or proof of cause; effective GGX model not exact Cycles.",
+      "source": {
+        "pr": 4,
+        "sha": "d2145844865244fa582d5aafa0e44e6ee7ce9d74",
+        "path": "docs/vision-0291-robust-evidence-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md"
+      },
+      "reuse": "Report acquisition budget, separate old data and high-spp result, test fresh materials and preserve held data."
+    },
+    {
+      "id": "VISION-BRDF39-0291",
+      "title": "Original case39 remains failed",
+      "tags": [
+        "vision",
+        "brdf",
+        "negative-control",
+        "ood"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "P65: 5x5 quadrature old additive/layered/effective held 15.447565/15.447986/15.456031%; inner train-only weighting selects inverse RMS but held 15.943508%. Old threshold 15% unchanged.",
+      "limits": "Improved inner loss does not establish reserved improvement; no universal BRDF recovery.",
+      "source": {
+        "pr": 4,
+        "sha": "d2145844865244fa582d5aafa0e44e6ee7ce9d74",
+        "path": "docs/vision-0291-robust-evidence-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md"
+      },
+      "reuse": "Keep old 029 and BH failures, never select based on reserved outcomes or substitute new captures."
+    },
+    {
+      "id": "VISION-THB3-0291",
+      "title": "Three-level truncated basis and leverage acquisition",
+      "tags": [
+        "vision",
+        "thb",
+        "surfaces",
+        "acquisition"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "P66: cubic 4/8/16 intervals, nested rectangles, noisy validation, leverage-driven 64 new observations, equal budget 778. Coarse0/8, two-level3/8, three-level7/8 (6/6 historical), fine8 4/8, 70–85 controls. Wider candidates 7/10, fresh case8 max5.360767mm.",
+      "limits": "Case6 3.366934mm, widened 6/7/8 fail; sampled max gate not all solved or continuous THB certificate.",
+      "source": {
+        "pr": 4,
+        "sha": "d2145844865244fa582d5aafa0e44e6ee7ce9d74",
+        "path": "docs/vision-0291-robust-evidence-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md"
+      },
+      "reuse": "Keep both equal-budget comparisons, prioritize feature acquisition, do not infer exactness from partition or lower RMS."
+    },
+    {
+      "id": "VISION-NETWORK-C2-0291",
+      "title": "Exact shared-jet 2x2 chart network",
+      "tags": [
+        "vision",
+        "surfaces",
+        "network",
+        "seams",
+        "certificate"
+      ],
+      "status": "SCOPED",
+      "evidence": "P67: 3 known polynomial oracle charts, 160 noisy points per quadrant, global 25 controls, 12/12 bounds <=2mm max .465671mm, 36/36 exact jets vs independent 0/36. Strong monotonic projection + exact seams on convex global chart proves global injectivity of these parametrized networks. 3mm shift fails 3/3.",
+      "limits": "Compatible common chart, no arbitrary network, trim or unknown physical reference.",
+      "source": {
+        "pr": 4,
+        "sha": "d2145844865244fa582d5aafa0e44e6ee7ce9d74",
+        "path": "docs/vision-0291-robust-evidence-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md"
+      },
+      "reuse": "Certify full cell interiors and interfaces, scale derivatives and verify projection, do not infer arbitrary G2."
+    },
+    {
+      "id": "VISION-NETWORK-NATIVE-0291",
+      "title": "Native PL network certificate",
+      "tags": [
+        "vision",
+        "blender",
+        "mesh",
+        "certificate"
+      ],
+      "status": "SCOPED",
+      "evidence": "P67: Blender save/reopen 12 21x21 charts, 9600 triangles, 12/12 coincident seams (252 pairs), max Euclidean .668798495mm, L1 .929919159mm, local projection margin min .108194542.",
+      "limits": "Separate mesh objects not topologically welded; geometric union parametrized, not G2 of triangles, no general collision or artistic approval.",
+      "source": {
+        "pr": 4,
+        "sha": "d2145844865244fa582d5aafa0e44e6ee7ce9d74",
+        "path": "docs/vision-0291-robust-evidence-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md"
+      },
+      "reuse": "Check decoded coords, common parameter alignment and all seam identities before network injectivity argument."
+    },
+    {
+      "id": "VISION-TRI-SAT-0291",
+      "title": "Exact triangle intersection without common projection",
+      "tags": [
+        "vision",
+        "intersection",
+        "certificate",
+        "mesh"
+      ],
+      "status": "SCOPED",
+      "evidence": "P68: exact rational SAT with coplanar in-plane axes, independent barycentric feasibility by exact basic support enumeration; 112/112 nondegenerate pairs agree (60 separated/52 intersect incl boundary), 14 degenerates abstain. 6 native pairs read back: 2 separated,3 intersect,1 abstain.",
+      "limits": "Closed stored triangle pairs, not distinction contact/penetration, arbitrary analytic SSI, whole-assembly broadphase, thickness, solids or dynamics.",
+      "source": {
+        "pr": 4,
+        "sha": "d2145844865244fa582d5aafa0e44e6ee7ce9d74",
+        "path": "docs/vision-0291-robust-evidence-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md"
+      },
+      "reuse": "Test degenerate and coplanar controls, preserve nonclassification, audit real decoded triangles."
     }
   ]
 }

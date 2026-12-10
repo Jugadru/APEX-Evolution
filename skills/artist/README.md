@@ -86,7 +86,7 @@ Public, versioned technical research catalog. 512 records as of 2026-12-10; this
 | G4-OPS-05 | Native multi-view critique and density accounting | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 | G4-OPS-06 | Read-only reference anatomy and provenance | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 
-Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 332; PRELIMINARY 70; INCONCLUSIVE 9; NEGATIVE_CONTROL 92; OPEN 9. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
+Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 344; PRELIMINARY 73; INCONCLUSIVE 9; NEGATIVE_CONTROL 96; OPEN 9. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
 
 ## Leonardo handoff
 DV36 / Heat FEM already has scoped reported evidence; recover its source and compare against Steiner/graph methods under identical new gates rather than renumbering or claiming the same work as new. DV26 physical calibrated reference and DV29 independent art remain open. DV37–45 are future research; no automatic promotion. Prioritize vector edits with protected anchors, self-intersection and clearance screening, detail transport in local frames, retopology, independent defect detection/repair and evidence-based selection of operators. Do not construct a full vehicle without authorization.
@@ -674,3 +674,19 @@ Recover [AM-067–072](../../docs/memory-14-rev7-feature-aligned-skills.md) for 
 | GE-OPS-48 | Regular rational polygon chart Hessian and stored vertex certificate | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/c072570ab11dbb9d6c2a1b7f4ada4bcf107906d2/docs/ge03i-semantic-surface-intelligence.md) |
 | GE-OPS-49 | Exact bivariate affine-factor contact networks | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/c072570ab11dbb9d6c2a1b7f4ada4bcf107906d2/docs/ge03i-semantic-surface-intelligence.md) |
 | GE-OPS-50 | Reflection-oriented directional spline comparison and BMW negative | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/c072570ab11dbb9d6c2a1b7f4ada4bcf107906d2/docs/ge03i-semantic-surface-intelligence.md) |
+
+
+## VISION 0.2.9.1
+[Source, protocols and limitations](../../docs/vision-0291-robust-evidence-skills.md). Nine additional cards.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| VISION-TARGET-0291 | Independent reference artifact correction | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md) |
+| VISION-TARGET-COMMON-0291 | Corrupted external frame control | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md) |
+| VISION-NATIVE-UQ-FAMILY-0291 | Scene-wise native multichannel family calibration | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md) |
+| VISION-BRDF-SAMPLING-0291 | Native sampling discrepancy and new narrow-reflection coupon | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md) |
+| VISION-BRDF39-0291 | Original case39 remains failed | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md) |
+| VISION-THB3-0291 | Three-level truncated basis and leverage acquisition | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md) |
+| VISION-NETWORK-C2-0291 | Exact shared-jet 2x2 chart network | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md) |
+| VISION-NETWORK-NATIVE-0291 | Native PL network certificate | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md) |
+| VISION-TRI-SAT-0291 | Exact triangle intersection without common projection | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md) |
