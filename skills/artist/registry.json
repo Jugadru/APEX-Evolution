@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 169,
+    "SCOPED": 174,
     "PRELIMINARY": 40,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 31,
-    "OPEN": 14
+    "NEGATIVE_CONTROL": 32,
+    "OPEN": 15
   },
   "records": [
     {
@@ -4975,6 +4975,139 @@
         "sha": "836ddf4ea562e462c2aa4a4c3548b9df82c10c46",
         "path": "docs/critic-087-intrinsic-curvature-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/836ddf4ea562e462c2aa4a4c3548b9df82c10c46/docs/critic-087-intrinsic-curvature-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC088-01",
+      "title": "Multiscale height-extremum persistence",
+      "status": "SCOPED",
+      "tags": [
+        "character",
+        "scale",
+        "graph"
+      ],
+      "evidence": "Weak valley 35/35 vs historical 0/35; zero other candidates in historical positive cases; 9/12 new geometric gates.",
+      "limits": "Known chart/direction; sloped, interrupted, branching cases fail. Not principal-curvature persistence or intent.",
+      "reuse": "Preserve historical curvature gate, validate weak features and topology separately.",
+      "source": {
+        "pr": null,
+        "sha": "1d11644055482b2878bd49d72bd8f4ea40491fc2",
+        "path": "docs/critic-088-multiscale-reflection-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1d11644055482b2878bd49d72bd8f4ea40491fc2/docs/critic-088-multiscale-reflection-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC088-02",
+      "title": "Finite local feature barrier",
+      "status": "SCOPED",
+      "tags": [
+        "neighborhood",
+        "crease",
+        "barrier"
+      ],
+      "evidence": "35/55mm zero opposite-side faces; 90mm 206, whole graph 576.",
+      "limits": "Supplied finite cut and seed, centroid-ball graph, no automatic extraction.",
+      "reuse": "Bound local support and retain bypass failures; do not infer global barrier.",
+      "source": {
+        "pr": null,
+        "sha": "1d11644055482b2878bd49d72bd8f4ea40491fc2",
+        "path": "docs/critic-088-multiscale-reflection-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1d11644055482b2878bd49d72bd8f4ea40491fc2/docs/critic-088-multiscale-reflection-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC088-03",
+      "title": "Observed-only structural competition",
+      "status": "SCOPED",
+      "tags": [
+        "reconstruction",
+        "ridge",
+        "selection"
+      ],
+      "evidence": "3/6 pass 2mm/5deg and reflection 5deg; historical ridge recovered.",
+      "limits": "Known chart, mask, center and width bank; shifted/double/hidden fail.",
+      "reuse": "Compare held geometric and reflective gates, acquire new evidence or abstain.",
+      "source": {
+        "pr": null,
+        "sha": "1d11644055482b2878bd49d72bd8f4ea40491fc2",
+        "path": "docs/critic-088-multiscale-reflection-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1d11644055482b2878bd49d72bd8f4ea40491fc2/docs/critic-088-multiscale-reflection-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC088-04",
+      "title": "Phase alias and continuous vector encoding",
+      "status": "SCOPED",
+      "tags": [
+        "reflection",
+        "zebra",
+        "phase"
+      ],
+      "evidence": "Native crease contrast 0 vs255; 1000 continuous vector roundtrips max 6.206e-17.",
+      "limits": "Two binary phases not injective; high frequency wraps; no physical sensor.",
+      "reuse": "Use multiple directions and distinguish continuous diagnostic from binary zebra and optics.",
+      "source": {
+        "pr": null,
+        "sha": "1d11644055482b2878bd49d72bd8f4ea40491fc2",
+        "path": "docs/critic-088-multiscale-reflection-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1d11644055482b2878bd49d72bd8f4ea40491fc2/docs/critic-088-multiscale-reflection-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC088-05",
+      "title": "Directional fairing with reflective QA",
+      "status": "SCOPED",
+      "tags": [
+        "fairing",
+        "reflection",
+        "feature"
+      ],
+      "evidence": "Longitudinal 6/12, transverse 0/12, isotropic 2/12 complete gates.",
+      "limits": "Supplied direction, no automatic choice or reflective optimization.",
+      "reuse": "Preserve outside region, compare equal scales, retain position/normal/reflection failures.",
+      "source": {
+        "pr": null,
+        "sha": "1d11644055482b2878bd49d72bd8f4ea40491fc2",
+        "path": "docs/critic-088-multiscale-reflection-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1d11644055482b2878bd49d72bd8f4ea40491fc2/docs/critic-088-multiscale-reflection-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC088-06",
+      "title": "Regional G3 reflection false negative",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "G3",
+        "reflection",
+        "negative"
+      ],
+      "evidence": "Main fender 6.598deg detected, second 4.925deg missed at 5deg.",
+      "limits": "Injected local-coordinate displacement, no physical-scale or general art proof.",
+      "reuse": "Never waive a known defect from one reflection metric; retain independent geometry evidence.",
+      "source": {
+        "pr": null,
+        "sha": "1d11644055482b2878bd49d72bd8f4ea40491fc2",
+        "path": "docs/critic-088-multiscale-reflection-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1d11644055482b2878bd49d72bd8f4ea40491fc2/docs/critic-088-multiscale-reflection-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC088-07",
+      "title": "Integrated artistic qualification",
+      "status": "OPEN",
+      "tags": [
+        "native",
+        "human",
+        "production"
+      ],
+      "evidence": "235 tests; 7/7 native imports each, 12/12 coupon readbacks.",
+      "limits": "No human/industrial, optical, general safety or independent intent.",
+      "reuse": "Keep DV26/DV29, legacy optics and 0.9 gates blocked.",
+      "source": {
+        "pr": null,
+        "sha": "1d11644055482b2878bd49d72bd8f4ea40491fc2",
+        "path": "docs/critic-088-multiscale-reflection-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1d11644055482b2878bd49d72bd8f4ea40491fc2/docs/critic-088-multiscale-reflection-skills.md"
       }
     }
   ]
