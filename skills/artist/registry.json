@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only."
   },
   "counts": {
-    "SCOPED": 329,
-    "PRELIMINARY": 68,
+    "SCOPED": 332,
+    "PRELIMINARY": 70,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 91,
+    "NEGATIVE_CONTROL": 92,
     "OPEN": 9
   },
   "records": [
@@ -9899,6 +9899,128 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/8acaedeed24e9dd5417fc22006cc6c49ba2c04ea/docs/renaissance-dv46-50.md"
       },
       "reuse": "Review frozen protocol, evidence and scope; preserve counterexamples, verify compatible fresh cases before use. No production promotion."
+    },
+    {
+      "id": "AM-067",
+      "title": "Feature-aligned native SubD inverse fit",
+      "status": "SCOPED",
+      "tags": [
+        "SubD",
+        "inverse",
+        "support-loops",
+        "crease",
+        "topology"
+      ],
+      "evidence": "Equal 8450 physical train sites, 5618 reserve plus odd vertices. 289 aligned narrow L4 .070050mm/3.378155deg FAIL. 425 aligned .043164mm/1.743068deg vs uniform .652271mm/11.019216deg. Both aligned methods pass L3/L4 and 18818 fresh reserve queries; all uniform 425 candidates fail.",
+      "limits": "Known semantic guide, regular rectangular cages, level3 native stencils, increased budget chosen after failure. No automatic feature extraction, arbitrary topology or continuous G2.",
+      "reuse": "Concentrate loops around known character lines, compare uniform equal-DOF and equal-observation baseline, check dense angular reserves and preserve 289 failure.",
+      "source": {
+        "pr": 4,
+        "sha": "c7a7042d0b946403f6ad22f32a7c84d6df828873",
+        "path": "docs/memory-14-rev7-feature-aligned-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/c7a7042d0b946403f6ad22f32a7c84d6df828873/docs/memory-14-rev7-feature-aligned-skills.md"
+      }
+    },
+    {
+      "id": "AM-068",
+      "title": "Probe-driven whole-domain recovery of exposed R08",
+      "status": "SCOPED",
+      "tags": [
+        "R08",
+        "acquisition",
+        "multiresolution",
+        "aliasing"
+      ],
+      "evidence": "36 cells, policy not supplied failed-cell coordinate. 265489 unique fit sites, 327680 acquisition probes and 28422252 reserved positions per method. One cell refined to 512, three methods pass .5mm sampled; cubic .152195mm, residual quintic .116346mm.",
+      "limits": "Known exposed source, expensive acquisition and development stopping policy; finite samples not general global certification or blind recovery.",
+      "reuse": "Count all queries, reserve shifted grids and maintain old-budget failures; abstain on insufficient data.",
+      "source": {
+        "pr": 4,
+        "sha": "c7a7042d0b946403f6ad22f32a7c84d6df828873",
+        "path": "docs/memory-14-rev7-feature-aligned-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/c7a7042d0b946403f6ad22f32a7c84d6df828873/docs/memory-14-rev7-feature-aligned-skills.md"
+      }
+    },
+    {
+      "id": "AM-069",
+      "title": "Recomputed-metric dual fairing remains blocked",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "fairing",
+        "curvature",
+        "reflection",
+        "G2"
+      ],
+      "evidence": "12 compact graph correction variants, 0/12 meet simultaneous 10% fixed/updated bending reductions plus .5mm/2deg. Best admissible sampled 3.008898%/3.540927%, reflection proxy 1.902767%, drift .111488mm/1.902527deg. 16 exact support two-jet checks and crest position protected.",
+      "limits": "Four-mode restricted optimization, some solvers unsuccessful; not a mathematical infeasibility proof or general G2.",
+      "reuse": "Do not promote lower proxy or solver success as fairing approval; retain dual metric, displacement, angular and protected-line gates.",
+      "source": {
+        "pr": 4,
+        "sha": "c7a7042d0b946403f6ad22f32a7c84d6df828873",
+        "path": "docs/memory-14-rev7-feature-aligned-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/c7a7042d0b946403f6ad22f32a7c84d6df828873/docs/memory-14-rev7-feature-aligned-skills.md"
+      }
+    },
+    {
+      "id": "AM-070",
+      "title": "Separate stylistic redesign from same-shape correction",
+      "status": "PRELIMINARY",
+      "tags": [
+        "sculpture",
+        "character-line",
+        "reflection",
+        "fascia"
+      ],
+      "evidence": "Same projected two-hole topology and protected parts; broader/lower ridge reduces separate physical-coordinate reflection-gradient proxy 71.7292 to 33.7413 per metre, sampled chord .022343mm. Actual vertex drift 2.015107mm exceeds old .5mm fidelity gate.",
+      "limits": "Different design, not same-source correction; sampled proxy not art rating. Numerical support gap >=3.25798mm, no continuous chord certificate.",
+      "reuse": "Separate redesign and fidelity claims, retain previous panel and rejected fairing, inspect neutral and zebra renders; no automatic replacement.",
+      "source": {
+        "pr": 4,
+        "sha": "c7a7042d0b946403f6ad22f32a7c84d6df828873",
+        "path": "docs/memory-14-rev7-feature-aligned-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/c7a7042d0b946403f6ad22f32a7c84d6df828873/docs/memory-14-rev7-feature-aligned-skills.md"
+      }
+    },
+    {
+      "id": "AM-071",
+      "title": "Decoded native assembly safety revalidation",
+      "status": "SCOPED",
+      "tags": [
+        "Godot",
+        "compression",
+        "contact",
+        "thickness",
+        "assembly"
+      ],
+      "evidence": "9/9 native oriented bijections each mode; max drift .010099431/.000014851mm. Exact encoded self-contact 7 assembly-family meshes: 161799/161668 candidates incl 130666 adjacent per mode, zero improper. 1475200 opposed pairs per mode, 16278/16275 witnesses >=3mm; six axis gaps >=.5mm; 12 panel-to-part tests/mode, zero cross AABB candidates, min numerical projected gap 4.856115mm.",
+      "limits": "Alternatives tested separately; no standalone dense cage exact self-contact or gasket thickness rerun, no analytic thickness, motion, optics, UV2/PBR or full safety.",
+      "reuse": "Verify actual decoded vertex/face correspondence and contact classes, preserve protected part IDs and thickness criteria, explicitly bound scope.",
+      "source": {
+        "pr": 4,
+        "sha": "c7a7042d0b946403f6ad22f32a7c84d6df828873",
+        "path": "docs/memory-14-rev7-feature-aligned-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/c7a7042d0b946403f6ad22f32a7c84d6df828873/docs/memory-14-rev7-feature-aligned-skills.md"
+      }
+    },
+    {
+      "id": "AM-072",
+      "title": "Reflection proxy improvement does not establish visual identity",
+      "status": "PRELIMINARY",
+      "tags": [
+        "critique",
+        "zebra",
+        "reflection",
+        "anatomy"
+      ],
+      "evidence": "Nine actual Cycles CPU renders, same camera and materials, clay and zebra X/Z. Broader ridge reduces analytic proxy but concentrated stripes remain; polygon outer contour, opaque lens, generic isolated duct.",
+      "limits": "Same-author critique, no calibrated physical reference or independent artistic approval.",
+      "reuse": "Use primary sculptural volumes and anatomy-specific contours; maintain DV26/DV29, compare actual views and avoid treating numerical proxy as aesthetic success.",
+      "source": {
+        "pr": 4,
+        "sha": "c7a7042d0b946403f6ad22f32a7c84d6df828873",
+        "path": "docs/memory-14-rev7-feature-aligned-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/c7a7042d0b946403f6ad22f32a7c84d6df828873/docs/memory-14-rev7-feature-aligned-skills.md"
+      }
     }
   ]
 }
