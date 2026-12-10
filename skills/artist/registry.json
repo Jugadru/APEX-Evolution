@@ -9,7 +9,7 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open."
   },
   "counts": {
-    "SCOPED": 344,
+    "SCOPED": 349,
     "PRELIMINARY": 73,
     "INCONCLUSIVE": 9,
     "NEGATIVE_CONTROL": 96,
@@ -10409,6 +10409,105 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md"
       },
       "reuse": "Test degenerate and coplanar controls, preserve nonclassification, audit real decoded triangles."
+    },
+    {
+      "id": "ACA-L-051",
+      "title": "Cartas agrupadas com denominador local",
+      "tags": [
+        "topology",
+        "dcel",
+        "exact",
+        "precision",
+        "mesh"
+      ],
+      "status": "SCOPED",
+      "evidence": "10/10 exact decoded graphs, 120 vertices, 144 edges, 28 charts; historical 107→19 charts; zero changed contacts.",
+      "limits": "Global raw 25 collapsed; decoded graph not ordinary welded mesh; no arbitrary scaling.",
+      "source": {
+        "pr": 4,
+        "sha": "d1691cd2836a2a17010aaab89009ef0dc098c253",
+        "path": "docs/academy-aca01-r12-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d1691cd2836a2a17010aaab89009ef0dc098c253/docs/academy-aca01-r12-skills.md"
+      },
+      "reuse": "Recuperar R12 e critérios, revalidar em nova família e sensor, preservar falhas. Sem promoção automática ou treino de pesos."
+    },
+    {
+      "id": "ACA-L-052",
+      "title": "Denominadores independentes e crescimento de LCM",
+      "tags": [
+        "precision",
+        "compression",
+        "geometry"
+      ],
+      "status": "SCOPED",
+      "evidence": "Native 8 components 57→9 denominator bits; Python 128 components 1113→12 bits and 57344→1024 limb scalars, both exact.",
+      "limits": "Not compressed archive size or industrial timing proof.",
+      "source": {
+        "pr": 4,
+        "sha": "d1691cd2836a2a17010aaab89009ef0dc098c253",
+        "path": "docs/academy-aca01-r12-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d1691cd2836a2a17010aaab89009ef0dc098c253/docs/academy-aca01-r12-skills.md"
+      },
+      "reuse": "Recuperar R12 e critérios, revalidar em nova família e sensor, preservar falhas. Sem promoção automática ou treino de pesos."
+    },
+    {
+      "id": "ACA-L-053",
+      "title": "Aquisição oblíqua de paredes observadas",
+      "tags": [
+        "vision",
+        "acquisition",
+        "occlusion",
+        "contours"
+      ],
+      "status": "SCOPED",
+      "evidence": "Historical ambiguous two-slot native IoU 99.999994%, 25+12 rays; frozen fresh same-side double 99.999991%; 1/3 fresh passes.",
+      "limits": "Development-informed orthogonal prior, other fresh fail, not blind; high IoU can omit slots, no physical sensor.",
+      "source": {
+        "pr": 4,
+        "sha": "d1691cd2836a2a17010aaab89009ef0dc098c253",
+        "path": "docs/academy-aca01-r12-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d1691cd2836a2a17010aaab89009ef0dc098c253/docs/academy-aca01-r12-skills.md"
+      },
+      "reuse": "Recuperar R12 e critérios, revalidar em nova família e sensor, preservar falhas. Sem promoção automática ou treino de pesos."
+    },
+    {
+      "id": "ACA-L-054",
+      "title": "Compatibilidade finita e redução intervalar",
+      "tags": [
+        "vision",
+        "sdf",
+        "uncertainty",
+        "identifiability"
+      ],
+      "status": "SCOPED",
+      "evidence": "Four observed-wall subsets compatible 4→1, 288 extra proposals still compatible; 142814/142814 grid coverage; median width 15.614–23.502% lower.",
+      "limits": "Post-hoc finite bank not exhaustive, no interior sign certificate or calibrated uncertainty.",
+      "source": {
+        "pr": 4,
+        "sha": "d1691cd2836a2a17010aaab89009ef0dc098c253",
+        "path": "docs/academy-aca01-r12-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d1691cd2836a2a17010aaab89009ef0dc098c253/docs/academy-aca01-r12-skills.md"
+      },
+      "reuse": "Recuperar R12 e critérios, revalidar em nova família e sensor, preservar falhas. Sem promoção automática ou treino de pesos."
+    },
+    {
+      "id": "ACA-L-055",
+      "title": "Eixo medial triangular por seleção residual",
+      "tags": [
+        "vision",
+        "medial_axis",
+        "geometry"
+      ],
+      "status": "SCOPED",
+      "evidence": "18/18 new triangles plus 24/24 archived observations under 20mm gate; R11 selector 4/18 triangles.",
+      "limits": "Known order, synthetic simple families, no general medial certificate.",
+      "source": {
+        "pr": 4,
+        "sha": "d1691cd2836a2a17010aaab89009ef0dc098c253",
+        "path": "docs/academy-aca01-r12-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d1691cd2836a2a17010aaab89009ef0dc098c253/docs/academy-aca01-r12-skills.md"
+      },
+      "reuse": "Recuperar R12 e critérios, revalidar em nova família e sensor, preservar falhas. Sem promoção automática ou treino de pesos."
     }
   ]
 }
