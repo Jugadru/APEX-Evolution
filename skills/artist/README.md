@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 598 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 611 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -772,3 +772,7 @@ Controlled numerical integration passed; independent artistic assessment and phy
 | VISION-THB-MULTIFEATURE-0292 | Narrow multifamily counterexamples | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md) |
 | VISION-REPARAM-G2-0292 | Exact physical jets across different parameter charts | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md) |
 | VISION-CLEARANCE-PATCH-0292 | Exact continuous patch separation and witnesses | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md) |
+
+
+## Surface Mastery 1.9
+[Eight scoped cards, reproduction and negatives](../../docs/surface-mastery-19-skills.md). Current catalog 611 records (SCOPED 395; PRELIMINARY 76; INCONCLUSIVE 9; NEGATIVE_CONTROL 121; OPEN 10). No promotion.
