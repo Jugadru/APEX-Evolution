@@ -438,3 +438,7 @@ Owner explicitly requested native Blender and application of localized deformati
 
 ## VISION 0.2.9.2 — reference integrity and adaptive precision (2026-12-10)
 [Nine cards P69–P74 and archived counterexamples](docs/vision-0292-reference-precision-skills.md). 301 prior tests/51 checks rerun, 21 new tests, 23 recomputed historical JSON identical, 720 native EXRs. Independent affine targets recover common sensor corruption30/30; rigid gauge remains FAIL. Fresh native calibration16/16 then15/16 ID; OOD remains partial. Original39 all FAIL. Feature-guided regularized THB10/10 historical and3/3 new single-bump cases at778 observations, worst .490255mm; direct fit better; double/ridge FAIL. Distinct chart physical jets18/18, continuous6/6 .236745mm max, native6/6 .511579mm and63 seam pairs. Exact clearance/witness controls7/7 analytic/native. No production/weight change, DV26/DV29 remain open.
+
+
+## Endurance REV12 — provenance-guided spatial transfer (2026-12-10)
+[END-OPS-45–49](docs/endurance-g32-rev12-provenance-spatial-transfer.md). Fixed-order face-guided chart transfer on actual scenes; inverse UV2 31 unresolved/one chart error, direct original UV2 attribute 27 unresolved/zero chart angle errors on 293811 resolved pixels. Exact CPU low-face boundary diagnostic recovers 27/27, not native integration. Historical angular gate FAIL 20961/293838 pixels. AO reads pass .00001; native prior attributes, sampled geometry and clearances preserved. Nine archive CRCs/2396 hashes, 715 new manifest entries. No production or weight changes.

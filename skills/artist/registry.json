@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "7df4b4bc3776d0e0d57995dc0233a1290575fbdf",
+  "snapshot": "2fd1b406ecb6863a8935e67b6246fe09c94f0520",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures."
   },
   "counts": {
-    "SCOPED": 387,
-    "PRELIMINARY": 75,
+    "SCOPED": 389,
+    "PRELIMINARY": 77,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 117,
+    "NEGATIVE_CONTROL": 118,
     "OPEN": 10
   },
   "records": [
@@ -11740,6 +11740,106 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md"
       },
       "reuse": "Bound all parameter pairs, use strict witness for insufficient gap, equality for intersection, never infer intersection from overlapping boxes."
+    },
+    {
+      "id": "END-OPS-45",
+      "title": "Face-guided original-chart affine candidate transfer",
+      "tags": [
+        "uv2",
+        "lod",
+        "provenance",
+        "shader"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "Verified native corner permutation [0,2,1] against GLB; source chart AABB overlap lists 432583/420640 pairs, median 8/7, max727. One ancestor absent from its overlap list per LOD. Inverse adaptive UV2 affine shader on actual fixed-order REV11 faces: 293838 pixels, zero low ID errors, 31 unresolved, one high ID and >1 degree chart error (11.65344 degrees).",
+      "limits": "AABB lists and floating shader, not certified nearest or semantic bijection. 28242144 B logical map+offset storage, no physical GPU test.",
+      "source": {
+        "pr": 4,
+        "sha": "2fd1b406ecb6863a8935e67b6246fe09c94f0520",
+        "path": "docs/endurance-g32-rev12-provenance-spatial-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2fd1b406ecb6863a8935e67b6246fe09c94f0520/docs/endurance-g32-rev12-provenance-spatial-transfer.md"
+      },
+      "reuse": "Preserve native face/corner provenance; verify original UV and candidates. Do not assume ancestor covers entire low face, or accept missing results as valid."
+    },
+    {
+      "id": "END-OPS-46",
+      "title": "Direct original UV attribute with exact native readback",
+      "tags": [
+        "uv2",
+        "mesh",
+        "serialization",
+        "shader"
+      ],
+      "status": "SCOPED",
+      "evidence": "CUSTOM2 RG_FLOAT supplies original UV without additional vertices, zero conflicting corner values, extra logical 623256 B. Headless rebuild 159 normal/tangent attribute mismatches per LOD rejected; actual compatibility renderer packed record restoration zero. Two reopened scenes verify 176064 corners with exact original UV and prior arrays. Eight views 293838/293838 low face IDs equal reference; resolved 293811/293811 chart normals <=1 degree, max .001489571, no high ID mismatch.",
+      "limits": "27 unresolved remain; historical nearest still FAIL. Tested uncompressed indexed meshes and llvmpipe only, no production materials or portability proof.",
+      "source": {
+        "pr": 4,
+        "sha": "2fd1b406ecb6863a8935e67b6246fe09c94f0520",
+        "path": "docs/endurance-g32-rev12-provenance-spatial-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2fd1b406ecb6863a8935e67b6246fe09c94f0520/docs/endurance-g32-rev12-provenance-spatial-transfer.md"
+      },
+      "reuse": "Transport original chart explicitly when supported and verify shared vertex consistency, packed data and serialized readback; separate chart reference from nearest acceptance."
+    },
+    {
+      "id": "END-OPS-47",
+      "title": "Exact identified-low-face boundary diagnostic",
+      "tags": [
+        "exact-predicates",
+        "projection",
+        "seams",
+        "barycentric"
+      ],
+      "status": "SCOPED",
+      "evidence": "27 direct original UV unresolved screen inputs; exact rational closest point on identified low 3D triangle, map rational weights into original chart, strict exact inclusion. 27/27 recover candidate, zero >1 degree ambiguity between candidate normals, zero >1 degree versus historical actual-float nearest, max .388142872 degrees. Max distance to identified low triangle .191777978 mm.",
+      "limits": "CPU supplemental diagnostic on exposed failures, different proposed reference policy. Not integrated native fallback, not certificate of arbitrary screen or historical gate.",
+      "source": {
+        "pr": 4,
+        "sha": "2fd1b406ecb6863a8935e67b6246fe09c94f0520",
+        "path": "docs/endurance-g32-rev12-provenance-spatial-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2fd1b406ecb6863a8935e67b6246fe09c94f0520/docs/endurance-g32-rev12-provenance-spatial-transfer.md"
+      },
+      "reuse": "Use actual face ID, exact closest-point weights and explicit boundary policy; preserve original unresolved counts and validate fresh native probes before adoption."
+    },
+    {
+      "id": "END-OPS-48",
+      "title": "Spatial chart-reference versus nearest-reference disagreement",
+      "tags": [
+        "projection",
+        "normals",
+        "negative",
+        "pbr"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Two native variants 293838 pixels each. Inverse UV 20962 >1 degree vs historical 24-bit nearest; direct UV 20961, max14.907499 degrees. Direct chart reference itself differs from actual-float nearest on 20957 resolved pixels. 16 preview/baseline captures per variant, masks identical; all 8 original-material frames identical between variants.",
+      "limits": "No evidence which mapping is artistically correct. Eight exposed orthographic views, not independent artistic tests. No relaxation of 1 degree or semantic contract change.",
+      "source": {
+        "pr": 4,
+        "sha": "2fd1b406ecb6863a8935e67b6246fe09c94f0520",
+        "path": "docs/endurance-g32-rev12-provenance-spatial-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2fd1b406ecb6863a8935e67b6246fe09c94f0520/docs/endurance-g32-rev12-provenance-spatial-transfer.md"
+      },
+      "reuse": "Keep separate targets; do not promote by chart agreement or favorable render. Investigate independent semantic anchors and preserve conflict witnesses."
+    },
+    {
+      "id": "END-OPS-49",
+      "title": "AO preservation through face-guided spatial transfer",
+      "tags": [
+        "ao",
+        "mipmaps",
+        "pbr",
+        "renderer"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "REV4 encoded PNG inputs match archive; regenerated 2146 charts/15638 isolated mip levels, 11905449 centers, zero missing or overlaps. Both native variants each 293838 pixels: zero invalid AO chart IDs and zero errors >.00001 against independent filtering of encoded AO at captured UV2/mip; max .000007798919.",
+      "limits": "No new AO bake, original EXR error or independent derivative/mip-level validation; not physical GPU, portable full texture material or transition qualification.",
+      "source": {
+        "pr": 4,
+        "sha": "2fd1b406ecb6863a8935e67b6246fe09c94f0520",
+        "path": "docs/endurance-g32-rev12-provenance-spatial-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/2fd1b406ecb6863a8935e67b6246fe09c94f0520/docs/endurance-g32-rev12-provenance-spatial-transfer.md"
+      },
+      "reuse": "Keep original AO source and UV2 separate from normal correspondence; independently audit encoded sampling and material factors/emission, do not conflate with production PBR."
     }
   ]
 }

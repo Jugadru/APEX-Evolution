@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 589 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 603 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -756,3 +756,14 @@ Recover [AM-073–079](../../docs/memory-14-rev8-primary-volume-skills.md) for e
 | DV55-INDEPENDENT-ART | Independent industrial artistic evaluation gate | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/32bde2e4592cbd7218617344d47816330c0147bb/docs/renaissance-dv51-55.md) |
 
 Controlled numerical integration passed; independent artistic assessment and physical calibrated reference remain open. Preserve the taper counterexample and known-registration limits. No production promotion.
+
+
+## Endurance REV12 — provenance-guided spatial transfer
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| END-OPS-45 | Face-guided original-chart affine candidate transfer | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2fd1b406ecb6863a8935e67b6246fe09c94f0520/docs/endurance-g32-rev12-provenance-spatial-transfer.md) |
+| END-OPS-46 | Direct original UV attribute with exact native readback | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2fd1b406ecb6863a8935e67b6246fe09c94f0520/docs/endurance-g32-rev12-provenance-spatial-transfer.md) |
+| END-OPS-47 | Exact identified-low-face boundary diagnostic | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2fd1b406ecb6863a8935e67b6246fe09c94f0520/docs/endurance-g32-rev12-provenance-spatial-transfer.md) |
+| END-OPS-48 | Spatial chart-reference versus nearest-reference disagreement | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2fd1b406ecb6863a8935e67b6246fe09c94f0520/docs/endurance-g32-rev12-provenance-spatial-transfer.md) |
+| END-OPS-49 | AO preservation through face-guided spatial transfer | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2fd1b406ecb6863a8935e67b6246fe09c94f0520/docs/endurance-g32-rev12-provenance-spatial-transfer.md) |

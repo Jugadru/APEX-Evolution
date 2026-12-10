@@ -275,3 +275,7 @@ Read [dual refinement and reflection cards](docs/asl-061c-rev2c1-reflection-inte
 
 ## VISION 0.2.9.2 — integrity and adaptive precision
 Recover [P69–P74](docs/vision-0292-reference-precision-skills.md). Verify independent metric and absolute reference, preserve rigid gauge failure. Freeze scene-level calibration policy before captures; report OOD and ID failures. Keep case39 original FAIL. THB conditioning and structural prior require direct-fit baseline and double/ridge controls. Transform exact jets in physical coordinates, align native seams, certify separation by rational enclosure or exact witness; unresolved abstain. No general SSI, Class-A or production qualification.
+
+
+## Endurance REV12 — END-OPS-45–49
+Recover [REV12 cards](docs/endurance-g32-rev12-provenance-spatial-transfer.md) before provenance-guided rendering. Verify GLB/native corner permutation; never assume ancestral membership in a chart candidate list. Direct original UV transport can avoid inverse adaptive chart conditioning; audit shared vertex attributes and serialized readback. Exact known-face boundary projection is a separate policy, not automatic permission to change historical reference. Preserve 1 degree failures and all unresolved cases, AO source/sampling, and cost accounting. No production or independent art approval.
