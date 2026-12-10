@@ -6,13 +6,13 @@
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun."
   },
   "counts": {
-    "SCOPED": 449,
-    "PRELIMINARY": 82,
+    "SCOPED": 457,
+    "PRELIMINARY": 83,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 136,
+    "NEGATIVE_CONTROL": 138,
     "OPEN": 10
   },
   "records": [
@@ -13485,6 +13485,224 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/5d3248c6be733ff75175ff93b52a7f86656e072f/docs/prometheus-dv56-60-repair-r01.md"
       },
       "reuse": "Read frozen protocol, evidence, limits and counterexamples. Verify compatible new cases; no production promotion."
+    },
+    {
+      "id": "GE-OPS-57",
+      "title": "Constrained incremental BMW character correction",
+      "tags": [
+        "reflection",
+        "automotive",
+        "character",
+        "compact"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03K: three 36-declared-DOF candidates x18 options, all fail 10% position guard; 7-mode Gaussian tess FAIL .001149284. Freeze global 36, add 2 amplitudes and 4 inherited line params; Gaussian vs compact 18 starts each, hard train +5% guard. 2x1000 fresh native rays: Gaussian position .001072458/.000941264 vs global .001147000/.000980793; reflection .189226617/.181356987 vs .253532024/.208529148; sampled tess .000212403, 73728 tris. Compact passes position but second reflection worsens.",
+      "limits": "Not equal total complexity vs prior independent 36-DOF reconstruction; fixed baseline plus inherited shape prior. Gaussian noncompact; compact transverse two-jets exact but not longitudinal boundary protected. Normal P95 worsens, far-end highlight weak and broader reflection differs; same digital chart, no independent art.",
+      "source": {
+        "pr": 4,
+        "sha": "9847db1792f56ec40bdbd3ae253644842737e0c6",
+        "path": "docs/ge03k-precision-artistic-identity.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9847db1792f56ec40bdbd3ae253644842737e0c6/docs/ge03k-precision-artistic-identity.md"
+      },
+      "reuse": "Use constrained incremental correction rather than discard good global fit. Count inherited coefficients separately, freeze before fresh reserves; retain position/tess and normal-tail negatives. bmw_k.py, incremental_k.py."
+    },
+    {
+      "id": "GE-OPS-58",
+      "title": "Quadratic background and semantic graph counterexamples",
+      "tags": [
+        "character",
+        "curvature",
+        "graph",
+        "negative"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03K: same 1089 heights, replace J robust bilinear background with quadratic terms. Historic curved precision .497925/.540909→1/1; weak and two new curved pairs pass. Skeleton suppress diagonal shortcuts and prune terminal spurs <=.065; old fork 7→3 ends and 1 branch, coverage1, precision .878453 FAIL; rotated fork 3 ends/3 branches, precision .924324 FAIL.",
+      "limits": "Related analytic quadratic backgrounds; precision not full coverage of pair lines. Both fork cases remain rejected, not arbitrary graph topology or intention recognition.",
+      "source": {
+        "pr": 4,
+        "sha": "9847db1792f56ec40bdbd3ae253644842737e0c6",
+        "path": "docs/ge03k-precision-artistic-identity.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9847db1792f56ec40bdbd3ae253644842737e0c6/docs/ge03k-precision-artistic-identity.md"
+      },
+      "reuse": "Compare backgrounds supported by observations; retain separate precision, coverage, branch and endpoint gates; never claim semantic topology from raw pixel skeleton. semantic_k.py."
+    },
+    {
+      "id": "GE-OPS-59",
+      "title": "Classical two-level THB truncation and equal active controls",
+      "tags": [
+        "spline",
+        "thb",
+        "local",
+        "negative"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03K nested cubic knot insertion, deactivate supported coarse functions, truncate active fine rows. 67 HB/THB equal rank and RMSE, THB unity error4.44e-16 vs HB .81048. 60-DOF HB/THB/global on four fixtures, 1024 train/4096 reserve; THB unity3.33e-16 vs HB .666667; condition49.59 vs HB64.73/global28.20; THB lower RMSE 3/4, ridge FAIL comparison .002903 vs .002763.",
+      "limits": "Numerical basis audit on two-level aligned rectangular domains, not complete multilevel adaptive THB or native CAD conversion. Same span HB/THB, equal fit expected; global better conditioning.",
+      "source": {
+        "pr": 4,
+        "sha": "9847db1792f56ec40bdbd3ae253644842737e0c6",
+        "path": "docs/ge03k-precision-artistic-identity.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9847db1792f56ec40bdbd3ae253644842737e0c6/docs/ge03k-precision-artistic-identity.md"
+      },
+      "reuse": "Use actual knot insertion and support-contained truncation; compare equal active rank and observation budget, preserve uniform ridge winner. thb67_k.py, thb_k.py."
+    },
+    {
+      "id": "GE-OPS-60",
+      "title": "Equal-budget leverage acquisition and peak/RMSE tradeoff",
+      "tags": [
+        "acquisition",
+        "thb",
+        "uncertainty",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "GE03K: 4 profiles x2 schedules, 256 common +256 new, same 60 THB controls, 4096 reserved. Adaptive max error improves 3/4, RMSE only1/4; hidden compact detail max .005867 vs uniform .005823 worsens.",
+      "limits": "Leverage and residual score are heuristic, not calibrated uncertainty; known synthetic graph, fixed strip after first queries. Hidden detail ambiguity remains. No canonical guided subdivision.",
+      "source": {
+        "pr": 4,
+        "sha": "9847db1792f56ec40bdbd3ae253644842737e0c6",
+        "path": "docs/ge03k-precision-artistic-identity.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9847db1792f56ec40bdbd3ae253644842737e0c6/docs/ge03k-precision-artistic-identity.md"
+      },
+      "reuse": "Count actual queries, compare both maximum and RMSE, preserve hidden-detail negative and prior exact invisible-bump witness. acquisition_k.py."
+    },
+    {
+      "id": "GE-OPS-61",
+      "title": "Conforming local continuous tessellation of historical singular octagon",
+      "tags": [
+        "rational",
+        "tessellation",
+        "interval",
+        "certificate"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03K: historical H ideal graph, J corner blow-up r^3 per 64x64 grid, centered weighted quotient jets, exact dyadic lattice 2^100. First uncached 99927 tris/1780 unresolved. Cached unchanged faces, shared longest-edge splits: 102415 triangles/51857 verts, zero unresolved; ideal bound .0009898811135788518, outward vertex+float32 L1 .0000000338735232433, combined .0009899149871020953 <=.001. Exact area/positive orientation/Euler1/zero stray/nonmanifold, native exact float32 and face readback, native min area4.718942e-9 >=1e-9. 5000 sampled max5.45137e-5.",
+      "limits": "Scoped to ideal historical chart, binary64 stored vertices/coeffs with normalized distances rederived, IEEE outward assumptions. No independent formal verification, general curvature/normal/collision or arbitrary SSI proof. Corrected render shows irregular reflections. Initial scene cube occlusion retained.",
+      "source": {
+        "pr": 4,
+        "sha": "9847db1792f56ec40bdbd3ae253644842737e0c6",
+        "path": "docs/ge03k-precision-artistic-identity.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9847db1792f56ec40bdbd3ae253644842737e0c6/docs/ge03k-precision-artistic-identity.md"
+      },
+      "reuse": "Use per-corner radial/angular enclosures, centered quotient derivative recurrences, cache unchanged indexed faces, exact dyadic shared midpoints, verify actual decoded vertices and topology. Do not use favorable sampled error or certificate as art approval. singular_k.py, vertex_k.py, native_singular_k.py."
+    },
+    {
+      "id": "GE-OPS-62",
+      "title": "Cubic critical sections and exact independent affine contact",
+      "tags": [
+        "intersection",
+        "sturm",
+        "cad",
+        "tangency"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03K: extend critical sections to degree3 in v, three cubic controls pass, historical irrational event INCONCLUSIVE. Native OCCT 2/1 lines for two controls. Exact rational rank3 independent affine patches clipped in four parameters: segment (1/2,0,0)→(1/2,3/4,0), point (1,1,0), two separations. Native 1/0/0/0 curves; coplanar INCONCLUSIVE.",
+      "limits": "Cubic sections still common XY chart, no general component gluing or irrational sections. Independent affine only, not arbitrary nonlinear SSI. Native zero curves misses point.",
+      "source": {
+        "pr": 4,
+        "sha": "9847db1792f56ec40bdbd3ae253644842737e0c6",
+        "path": "docs/ge03k-precision-artistic-identity.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9847db1792f56ec40bdbd3ae253644842737e0c6/docs/ge03k-precision-artistic-identity.md"
+      },
+      "reuse": "Use exact discriminant events and slab counts; for independent affine charts solve rational linear equations and clip all four parameters; keep coplanar and nonlinear blockers. contact_k.py."
+    },
+    {
+      "id": "GE03L-PROBE-01",
+      "title": "Equal coefficient compact normal-tail reconstruction",
+      "status": "SCOPED",
+      "tags": [
+        "normal",
+        "compact",
+        "reflection",
+        "negative"
+      ],
+      "evidence": "36 vs 36 fitted coefficients, 3 synthetic fixtures 1024 fit/1024 selection/4096 sample reserve. Position guards 3/3, P95 3/3, maximum 2/3; native 9 meshes/73728 tris and 9/9 exact reopen; two MatCap renders.",
+      "limits": "Case 1 reserve max worsens 9.979525→10.236727 degrees; native face sample disagrees. Fixed spatial priors, not equal total representation cost. No BMW, Class-A or independent art.",
+      "reuse": "Freeze before reserve, count inherited parameters, compare normal tails and position separately; keep visual defects.",
+      "source": {
+        "pr": 4,
+        "sha": "106b42831277fb2c220cc9e43d01d326a6dedab1",
+        "path": "docs/ge03l-scoped-artistic-fidelity-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/106b42831277fb2c220cc9e43d01d326a6dedab1/docs/ge03l-scoped-artistic-fidelity-probe.md"
+      }
+    },
+    {
+      "id": "GE03L-PROBE-02",
+      "title": "Three-level tensor THB truncation",
+      "status": "SCOPED",
+      "tags": [
+        "spline",
+        "THB",
+        "multilevel"
+      ],
+      "evidence": "Nested cubic tensor 8/16/32 intervals; 120/24/25 active, rank169/169, max partition error4.44e-16, min0, condition35.27448.",
+      "limits": "Sampled float64 basis audit, not arbitrary domains, exact proof, fit competition or native conversion.",
+      "reuse": "Use knot insertion and successive support containment; test rank, unity and nonnegativity separately.",
+      "source": {
+        "pr": 4,
+        "sha": "106b42831277fb2c220cc9e43d01d326a6dedab1",
+        "path": "docs/ge03l-scoped-artistic-fidelity-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/106b42831277fb2c220cc9e43d01d326a6dedab1/docs/ge03l-scoped-artistic-fidelity-probe.md"
+      }
+    },
+    {
+      "id": "GE03L-PROBE-03",
+      "title": "Compact polynomial two-jets and flat graph curvature bound",
+      "status": "SCOPED",
+      "tags": [
+        "compact",
+        "sculpt",
+        "curvature",
+        "negative"
+      ],
+      "evidence": "Six exact symbolic 2-jet divisibility identities; flat graph principal curvature <=24/25 for |A|<=.01,r=.25. Hidden feature of height.01 radius1/32 between 81 exact grid samples.",
+      "limits": "Flat graph and bounded polynomial only; no general curved surface fairing or collision; unseen feature ambiguity.",
+      "reuse": "Protect exterior two-jets, use analytic bound only in domain, preserve invisible-feature negative.",
+      "source": {
+        "pr": 4,
+        "sha": "106b42831277fb2c220cc9e43d01d326a6dedab1",
+        "path": "docs/ge03l-scoped-artistic-fidelity-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/106b42831277fb2c220cc9e43d01d326a6dedab1/docs/ge03l-scoped-artistic-fidelity-probe.md"
+      }
+    },
+    {
+      "id": "GE03L-PROBE-04",
+      "title": "Native nonlinear surface intersection curve-count counterexample",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "OCCT",
+        "intersection",
+        "tangency"
+      ],
+      "evidence": "Sphere-plane z=0,.75,1,1.1 gives 1,1,0,0 curves; sphere-cylinder r=.5,1,1.1 gives 2,1,0; all done.",
+      "limits": "Native zero curves misses exact tangent point; unbounded analytic surface controls only, no arbitrary SSI.",
+      "reuse": "Do not infer disjointness from curve count; independent point and interval classifiers required.",
+      "source": {
+        "pr": 4,
+        "sha": "106b42831277fb2c220cc9e43d01d326a6dedab1",
+        "path": "docs/ge03l-scoped-artistic-fidelity-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/106b42831277fb2c220cc9e43d01d326a6dedab1/docs/ge03l-scoped-artistic-fidelity-probe.md"
+      }
+    },
+    {
+      "id": "GE03L-PROBE-05",
+      "title": "Equal evaluation budget scoped compact operator evolution",
+      "status": "PRELIMINARY",
+      "tags": [
+        "NSGA-II",
+        "CMA-ES",
+        "MOME",
+        "optimization"
+      ],
+      "evidence": "Three seeds, 160 evaluations/method/seed; reserve median max normal random8.584572°, NSGA-II-style4.600778°, MOME-style7.704361°, CMA-ES-style3.900508°; MOME occupancy25/25/21 of25.",
+      "limits": "One authored synthetic Gaussian, four parameters, local implementations, not canonical library or historical integration; no statistical superiority or independent art.",
+      "reuse": "Use fixed evaluator and scalar rule before reserve; compare Pareto, feasibility, hypervolume and diversity with more fixtures.",
+      "source": {
+        "pr": 4,
+        "sha": "106b42831277fb2c220cc9e43d01d326a6dedab1",
+        "path": "docs/ge03l-scoped-artistic-fidelity-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/106b42831277fb2c220cc9e43d01d326a6dedab1/docs/ge03l-scoped-artistic-fidelity-probe.md"
+      }
     }
   ]
 }
