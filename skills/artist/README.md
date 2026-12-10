@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 611 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 625 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -86,7 +86,7 @@ Public, versioned technical research catalog. 611 records as of 2026-12-10; this
 | G4-OPS-05 | Native multi-view critique and density accounting | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 | G4-OPS-06 | Read-only reference anatomy and provenance | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 
-Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 387; PRELIMINARY 75; INCONCLUSIVE 9; NEGATIVE_CONTROL 117; OPEN 10. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
+Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 404; PRELIMINARY 77; INCONCLUSIVE 9; NEGATIVE_CONTROL 125; OPEN 10. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
 
 ## Leonardo handoff
 DV36 / Heat FEM already has scoped reported evidence; recover its source and compare against Steiner/graph methods under identical new gates rather than renumbering or claiming the same work as new. DV26 physical calibrated reference and DV29 independent art remain open. DV37–45 are future research; no automatic promotion. Prioritize vector edits with protected anchors, self-intersection and clearance screening, detail transport in local frames, retopology, independent defect detection/repair and evidence-based selection of operators. Do not construct a full vehicle without authorization.
@@ -787,3 +787,6 @@ Controlled numerical integration passed; independent artistic assessment and phy
 | ASL-061CR2C2-FAIRING | Five constrained spline families fail dual fairing target | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/224c74f79242ae41b5cd66a1e91b9f7b799ed9ae/docs/asl-061c-rev2c2a-variational-fairing.md) |
 | ASL-061CR2C2-WINDING | Engine winding convention in native face matching | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/224c74f79242ae41b5cd66a1e91b9f7b799ed9ae/docs/asl-061c-rev2c2a-variational-fairing.md) |
 | ASL-061CR2C2-DECODED | Exact static contact audit on actual decoded binary32 meshes | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/224c74f79242ae41b5cd66a1e91b9f7b799ed9ae/docs/asl-061c-rev2c2a-variational-fairing.md) |
+
+## MEMORY REV9 — curvature network retrieval
+Recover [AM-080–086](../../docs/memory-14-rev9-curvature-skills.md) for slope-supervised quintics, native angular counterexamples, hybrid inverse SubD, exact physical third-order joins, dual fairness, reflection-led profile redesign and native tensor redistribution. Retain prior gates and failures; no Class-A or art/production approval.
