@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 154,
+    "SCOPED": 159,
     "PRELIMINARY": 40,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 27,
-    "OPEN": 11
+    "NEGATIVE_CONTROL": 29,
+    "OPEN": 12
   },
   "records": [
     {
@@ -4557,6 +4557,158 @@
         "sha": "abb22cd753d9d16cca071f0a07d76668c1c265f0",
         "path": "docs/critic-084-volumetric-reconstruction-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/abb22cd753d9d16cca071f0a07d76668c1c265f0/docs/critic-084-volumetric-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC085-01",
+      "title": "Finite structural hypothesis acquisition",
+      "status": "SCOPED",
+      "tags": [
+        "acquisition",
+        "reconstruction",
+        "hypothesis"
+      ],
+      "evidence": "In-bank 5/5 active vs fixed 4/5 and random 16/20; historical hidden bump recovered with five measurements.",
+      "limits": "Supplied finite family and simulated sensor, not unknown topology or calibrated confidence.",
+      "reuse": "Select observations by disagreement, count all queries, preserve 2mm/5deg QA and verify unseen features.",
+      "source": {
+        "pr": null,
+        "sha": "9fc913710ad05841b291f0b9b47ee693f78c20e4",
+        "path": "docs/critic-085-structural-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9fc913710ad05841b291f0b9b47ee693f78c20e4/docs/critic-085-structural-discovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC085-02",
+      "title": "Finite acquisition nonidentifiability",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "uncertainty",
+        "hidden",
+        "negative"
+      ],
+      "evidence": "Two off-bank contradictions; one conditional FAIL. Identical five-query transcript with 6mm hidden difference implies >=3mm minimax error.",
+      "limits": "Constructed unqueried-node adversary; no real sensor or universal bound.",
+      "reuse": "Never certify arbitrary hidden shape from committee agreement; acquire independent observations or abstain.",
+      "source": {
+        "pr": null,
+        "sha": "9fc913710ad05841b291f0b9b47ee693f78c20e4",
+        "path": "docs/critic-085-structural-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9fc913710ad05841b291f0b9b47ee693f78c20e4/docs/critic-085-structural-discovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC085-03",
+      "title": "Observed character-line reconstruction",
+      "status": "SCOPED",
+      "tags": [
+        "character",
+        "curvature",
+        "acquisition"
+      ],
+      "evidence": "Linear 1/3 vs quadratic 3/3; flat/double abstain; hidden 7mm FAIL. Added 41 heights, supplied compact prior 3/4 vs quadratic 2/4.",
+      "limits": "Known axis and related synthetic cases, extra prior post-hoc; shifted swerve fails.",
+      "reuse": "Preserve line ambiguity, compare same observation budget and held columns; no art certificate.",
+      "source": {
+        "pr": null,
+        "sha": "9fc913710ad05841b291f0b9b47ee693f78c20e4",
+        "path": "docs/critic-085-structural-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9fc913710ad05841b291f0b9b47ee693f78c20e4/docs/critic-085-structural-discovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC085-04",
+      "title": "Anchored vector ARAP",
+      "status": "SCOPED",
+      "tags": [
+        "arap",
+        "sculpt",
+        "anchors"
+      ],
+      "evidence": "Four nonincreasing energies and exact anchors; twist RMS strain 1.40522% to .391485%; scoped plane/projection guard 3/4.",
+      "limits": "Uniform spokes, hard anchors only; no global optimum, collision-constrained solve or general embedding.",
+      "reuse": "Compare harmonic displacement on same anchors, check exact safety and regularity separately.",
+      "source": {
+        "pr": null,
+        "sha": "9fc913710ad05841b291f0b9b47ee693f78c20e4",
+        "path": "docs/critic-085-structural-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9fc913710ad05841b291f0b9b47ee693f78c20e4/docs/critic-085-structural-discovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC085-05",
+      "title": "ARAP energy does not establish shape fidelity",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "arap",
+        "reference",
+        "negative"
+      ],
+      "evidence": "18 anchors: 0/4 both. 27 anchors: ARAP 1/4, harmonic 0/4 at 2mm/5deg; bend and fold fail.",
+      "limits": "Exposed supplementary intervention, synthetic target; energy and strain are only partial metrics.",
+      "reuse": "Acquire additional target observations, never select by held truth; retain failed angular gates.",
+      "source": {
+        "pr": null,
+        "sha": "9fc913710ad05841b291f0b9b47ee693f78c20e4",
+        "path": "docs/critic-085-structural-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9fc913710ad05841b291f0b9b47ee693f78c20e4/docs/critic-085-structural-discovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC085-06",
+      "title": "Registered local-frame residual transport",
+      "status": "SCOPED",
+      "tags": [
+        "detail",
+        "frames",
+        "sculpt"
+      ],
+      "evidence": "3/3 supplied-frame local vs 0/3 world-fixed at .1mm.",
+      "limits": "Analytic frames and residual, exact by construction; no frame estimation/remeshing.",
+      "reuse": "Validate proper frames and registered correspondence, test transported details in target.",
+      "source": {
+        "pr": null,
+        "sha": "9fc913710ad05841b291f0b9b47ee693f78c20e4",
+        "path": "docs/critic-085-structural-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9fc913710ad05841b291f0b9b47ee693f78c20e4/docs/critic-085-structural-discovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC085-07",
+      "title": "Native readback and configuration control",
+      "status": "SCOPED",
+      "tags": [
+        "blender",
+        "godot",
+        "qa"
+      ],
+      "evidence": "9/9 imports each after explicit Compatibility project; 16/16 coupon native geometry comparisons.",
+      "limits": "Initial all-zero Godot counts archived; changed project and renderer jointly, cause not isolated.",
+      "reuse": "Record configuration, compare decoded buffers and orientation; not optical/motion approval.",
+      "source": {
+        "pr": null,
+        "sha": "9fc913710ad05841b291f0b9b47ee693f78c20e4",
+        "path": "docs/critic-085-structural-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9fc913710ad05841b291f0b9b47ee693f78c20e4/docs/critic-085-structural-discovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC085-08",
+      "title": "Integrated reconstruction qualification",
+      "status": "OPEN",
+      "tags": [
+        "human",
+        "optics",
+        "production"
+      ],
+      "evidence": "193 unit tests, no human ratings or real acquisition.",
+      "limits": "Unknown anatomy, global safety, optics, DV26/DV29 and integration unresolved.",
+      "reuse": "Preserve all prior blocks; no 0.9 promotion.",
+      "source": {
+        "pr": null,
+        "sha": "9fc913710ad05841b291f0b9b47ee693f78c20e4",
+        "path": "docs/critic-085-structural-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9fc913710ad05841b291f0b9b47ee693f78c20e4/docs/critic-085-structural-discovery-skills.md"
       }
     }
   ]
