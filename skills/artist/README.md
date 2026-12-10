@@ -730,3 +730,15 @@ Directional weak-edge detection and registered nominal reference inspection are 
 
 ## MEMORY REV8 — primary volumes
 Recover [AM-073–079](../../docs/memory-14-rev8-primary-volume-skills.md) for equal-budget semantic fitting, SubD transfer limits, dual fairness, common-chart volumes, sampled normal-guided tessellation and native seam identity. Preserve angular and fairness failures. Exact shared IDs differ from tolerance welding; shared mesh is not independent physical panels. No production or independent art approval.
+
+
+## ASL REV2-C1
+[Scoped evidence](../../docs/asl-061c-rev2c1-reflection-intelligence.md). Current registry snapshot: 577 records.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| ASL-061CR2C-NORMAL-FAIL | Analytic corner normals alone do not guarantee interior shading fidelity | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7df4b4bc3776d0e0d57995dc0233a1290575fbdf/docs/asl-061c-rev2c1-reflection-intelligence.md) |
+| ASL-061CR2C-SPLIT-FAIL | Shading-driven midpoint refinement can destroy geometric normal fidelity | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7df4b4bc3776d0e0d57995dc0233a1290575fbdf/docs/asl-061c-rev2c1-reflection-intelligence.md) |
+| ASL-061CR2C-DUAL-REFINE | Dual geometric and shading-aware semantic retriangulation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7df4b4bc3776d0e0d57995dc0233a1290575fbdf/docs/asl-061c-rev2c1-reflection-intelligence.md) |
+| ASL-061CR2C-NATIVE | Native corner transport and position-based triangle bijection | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7df4b4bc3776d0e0d57995dc0233a1290575fbdf/docs/asl-061c-rev2c1-reflection-intelligence.md) |
+| ASL-061CR2C-FAIRING-FAIL | Constrained fairing cannot be inferred from smoother shading | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7df4b4bc3776d0e0d57995dc0233a1290575fbdf/docs/asl-061c-rev2c1-reflection-intelligence.md) |
