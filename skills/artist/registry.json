@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun."
   },
   "counts": {
-    "SCOPED": 457,
+    "SCOPED": 463,
     "PRELIMINARY": 83,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 138,
+    "NEGATIVE_CONTROL": 140,
     "OPEN": 10
   },
   "records": [
@@ -13703,6 +13703,166 @@
         "path": "docs/ge03l-scoped-artistic-fidelity-probe.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/106b42831277fb2c220cc9e43d01d326a6dedab1/docs/ge03l-scoped-artistic-fidelity-probe.md"
       }
+    },
+    {
+      "id": "VISION-SIGNED-DISCOVERY-0294",
+      "title": "Signed residual discovery by variable projection",
+      "tags": [
+        "vision",
+        "features",
+        "acquisition",
+        "surfaces"
+      ],
+      "status": "SCOPED",
+      "evidence": "P82: reproduce case18 old error10.878905685mm; new direct .648237789mm on same778 observations, active .129494510mm. Seven exposed13–19 and fresh20–22: same acquisitions10/10, worst .666633138mm; three fresh signed triple/negative curved/compact C2 controls pass.",
+      "limits": "Fixed family1/2/3 isotropic Gaussians or straight/curved ridge; single modulo5 validation holdout, not five-fold; same-data policy is not autonomous acquisition.",
+      "source": {
+        "pr": 4,
+        "sha": "dec91fc830b251cd6b93ddf92d7ebc68024124af",
+        "path": "docs/vision-0294-structural-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dec91fc830b251cd6b93ddf92d7ebc68024124af/docs/vision-0294-structural-discovery-skills.md"
+      },
+      "reuse": "Orthogonalize signed residual proposals, compare hypotheses by noisy held score not dense oracle; preserve matching physical acquisition and negative controls."
+    },
+    {
+      "id": "VISION-ACTIVE-CURVED-0294",
+      "title": "Active acquisition and structural mixed-family failures",
+      "tags": [
+        "vision",
+        "acquisition",
+        "features",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "P82–83: alternating global and prior-kernel farthest64 extra, active8/10, cases17/19 11.748195/12.813578mm FAIL. Warm curve candidate from base714 training-only seed unchanged. New case23 curved .092162mm, mixed ridge+Gaussian case24 11.682742mm FAIL cold/warm.",
+      "limits": "No formal uncertainty-optimal design; not a universal policy; mixed hypothesis absent.",
+      "source": {
+        "pr": 4,
+        "sha": "dec91fc830b251cd6b93ddf92d7ebc68024124af",
+        "path": "docs/vision-0294-structural-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dec91fc830b251cd6b93ddf92d7ebc68024124af/docs/vision-0294-structural-discovery-skills.md"
+      },
+      "reuse": "Preserve global coverage and evaluate family-specific sampling; never combine retrospective best results across policies."
+    },
+    {
+      "id": "VISION-THB-RECOVERY-0294",
+      "title": "Direct and multiregion spline comparison on matched observations",
+      "tags": [
+        "vision",
+        "thb",
+        "hybrid",
+        "features"
+      ],
+      "status": "SCOPED",
+      "evidence": "P83: case18 same778 direct .648238, pure THB .825546, hybrid .633044mm; active .129495/.344239/.320558mm. Direct8 coefficient vectors, pure276 controls, hybrid276+8. All pass2mm sampled maximum.",
+      "limits": "Prior-informed acquisition and 0293 regularization; direct superior on active data; no general pure THB or G2 of triangles.",
+      "source": {
+        "pr": 4,
+        "sha": "dec91fc830b251cd6b93ddf92d7ebc68024124af",
+        "path": "docs/vision-0294-structural-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dec91fc830b251cd6b93ddf92d7ebc68024124af/docs/vision-0294-structural-discovery-skills.md"
+      },
+      "reuse": "Compare direct, pure and residual hybrid separately at equal physical budget, account for prior/capacity and keep earlier ridge failures."
+    },
+    {
+      "id": "VISION-NATIVE-FEATURE-CERT-0294",
+      "title": "Continuous native feature mesh error envelope",
+      "tags": [
+        "vision",
+        "certificate",
+        "mesh",
+        "blender"
+      ],
+      "status": "SCOPED",
+      "evidence": "P84: actual 4x201x201 stored vertices and 320000 exact oriented grid triangles; rational binary endpoints of mpmath.iv30 exp enclosures; upward sqrt vertex max + Hessian barycentric remainder .653475mm. Continuous bounds1.301713084/1.286518219/.782970045/.974029270mm, 4/4 pass; strong XY PL monotonic margin min .053192672.",
+      "limits": "Known case18 chart/reference, conditional on interval backend; local frame, no arbitrary mesh, whole assembly, physical reference, triangle G2 or native certificate for other families.",
+      "source": {
+        "pr": 4,
+        "sha": "dec91fc830b251cd6b93ddf92d7ebc68024124af",
+        "path": "docs/vision-0294-structural-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dec91fc830b251cd6b93ddf92d7ebc68024124af/docs/vision-0294-structural-discovery-skills.md"
+      },
+      "reuse": "Verify actual topology and coordinates, bound weighted parameter variance and Hessian, prove continuous error independently of sampled pass."
+    },
+    {
+      "id": "VISION-BACKUP-ANCHOR-0294",
+      "title": "Independent backup absolute reference",
+      "tags": [
+        "vision",
+        "reference",
+        "calibration",
+        "geometry"
+      ],
+      "status": "SCOPED",
+      "evidence": "P85: synthetic four noncoplanar6-point targets, primary fit/check and independently trusted backup fit/check, full 3D rotations/translation20um noise. ID100/100 and rigid30/30 correct; primary shared corruption30/30 via backup, median .069696mm; check drift0/30 accepted.",
+      "limits": "Simulated reference and assumed independent trust; all references common30/30 false accepted, median341.874377mm; physical/cryptographic integrity unproved.",
+      "source": {
+        "pr": 4,
+        "sha": "dec91fc830b251cd6b93ddf92d7ebc68024124af",
+        "path": "docs/vision-0294-structural-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dec91fc830b251cd6b93ddf92d7ebc68024124af/docs/vision-0294-structural-discovery-skills.md"
+      },
+      "reuse": "Independently survey backup targets, verify holdout before using; no consensus-based truth when every anchor shares error."
+    },
+    {
+      "id": "VISION-FOURTH-CHANNEL-UQ-0294",
+      "title": "Scene-selective calibration with independent sparse orientation",
+      "tags": [
+        "vision",
+        "uncertainty",
+        "ood",
+        "calibration"
+      ],
+      "status": "SCOPED",
+      "evidence": "P86: fourth independent slope channel12 fit/11 held, explicit common and photometric-only bias. 60 dev/60 cal, q .063393729deg; ID99/100 accepted and covered; photo-only29/30 covered, common30/30 covered, incompatible shape0/30 accepted. All-common30/30 accepted and zero covered.",
+      "limits": "Extra simulated information, no native UQ bank or universal OOD; all-shared bias remains negative.",
+      "source": {
+        "pr": 4,
+        "sha": "dec91fc830b251cd6b93ddf92d7ebc68024124af",
+        "path": "docs/vision-0294-structural-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dec91fc830b251cd6b93ddf92d7ebc68024124af/docs/vision-0294-structural-discovery-skills.md"
+      },
+      "reuse": "Separate scene selection/calibration, acquire independently verified modality, report acceptance/coverage and preserve correlated-error counterexample."
+    },
+    {
+      "id": "VISION-BRDF39-LOSS-SCALE-0294",
+      "title": "Original radiometric robust-loss failure retained",
+      "tags": [
+        "vision",
+        "brdf",
+        "reflection",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "P87: original30 training and6 held lights unchanged; inner0/5/10/16 picks Huber scale.03. Held15.248417%, Cauchy .10 held15.287915%, both FAIL15%.",
+      "limits": "Earlier Huber15.176533% remains failed, no high-spp substitution or new reflective acquisition.",
+      "source": {
+        "pr": 4,
+        "sha": "dec91fc830b251cd6b93ddf92d7ebc68024124af",
+        "path": "docs/vision-0294-structural-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dec91fc830b251cd6b93ddf92d7ebc68024124af/docs/vision-0294-structural-discovery-skills.md"
+      },
+      "reuse": "Never choose by reserved score or round failures to pass; compare model and sensor uncertainty separately."
+    },
+    {
+      "id": "VISION-RATIONAL-SUBDIVISION-0294",
+      "title": "Exact rational separation with overlapping control boxes",
+      "tags": [
+        "vision",
+        "clearance",
+        "intersection",
+        "certificate"
+      ],
+      "status": "SCOPED",
+      "evidence": "P88: positive-weight sloping rational pair, separation certificate after77283 visits lower3mm, independent plane lower6/sqrt(2)mm; near case exact insufficient-gap witness6 visits; budget1 inconclusive. New curved3x3 pair, root AABB overlap, certificate after12393 visits lower3.000008508mm; independent linear functional lower3.535533906mm.",
+      "limits": "High computational cost, known static patch pairs, no general SSI completeness, arbitrary shell or physical safety.",
+      "source": {
+        "pr": 4,
+        "sha": "dec91fc830b251cd6b93ddf92d7ebc68024124af",
+        "path": "docs/vision-0294-structural-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dec91fc830b251cd6b93ddf92d7ebc68024124af/docs/vision-0294-structural-discovery-skills.md"
+      },
+      "reuse": "Subdivide exact homogeneous controls, use all pair bounds, exact witnesses and abstention; independent oriented lower bound can tighten pruning."
     }
   ]
 }
