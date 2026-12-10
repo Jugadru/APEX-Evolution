@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "80c5244a6ea8061a46cb4284a469d34c0a068750",
+  "snapshot": "0e6968bc484cc9e0c2df52533e484819bf6ca78a",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls."
   },
   "counts": {
-    "SCOPED": 475,
+    "SCOPED": 482,
     "PRELIMINARY": 84,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 144,
+    "NEGATIVE_CONTROL": 146,
     "OPEN": 10
   },
   "records": [
@@ -14208,6 +14208,186 @@
         "path": "docs/memory-14-rev10-angular-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/3a34e960c582e92b788c7b389dba66ba667c48f3/docs/memory-14-rev10-angular-skills.md"
       }
+    },
+    {
+      "id": "SM111-01",
+      "title": "Conforming anatomical glazing partition",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "anatomy",
+        "glass",
+        "trimming"
+      ],
+      "evidence": "Ten rounded physical apertures (GT6 END4); PL clipping/CDT with canonical IDs; max relative projected area error fixed 4.478e-8/4.677e-8 vs stair .005297/.003314. Reopened 5632/5632 glass lip edges, 10 closed positive volume glass pieces with directional 6mm gauge, no BVH hit without shared vertex.",
+      "limits": "Known top graph, not arbitrary trim, exact rational intersection or complete cabin. Frames are remaining skin; no structural/seal/optical certification.",
+      "source": {
+        "pr": 4,
+        "sha": "0e6968bc484cc9e0c2df52533e484819bf6ca78a",
+        "path": "docs/surface-mastery-111-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0e6968bc484cc9e0c2df52533e484819bf6ca78a/docs/surface-mastery-111-skills.md"
+      },
+      "reuse": "Recover exact checkpoint and known chart; retain all prior gates and negative controls; revalidate native readback and physical/art scope. No automatic production promotion."
+    },
+    {
+      "id": "SM111-02",
+      "title": "Specific generated-edge link repair",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "topology",
+        "precision",
+        "repair"
+      ],
+      "evidence": "GT clipping creates 2 faces >5deg, max22.710793; link condition checked on generated IDs70714/70715, 0.298um edge, remove 2 faces, no original vertex motion. Final graph max4.797259/4.487068deg, 0 over5, held vertical error .361377/.453823mm.",
+      "limits": "Local known chart/PL correspondence only; no arbitrary tolerance weld; vertical graph error not global continuous chord bound.",
+      "source": {
+        "pr": 4,
+        "sha": "0e6968bc484cc9e0c2df52533e484819bf6ca78a",
+        "path": "docs/surface-mastery-111-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0e6968bc484cc9e0c2df52533e484819bf6ca78a/docs/surface-mastery-111-skills.md"
+      },
+      "reuse": "Recover exact checkpoint and known chart; retain all prior gates and negative controls; revalidate native readback and physical/art scope. No automatic production promotion."
+    },
+    {
+      "id": "SM111-03",
+      "title": "Frozen topology and local refinement negative",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "surface-mastery",
+        "negative",
+        "curvature",
+        "tessellation"
+      ],
+      "evidence": "Full cabin change GT/END fails original chord and angle, .35 GT also fails 7 faces. Six local conforming iterations leave 54/2168 over5 despite graph error below .60mm. Select GT0 END.35. Compact support ends .69, old .8 G2 seam and lamps exactly unaffected; directly retest sampled G2.",
+      "limits": "Do not use low chord or higher density to waive angular gate. Full roof redesign blocked.",
+      "source": {
+        "pr": 4,
+        "sha": "0e6968bc484cc9e0c2df52533e484819bf6ca78a",
+        "path": "docs/surface-mastery-111-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0e6968bc484cc9e0c2df52533e484819bf6ca78a/docs/surface-mastery-111-skills.md"
+      },
+      "reuse": "Recover exact checkpoint and known chart; retain all prior gates and negative controls; revalidate native readback and physical/art scope. No automatic production promotion."
+    },
+    {
+      "id": "SM111-04",
+      "title": "Boundary-locked anatomical inverse SubD",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "subd",
+        "anchors",
+        "windshield"
+      ],
+      "evidence": "Untrimmed windshield chart, compact 6mm interior target; 117/221 controls each, four native level4 fits 4/4 PASS 2/8mm, RMS .169–.432mm max .592–1.731mm, 3072 evaluated perimeter vertices exact. Free fit shift up to .024676mm.",
+      "limits": "Known trapezoidal envelope, unilateral BVH; not trimmed physical glass replacement.",
+      "source": {
+        "pr": 4,
+        "sha": "0e6968bc484cc9e0c2df52533e484819bf6ca78a",
+        "path": "docs/surface-mastery-111-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0e6968bc484cc9e0c2df52533e484819bf6ca78a/docs/surface-mastery-111-skills.md"
+      },
+      "reuse": "Recover exact checkpoint and known chart; retain all prior gates and negative controls; revalidate native readback and physical/art scope. No automatic production promotion."
+    },
+    {
+      "id": "SM111-05",
+      "title": "First-entry expanded cylinder arch and zipper",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "wheel-arch",
+        "tessellation",
+        "clearance"
+      ],
+      "evidence": "Margin15mm simplified finite-cylinder proxy based on prior native tire bounds. Initial GT one negative sample .464um; guard .001 radial gives 2132453 shifted samples per car, zero penetration, min .858952/1.243702mm beyond expanded proxy. Separate actual native variable-column skins141502/206016, zero tire BVH candidates, 536 exact rings, fresh64 chord .684037/.472243mm, angle3.751284/4.146259deg.",
+      "limits": "Larger triangle count than136302/179624; not integrated into physical cabin, not reopened independently, no continuous or dynamic clearance, cylinder is proxy.",
+      "source": {
+        "pr": 4,
+        "sha": "0e6968bc484cc9e0c2df52533e484819bf6ca78a",
+        "path": "docs/surface-mastery-111-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0e6968bc484cc9e0c2df52533e484819bf6ca78a/docs/surface-mastery-111-skills.md"
+      },
+      "reuse": "Recover exact checkpoint and known chart; retain all prior gates and negative controls; revalidate native readback and physical/art scope. No automatic production promotion."
+    },
+    {
+      "id": "SM111-06",
+      "title": "Internal lamp emitter envelope",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "anatomy",
+        "lamp",
+        "interfaces"
+      ],
+      "evidence": "Four GT and eight END closed directional 2mm emitter volumes between old floor and lens, zero targeted native BVH candidates vs wall/floor/lens. All 12 old lamp geometry buffers and 536 interfaces retained on new assembly.",
+      "limits": "Not optical simulation, no exterior lens contour redesign, translucent material only.",
+      "source": {
+        "pr": 4,
+        "sha": "0e6968bc484cc9e0c2df52533e484819bf6ca78a",
+        "path": "docs/surface-mastery-111-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0e6968bc484cc9e0c2df52533e484819bf6ca78a/docs/surface-mastery-111-skills.md"
+      },
+      "reuse": "Recover exact checkpoint and known chart; retain all prior gates and negative controls; revalidate native readback and physical/art scope. No automatic production promotion."
+    },
+    {
+      "id": "SM111-07",
+      "title": "Diffuser envelope revision",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "aero",
+        "collision",
+        "envelope"
+      ],
+      "evidence": "Initial diffuser skin hits292/332 and tire hits62/134; narrow half-width .48m and lower top .07–.12m, same topology, zero targeted native skin/tire candidates after reopen. Closed wing, splitter, diffuser and two struts each.",
+      "limits": "Wing support intentional contact; no complete underbody, structural, exact solid or CFD certification.",
+      "source": {
+        "pr": 4,
+        "sha": "0e6968bc484cc9e0c2df52533e484819bf6ca78a",
+        "path": "docs/surface-mastery-111-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0e6968bc484cc9e0c2df52533e484819bf6ca78a/docs/surface-mastery-111-skills.md"
+      },
+      "reuse": "Recover exact checkpoint and known chart; retain all prior gates and negative controls; revalidate native readback and physical/art scope. No automatic production promotion."
+    },
+    {
+      "id": "SM111-08",
+      "title": "Equal-content density and artistic negative",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "surface-mastery",
+        "negative",
+        "density",
+        "critic"
+      ],
+      "evidence": "Stair GT176647 END230650 vs fixed186720/242080 triangles, same component names 26/28 (excluding hubs), +5.70/+4.96%; old reduced budget not recovered. Native multiview shows toy-like, wide arches, generic glass, sagging sill, detached-looking aero, concentrated zebra stripes.",
+      "limits": "Comparison equal semantic component inventory, deliberately different contours; no art promotion.",
+      "source": {
+        "pr": 4,
+        "sha": "0e6968bc484cc9e0c2df52533e484819bf6ca78a",
+        "path": "docs/surface-mastery-111-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0e6968bc484cc9e0c2df52533e484819bf6ca78a/docs/surface-mastery-111-skills.md"
+      },
+      "reuse": "Recover exact checkpoint and known chart; retain all prior gates and negative controls; revalidate native readback and physical/art scope. No automatic production promotion."
+    },
+    {
+      "id": "SM111-09",
+      "title": "Reopened protected reference identity",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "native",
+        "protected",
+        "qa"
+      ],
+      "evidence": "Historical90/90 native digests,6096 original rings,34 directional inserts preserved; original SM110 skin exact and536 rings; new assembly retains same 12 lamp buffers and536 rings.",
+      "limits": "Historical farol repair preserved by identity, not new complete historical native replay.",
+      "source": {
+        "pr": 4,
+        "sha": "0e6968bc484cc9e0c2df52533e484819bf6ca78a",
+        "path": "docs/surface-mastery-111-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0e6968bc484cc9e0c2df52533e484819bf6ca78a/docs/surface-mastery-111-skills.md"
+      },
+      "reuse": "Recover exact checkpoint and known chart; retain all prior gates and negative controls; revalidate native readback and physical/art scope. No automatic production promotion."
     }
   ]
 }
