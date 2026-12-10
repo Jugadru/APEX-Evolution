@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun."
   },
   "counts": {
-    "SCOPED": 463,
+    "SCOPED": 466,
     "PRELIMINARY": 83,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 140,
+    "NEGATIVE_CONTROL": 141,
     "OPEN": 10
   },
   "records": [
@@ -13863,6 +13863,87 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/dec91fc830b251cd6b93ddf92d7ebc68024124af/docs/vision-0294-structural-discovery-skills.md"
       },
       "reuse": "Subdivide exact homogeneous controls, use all pair bounds, exact witnesses and abstention; independent oriented lower bound can tighten pruning."
+    },
+    {
+      "id": "GE08R5-SHARED-EDGE",
+      "title": "Certified anisotropic rational network with shared seam",
+      "status": "SCOPED",
+      "tags": [
+        "NURBS",
+        "multipatch",
+        "C2",
+        "tessellation"
+      ],
+      "evidence": "32 tested configurations; 2304/2304 certified faces,43.75% fewer than passing uniform4096; 32 exact shared edges; C2 identities.",
+      "limits": "Two positive-denominator graph patches, known chart and compatible shared stations; not general multispan trimming or G3.",
+      "reuse": "Retain exact seam identity, same gates and coarse controls; verify density quality and native coordinates.",
+      "source": {
+        "pr": 4,
+        "sha": "963dee2daaede59d5ca4a4cad0aab8615ef827d7",
+        "path": "docs/ge08-rev5-adaptive-network-intrinsic-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/963dee2daaede59d5ca4a4cad0aab8615ef827d7/docs/ge08-rev5-adaptive-network-intrinsic-reconstruction.md"
+      }
+    },
+    {
+      "id": "GE08R5-LEARNED-PROJECTION",
+      "title": "PCA learned projection for shuffled position cloud",
+      "status": "SCOPED",
+      "tags": [
+        "point-cloud",
+        "PCA",
+        "reconstruction",
+        "noise"
+      ],
+      "evidence": "Saddle16/16 clean and8/16 noisy at1mm; best noisy .206771mm/.088817deg/.005302285/m.",
+      "limits": "Single graph prior, one exact oriented normal for sign; synthetic low-degree family, not general atlas or physical acquisition.",
+      "reuse": "Validate derivative accuracy on independent projection correspondence and disclose prior.",
+      "source": {
+        "pr": 4,
+        "sha": "963dee2daaede59d5ca4a4cad0aab8615ef827d7",
+        "path": "docs/ge08-rev5-adaptive-network-intrinsic-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/963dee2daaede59d5ca4a4cad0aab8615ef827d7/docs/ge08-rev5-adaptive-network-intrinsic-reconstruction.md"
+      }
+    },
+    {
+      "id": "GE08R5-GRAPH-LIMIT",
+      "title": "Learned single-chart ridge and fold negatives",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "point-cloud",
+        "topology",
+        "curvature",
+        "noise"
+      ],
+      "evidence": "Ridge/fold0/64 polynomial; ridge0/36 local spline. Fold441 nonpositive oracle projection orientations; best clean spline curvature .468184595/m.",
+      "limits": "Oracle orientation audit is not deployable detection; exposed synthetic families, not universal impossibility.",
+      "reuse": "Retain failed fits, explore multiple charts and independent differential measurements.",
+      "source": {
+        "pr": 4,
+        "sha": "963dee2daaede59d5ca4a4cad0aab8615ef827d7",
+        "path": "docs/ge08-rev5-adaptive-network-intrinsic-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/963dee2daaede59d5ca4a4cad0aab8615ef827d7/docs/ge08-rev5-adaptive-network-intrinsic-reconstruction.md"
+      }
+    },
+    {
+      "id": "GE08R5-NATIVE",
+      "title": "Shared rational network decoded GLB recertification",
+      "status": "SCOPED",
+      "tags": [
+        "Blender",
+        "Godot",
+        "quantization",
+        "interval",
+        "topology"
+      ],
+      "evidence": "2304/2304 decoded faces certified, .133408043mm/.948449756deg,1221 vertices, exact projected station identity and monotonicity.",
+      "limits": "Specific PL graph and verified source UV identity; Godot import only, no general collision or Class-A.",
+      "reuse": "Recertify actual stored geometry and preserve join, inspect elongated faces and reflection separately.",
+      "source": {
+        "pr": 4,
+        "sha": "963dee2daaede59d5ca4a4cad0aab8615ef827d7",
+        "path": "docs/ge08-rev5-adaptive-network-intrinsic-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/963dee2daaede59d5ca4a4cad0aab8615ef827d7/docs/ge08-rev5-adaptive-network-intrinsic-reconstruction.md"
+      }
     }
   ]
 }
