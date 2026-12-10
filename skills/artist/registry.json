@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits."
   },
   "counts": {
-    "SCOPED": 410,
+    "SCOPED": 413,
     "PRELIMINARY": 77,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 126,
+    "NEGATIVE_CONTROL": 128,
     "OPEN": 10
   },
   "records": [
@@ -12417,6 +12417,104 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/23d593547e91552569a430206cc7ab185a23e61d/docs/prometheus-dv56-60.md"
       },
       "reuse": "Review frozen protocol, evidence and limits; verify fresh compatible cases, preserve prior gates and failures. No production promotion."
+    },
+    {
+      "id": "GE08R4-RATIONAL-FACE",
+      "title": "Exact rational tensor Bernstein face certificate",
+      "status": "SCOPED",
+      "tags": [
+        "NURBS",
+        "Bernstein",
+        "tessellation",
+        "normals"
+      ],
+      "evidence": "Two rational doubly curved fixtures 4096/4096 faces; fresh bicubic homogeneous net512/512; worst .857909481deg/1.097596314mm.",
+      "limits": "Positive exact rational weight coefficients, degree >=2, dyadic full tensor grid, known oriented IDs; no arbitrary multipatch trim or global safety.",
+      "reuse": "Use homogeneous normal numerator and Hessian bounds, verify stored coordinates, preserve coarse controls.",
+      "source": {
+        "pr": 4,
+        "sha": "538df3e5b2220321fa2b2f164997eef114ff86f1",
+        "path": "docs/ge08-rev4-rational-face-shell-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/538df3e5b2220321fa2b2f164997eef114ff86f1/docs/ge08-rev4-rational-face-shell-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R4-COARSE",
+      "title": "Coarse rational face certificate controls",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "tessellation",
+        "interval"
+      ],
+      "evidence": "128 faces0/128 torus/fold; 512 faces0/512 torus and37/512 fold; fresh bicubic128 incomplete.",
+      "limits": "Inconclusive sufficient proof is not demonstrated tolerance violation.",
+      "reuse": "Keep failed certificates; refine or tighten proven bounds without reducing gates.",
+      "source": {
+        "pr": 4,
+        "sha": "538df3e5b2220321fa2b2f164997eef114ff86f1",
+        "path": "docs/ge08-rev4-rational-face-shell-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/538df3e5b2220321fa2b2f164997eef114ff86f1/docs/ge08-rev4-rational-face-shell-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R4-GRAPH-SHELL",
+      "title": "Constructive embedded PL graph shell with L aperture",
+      "status": "SCOPED",
+      "tags": [
+        "walls",
+        "clearance",
+        "topology",
+        "projection"
+      ],
+      "evidence": "3972 faces,356 walls,0 directed incidence errors, global opposing skin gap >=3.7177786104mm; exact projected chart and pair identities.",
+      "limits": "Specific known graph extrusion, not arbitrary shell, normal thickness or industrial safety.",
+      "reuse": "Prove projection and graph Lipschitz bound; audit wall topology and exact coordinate identity; reject drift.",
+      "source": {
+        "pr": 4,
+        "sha": "538df3e5b2220321fa2b2f164997eef114ff86f1",
+        "path": "docs/ge08-rev4-rational-face-shell-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/538df3e5b2220321fa2b2f164997eef114ff86f1/docs/ge08-rev4-rational-face-shell-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R4-THB-NOISE",
+      "title": "Differential THB noise and regularization negative controls",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "THB",
+        "noise",
+        "sculpt",
+        "differential"
+      ],
+      "evidence": "0/27 baseline and0/12 third derivative regularized fits; best extended curvature .2062307598/m, exterior jets zero.",
+      "limits": "Three exposed forms, known support/base and simulated jets; unequal controls relative to envelope, not universal ranking.",
+      "reuse": "Retain compact envelope successes; investigate basis conditioning and independent acquisition.",
+      "source": {
+        "pr": 4,
+        "sha": "538df3e5b2220321fa2b2f164997eef114ff86f1",
+        "path": "docs/ge08-rev4-rational-face-shell-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/538df3e5b2220321fa2b2f164997eef114ff86f1/docs/ge08-rev4-rational-face-shell-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R4-NATIVE",
+      "title": "Rational face and graph shell certificate after native GLB decode",
+      "status": "SCOPED",
+      "tags": [
+        "Blender",
+        "Godot",
+        "quantization",
+        "interval"
+      ],
+      "evidence": "4 meshes8580 triangles; 4608/4608 rational faces recertified; worst .857909934deg/1.097650735mm; shell exact coordinate identity with canonical mapping.",
+      "limits": "GLB raw split vertices not welded; Godot import checks only; no independent artistic or production proof.",
+      "reuse": "Verify oriented correspondence, quantization, recertify stored coordinates and distinguish shading from geometry.",
+      "source": {
+        "pr": 4,
+        "sha": "538df3e5b2220321fa2b2f164997eef114ff86f1",
+        "path": "docs/ge08-rev4-rational-face-shell-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/538df3e5b2220321fa2b2f164997eef114ff86f1/docs/ge08-rev4-rational-face-shell-transfer.md"
+      }
     }
   ]
 }
