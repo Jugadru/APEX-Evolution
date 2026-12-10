@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "ea7296f0688d14a188a9ffd285ba40be6bfb18d0",
+  "snapshot": "c072570ab11dbb9d6c2a1b7f4ada4bcf107906d2",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open."
   },
   "counts": {
-    "SCOPED": 334,
-    "PRELIMINARY": 71,
+    "SCOPED": 338,
+    "PRELIMINARY": 72,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 93,
+    "NEGATIVE_CONTROL": 94,
     "OPEN": 9
   },
   "records": [
@@ -10104,6 +10104,128 @@
         "path": "docs/asl-061c-rev2b-adaptive-precision.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/ea7296f0688d14a188a9ffd285ba40be6bfb18d0/docs/asl-061c-rev2b-adaptive-precision.md"
       }
+    },
+    {
+      "id": "GE-OPS-45",
+      "title": "Separate hidden-feature acquisition from tessellation repair",
+      "tags": [
+        "rings",
+        "sampling",
+        "tessellation",
+        "negative"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03I: same historical 8 stations / 48 scalar values, 36672→118720 triangles; 10 probes/triangle max .001548563→.000486273 (threshold .001, cap150000). Interior-score schedule refined .000328291. Two cases incl. shifted band; 10/12 sampled configurations pass. Native two historical meshes pass.",
+      "limits": "Historical schedule reused, not new adaptive acquisition; no continuous tess bound or global shape recovery. Identical underlying reconstruction after refinement; reflective rings persist. Shifted band fresh same-family case, not blind benchmark.",
+      "source": {
+        "pr": 4,
+        "sha": "c072570ab11dbb9d6c2a1b7f4ada4bcf107906d2",
+        "path": "docs/ge03i-semantic-surface-intelligence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/c072570ab11dbb9d6c2a1b7f4ada4bcf107906d2/docs/ge03i-semantic-surface-intelligence.md"
+      },
+      "reuse": "Distinguish fit error and mesh error, keep same acquired data for refinement, audit centroid/edge/interior probes, preserve coarse negatives. rings_i.py."
+    },
+    {
+      "id": "GE-OPS-46",
+      "title": "Principal-curvature direction detection and semantic ambiguity",
+      "tags": [
+        "character",
+        "curvature",
+        "ridge",
+        "valley",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "GE03I: fit cubic spline to 1089 graph heights, ambient shape operator restricted to orthonormal tangent frame; directional nonmaximum of signed principal curvature. Initial balanced pair near-center fractions .330/.334 and .350/.347; false opposite-sign detections on single crest/valley. Revised cutoff max(3,.60*global abs principal curvature max) gives 4/4 balanced signed-line detections, 100% selected points within .04 of known centers; flat abstains. Fresh unequal-amplitude pair misses weak valley.",
+      "limits": "Threshold tuned on exposed cases, not external validation; proximity of selected points is not full line coverage. Side lobes may be geometrically genuine but not intended features. No arbitrary topology, crossing/bifurcation or general mesh semantic inference.",
+      "source": {
+        "pr": 4,
+        "sha": "c072570ab11dbb9d6c2a1b7f4ada4bcf107906d2",
+        "path": "docs/ge03i-semantic-surface-intelligence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/c072570ab11dbb9d6c2a1b7f4ada4bcf107906d2/docs/ge03i-semantic-surface-intelligence.md"
+      },
+      "reuse": "Compute world-metric curvature rather than chart-axis Hessian alone; distinguish intrinsic curvature extrema from design intent. Preserve weak-feature negative, avoid global threshold as universal. semantic_initial_i.py, semantic_i.py."
+    },
+    {
+      "id": "GE-OPS-47",
+      "title": "Two signed guides with equal declared continuous DOF",
+      "tags": [
+        "character",
+        "evolution",
+        "architecture",
+        "reference"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03I: tensor 16 coefficients vs 12 linear +4 line parameters, 1089 common heights. Revised guide held RMSE 2.4e-5–2.8e-5 vs tensor .00846–.00962 across two paired cases/two 2000-point reserves. 8 initial+8 revised searches, 1152 evaluations, 16 hashed ledgers; revised 47 architecture switches. Both structural NSGA-II and random select guide after revised detection, tensor before. No improvement over direct family seeds.",
+      "limits": "Guide width prior fixed .065 from analytic family; same continuous DOF but different representation and prior. No superiority of optimizer, no general topology or G2 network evolution, no interruption/resume test. Synthetic known family, revised on exposed data.",
+      "source": {
+        "pr": 4,
+        "sha": "c072570ab11dbb9d6c2a1b7f4ada4bcf107906d2",
+        "path": "docs/ge03i-semantic-surface-intelligence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/c072570ab11dbb9d6c2a1b7f4ada4bcf107906d2/docs/ge03i-semantic-surface-intelligence.md"
+      },
+      "reuse": "Use competing representation hypotheses, direct baseline and random control; detect lines before fitting; do not credit evolution for seed quality. Keep original failed detector/ledgers. semantic_i.py, semantic_mesh_i.py."
+    },
+    {
+      "id": "GE-OPS-48",
+      "title": "Regular rational polygon chart Hessian and stored vertex certificate",
+      "tags": [
+        "interval",
+        "rational",
+        "g2",
+        "tessellation",
+        "certificate"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03I: two regular rational graph pieces on exact dyadic octagon; shared positive denominator, numerator difference vanishes to order 3 at x=0. Exact seam two-jet equality, sampled G2=0, interval Hessian abs-sum <=1.144977875540594. 10240 triangles, combined bound .00005823999790246805 incl. vertex evaluation and float32 quantization, native coordinate L1 3.4116219571611595e-9 within bound.",
+      "limits": "Separate new fixture, NOT historical corner-singular transfinite octagon. Ideal graph and exact dyadic mesh, finite IEEE interval arithmetic; no continuous normal/curvature error or arbitrary CAD certification.",
+      "source": {
+        "pr": 4,
+        "sha": "c072570ab11dbb9d6c2a1b7f4ada4bcf107906d2",
+        "path": "docs/ge03i-semantic-surface-intelligence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/c072570ab11dbb9d6c2a1b7f4ada4bcf107906d2/docs/ge03i-semantic-surface-intelligence.md"
+      },
+      "reuse": "Split domain along compatible seams, bound Hessian over enclosing cells, account for vertex evaluation and actual quantization; never transfer regular denominator proof to singular network. certificate_i.py."
+    },
+    {
+      "id": "GE-OPS-49",
+      "title": "Exact bivariate affine-factor contact networks",
+      "tags": [
+        "intersection",
+        "rational",
+        "tangency",
+        "cad"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03I: common identity XY chart, exact rational polynomial difference factorization; two crossing lines, intersection (1/2,1/2), double tangent line multiplicity 2 and simple line. Native OCCT returns 4 curve segments for crossing, 1 curve for double-line case, 0 separated. Exact separated/coincident controls; nonlinear factor INCONCLUSIVE.",
+      "limits": "Only rational polynomial difference with all nonconstant factors affine, domain square. Not arbitrary SSI; native curves can split at junctions and miss tangent components. No Euclidean gap certificate.",
+      "source": {
+        "pr": 4,
+        "sha": "c072570ab11dbb9d6c2a1b7f4ada4bcf107906d2",
+        "path": "docs/ge03i-semantic-surface-intelligence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/c072570ab11dbb9d6c2a1b7f4ada4bcf107906d2/docs/ge03i-semantic-surface-intelligence.md"
+      },
+      "reuse": "Factor exactly, clip to domain, preserve multiplicity and junction coordinates; distinguish components vs native segments and unresolved nonlinear factors. certificate_i.py."
+    },
+    {
+      "id": "GE-OPS-50",
+      "title": "Reflection-oriented directional spline comparison and BMW negative",
+      "tags": [
+        "reflection",
+        "automotive",
+        "spline",
+        "reference"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "GE03I: same two licensed H digital side charts, 545 train observations each incl. 256 new native rays, 4000 new reserved native rays after freeze. 36 linear uniform vs 32 linear+4 knot locations directional, train-only 4-fold selection, six numeric fits pass. Spectral directional reflection .163244/.163748 vs position uniform .217845/.209884, position worsens. BMW directional .280635/.276015 vs .280650/.275662 (mixed), actual narrow highlight still absent. Five digital diagnostic renders.",
+      "limits": "Same known digital regions, new points not new vehicles; directional more hyperparameter trials, equal declared continuous shape DOF not equal search cost. H had 12 parameters and 289 train points, not equal complexity vs I. No art approval, physical reference or recovered BMW line.",
+      "source": {
+        "pr": 4,
+        "sha": "c072570ab11dbb9d6c2a1b7f4ada4bcf107906d2",
+        "path": "docs/ge03i-semantic-surface-intelligence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/c072570ab11dbb9d6c2a1b7f4ada4bcf107906d2/docs/ge03i-semantic-surface-intelligence.md"
+      },
+      "reuse": "Separate normal/reflection and position metrics; freeze before fresh native reference extraction; inspect actual narrow highlight and reject favorable aggregate metric as artistic proof. digital_i.py, reference_i.py."
     }
   ]
 }

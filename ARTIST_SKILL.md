@@ -241,3 +241,7 @@ Recover [AM-067–072](docs/memory-14-rev7-feature-aligned-skills.md) before scu
 
 ## ASL REV2-B — adaptive precision
 Read [the REV2-B cards](docs/asl-061c-rev2b-adaptive-precision.md) before remeshing curved trims. Keep required semantic edges and actual domain coverage, reject nonfinite normals, refine geometry-driven edges and compare native default imports. Reject numerical slivers only with independent coverage and topology gates. Preserve original failures and evaluate visual fairness separately. No promotion.
+
+
+## GE03I semantic surface transfer
+Recover [GE-OPS-45–50](docs/ge03i-semantic-surface-intelligence.md). Separate acquired-data fit from mesh discretization; same fitted shape can pass after refinement without improving identity. Intrinsic principal-curvature extrema are not automatically design intent; preserve false side lobes and weak valley negatives. Compare same declared DOF, direct fit and random structural controls; known guide width is prior information. Certify regular positive-denominator charts separately from historical singular network, exact affine-factor contacts under shared injective XY only. Freeze digital fits before reserve, preserve BMW visual failure and positional/reflection tradeoff; no automatic promotion or weight training.

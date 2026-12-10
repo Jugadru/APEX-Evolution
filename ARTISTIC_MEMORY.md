@@ -368,3 +368,7 @@ Owner approved close visual study of Ferrari 296 GT3; manufacturer photos studie
 
 ## ASL 0.6.1-C REV2-B — adaptive precision
 [Four operational cards](docs/asl-061c-rev2b-adaptive-precision.md). 140 prior +12 new Python methods, 20 default native imports, 26514 vs 96506 triangles, unchanged design and eight protected CAD parts. 2062676 dense probes pass .5mm/8 degrees; 140907 stored triangle candidates, zero improper contacts. Initial near-collinear lens failure retained; Godot default 37 prior degenerates now zero. Visible rim artifacts and flat-face zebra remain; no fairness, optics, generic DSL, DV26/DV29 or production approval.
+
+
+## GE03I Semantic Surface Intelligence — GE-OPS-45–50
+[Six operational records and counterexamples](docs/ge03i-semantic-surface-intelligence.md). 2022 historical manifest entries; 148+15 Python and 160+14 Blender checks pass. Historical hidden-band sampled tess repaired at same 48 acquired scalar values; underlying shape still ringed. Principal-curvature detector side-lobe false positives, revised balanced lines pass but weak valley missed. Equal 16-continuous-DOF two-guide fit, 1152 total evaluations, direct fit explains gains. Regular dyadic rational polygon continuous tess bound .000058239998, not historical singular network. Affine-factor bivariate tangency exact in shared chart; native misses tangent component. Spectral reflection improves, BMW highlight remains absent. No art/production, DV26/DV29 and GE04/full vehicle blocked, no weight changes or merge.
