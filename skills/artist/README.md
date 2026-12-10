@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 653 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 665 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -86,7 +86,7 @@ Public, versioned technical research catalog. 653 records as of 2026-12-10; this
 | G4-OPS-05 | Native multi-view critique and density accounting | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 | G4-OPS-06 | Read-only reference anatomy and provenance | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 
-Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 404; PRELIMINARY 77; INCONCLUSIVE 9; NEGATIVE_CONTROL 125; OPEN 10. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
+Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 431; PRELIMINARY 81; INCONCLUSIVE 9; NEGATIVE_CONTROL 134; OPEN 10. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
 
 ## Leonardo handoff
 DV36 / Heat FEM already has scoped reported evidence; recover its source and compare against Steiner/graph methods under identical new gates rather than renumbering or claiming the same work as new. DV26 physical calibrated reference and DV29 independent art remain open. DV37–45 are future research; no automatic promotion. Prioritize vector edits with protected anchors, self-intersection and clearance screening, detail transport in local frames, retopology, independent defect detection/repair and evidence-based selection of operators. Do not construct a full vehicle without authorization.
@@ -824,3 +824,19 @@ Original synthetic intake and socket studies. Section nesting and axial clearanc
 | END-OPS-52 | Exact closed UV overlap pruning | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5c195d6e509769931bf34f66e9e951bc8e96b51f/docs/endurance-g32-rev13-certified-boundary.md) |
 | END-OPS-53 | Hard-edge-separated UV region topology and ancestry | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5c195d6e509769931bf34f66e9e951bc8e96b51f/docs/endurance-g32-rev13-certified-boundary.md) |
 | END-OPS-54 | Region-preserving spatial selection counterexample | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5c195d6e509769931bf34f66e9e951bc8e96b51f/docs/endurance-g32-rev13-certified-boundary.md) |
+
+
+## VISION 0.2.9.3
+[Source, protocols and limitations](../../docs/vision-0293-multifeature-absolute-skills.md). Nine additional cards.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| VISION-THB-MULTIREGION-0293 | Multi-feature hypotheses and multiregion THB | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md) |
+| VISION-HYBRID-RESIDUAL-0293 | Analytic feature with bounded THB residual | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md) |
+| VISION-HYPOTHESIS-MISS-0293 | Structural selection and missed feature | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md) |
+| VISION-HYBRID-CONTINUOUS-0293 | Continuous feature and tensor residual bound | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md) |
+| VISION-ABSOLUTE-ANCHOR-0293 | Rigid absolute reference verification | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md) |
+| VISION-ANCHOR-GAUGE-0293 | Shared absolute-anchor corruption | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md) |
+| VISION-UQ-MULTICHANNEL-0293 | Selective scene conformal with independent channels | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md) |
+| VISION-BRDF39-LOSS-0293 | Train-only robust loss selection remains failed | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md) |
+| VISION-RATIONAL-CLEARANCE-0293 | Positive-weight rational pair clearance | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md) |
