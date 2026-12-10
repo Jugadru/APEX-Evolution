@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits."
   },
   "counts": {
-    "SCOPED": 425,
+    "SCOPED": 431,
     "PRELIMINARY": 81,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 131,
+    "NEGATIVE_CONTROL": 134,
     "OPEN": 10
   },
   "records": [
@@ -12895,6 +12895,186 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/13e0ce2f1cd27b4948f5a01a5a0c8724e1bfa6fb/docs/forge-rev81-constrained-native-skills.md"
       },
       "reuse": "Congelar seleção antes de sondagem complementar, preservar os grids e separar aprovação original de robustez. Repetir prova contínua, identidade dos controles, reabertura e auditoria de cena; não promover com evidência contraditória."
+    },
+    {
+      "id": "VISION-THB-MULTIREGION-0293",
+      "title": "Multi-feature hypotheses and multiregion THB",
+      "tags": [
+        "vision",
+        "thb",
+        "features",
+        "acquisition"
+      ],
+      "status": "SCOPED",
+      "evidence": "P75: 778 samples, signed double Gaussian and straight ridge hypotheses selected by noisy validation, feature-weighted farthest acquisition. 15/18 pure THB; historical double .362113mm versus8.349014mm.",
+      "limits": "Straight ridge4.972609mm, fresh oblique ridge3.283048mm and curved11.632586mm FAIL; direct prior more accurate. Old acquisition not replayed, changed sample locations.",
+      "source": {
+        "pr": 4,
+        "sha": "af7b44b1611a1028f3cc66983449bea131dd8423",
+        "path": "docs/vision-0293-multifeature-absolute-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md"
+      },
+      "reuse": "Compare direct hypotheses and spline on same data, preserve multi-feature failures, do not infer arbitrary geometry from single structural family."
+    },
+    {
+      "id": "VISION-HYBRID-RESIDUAL-0293",
+      "title": "Analytic feature with bounded THB residual",
+      "tags": [
+        "vision",
+        "thb",
+        "surfaces",
+        "features"
+      ],
+      "status": "SCOPED",
+      "evidence": "P76: hybrid17/18, all15 historical pass at778 observations; old double .3684mm, straight ridge .4448mm versus9.550271mm; fresh double .3504mm and oblique ridge .3432mm. Exact encoded residual hull .500000001mm.",
+      "limits": "Hybrid not pure THB; pure ridge remains FAIL; curved ridge11.7143mm. Direct prior superior on scoped cases.",
+      "source": {
+        "pr": 4,
+        "sha": "af7b44b1611a1028f3cc66983449bea131dd8423",
+        "path": "docs/vision-0293-multifeature-absolute-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md"
+      },
+      "reuse": "Preserve narrow feature explicitly, fit limited smooth residual, compare equal observation budget and direct prior."
+    },
+    {
+      "id": "VISION-HYPOTHESIS-MISS-0293",
+      "title": "Structural selection and missed feature",
+      "tags": [
+        "vision",
+        "features",
+        "negative-control",
+        "acquisition"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "P76: after curved-ridge extension known case17 direct .104566mm, fresh case19 .186754mm; fresh signed double case18 chooses single, max10.878906mm FAIL.",
+      "limits": "Separate policy and case sets, not universal model selection or combined perfect score.",
+      "source": {
+        "pr": 4,
+        "sha": "af7b44b1611a1028f3cc66983449bea131dd8423",
+        "path": "docs/vision-0293-multifeature-absolute-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md"
+      },
+      "reuse": "Audit missing components independently, prefer targeted evidence, preserve all failed fits."
+    },
+    {
+      "id": "VISION-HYBRID-CONTINUOUS-0293",
+      "title": "Continuous feature and tensor residual bound",
+      "tags": [
+        "vision",
+        "certificate",
+        "surfaces",
+        "splines"
+      ],
+      "status": "SCOPED",
+      "evidence": "P77: exact encoded rationals, kernel parameter sensitivity, rational trig remainder/sqrt enclosures, cubic tensor control norm hull. Four continuous bounds .812145/.761555/1.215089/.729803mm <=2mm, strong XY projection margin min .110434186, C2 analytic charts.",
+      "limits": "Known reference/correspondence and same supported kernel family; case17 inconclusive, no arbitrary spline or native continuous proof. Native five meshes144000 tris, four sampled vertex pass, curved FAIL11.6911mm.",
+      "source": {
+        "pr": 4,
+        "sha": "af7b44b1611a1028f3cc66983449bea131dd8423",
+        "path": "docs/vision-0293-multifeature-absolute-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md"
+      },
+      "reuse": "Certify actual encoded coefficients, use regularity proof and explicit analytic remainder, keep sampled native audit distinct."
+    },
+    {
+      "id": "VISION-ABSOLUTE-ANCHOR-0293",
+      "title": "Rigid absolute reference verification",
+      "tags": [
+        "vision",
+        "reference",
+        "calibration",
+        "geometry"
+      ],
+      "status": "SCOPED",
+      "evidence": "P78: 6-point noncoplanar fit and independent 6-point check, .5mm threshold. ID100/100, rigid30/30 correct median max210.724584→.175445mm, drift and missing declared provenance0/30 accepted. Repeat native saved coordinates same seeds.",
+      "limits": "Simulated z rotation/translation and 20um noise; provenance flag is assumed, not verified cryptographically or physically.",
+      "source": {
+        "pr": 4,
+        "sha": "af7b44b1611a1028f3cc66983449bea131dd8423",
+        "path": "docs/vision-0293-multifeature-absolute-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md"
+      },
+      "reuse": "Independent absolute and check anchors required; reject missing provenance, verify before/after, report added noise."
+    },
+    {
+      "id": "VISION-ANCHOR-GAUGE-0293",
+      "title": "Shared absolute-anchor corruption",
+      "tags": [
+        "vision",
+        "ood",
+        "reference",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "P78: all anchors share transform30/30 accepted, zero correct, median max216.923707mm.",
+      "limits": "No universal gauge recovery.",
+      "source": {
+        "pr": 4,
+        "sha": "af7b44b1611a1028f3cc66983449bea131dd8423",
+        "path": "docs/vision-0293-multifeature-absolute-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md"
+      },
+      "reuse": "Do not equate declared provenance with independent truth."
+    },
+    {
+      "id": "VISION-UQ-MULTICHANNEL-0293",
+      "title": "Selective scene conformal with independent channels",
+      "tags": [
+        "vision",
+        "uncertainty",
+        "ood",
+        "calibration"
+      ],
+      "status": "SCOPED",
+      "evidence": "P79: synthetic60 dev/60 cal(58 accepted)/100 ID, 30 each shift. q .029922197deg normalized; ID97/100 covered, photometric-only bias30/30, incompatible shape observations0/30 accepted.",
+      "limits": "Common slope/depth bias30/30 accepted zero covered, no new native UQ bank, independent simulated noise only.",
+      "source": {
+        "pr": 4,
+        "sha": "af7b44b1611a1028f3cc66983449bea131dd8423",
+        "path": "docs/vision-0293-multifeature-absolute-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md"
+      },
+      "reuse": "Freeze selection before scene calibration, report accepted and covered separately, preserve common bias."
+    },
+    {
+      "id": "VISION-BRDF39-LOSS-0293",
+      "title": "Train-only robust loss selection remains failed",
+      "tags": [
+        "vision",
+        "brdf",
+        "reflection",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "P80: original fixed images/6 held lights. Huber15.176533%, pixel-balanced16.896740%, light-balanced15.943508%; inner selects pixel-balanced; all FAIL 15%.",
+      "limits": "No new reflective acquisition, model mismatch and noise unresolved.",
+      "source": {
+        "pr": 4,
+        "sha": "af7b44b1611a1028f3cc66983449bea131dd8423",
+        "path": "docs/vision-0293-multifeature-absolute-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md"
+      },
+      "reuse": "Keep original images and all negatives, never choose by held errors."
+    },
+    {
+      "id": "VISION-RATIONAL-CLEARANCE-0293",
+      "title": "Positive-weight rational pair clearance",
+      "tags": [
+        "vision",
+        "clearance",
+        "intersection",
+        "certificate"
+      ],
+      "status": "SCOPED",
+      "evidence": "P81: exact homogeneous subdivision/dehomogenized control AABBs, 7/7 scoped expected classes incl parallel/perpendicular 4mm pass,1mm fail, contact, curved 3.2mm pass, overlapping boxes budget-zero abstain.",
+      "limits": "All resolved at root, no general SSI, shell thickness or native rational pair proof.",
+      "source": {
+        "pr": 4,
+        "sha": "af7b44b1611a1028f3cc66983449bea131dd8423",
+        "path": "docs/vision-0293-multifeature-absolute-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md"
+      },
+      "reuse": "Bound all domains with positive weights, exact witness for contact or insufficient gap, abstain when unresolved."
     }
   ]
 }
