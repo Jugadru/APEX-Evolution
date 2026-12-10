@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 589 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 598 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -86,7 +86,7 @@ Public, versioned technical research catalog. 589 records as of 2026-12-10; this
 | G4-OPS-05 | Native multi-view critique and density accounting | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 | G4-OPS-06 | Read-only reference anatomy and provenance | PRELIMINARY | [PR #4, pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7d26ece09a35260c4f5ade677eba8b6d5c435bab/docs/g4-operational-modeling-skills.md) |
 
-Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 371; PRELIMINARY 75; INCONCLUSIVE 9; NEGATIVE_CONTROL 108; OPEN 9. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
+Full per-record evidence, limits, source SHA and reuse policy are in [registry.json](registry.json). Counts: SCOPED 387; PRELIMINARY 75; INCONCLUSIVE 9; NEGATIVE_CONTROL 117; OPEN 10. Scope labels describe reported evidence, not new experiment results. Registry creation checked structure, uniqueness and source references; no new Blender/Godot or full Evolution suite run. PR #4 is the catalog branch, not main; other research branches remain independent.
 
 ## Leonardo handoff
 DV36 / Heat FEM already has scoped reported evidence; recover its source and compare against Steiner/graph methods under identical new gates rather than renumbering or claiming the same work as new. DV26 physical calibrated reference and DV29 independent art remain open. DV37–45 are future research; no automatic promotion. Prioritize vector edits with protected anchors, self-intersection and clearance screening, detail transport in local frames, retopology, independent defect detection/repair and evidence-based selection of operators. Do not construct a full vehicle without authorization.
@@ -756,3 +756,19 @@ Recover [AM-073–079](../../docs/memory-14-rev8-primary-volume-skills.md) for e
 | DV55-INDEPENDENT-ART | Independent industrial artistic evaluation gate | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/32bde2e4592cbd7218617344d47816330c0147bb/docs/renaissance-dv51-55.md) |
 
 Controlled numerical integration passed; independent artistic assessment and physical calibrated reference remain open. Preserve the taper counterexample and known-registration limits. No production promotion.
+
+
+## VISION 0.2.9.2
+[Source, protocols and limitations](../../docs/vision-0292-reference-precision-skills.md). Nine additional cards.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| VISION-REFERENCE-AFFINE-0292 | Independent reference integrity checks | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md) |
+| VISION-RIGID-GAUGE-0292 | Global rigid reference corruption counterexample | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md) |
+| VISION-UQ-ADAPTIVE-0292 | Scene-adaptive uncertainty by observed group | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md) |
+| VISION-OOD-INTERMEDIATE-0292 | Frequency/residual OOD limits | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md) |
+| VISION-BRDF39-ROBUST-0292 | Robust and paired residual negative control | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md) |
+| VISION-THB-PRIOR-0292 | Feature-directed four-level THB and regularization | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md) |
+| VISION-THB-MULTIFEATURE-0292 | Narrow multifamily counterexamples | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md) |
+| VISION-REPARAM-G2-0292 | Exact physical jets across different parameter charts | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md) |
+| VISION-CLEARANCE-PATCH-0292 | Exact continuous patch separation and witnesses | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md) |
