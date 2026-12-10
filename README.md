@@ -1,6 +1,6 @@
 # APEX-Evolution
 
-Memória técnica reutilizável do APEX, separada dos repositórios de produção. Esta entrada registra a evolução artística CREATIVITY 1.0–11.0 (2026-12-09).
+Memória técnica reutilizável do APEX, separada dos repositórios de produção. Esta entrada registra a evolução artística CREATIVITY 1.0–12.0 (2026-12-09).
 
 ## Comece aqui
 - [AGENTS.md](AGENTS.md): instruções de continuidade para agentes.
@@ -12,6 +12,7 @@ Memória técnica reutilizável do APEX, separada dos repositórios de produçã
 - [Lições CREATIVITY 9.0](skills/apex-artistic-creativity/CREATIVITY_9.md): observação, ARAP, oclusão, retopologia e bloqueios.
 - [Lições CREATIVITY 10.0](skills/apex-artistic-creativity/CREATIVITY_10.md): causa do QuadriFlow, detalhes, perspectiva, ciclo de remalhamento.
 - [Lições CREATIVITY 11.0](skills/apex-artistic-creativity/CREATIVITY_11.md): CCD, detalhes, emissão recursiva, anatomia e reconstrução.
+- [Lições CREATIVITY 12.0](skills/apex-artistic-creativity/CREATIVITY_12.md): adjacências, imagens sintéticas, quads e curvaturas.
 - [Código reutilizável](skills/apex-artistic-creativity/code/): protótipos C6 de gramática, descritor e auditoria.
 
 Uma conversa nova pode solicitar: "Leia AGENTS.md e skills/apex-artistic-creativity/SKILL.md no repositório Jugadru/APEX-Evolution, consulte LESSONS.md e CHECKPOINT.md e aplique os métodos ao trabalho autorizado."

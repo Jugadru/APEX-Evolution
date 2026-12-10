@@ -41,3 +41,6 @@ Consulte [CREATIVITY_10.md](CREATIVITY_10.md). O gatilho de cancelamento do Quad
 
 ## Atualização C11
 Consulte [CREATIVITY_11.md](CREATIVITY_11.md). O replay QuadriFlow de Carapace é idêntico byte a byte. O detector temporal bloqueia resultados indeterminados; a emissão dual recursiva e a mistura racional de jatos avançaram em casos específicos, sem garantia geral. Não confundir gates experimentais com homologação.
+
+## Atualização C12
+Consulte [CREATIVITY_12.md](CREATIVITY_12.md). Testes de adjacências lineares, detecção de marcadores em PNG sintéticos, retopologia com orçamento igual, arquitetura Stator e fairness intrínseca. Conservar falhas e limites; igualdade deve comparar métricas exatas, não resumos arredondados.
