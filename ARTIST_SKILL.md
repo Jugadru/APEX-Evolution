@@ -305,3 +305,6 @@ Read [END-OPS-45–49](docs/endurance-g32-rev12-provenance-spatial-transfer.md);
 
 ## Endurance REV13 — END-OPS-50–54
 Read [REV13 evidence](docs/endurance-g32-rev13-certified-boundary.md) before chart transfer. Share per-source affine data, retain closed-boundary contacts in exact SAT, audit recovered points with rational known-face reference and keep status of edge snaps explicit. A bijection of UV regions does not guarantee region-correct fragment selection; the region-restricted alternative fixes eight IDs but adds eight historical angular failures. Preserve both policies, all failures and the frozen 1 degree gate. No automatic promotion or model weight training.
+
+## FORGE REV8.1 — active band and trust-region discipline
+Consult [FORGE-31–33](docs/forge-rev81-constrained-native-skills.md). Use evaluated native directions and old percentiles; cap updates, protect anchors, recompute actual native gates after re-open. Freeze A during E-specific search; radial support is specific to the fixture. Original sampled gate PASS is not robust equivalence, shifted grid still regresses. Reprove continuous ideal position, preserve all prior negatives and independent art gates. No promotion.

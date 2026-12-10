@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "5c195d6e509769931bf34f66e9e951bc8e96b51f",
+  "snapshot": "13e0ce2f1cd27b4948f5a01a5a0c8724e1bfa6fb",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits."
   },
   "counts": {
-    "SCOPED": 423,
+    "SCOPED": 425,
     "PRELIMINARY": 81,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 130,
+    "NEGATIVE_CONTROL": 131,
     "OPEN": 10
   },
   "records": [
@@ -12835,6 +12835,66 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/5c195d6e509769931bf34f66e9e951bc8e96b51f/docs/endurance-g32-rev13-certified-boundary.md"
       },
       "reuse": "Do not promote by region identity alone or redefine old threshold. Retain eight conflict witnesses and explicitly review semantic contract with independent anchors."
+    },
+    {
+      "id": "FORGE-31",
+      "title": "Busca restrita de normais nativas por banda ativa",
+      "tags": [
+        "normals",
+        "optimization",
+        "trust-region",
+        "shape-keys"
+      ],
+      "status": "SCOPED",
+      "evidence": "Direções de correção a partir da derivada de erro da normal de faces selecionadas por BVH na banda P90–P99, integração do resíduo de inclinação e resíduo de alta frequência. Dois raios de confiança 31,25/15,625 micrômetros, 673 vértices travados por superfície e limite acumulado preservado. A 6/12 passam todos os gates numéricos originais; selecionado P95 geométrico 2,808485° vs 2,854061°, suave .613505° vs .654400°, variação .413312 vs .414054. Métricas reproduzidas exatamente após reabrir.",
+      "limits": "Busca direta em poucas direções, não solver KKT ou prova de ótimo. E 0/12. A piora normal geométrica na grade deslocada; não promover nem inferir robustez ou arte.",
+      "source": {
+        "pr": 4,
+        "sha": "13e0ce2f1cd27b4948f5a01a5a0c8724e1bfa6fb",
+        "path": "docs/forge-rev81-constrained-native-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/13e0ce2f1cd27b4948f5a01a5a0c8724e1bfa6fb/docs/forge-rev81-constrained-native-skills.md"
+      },
+      "reuse": "Separar banda ativa de percentil e pior outlier, recalcular direção com normais avaliadas, manter sinais opostos e controles, restringir região de confiança e avaliar gates nativos reais após reabrir."
+    },
+    {
+      "id": "FORGE-32",
+      "title": "Correção localizada radial e saturação de restrições",
+      "tags": [
+        "optimization",
+        "locality",
+        "variation",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "E recebeu 24 sondagens adicionais com máscaras radiais de suporte compacto em quatro bandas, mantendo correção cumulativa e travas; pior razão normalizada 1,093306 (REV8) →1,077120 (busca global) →1,074064 (localizada). P95 geométrico 2,106405° e variação .095530 ainda acima de 2,082150°/.088942; 0/36 passam tudo. Leitura A idêntica antes/depois.",
+      "limits": "Suporte radial é prior específico do fixture E; não demonstra inviabilidade, convergência ou transferência geral. Não liberar cap nem gates para obter aprovação.",
+      "source": {
+        "pr": 4,
+        "sha": "13e0ce2f1cd27b4948f5a01a5a0c8724e1bfa6fb",
+        "path": "docs/forge-rev81-constrained-native-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/13e0ce2f1cd27b4948f5a01a5a0c8724e1bfa6fb/docs/forge-rev81-constrained-native-skills.md"
+      },
+      "reuse": "Congelar componente que passou, localizar correções no que falha, medir saturação e todos os critérios. Preservar tentativas negativas e explorar novas direções/conectividade sob o mesmo contrato."
+    },
+    {
+      "id": "FORGE-33",
+      "title": "Gate amostrado recuperado não equivale a validação robusta",
+      "tags": [
+        "validation",
+        "continuous-error",
+        "native",
+        "negative-control"
+      ],
+      "status": "SCOPED",
+      "evidence": "48 variantes dentro de 2mm amostrados, 6/48 todos os gates originais (A); 117 testes dirigidos anteriores e 9 auditorias de artefatos PASS. A escolhido melhora P95 geométrico no grid original, mas no deslocado 2,657900→2,680049°. Certificados ideais contínuos finais 40400 subtriângulos, 0 inconclusivos, limites 1,994234/1,962491mm; PL correspondente <=.426485mm. Cena 20082 tris, 169500 pares exatos, zero inválidos detectados; 2/2 imports estáticos por motor.",
+      "limits": "Sondagem deslocada no mesmo fixture não é validação independente de família; prova posicional ideal não certifica normal contínua, G2, espessura ou arte. E ideal vs receita numérica histórica distinta. Render diferenças persistem.",
+      "source": {
+        "pr": 4,
+        "sha": "13e0ce2f1cd27b4948f5a01a5a0c8724e1bfa6fb",
+        "path": "docs/forge-rev81-constrained-native-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/13e0ce2f1cd27b4948f5a01a5a0c8724e1bfa6fb/docs/forge-rev81-constrained-native-skills.md"
+      },
+      "reuse": "Congelar seleção antes de sondagem complementar, preservar os grids e separar aprovação original de robustez. Repetir prova contínua, identidade dos controles, reabertura e auditoria de cena; não promover com evidência contraditória."
     }
   ]
 }
