@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 261 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 268 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -341,3 +341,16 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | CRITIC087-04 | Observed-only structural selection | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/836ddf4ea562e462c2aa4a4c3548b9df82c10c46/docs/critic-087-intrinsic-curvature-skills.md) |
 | CRITIC087-05 | Registered reflection and single-phase zebra alias | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/836ddf4ea562e462c2aa4a4c3548b9df82c10c46/docs/critic-087-intrinsic-curvature-skills.md) |
 | CRITIC087-06 | Integrated artistic and native qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/836ddf4ea562e462c2aa4a4c3548b9df82c10c46/docs/critic-087-intrinsic-curvature-skills.md) |
+
+
+## CRITIC 0.8.8
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| CRITIC088-01 | Multiscale height-extremum persistence | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1d11644055482b2878bd49d72bd8f4ea40491fc2/docs/critic-088-multiscale-reflection-skills.md) |
+| CRITIC088-02 | Finite local feature barrier | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1d11644055482b2878bd49d72bd8f4ea40491fc2/docs/critic-088-multiscale-reflection-skills.md) |
+| CRITIC088-03 | Observed-only structural competition | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1d11644055482b2878bd49d72bd8f4ea40491fc2/docs/critic-088-multiscale-reflection-skills.md) |
+| CRITIC088-04 | Phase alias and continuous vector encoding | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1d11644055482b2878bd49d72bd8f4ea40491fc2/docs/critic-088-multiscale-reflection-skills.md) |
+| CRITIC088-05 | Directional fairing with reflective QA | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1d11644055482b2878bd49d72bd8f4ea40491fc2/docs/critic-088-multiscale-reflection-skills.md) |
+| CRITIC088-06 | Regional G3 reflection false negative | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1d11644055482b2878bd49d72bd8f4ea40491fc2/docs/critic-088-multiscale-reflection-skills.md) |
+| CRITIC088-07 | Integrated artistic qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1d11644055482b2878bd49d72bd8f4ea40491fc2/docs/critic-088-multiscale-reflection-skills.md) |

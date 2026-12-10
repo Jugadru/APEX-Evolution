@@ -122,3 +122,7 @@ Recover [CRITIC086-01–08](docs/critic-086-adaptive-sculpture-skills.md). Separ
 
 ## CRITIC 0.8.7 — differential and reflection critique
 Recover [CRITIC087-01–06](docs/critic-087-intrinsic-curvature-skills.md). Estimate metric-frame tensors, retain noise/coverage abstentions, avoid mixing disconnected layers or known sharp sides. A global region partition is not a guaranteed local crease barrier. Distinguish sampled curvature extrema from intended character; preserve weak valley and side-lobe failures. Select reconstruction by observed-only validation, require independent positional/angular and safety gates. Single-phase zebra can conceal orientation differences; inspect multiple phases/continuous vectors and actual native buffers. No automatic artistic or production promotion, preserve DV26/DV29 and optical gates.
+
+
+## CRITIC 0.8.8 — multiscale and reflective critique
+Recover [CRITIC088-01–07](docs/critic-088-multiscale-reflection-skills.md). Distinguish height-extremum persistence from intrinsic curvature and design intent. Preserve sloped, branched and interrupted coverage failures; do not assume finite local barriers are global. Compare structural hypotheses from observed validation only. Use multiple reflection phases and continuous vectors, retain phase wrap and binary alias negatives. Prefer feature-directed corrections only where justified, independently audit position, normals, reflection and safety; preserve secondary G3 fender miss. No promotion by smoothing or import success. Preserve all optical, DV26/DV29 and production gates.
