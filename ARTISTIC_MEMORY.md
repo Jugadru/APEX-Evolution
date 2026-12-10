@@ -399,3 +399,7 @@ Owner requested correction of moustache-like body profile and explicitly require
 
 ## Endurance REV11 — semantic seam identity (2026-12-10)
 [END-OPS-40–44](docs/endurance-g32-rev11-semantic-seam-identity.md). UV2 face lookup 300 errors, optimal matching with rotated corners 6 historical pixel errors; fixed-order provoking vertex IDs pass 293838/293838 visible pixels, 56.199%/55.258% fewer vertices than full expansion. Preserve packed normal/tangent bytes, two reopened native scenes exact. Floating proposal plus exact triangle bounds recovers 27044/27044 archived exact minimum sets with 81.7552% fewer exact triangle evaluations; historical 743/712 angular failures remain. Native regressions rerun; no production or weights changed.
+
+
+## Renaissance DV46–50 repair R01 — 2026-12-10
+[Evidence and reproducibility](docs/renaissance-dv46-50-repair.md). 113/113 historical checks, 10/10 new, 19/19 native GLBs each engine. 122/122 crease edges, 78 historical edges retained, zero smooth-control FP after directional repair of 80 initial FP. Reference-conditioned inspection 615/615 core defects, zero background FP across nine controlled charts. Unknown intent/reference requires review, no automatic editing. General artistic intent and earlier production gates remain open. No merge.
