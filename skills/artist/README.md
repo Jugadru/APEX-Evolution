@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 572 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 589 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -742,3 +742,17 @@ Recover [AM-073–079](../../docs/memory-14-rev8-primary-volume-skills.md) for e
 | ASL-061CR2C-DUAL-REFINE | Dual geometric and shading-aware semantic retriangulation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7df4b4bc3776d0e0d57995dc0233a1290575fbdf/docs/asl-061c-rev2c1-reflection-intelligence.md) |
 | ASL-061CR2C-NATIVE | Native corner transport and position-based triangle bijection | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7df4b4bc3776d0e0d57995dc0233a1290575fbdf/docs/asl-061c-rev2c1-reflection-intelligence.md) |
 | ASL-061CR2C-FAIRING-FAIL | Constrained fairing cannot be inferred from smoother shading | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/7df4b4bc3776d0e0d57995dc0233a1290575fbdf/docs/asl-061c-rev2c1-reflection-intelligence.md) |
+
+## Renaissance DV51–55 — feature topology and calibrated digital feedback
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| DV51-FEATURE-WELD | Feature-aligned harmonic charts with shared welded seam | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/32bde2e4592cbd7218617344d47816330c0147bb/docs/renaissance-dv51-55.md) |
+| DV52-CALIBRATED-DLT | Registered multiview digital triangulation and spline fitting | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/32bde2e4592cbd7218617344d47816330c0147bb/docs/renaissance-dv51-55.md) |
+| DV52-DIGITAL-ROOF | Calibrated digital reference transfer with source visibility checks | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/32bde2e4592cbd7218617344d47816330c0147bb/docs/renaissance-dv51-55.md) |
+| DV53-CONSTRAINED-FEEDBACK | Reference repair with bounded neighboring edit regularization | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/32bde2e4592cbd7218617344d47816330c0147bb/docs/renaissance-dv51-55.md) |
+| DV53-TAPER-NEG | Simple displacement taper worsens edit transition metric | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/32bde2e4592cbd7218617344d47816330c0147bb/docs/renaissance-dv51-55.md) |
+| DV54-RELATED-TRANSFER | Scoped transfer of geometry and reference operators | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/32bde2e4592cbd7218617344d47816330c0147bb/docs/renaissance-dv51-55.md) |
+| DV55-INDEPENDENT-ART | Independent industrial artistic evaluation gate | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/32bde2e4592cbd7218617344d47816330c0147bb/docs/renaissance-dv51-55.md) |
+
+Controlled numerical integration passed; independent artistic assessment and physical calibrated reference remain open. Preserve the taper counterexample and known-registration limits. No production promotion.
