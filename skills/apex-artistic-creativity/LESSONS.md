@@ -44,3 +44,6 @@ Consulte [CREATIVITY_11.md](CREATIVITY_11.md). O replay QuadriFlow de Carapace �
 
 ## Atualização C12
 Consulte [CREATIVITY_12.md](CREATIVITY_12.md). Testes de adjacências lineares, detecção de marcadores em PNG sintéticos, retopologia com orçamento igual, arquitetura Stator e fairness intrínseca. Conservar falhas e limites; igualdade deve comparar métricas exatas, não resumos arredondados.
+
+## Atualização C13
+Consulte [CREATIVITY_13.md](CREATIVITY_13.md). Certificados de separação e deformação em aritmética inteira/racional nos controles, critério topológico MDC direto, correspondência SIFT sem IDs sintéticos e proteção de arestas de característica. Preservar outliers, falhas de qualidade e limitações; não declarar homologação geral.
