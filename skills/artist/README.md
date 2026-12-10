@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 512 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 544 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -690,3 +690,18 @@ Recover [AM-067–072](../../docs/memory-14-rev7-feature-aligned-skills.md) for 
 | VISION-NETWORK-C2-0291 | Exact shared-jet 2x2 chart network | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md) |
 | VISION-NETWORK-NATIVE-0291 | Native PL network certificate | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md) |
 | VISION-TRI-SAT-0291 | Exact triangle intersection without common projection | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d2145844865244fa582d5aafa0e44e6ee7ce9d74/docs/vision-0291-robust-evidence-skills.md) |
+
+
+## Surface Mastery 1.8
+[Evidence and reproduction](../../docs/surface-mastery-18-skills.md). Eight new records. Current registry: 544 records (SCOPED 353; PRELIMINARY 74; INCONCLUSIVE 9; NEGATIVE_CONTROL 99; OPEN 9).
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| SM18-01 | Independent compact cap patches | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3d2e398ccea2b0c8b7044fb8f602a44e743a8d4b/docs/surface-mastery-18-skills.md) |
+| SM18-02 | Patch-specific anisotropic sampling | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3d2e398ccea2b0c8b7044fb8f602a44e743a8d4b/docs/surface-mastery-18-skills.md) |
+| SM18-03 | Direct Coons and compact C2 flank guide | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3d2e398ccea2b0c8b7044fb8f602a44e743a8d4b/docs/surface-mastery-18-skills.md) |
+| SM18-04 | Region replacement with protected native identity | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3d2e398ccea2b0c8b7044fb8f602a44e743a8d4b/docs/surface-mastery-18-skills.md) |
+| SM18-05 | Fixed-topology and triangulation negative controls | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3d2e398ccea2b0c8b7044fb8f602a44e743a8d4b/docs/surface-mastery-18-skills.md) |
+| SM18-06 | Free cage basis mismatch | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3d2e398ccea2b0c8b7044fb8f602a44e743a8d4b/docs/surface-mastery-18-skills.md) |
+| SM18-07 | Projected full-space dual fairing negative | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3d2e398ccea2b0c8b7044fb8f602a44e743a8d4b/docs/surface-mastery-18-skills.md) |
+| SM18-08 | Regional reconstruction reflection counterexample | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3d2e398ccea2b0c8b7044fb8f602a44e743a8d4b/docs/surface-mastery-18-skills.md) |
