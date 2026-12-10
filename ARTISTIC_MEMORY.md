@@ -446,3 +446,6 @@ Owner explicitly requested native Blender and application of localized deformati
 
 ## Surface Mastery 1.9 — freeform architectural rebirth (2026-12-10)
 [SM19-01–08 evidence](docs/surface-mastery-19-skills.md) indexed in registry. 1119 prior manifest entries; 106 prior +12 new distinct tests. Four SCOPED, three NEGATIVE_CONTROL, one PRELIMINARY. Inverse canopy fits 117/221 controls 4/8 PASS, 35/81 remain negative. D 6/6 sampled chord pass, 8/8 G0 and 4/4 side G1, G2 and fascia G1 FAIL, seven fascia angle failures and density budget FAIL. Protected B 6096 exact upper rings but 15/152 native BVH skin candidates, old intakes not transferred. Reference 90/90 native hashes, 6096 rings, 34 closed inserts unchanged. Original-fixture dual fairing 0/8. Art still generic, mixed reflection gains, no DV26/DV29, Class-A, global safety or production. Local ZIP SHA-256 0530704de538de093f678b54a6758682a7b7f497d09e020f2086ec61982b69df. No assets, weights or merge.
+
+## FORGE REV8 — native normal optimization (recovered 2026-12-10)
+[FORGE-28–30](docs/forge-rev8-native-normal-skills.md) recovered from backup branch, preserving concurrent registry entries. 117 directed tests, all 34 variants rejected under original gates. Native slope integration, anisotropic negative control and continuous recertification; no promotion or weights.

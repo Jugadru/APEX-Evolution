@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "413c6c0bd1e69970826aa14ddb1998fb8251a9b9",
+  "snapshot": "f56fb30565945cd2bf97b5384223e0d7ddc6a885",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls."
   },
   "counts": {
-    "SCOPED": 395,
+    "SCOPED": 397,
     "PRELIMINARY": 76,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 121,
+    "NEGATIVE_CONTROL": 122,
     "OPEN": 10
   },
   "records": [
@@ -11997,6 +11997,65 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/413c6c0bd1e69970826aa14ddb1998fb8251a9b9/docs/surface-mastery-19-skills.md"
       },
       "reuse": "Recover exact checkpoint; preserve original gates and negative controls, revalidate native evidence; no automatic promotion."
+    },
+    {
+      "id": "FORGE-28",
+      "title": "Integração de resíduos de normais nativas com travas",
+      "tags": [
+        "normals",
+        "shape-keys",
+        "optimization"
+      ],
+      "status": "SCOPED",
+      "evidence": "Duas peles sintéticas com normais Blender avaliadas. Resíduo de inclinação de gráfico integrado por Jacobi amortecido, correção vertical limitada e reversível. 673 vértices protegidos por superfície; 9184/6855 coordenadas antigas de chaves verificadas, toggle exato. P95 suave E .427682→.344839 graus, variação .105356→.097241. A P95 suave .638655→.622380. 8 testes novos; 117 dirigidos acumulados.",
+      "limits": "Requer gráfico regular nz>.1, não solver exato ou normais contínuas. E geométrico piora, ambas as variantes não passam todos os gates. Limite proposta .125mm, leitura nativa até .125005841mm, guard .126mm. Não extrapolar para superfícies arbitrárias.",
+      "source": {
+        "pr": 4,
+        "sha": "dcbea481b201c56e1d0c500d10d35ccaf5c799db",
+        "path": "docs/forge-rev8-native-normal-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dcbea481b201c56e1d0c500d10d35ccaf5c799db/docs/forge-rev8-native-normal-skills.md"
+      },
+      "reuse": "Extrair normais realmente avaliadas, propor diferenças verticais via resíduo de inclinação, impor travas e chave reversível; selecionar por métricas reais do motor e não apenas proxy."
+    },
+    {
+      "id": "FORGE-29",
+      "title": "Métrica anisotrópica de diagonais e controle negativo",
+      "tags": [
+        "curvature",
+        "triangulation",
+        "edge-flips",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Tensor de curvatura físico orienta métrica ||S e||² + .5²||e||²; 23/30 trocas convexas adicionais sem mover vértices. A pior razão normalizada 1.011744→1.005696 isoladamente, E 1.184540→1.257034 (piora). 34 variantes, 34 passam distância amostrada 2mm, 0 todos os gates; preservar ambos os resultados.",
+      "limits": "Métrica local de diagonal, não remeshing completo ou alinhamento global, nem garantia de redução de erro angular; seleção adaptativa não blind.",
+      "source": {
+        "pr": 4,
+        "sha": "dcbea481b201c56e1d0c500d10d35ccaf5c799db",
+        "path": "docs/forge-rev8-native-normal-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dcbea481b201c56e1d0c500d10d35ccaf5c799db/docs/forge-rev8-native-normal-skills.md"
+      },
+      "reuse": "Compare conectividade original e alternativa anisotrópica, mantenha orientação e interfaces, avalie os resultados nativos antes de aceitar; não assumir ganho pela curvatura."
+    },
+    {
+      "id": "FORGE-30",
+      "title": "Minimax nativo, sondagem deslocada e recertificação",
+      "tags": [
+        "qa",
+        "validation",
+        "continuous-error",
+        "negative-control"
+      ],
+      "status": "SCOPED",
+      "evidence": "Minimax das três razões de erros legados: A 1.011744→1.000992, E 1.184540→1.093306, ambos FAIL. Grade deslocada pós-seleção 24576 sondagens em seis malhas, A melhora três métricas frente à referência, E só suave. Provas contínuas ideais anteriores reproduzidas em todos os campos não temporais; selecionados 40400 subtriângulos, zero inconclusivos, limites 1.994234/1.988961mm. PL correspondente <=.453235mm. 169590 pares de interseção, zero inválidos, 2/2 importações estáticas em cada motor.",
+      "limits": "Grade nova do mesmo fixture, não validação independente de família nem substituto dos gates antigos. Certificado ideal de posição não G2, E normal ideal distinta da fórmula numérica. Minimax não aprovação; pode preferir duas falhas pequenas a uma. Sem equivalência artística.",
+      "source": {
+        "pr": 4,
+        "sha": "dcbea481b201c56e1d0c500d10d35ccaf5c799db",
+        "path": "docs/forge-rev8-native-normal-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/dcbea481b201c56e1d0c500d10d35ccaf5c799db/docs/forge-rev8-native-normal-skills.md"
+      },
+      "reuse": "Separar score de ranking da decisão de aceitação; manter negativos e grades originais, congelar antes de sondagens alternativas, repetir prova contínua e auditoria nativa após correções."
     }
   ]
 }

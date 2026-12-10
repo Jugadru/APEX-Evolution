@@ -283,3 +283,6 @@ Recover [ACA-L-056–060](docs/academy-aca01-r13-skills.md) for rational filled 
 
 ## SM1.9 — independent volumes and protected transfer limits
 Read [SM19-01–08](docs/surface-mastery-19-skills.md). Inverse fit actual native basis; preserve 35/81 failures. Separate deliberate redesign from same-source approximation. Smooth wheel boundary and positive side tangents require a tire-proxy audit, not a clearance certificate. Shared indices give G0 but not curvature continuity. Exact aperture edges and trim faces can coexist with severe collar fold/contact; keep B negative and immutable reference separately. Conforming refinement and higher density do not fix a bad chart or artistic intent. Same-source dual fairing remains negative with preconditioning; keep thresholds. Native multiview and zebra show generic volumes; material-only glazing is not physical glass. DV26/DV29, industrial reference, art and physical safety remain open. No production or weight change.
+
+## FORGE REV8 recovery
+Read [FORGE-28–30](docs/forge-rev8-native-normal-skills.md). Evaluated native normals and reversible bounded corrections, minimax ranking not approval; preserve negative anisotropic results, shifted-grid scope and original thresholds. No promotion.
