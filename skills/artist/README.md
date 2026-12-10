@@ -840,3 +840,7 @@ Original synthetic intake and socket studies. Section nesting and axial clearanc
 | VISION-UQ-MULTICHANNEL-0293 | Selective scene conformal with independent channels | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md) |
 | VISION-BRDF39-LOSS-0293 | Train-only robust loss selection remains failed | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md) |
 | VISION-RATIONAL-CLEARANCE-0293 | Positive-weight rational pair clearance | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md) |
+
+
+## GE03K
+[GE-OPS-57–62](../../docs/ge03k-precision-artistic-identity.md) — exact scoped records.
