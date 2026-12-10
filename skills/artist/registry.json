@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures."
   },
   "counts": {
-    "SCOPED": 382,
+    "SCOPED": 387,
     "PRELIMINARY": 75,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 113,
+    "NEGATIVE_CONTROL": 117,
     "OPEN": 10
   },
   "records": [
@@ -11559,6 +11559,187 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/32bde2e4592cbd7218617344d47816330c0147bb/docs/renaissance-dv51-55.md"
       },
       "reuse": "Review frozen protocol, evidence and limits; verify new compatible cases, preserve negative controls and prior gates. No production promotion."
+    },
+    {
+      "id": "VISION-REFERENCE-AFFINE-0292",
+      "title": "Independent reference integrity checks",
+      "tags": [
+        "vision",
+        "calibration",
+        "reference",
+        "geometry"
+      ],
+      "status": "SCOPED",
+      "evidence": "P69: 3 noncoplanar point targets for affine fit, fourth for check, independent nominal metric lengths, .5mm gate. ID100/100 correct accepted; common sensor affine corruption30/30 recovered, median max error13.328998→.157936mm; two bad refs, 4% shared scale, post-cal drift each0/30 accepted. Repeat on native saved coordinates.",
+      "limits": "Simulated corruption, not physical sensors; same seeds in native repeat, ID uncorrected .065276mm lower error.",
+      "source": {
+        "pr": 4,
+        "sha": "5a549676a62b7dcf3e539ce200676664751da581",
+        "path": "docs/vision-0292-reference-precision-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md"
+      },
+      "reuse": "Use independent reference/metric/pose verification, abstain on inconsistency, count fit-induced noise."
+    },
+    {
+      "id": "VISION-RIGID-GAUGE-0292",
+      "title": "Global rigid reference corruption counterexample",
+      "tags": [
+        "vision",
+        "calibration",
+        "ood",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "P69: all refs plus check target transformed by same 90-degree rotation and translation; metric lengths unchanged, 30/30 accepted, 0 correct, median max221.232856mm.",
+      "limits": "Absolute pose unidentifiable without independent absolute anchor.",
+      "source": {
+        "pr": 4,
+        "sha": "5a549676a62b7dcf3e539ce200676664751da581",
+        "path": "docs/vision-0292-reference-precision-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md"
+      },
+      "reuse": "Do not claim consensus or distance calibration resolves rigid gauge; require externally trusted pose."
+    },
+    {
+      "id": "VISION-UQ-ADAPTIVE-0292",
+      "title": "Scene-adaptive uncertainty by observed group",
+      "tags": [
+        "vision",
+        "uncertainty",
+        "ood",
+        "calibration"
+      ],
+      "status": "SCOPED",
+      "evidence": "P70: first fresh bank58 scenes, 19+19 cal, 8+8 ID all covered; q .018867611/.137145879deg. Second bank62 scenes, 20+20 cal, 8+8 ID, normalized q .015605148/.062088478deg, observed residual scale, 15/16 complete,783/784 points, 16/16 classified.",
+      "limits": "16 ID too few to establish empirical95%; diffuse privileged+ray, not physical reflective sensor UQ; one smooth scene incomplete.",
+      "source": {
+        "pr": 4,
+        "sha": "5a549676a62b7dcf3e539ce200676664751da581",
+        "path": "docs/vision-0292-reference-precision-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md"
+      },
+      "reuse": "Freeze selection and scaling before fresh capture, calibrate predicted group by scene, abstain if fewer than19 samples, report acceptance and coverage separately."
+    },
+    {
+      "id": "VISION-OOD-INTERMEDIATE-0292",
+      "title": "Frequency/residual OOD limits",
+      "tags": [
+        "vision",
+        "ood",
+        "uncertainty",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "P70: first rule accepted3/4 intermediate shifts as smooth, two uncovered; revised rule on separate6 intermediate shifts rejects4, accepts/covers2. Smooth coverage7/8 in second bank.",
+      "limits": "Nonpaired banks; not universal detector or unconditional improvement; prior shift examples exposed before revised rule.",
+      "source": {
+        "pr": 4,
+        "sha": "5a549676a62b7dcf3e539ce200676664751da581",
+        "path": "docs/vision-0292-reference-precision-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md"
+      },
+      "reuse": "Preserve initial failure, do not equate low residual or fitted frequency with support."
+    },
+    {
+      "id": "VISION-BRDF39-ROBUST-0292",
+      "title": "Robust and paired residual negative control",
+      "tags": [
+        "vision",
+        "brdf",
+        "reflection",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "P71: original six held, 30 fit lights; OLS15.447565%, soft_l1 15.228411%, paired train-only high-spp weights16.007342%. Inner selects paired, still FAIL15% gate. Max angle .021579deg.",
+      "limits": "Historical EXRs only, paired method has extra acquisition prior; no new reflective render in this stage.",
+      "source": {
+        "pr": 4,
+        "sha": "5a549676a62b7dcf3e539ce200676664751da581",
+        "path": "docs/vision-0292-reference-precision-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md"
+      },
+      "reuse": "Preserve original and all old failures, never choose by held error or replace with higher-spp data."
+    },
+    {
+      "id": "VISION-THB-PRIOR-0292",
+      "title": "Feature-directed four-level THB and regularization",
+      "tags": [
+        "vision",
+        "thb",
+        "surfaces",
+        "acquisition"
+      ],
+      "status": "SCOPED",
+      "evidence": "P72: same778 physical samples, 4/8/16/32 intervals, 64 feature-weighted farthest/leverage sites. Initial guided10/13, residual9/13, fine16 0/13. Prior grid fitted from observations, lambda via noisy validation. 10/10 historical plus3/3 new single Gaussian; worst .490255mm, old failures6/7/8 .272706/.265590/.288692mm.",
+      "limits": "145–199 controls, added prior not additional physical samples, sampled max not continuous certificate. Direct Gaussian fit passes same13 and worst .129273mm.",
+      "source": {
+        "pr": 4,
+        "sha": "5a549676a62b7dcf3e539ce200676664751da581",
+        "path": "docs/vision-0292-reference-precision-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md"
+      },
+      "reuse": "Identify feature from observed residual, regularize ill-conditioned local basis, compare direct structural hypothesis and preserve same physical budget."
+    },
+    {
+      "id": "VISION-THB-MULTIFEATURE-0292",
+      "title": "Narrow multifamily counterexamples",
+      "tags": [
+        "vision",
+        "thb",
+        "surfaces",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "P72: double feature8.349014mm and narrow ridge9.550271mm, total13/15, limit2mm unchanged. Direct single-feature prior also fails both.",
+      "limits": "Not a general THB architecture winner; initial higher resolution caused oscillation and uniform fine16 failed all13.",
+      "source": {
+        "pr": 4,
+        "sha": "5a549676a62b7dcf3e539ce200676664751da581",
+        "path": "docs/vision-0292-reference-precision-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md"
+      },
+      "reuse": "Study multiple feature hypotheses and support, never extrapolate single-bump evidence or treat virtual samples as sensors."
+    },
+    {
+      "id": "VISION-REPARAM-G2-0292",
+      "title": "Exact physical jets across different parameter charts",
+      "tags": [
+        "vision",
+        "surfaces",
+        "seams",
+        "certificate",
+        "blender"
+      ],
+      "status": "SCOPED",
+      "evidence": "P73: three known polynomial refs, 200 noisy obs per side; left affine, right nonlinear transverse and reversed nonlinear tangential map. Shared physical fit;18/18 exact full 2-jets incl mixed, independent positions0/3. 6/6 continuous <=2mm max .236745mm; global projection3/3. Native6 charts4800 triangles,63 exact seam vertex pairs, max .511579mm, global PL monotonic margin .218243.",
+      "limits": "Known maps/correspondence, shared underlying fit, no general independent arbitrary patches, not welded/G2 triangles/Class-A.",
+      "source": {
+        "pr": 4,
+        "sha": "5a549676a62b7dcf3e539ce200676664751da581",
+        "path": "docs/vision-0292-reference-precision-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md"
+      },
+      "reuse": "Chain rule in physical chart, align sampling stations and face orientation, certify analytic and actual native PL separately."
+    },
+    {
+      "id": "VISION-CLEARANCE-PATCH-0292",
+      "title": "Exact continuous patch separation and witnesses",
+      "tags": [
+        "vision",
+        "intersection",
+        "clearance",
+        "certificate"
+      ],
+      "status": "SCOPED",
+      "evidence": "P74: rational polynomial Bezier AABB subdivision, 7/7 scoped analytic fixtures, 3mm gate: skew5mm PASS/skew1mm FAIL/cross witness; parallel4mm PASS/2mm FAIL; tangent witness; curved3.1mm PASS after subdivision. 7 native pairs1792 triangles same classification from actual stored vertices.",
+      "limits": "Sufficient separation or exact point witnesses only; no arbitrary SSI, penetration class, general shell thickness/solid/dynamics. Unknown budget returns INCONCLUSIVE.",
+      "source": {
+        "pr": 4,
+        "sha": "5a549676a62b7dcf3e539ce200676664751da581",
+        "path": "docs/vision-0292-reference-precision-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md"
+      },
+      "reuse": "Bound all parameter pairs, use strict witness for insufficient gap, equality for intersection, never infer intersection from overlapping boxes."
     }
   ]
 }
