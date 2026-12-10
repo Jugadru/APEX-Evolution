@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 239 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 247 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -301,3 +301,17 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | CRITIC084-05 | Hidden-feature nonidentifiability | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/abb22cd753d9d16cca071f0a07d76668c1c265f0/docs/critic-084-volumetric-reconstruction-skills.md) |
 | CRITIC084-06 | Native occupancy readback | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/abb22cd753d9d16cca071f0a07d76668c1c265f0/docs/critic-084-volumetric-reconstruction-skills.md) |
 | CRITIC084-07 | Integrated volumetric and artistic qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/abb22cd753d9d16cca071f0a07d76668c1c265f0/docs/critic-084-volumetric-reconstruction-skills.md) |
+
+
+## CRITIC 0.8.5
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| CRITIC085-01 | Finite structural hypothesis acquisition | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9fc913710ad05841b291f0b9b47ee693f78c20e4/docs/critic-085-structural-discovery-skills.md) |
+| CRITIC085-02 | Finite acquisition nonidentifiability | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9fc913710ad05841b291f0b9b47ee693f78c20e4/docs/critic-085-structural-discovery-skills.md) |
+| CRITIC085-03 | Observed character-line reconstruction | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9fc913710ad05841b291f0b9b47ee693f78c20e4/docs/critic-085-structural-discovery-skills.md) |
+| CRITIC085-04 | Anchored vector ARAP | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9fc913710ad05841b291f0b9b47ee693f78c20e4/docs/critic-085-structural-discovery-skills.md) |
+| CRITIC085-05 | ARAP energy does not establish shape fidelity | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9fc913710ad05841b291f0b9b47ee693f78c20e4/docs/critic-085-structural-discovery-skills.md) |
+| CRITIC085-06 | Registered local-frame residual transport | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9fc913710ad05841b291f0b9b47ee693f78c20e4/docs/critic-085-structural-discovery-skills.md) |
+| CRITIC085-07 | Native readback and configuration control | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9fc913710ad05841b291f0b9b47ee693f78c20e4/docs/critic-085-structural-discovery-skills.md) |
+| CRITIC085-08 | Integrated reconstruction qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9fc913710ad05841b291f0b9b47ee693f78c20e4/docs/critic-085-structural-discovery-skills.md) |
