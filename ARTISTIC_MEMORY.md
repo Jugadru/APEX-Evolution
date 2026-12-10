@@ -387,3 +387,6 @@ Owner approved close visual study of Ferrari 296 GT3; manufacturer photos studie
 
 ## FORGE REV7 — differential optimization and continuous certificates (2026-12-10)
 [FORGE-24–27](docs/forge-rev7-differential-certificates.md) indexed, three scoped and one negative control. 109 directed tests, three prior intersection oracles rerun. Six reduced variants within 2mm sampled, all fail at least old global normal gates. Exact same-chart PL overlay <=.401916mm relative to source; ideal analytic continuous bounds in four native skins, 77384 subtriangles/zero unresolved, max bound 1.994234mm. Separate E ideal vs historical numeric recipe. Two native zebras, 2/2 static GLB imports per engine after explicit active-scene export correction. Full historical native and independent art open. Preserve source, DV26/DV29, no weight or production update.
+
+## AGL REV16 — bulk submission and frame tails
+Read [REV16 skill cards](docs/agl-rev16-bulk-transport-latency.md) and registry AGL-ABI-25, AGL-TAIL-26, AGL-FILTER-27, AGL-QA-28. Isolate API from architecture, retain incomplete runs and failure thresholds, distinguish long one-off results from balanced evidence, preserve approved diagnostic geometry and pool. No physical GPU claim.

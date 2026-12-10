@@ -260,3 +260,6 @@ Read [SM18-01–08](docs/surface-mastery-18-skills.md). Reconstruct designated p
 
 ## FORGE REV7 — differential optimization and continuous error
 Consult [FORGE-24–27](docs/forge-rev7-differential-certificates.md). Protect original shape keys and boundary/landmarks. Local geometric/averaged-normal objectives do not guarantee actual global native metrics. Certify valid same-chart PL maps by exact overlays; derive justified Lipschitz-Jacobian bounds and rational interval vertex discrepancies for known analytic recipes. Never infer G2 or physical safety from positional bounds. Export active scene explicitly and verify native readback. Preserve all rejected candidates and historical gates; no automatic promotion or weights.
+
+## AGL REV16 — bulk submission and frame tails
+Read [REV16 skill cards](docs/agl-rev16-bulk-transport-latency.md) and registry AGL-ABI-25, AGL-TAIL-26, AGL-FILTER-27, AGL-QA-28. Isolate API from architecture, retain incomplete runs and failure thresholds, distinguish long one-off results from balanced evidence, preserve approved diagnostic geometry and pool. No physical GPU claim.
