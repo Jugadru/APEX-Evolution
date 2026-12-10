@@ -10,7 +10,7 @@
 - AA19-R5-06 201 actual native states save/reopen, float32 mesh + residual attribute decodes exactly in float64, pins0. Raw mesh coordinates are nearest float32 to source; max anchor error 3.973673301516101e-8 >1e-10, same unchanged direct global scalar representation cannot meet gate. Does not exclude local frames or alternative encodings. Raw FAIL remains; native modifier/render/physics not double precision.
 
 ## Verification
-12 historical Python commands 1.4–1.8 pass incl 200/300-step original cloth; REV4 11/11 artifact audit rerun. Full historical native, JS, Godot not run. New six hierarchy proofs, 200 encoded paths plus 200 archive rechecks, 3+3 tamper controls, 201 native save/reload exact decoded states. Preserve original failures and 208 catalog records; no DV26/DV29, anatomy, peak strain, raw native anchors, full online contact or Academy 2.0 promotion.
+11 historical Python commands 1.4–1.8 pass incl 200/300-step original cloth; REV4 11/11 artifact audit rerun. Full historical native, JS, Godot not run. New six hierarchy proofs, 200 encoded paths plus 200 archive rechecks, 3+3 tamper controls, 201 native save/reload exact decoded states. Preserve original failures and 208 catalog records; no DV26/DV29, anatomy, peak strain, raw native anchors, full online contact or Academy 2.0 promotion.
 
 ## Local SHA256 evidence
 - anatomy5.json 56ead94c7caf538e0722db8a29ff1dc0209e119805c984de1ac94cf372bf3b17
