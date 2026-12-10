@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 625 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 632 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -790,3 +790,17 @@ Controlled numerical integration passed; independent artistic assessment and phy
 
 ## MEMORY REV9 — curvature network retrieval
 Recover [AM-080–086](../../docs/memory-14-rev9-curvature-skills.md) for slope-supervised quintics, native angular counterexamples, hybrid inverse SubD, exact physical third-order joins, dual fairness, reflection-led profile redesign and native tensor redistribution. Retain prior gates and failures; no Class-A or art/production approval.
+
+## Prometheus DV56–60 — original component studies
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| DV56-INTAKE-HIERARCHY | Hierarchical editable intake assemblies | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/23d593547e91552569a430206cc7ab185a23e61d/docs/prometheus-dv56-60.md) |
+| DV57-QUINTIC-VOLUME | Quintic easing of curved section volumes | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/23d593547e91552569a430206cc7ab185a23e61d/docs/prometheus-dv56-60.md) |
+| DV58-RING-SHELL | Shared-ring rounded hollow shell and section nesting | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/23d593547e91552569a430206cc7ab185a23e61d/docs/prometheus-dv56-60.md) |
+| DV59-FEATURE-RINGS | Equal-budget section ring concentration | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/23d593547e91552569a430206cc7ab185a23e61d/docs/prometheus-dv56-60.md) |
+| DV59-DIAGONAL-NEG | Winding reversal invalidates assumed triangulation diagonal | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/23d593547e91552569a430206cc7ab185a23e61d/docs/prometheus-dv56-60.md) |
+| DV60-SOCKET-FIT | Noisy radial observations to blind hex socket geometry | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/23d593547e91552569a430206cc7ab185a23e61d/docs/prometheus-dv56-60.md) |
+| DV60-FLAT-NORMALS | Protect planar socket faces from smooth shading | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/23d593547e91552569a430206cc7ab185a23e61d/docs/prometheus-dv56-60.md) |
+
+Original synthetic intake and socket studies. Section nesting and axial clearance are not global collision/thickness certificates. Industrial reconstruction and artistic homologation remain open. No production promotion.
