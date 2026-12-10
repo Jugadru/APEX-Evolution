@@ -357,3 +357,7 @@ Owner approved close visual study of Ferrari 296 GT3; manufacturer photos studie
 
 ## Endurance REV10 — certified seam predicates (2026-12-09)
 [END-OPS-36–39](docs/endurance-g32-rev10-certified-seam-predicates.md). 27044 exact stored-coordinate nearest-set queries; 28 unique-minimum outcomes independently confirm historical face strictly farther, no exact minimum within original 1 degree. Native point interpolation of exact canonical candidates passes separate exact target, historical 743/712 FAIL. Known-side hard-edge transport 19908/19908 passes supplied ID target. Eight new unit methods, 7488 sampled clearances and 118 historical Factory tests rerun. No spatial or physical GPU qualification. Retain original gates and all counterexamples; no production or weights changed.
+
+
+## Renaissance DV46–50 — 2026-12-10
+[Evidence and reproducibility](docs/renaissance-dv46-50.md). 105/105 historical artifact checks, 8/8 new, 10/10 native GLBs each engine. Six topology controls, 78 sharp edges, 7/7 routing decisions; two broad defect fixtures detected with local+global quadratic scores. Identical geometry cannot establish intention, organic negative control 1414/2009 flags, shallow crease missed at three resolutions. No automatic repair or production approval. DV51–55 pending; DV26/DV29 and general DV38 open. No merge.
