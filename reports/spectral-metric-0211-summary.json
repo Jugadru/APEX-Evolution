@@ -1,0 +1,126 @@
+{
+  "base": "7faaeeff6e18d76dfdf758c4af8b891917551297",
+  "artistic_memory": {
+    "sha": "5d57cb551cbf19f4dd4fed2f612c590edf17602b",
+    "records": 499
+  },
+  "seeds": [
+    98869559,
+    676954793,
+    102262664,
+    1797035081
+  ],
+  "tests": {
+    "prior": 64,
+    "new": 6,
+    "passed": 70
+  },
+  "prior_manifest": 292,
+  "e0_identical": true,
+  "spectral": {
+    "historical_pass": 4,
+    "fresh_pass": 6,
+    "offgrid_pass": false,
+    "offgrid_dense": 0.03764930088895224,
+    "max_pass_dense": 1.4432899320127035e-15,
+    "alias": {
+      "grid_difference": 4.884981308350689e-15,
+      "offgrid_difference": 1.8214471157411722
+    }
+  },
+  "thb": {
+    "controls": 100,
+    "old_ranks": [
+      98,
+      97,
+      98,
+      99
+    ],
+    "matched_ranks": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "matched_pass": 4,
+    "old_pass": 0,
+    "max_matched_error": 4.218847493575595e-15,
+    "condition": 46.83826836538172
+  },
+  "noise": {
+    "24": {
+      "mean_reversal": 0.0008226396524419537,
+      "mean_same": 0.005103188875520475,
+      "pass": 0,
+      "total": 12
+    },
+    "48": {
+      "mean_reversal": 0.0006986911663244447,
+      "mean_same": 0.005091255185966706,
+      "pass": 0,
+      "total": 12
+    },
+    "384": {
+      "mean_reversal": 0.0007200247890573293,
+      "mean_same": 0.0050200277062061776,
+      "pass": 0,
+      "total": 12
+    }
+  },
+  "metric": {
+    "warp": {
+      "pass": 3,
+      "historical": 1,
+      "fresh": 2,
+      "worst_depth": 0.0030760765075683594
+    },
+    "uniform": {
+      "pass": 4,
+      "historical": 1,
+      "fresh": 3,
+      "worst_depth": 0.0029549598693847656
+    },
+    "metric": {
+      "pass": 4,
+      "historical": 1,
+      "fresh": 3,
+      "worst_depth": 0.0018110275268554688
+    }
+  },
+  "grazing": {
+    "failures": 12,
+    "incidence_below_005": 8
+  },
+  "interval": {
+    "positive": 6,
+    "negative_rejected": 6,
+    "stations_per_case": 17,
+    "worst_upper": 1.7440380032990924e-35,
+    "min_negative_lower": 0.032125930960387725
+  },
+  "oracle": {
+    "legacy_lower": 4.5499465817603895,
+    "narrow_bound": 9.106655983896194e-7
+  },
+  "native": {
+    "blender": "5.3.0 Release Candidate",
+    "build_hash": "f78a5e153839",
+    "seconds": 35.15343709499999,
+    "models": 46,
+    "renders": 138,
+    "rays": 883200
+  },
+  "memory_sha256": {
+    "discovery": "024417b0c806c15e7736709542c1f35bff5d0db3ae0db2b58cfc57f97253e6d8",
+    "academy": "c4f2af2b6a5b2f97fc4aaceea076b6777f23734aa1446b9ce15680ebedbf398b"
+  },
+  "source_blob_sha": {
+    "spectral/study.py": "53694fe49802a58c40ffbdd801caebacdb36434b",
+    "spectral/metric.py": "fa3a090068ea687987d16b3ce8914d41678977bd",
+    "spectral/run.py": "06f7bdc474fd73f8077f6cbf2e90372482bacecd",
+    "spectral/grazing.py": "f316991c0544621b24edf3b62147dd652bb4faa4",
+    "test_spectral.py": "00ea2e3032cd29f6590c4080749b9f1030613e69"
+  },
+  "archive_sha256": "91bece9de3dbfd20cffe2d12aab40d6dd1d412e76b849f1af7ebe1b75265e45e",
+  "status": "BLOCKED"
+}
