@@ -308,3 +308,7 @@ Read [REV13 evidence](docs/endurance-g32-rev13-certified-boundary.md) before cha
 
 ## FORGE REV8.1 — active band and trust-region discipline
 Consult [FORGE-31–33](docs/forge-rev81-constrained-native-skills.md). Use evaluated native directions and old percentiles; cap updates, protect anchors, recompute actual native gates after re-open. Freeze A during E-specific search; radial support is specific to the fixture. Original sampled gate PASS is not robust equivalence, shifted grid still regresses. Reprove continuous ideal position, preserve all prior negatives and independent art gates. No promotion.
+
+
+## VISION 0.2.9.3 — multifeature and absolute reference integrity
+Recover [P75–P81](docs/vision-0293-multifeature-absolute-skills.md). Compare direct multiple signed features, narrow ridges and multiregion THB on equal observations; preserve analytic narrow features in a bounded residual hybrid only when the hypothesis is supported. Keep pure THB, missed-feature and curved failures. Certify known-reference hybrid parameter sensitivity and actual encoded tensor control hull, not arbitrary native mesh continuity. Require independently known absolute pose and check anchors, never infer provenance from a flag or consensus. Calibrate by scene after independent selection; common channel bias remains negative. Preserve original39 FAIL and exact positive-weight rational clearance witnesses/abstention. No Class-A or production qualification.
