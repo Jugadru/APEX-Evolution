@@ -468,3 +468,11 @@ Owner explicitly requested native Blender and application of localized deformati
 
 ## GE03J — recovered GE-OPS-51–56
 [Original evidence](docs/ge03j-multiscale-sculptural-intelligence.md). Reconciled verbatim six records from d58732e364c51daa5dbd51ad4b5328fb7f8d9c61; preserve BMW position guard FAIL, curved-background and branching negatives, finite singular Hessian not a mesh certificate, hidden acquisition ambiguity. No promotion, merge or weight training.
+
+
+## Endurance REV12 — recovered from separate branch
+[END-OPS-45–49](docs/endurance-g32-rev12-provenance-spatial-transfer.md) transferred as documentation from the verified REV12 experimental branch bd080e1d631bda8278b012a65e2b63697753a38b; all earlier limits retained, no merge or asset publication.
+
+
+## Endurance REV13 — certified boundary recovery (2026-12-10)
+[END-OPS-50–54](docs/endurance-g32-rev13-certified-boundary.md). 39/39 raw missing screen correspondences recovered including 27 old, 449243 native pixel chart outcomes <=1 degree. Exact closed pruning 853223→598680 pairs, max727→293, logical26.93→9.36 MiB and 132/132 captures identical. 1219 hard-edge-separated regions map bijectively; 8 wrong-region screen outcomes fixed by separate policy, but historical gate worsens 31806→31814. Preserve all conflicts and historical gates. Native regression and AO audits rerun. No production or weight update.

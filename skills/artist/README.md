@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 632 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 653 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -808,3 +808,19 @@ Original synthetic intake and socket studies. Section nesting and axial clearanc
 
 ## GE03J recovery
 [GE-OPS-51–56](../../docs/ge03j-multiscale-sculptural-intelligence.md) — exact original cards from d58732e364c51daa5dbd51ad4b5328fb7f8d9c61.
+
+
+## Endurance REV12–13 — boundary and region transfer
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| END-OPS-45 | Face-guided original-chart affine candidate transfer | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2fd1b406ecb6863a8935e67b6246fe09c94f0520/docs/endurance-g32-rev12-provenance-spatial-transfer.md) |
+| END-OPS-46 | Direct original UV attribute with exact native readback | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2fd1b406ecb6863a8935e67b6246fe09c94f0520/docs/endurance-g32-rev12-provenance-spatial-transfer.md) |
+| END-OPS-47 | Exact identified-low-face boundary diagnostic | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2fd1b406ecb6863a8935e67b6246fe09c94f0520/docs/endurance-g32-rev12-provenance-spatial-transfer.md) |
+| END-OPS-48 | Spatial chart-reference versus nearest-reference disagreement | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2fd1b406ecb6863a8935e67b6246fe09c94f0520/docs/endurance-g32-rev12-provenance-spatial-transfer.md) |
+| END-OPS-49 | AO preservation through face-guided spatial transfer | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/2fd1b406ecb6863a8935e67b6246fe09c94f0520/docs/endurance-g32-rev12-provenance-spatial-transfer.md) |
+| END-OPS-50 | Shared high-chart affine storage and candidate IDs | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5c195d6e509769931bf34f66e9e951bc8e96b51f/docs/endurance-g32-rev13-certified-boundary.md) |
+| END-OPS-51 | Identified-face boundary recovery in spatial shader | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5c195d6e509769931bf34f66e9e951bc8e96b51f/docs/endurance-g32-rev13-certified-boundary.md) |
+| END-OPS-52 | Exact closed UV overlap pruning | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5c195d6e509769931bf34f66e9e951bc8e96b51f/docs/endurance-g32-rev13-certified-boundary.md) |
+| END-OPS-53 | Hard-edge-separated UV region topology and ancestry | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5c195d6e509769931bf34f66e9e951bc8e96b51f/docs/endurance-g32-rev13-certified-boundary.md) |
+| END-OPS-54 | Region-preserving spatial selection counterexample | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5c195d6e509769931bf34f66e9e951bc8e96b51f/docs/endurance-g32-rev13-certified-boundary.md) |

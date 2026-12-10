@@ -297,3 +297,11 @@ Recover [AM-080–086](docs/memory-14-rev9-curvature-skills.md) before Class-A r
 
 ## GE03J — recovered GE-OPS-51–56
 [Original evidence](docs/ge03j-multiscale-sculptural-intelligence.md). Reconciled verbatim six records from d58732e364c51daa5dbd51ad4b5328fb7f8d9c61; preserve BMW position guard FAIL, curved-background and branching negatives, finite singular Hessian not a mesh certificate, hidden acquisition ambiguity. No promotion, merge or weight training.
+
+
+## Endurance REV12 — recovered cards
+Read [END-OPS-45–49](docs/endurance-g32-rev12-provenance-spatial-transfer.md); direct chart transport, native attribute preservation and historical nearest conflict remain required context.
+
+
+## Endurance REV13 — END-OPS-50–54
+Read [REV13 evidence](docs/endurance-g32-rev13-certified-boundary.md) before chart transfer. Share per-source affine data, retain closed-boundary contacts in exact SAT, audit recovered points with rational known-face reference and keep status of edge snaps explicit. A bijection of UV regions does not guarantee region-correct fragment selection; the region-restricted alternative fixes eight IDs but adds eight historical angular failures. Preserve both policies, all failures and the frozen 1 degree gate. No automatic promotion or model weight training.
