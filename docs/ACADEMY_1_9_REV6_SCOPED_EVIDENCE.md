@@ -1,0 +1,28 @@
+# Academy 1.9 REV6 — online exact cloth and anatomical observations
+2026-12-10. Research only. PR #4 af1e995c5f629239c3020f26e2b6ea41657c4b8f and #43 596a1b56f386293a6767fb42b07941694bb51541 recovered. REV5 original ZIP SHA256 08739c5c07e544fdd171a2d3dccdc76569446675e2866a2c34c2a2b3b50f76c9, CRC and 65/65 manifest; 208 catalog records byte-identical. Python 3.13.5, Blender 5.3 RC f78a5e153839, 6/6 binary parts verified. No full car, assets, merge, production or weight change.
+
+## Scoped lessons
+- AA19-R6-01 Continuous sphere/strain: historical REV5 158/200 continuous length checks and 49/200 fixed-plane sphere proofs. Failure to prove is not collision; exact rational point on face314 step49 endpoint1, weights [3407771,33641983,62950246]/1e8, distance .5489762446488978 < .55 despite all vertices outside. Continuous whole-triangle sphere proof via integer separating plane at endpoints; continuous strain lower bound checks quadratic minimum and endpoints, upper by convexity. Original .03 strain, .039 separation, 1e-12 area, sphere .55 unchanged. 7/7 new unit tests. Independent Fraction checks 5 selected motions, 6000 faces and 12250 lengths.
+- AA19-R6-02 Full online 651 vertices/1200 triangles, 200/300 movements. Original stretch/shear and second-neighbor bend proxy; hard band 2.5% and proposal sphere radius .556 (original sphere .55 proof; changed dynamics). Initial 200-step attempt stops after78 accepted, candidate index78 .030101247 strain FAIL, sphere PASS; resume from exact accepted state and reconstructed velocity, band1.5% and +24 sweeps. Refined 200/200, peak endpoint strain .0297569405 final .0258859282, EE1298/VF0. 300/300 initial architecture, peak .0267887461 final .0197463643, EE11204/VF0. Every movement certified and checked BEFORE state commit; no freeze or partial steps; all encoded pins0. Exact continuous band, all face pairs incl incident, area and analytic sphere clearance. 500/500 stored proof replay without generator; 359700000 pair-by-step coverage, 600000 sphere faces, 1225000 length checks, 12 pair temporal subproofs. Original Fraction checker for pair subproofs. Mixed parameter 200 trajectory, not uniform benchmark; no general physical calibration, nonlinear paths or native raw geometry guarantee.
+- AA19-R6-03 Analytic dihedral 1750 hinges on actual state78; 20/20 gradient cases, worst 1.588e-9. Angle-only .69605 strain FAIL, coupled .168565 FAIL, softer .03829 FAIL, .2 compliance candidate .02867926 PASS with RMS angle .228875 -> .222549 rad, exact DV38/strain/sphere. Local correction only, not full dynamics using true dihedral. Connected 6-vertex/4-face strip, no response blocks prefix .8999938965; VF and VF/EE both 3 active VF, full certificate and .001302654 strain. EE inactive in small fixture, VF inactive in large runs; general active multi-contact and friction open.
+- AA19-R6-04 Native save/reopen 502 states, float32 plus residual decoded exactly (max0, pins0), raw anchor .0000000397367330 FAIL. Four historical states common local chart scale [12,10,10] stores integer anchor coordinates; independent rational inverse error 3.6382e-13 PASS at 1e-10. Native world matrix anchor error 7.9473e-8 FAIL, chart alone does not reproduce complete surface exactly. Three actual diagnostic renders, folds still abrupt; no native double-precision modifiers/physics or independent art.
+- AA19-R6-05 POSTECH data accessed through GitHub connector, XLSX 239208 bytes, commit 4fc938d35cd99906e0fb290430438c440f0b8f04, blob b82a2515dedf56f17a88fda2a1349261a29956b4, 15/15 internal CRCs, 200 participants/88 dimensions. Declared CC BY4.0. Derived 12 aggregate dimensions retained locally, raw binary not persisted or published. No matching ESR points or individual scan. ESR anisotropic Matérn GP 144 train-LOO parameter combinations, fixed exposed 12/4 split, held RMSE3.51209894mm vs old TPS4.084613; FAIL2mm. No external data used in selection, no blind gate or full anatomy. IHA still DNS blocked.
+
+## Verification and provenance
+11 historical Python commands 1.4–1.8 through completion including both original 1.7 cloth configurations. 7 new unit tests, 500 online certificates and 500 rechecks, 5 independent sphere/length Fraction audits, 502 actual native decoded states. Historical full native/JS and Godot NOT_RUN. No DV26/DV29, calibrated anatomy, raw anchors, general contact/physical validation, full dihedral dynamics or 2.0 approval.
+
+Local SHA256:
+- continuous.py bb008103bf03c77e0106ef5524732c6ce10bd0766f80ada91ccf3c16ccb4a82c
+- online.py 9179c1aff62e640fea473e9aa5f32ac38057b6b83a45ff44ffd58f1b5c378986
+- online_initial.py fb2de1dda140a4e07b3f991014cf9f2f598f74afd097429dcbfbef4265d975ba
+- rev5_audit.json c432b4cf68950a088250f96d4226432998f013c6459af0908993aa02f5054093
+- online200_refined.json d367d947c3669fe457bc27c2615233793d2739284e23cdf62ede9fb91a26b0ff
+- online300.json 7c777723a22afb004ffda75733395647646dea24b046a02f7481e3095e5fd2a4
+- anatomy6.json 75dfb06cf77954b62ee4a1e429be991af839af0975418a97b8fccf77dc737b3a
+- dihedral6_soft.json b9b1c7dfbd2d0233e7e3a6e92fef7fd8d2c3134a5594602f630643cc265364ef
+- native_charts.json 085c5b8e7db814e893d2e9904f0272ec9acc973e947156b0ed2ac76fb9bb0892
+- native_final.json df4fcebc14d2295d5fafb54e4a98bc110f3714fc8e18d35e1fe9b43b9f75a7a0
+- same_layer.json 699acb1a93b2cf0f7d22c78d309461df06ff8c6a0cc0466f06dee0efcccfac2f
+- fraction6.json bad34935e2bd31a171c162a4ccc981b41b3dfcf939c72507d57d6a2e9af942b5
+
+Source: https://doi.org/10.1080/00140139.2025.2563366 and https://github.com/edtlab-postech/Head_Ear_Measurements ; ESR https://doi.org/10.1177/10648046261447568 . Public technical summary only; no private asset or third-party dataset publication. Preserve all negative controls.
