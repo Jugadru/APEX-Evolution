@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures."
   },
   "counts": {
-    "SCOPED": 387,
+    "SCOPED": 391,
     "PRELIMINARY": 75,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 117,
+    "NEGATIVE_CONTROL": 118,
     "OPEN": 10
   },
   "records": [
@@ -11740,6 +11740,104 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/5a549676a62b7dcf3e539ce200676664751da581/docs/vision-0292-reference-precision-skills.md"
       },
       "reuse": "Bound all parameter pairs, use strict witness for insufficient gap, equality for intersection, never infer intersection from overlapping boxes."
+    },
+    {
+      "id": "ACA-L-056",
+      "title": "Cobertura racional de painéis preenchidos",
+      "tags": [
+        "topology",
+        "mesh",
+        "holes",
+        "exact"
+      ],
+      "status": "SCOPED",
+      "evidence": "4/4 decoded panels, 539 vertices, 890 triangles, 445 exact cells, six holes, oriented incidence and Euler.",
+      "limits": "Affine rectangular cellular domains; no generic CDT, curved surface or closed solid.",
+      "source": {
+        "pr": 4,
+        "sha": "a359f9e6c730cc5b3c71773a4d0d2036e6645ccf",
+        "path": "docs/academy-aca01-r13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/a359f9e6c730cc5b3c71773a4d0d2036e6645ccf/docs/academy-aca01-r13-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R13 e protocolo, revalidar em nova família e representação; preservar falhas e critérios. Sem promoção automática ou treinamento de pesos."
+    },
+    {
+      "id": "ACA-L-057",
+      "title": "Agrupamento de faces por adjacência e precisão",
+      "tags": [
+        "mesh",
+        "precision",
+        "topology"
+      ],
+      "status": "SCOPED",
+      "evidence": "800→11 charts at limit 64; 24 global degenerates to zero local; 197 raw interface discrepancies, zero decoded; true microholes retained.",
+      "limits": "Decoder required; not ordinary globally welded mesh or industrial benchmark.",
+      "source": {
+        "pr": 4,
+        "sha": "a359f9e6c730cc5b3c71773a4d0d2036e6645ccf",
+        "path": "docs/academy-aca01-r13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/a359f9e6c730cc5b3c71773a4d0d2036e6645ccf/docs/academy-aca01-r13-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R13 e protocolo, revalidar em nova família e representação; preservar falhas e critérios. Sem promoção automática ou treinamento de pesos."
+    },
+    {
+      "id": "ACA-L-058",
+      "title": "Completude estrutural além de IoU",
+      "tags": [
+        "vision",
+        "contours",
+        "acquisition",
+        "qa"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "1110/1110 ray audits; adaptive historical_double 99.9737%; 11/30 IoU, seven structural failures among passes, four combined passes, 0/9 fresh.",
+      "limits": "No general winner; orthogonal prior and hull-contact feature diagnostic limited; no blind assessment.",
+      "source": {
+        "pr": 4,
+        "sha": "a359f9e6c730cc5b3c71773a4d0d2036e6645ccf",
+        "path": "docs/academy-aca01-r13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/a359f9e6c730cc5b3c71773a4d0d2036e6645ccf/docs/academy-aca01-r13-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R13 e protocolo, revalidar em nova família e representação; preservar falhas e critérios. Sem promoção automática ou treinamento de pesos."
+    },
+    {
+      "id": "ACA-L-059",
+      "title": "Testemunho de topologia oculta e limites de SDF",
+      "tags": [
+        "vision",
+        "sdf",
+        "identifiability",
+        "uncertainty"
+      ],
+      "status": "SCOPED",
+      "evidence": "Enclosed hole alternate same 37 rays, IoU 98.4433%; 306030 grid and 142080 free-ray probes covered; 15.614–28.074% width reduction.",
+      "limits": "Ideal exterior first-hit 2D, no hidden interior certainty or metric SDF; native floating visibility diagnostic not exact proof.",
+      "source": {
+        "pr": 4,
+        "sha": "a359f9e6c730cc5b3c71773a4d0d2036e6645ccf",
+        "path": "docs/academy-aca01-r13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/a359f9e6c730cc5b3c71773a4d0d2036e6645ccf/docs/academy-aca01-r13-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R13 e protocolo, revalidar em nova família e representação; preservar falhas e critérios. Sem promoção automática ou treinamento de pesos."
+    },
+    {
+      "id": "ACA-L-060",
+      "title": "Segmentação de lados antes do eixo medial",
+      "tags": [
+        "vision",
+        "medial_axis",
+        "geometry"
+      ],
+      "status": "SCOPED",
+      "evidence": "Revised TLS polygon segmentation 18/18, R12 selector 0/18 new; 42/42 historical selected outputs re-audited.",
+      "limits": "Known order and same development fixtures; raster loses inclined branches; general concave axis and blind transfer not certified.",
+      "source": {
+        "pr": 4,
+        "sha": "a359f9e6c730cc5b3c71773a4d0d2036e6645ccf",
+        "path": "docs/academy-aca01-r13-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/a359f9e6c730cc5b3c71773a4d0d2036e6645ccf/docs/academy-aca01-r13-skills.md"
+      },
+      "reuse": "Recuperar checkpoint R13 e protocolo, revalidar em nova família e representação; preservar falhas e critérios. Sem promoção automática ou treinamento de pesos."
     }
   ]
 }
