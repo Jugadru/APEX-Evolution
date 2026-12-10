@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 665 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 678 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -840,3 +840,7 @@ Original synthetic intake and socket studies. Section nesting and axial clearanc
 | VISION-UQ-MULTICHANNEL-0293 | Selective scene conformal with independent channels | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md) |
 | VISION-BRDF39-LOSS-0293 | Train-only robust loss selection remains failed | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md) |
 | VISION-RATIONAL-CLEARANCE-0293 | Positive-weight rational pair clearance | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md) |
+
+
+## Surface Mastery 1.10
+[Eight scoped cards, evidence and limitations](../../docs/surface-mastery-110-skills.md). Registry 678 records (SCOPED 442; PRELIMINARY 82; INCONCLUSIVE 9; NEGATIVE_CONTROL 135; OPEN 10). Research only, no production promotion.
