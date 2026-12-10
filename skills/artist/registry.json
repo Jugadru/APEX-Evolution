@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun."
   },
   "counts": {
-    "SCOPED": 472,
-    "PRELIMINARY": 83,
+    "SCOPED": 475,
+    "PRELIMINARY": 84,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 143,
+    "NEGATIVE_CONTROL": 144,
     "OPEN": 10
   },
   "records": [
@@ -14104,6 +14104,110 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/80c5244a6ea8061a46cb4284a469d34c0a068750/docs/forge-rev82-robust-multigrid-skills.md"
       },
       "reuse": "Gravar resultados incrementais, reconstruir trajetórias determinísticas e conferir métricas/posições reais antes de continuar; executar regressões exatas com arquivos de referência originais, separar tempo dos resultados e preservar negativos."
+    },
+    {
+      "id": "AM-087",
+      "title": "Exact rational continuous angular and positional graph certificate",
+      "status": "SCOPED",
+      "tags": [
+        "Bernstein",
+        "angular",
+        "certificate",
+        "differential-geometry",
+        "tessellation"
+      ],
+      "evidence": "Exact local derivative Bernstein hulls of piecewise polynomial graph. Unit-normal map differential norm <=1; compare squared gradient difference to exact (.0349 radians)^2 < 2deg. Position by Hessian and barycentric variance plus vertex L1 drift. Re-evaluated actual decoded binary64 triangles with oriented UV/XYZ bijection.",
+      "limits": "Known polynomial graph and paired parameter-to-PL triangulation only, no arbitrary NURBS, unknown surface, analytic spline reconstruction or physical safety.",
+      "reuse": "Certify position and face-normal variation separately; preserve parameter correspondence, positive projected orientation and exact arithmetic. Never infer continuous error from probes alone.",
+      "source": {
+        "pr": 4,
+        "sha": "3a34e960c582e92b788c7b389dba66ba667c48f3",
+        "path": "docs/memory-14-rev10-angular-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3a34e960c582e92b788c7b389dba66ba667c48f3/docs/memory-14-rev10-angular-skills.md"
+      }
+    },
+    {
+      "id": "AM-088",
+      "title": "Anisotropic angular margin after native quantization",
+      "status": "SCOPED",
+      "tags": [
+        "Godot",
+        "compression",
+        "anisotropic",
+        "normal",
+        "certificate"
+      ],
+      "evidence": "Five native representations. Compressed 8192 anisotropic passes 1.708756786deg/.031379514mm, same-count uniform angular uncertified 168 faces (bound 2.241684803deg); 12288 uniform intermediate passes 1.825469558deg/.040312899mm, 16384 fine passes. 33.33% fewer than smallest passing uniform tested. Coarse 3072 angular uncertified 398. Uncompressed anisotropic 1.675484018deg/.022104282mm.",
+      "limits": "Known compact ridge, development-selected tensor stations, not general optimality. Three both modes, two extra default only. An exceeded sufficient bound is unresolved, not proof of real violation.",
+      "reuse": "Compare equal-count and smallest passing tested uniform, audit encoded coordinates and actual face normals, retain unresolved bounds and separate count/area checks.",
+      "source": {
+        "pr": 4,
+        "sha": "3a34e960c582e92b788c7b389dba66ba667c48f3",
+        "path": "docs/memory-14-rev10-angular-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3a34e960c582e92b788c7b389dba66ba667c48f3/docs/memory-14-rev10-angular-skills.md"
+      }
+    },
+    {
+      "id": "AM-089",
+      "title": "Exact third-order continuity in distinct nonlinear graph charts",
+      "status": "SCOPED",
+      "tags": [
+        "G3",
+        "C3",
+        "reparameterization",
+        "curvature",
+        "symbolic"
+      ],
+      "evidence": "Two interfaces among three polynomial spans, distinct monotone separable quadratic chart maps. Ten normalized physical mixed jets through degree 3 equal exactly at each interface; fixed physical axis scaling preserves equality. Cubic controls pass G2 but fail G3, normalized transverse derivative difference -3(u+1)/50.",
+      "limits": "Graph chart and known source only; not arbitrary joined rational surfaces, native seam continuity or independent compressed seam repair.",
+      "reuse": "Use chain-rule physical derivatives, test positive chart derivatives and negative third-order control; audit native seams separately.",
+      "source": {
+        "pr": 4,
+        "sha": "3a34e960c582e92b788c7b389dba66ba667c48f3",
+        "path": "docs/memory-14-rev10-angular-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3a34e960c582e92b788c7b389dba66ba667c48f3/docs/memory-14-rev10-angular-skills.md"
+      }
+    },
+    {
+      "id": "AM-090",
+      "title": "Expanded tensor-space dual-metric fairness counterexample",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "fairness",
+        "curvature",
+        "variational",
+        "optimization"
+      ],
+      "evidence": "Original REV7 reference and metric definitions; 36/81 free compact tensor Bernstein coefficients, fixed/dual objectives and 5 scales, two shifted reserves. 0/20 pass simultaneous 10% gains and .5mm/2deg. Best admissible min reductions 5.42819%/5.14441%, max drift .123731mm, max normal 1.693deg, nonconverged solver.",
+      "limits": "All coefficients of finite tensor spaces, not full infinite-dimensional search; penalty then reserve audit, not globally constrained optimality or infeasibility proof.",
+      "reuse": "Preserve crest and support two-jets, evaluate both updated and frozen energies and geometry gates, retain unsuccessful optimizer and do not promote partial improvement.",
+      "source": {
+        "pr": 4,
+        "sha": "3a34e960c582e92b788c7b389dba66ba667c48f3",
+        "path": "docs/memory-14-rev10-angular-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3a34e960c582e92b788c7b389dba66ba667c48f3/docs/memory-14-rev10-angular-skills.md"
+      }
+    },
+    {
+      "id": "AM-091",
+      "title": "Archival recovery and diagnostic reflection limits",
+      "status": "PRELIMINARY",
+      "tags": [
+        "memory",
+        "provenance",
+        "critique",
+        "zebra",
+        "Class-A"
+      ],
+      "evidence": "REV9 full archive unavailable; REV8 255 checks and 110 historical native representations replayed; ten REV9 main BLEND objects reexported to Godot count/area PASS; missing four variants and 24 checks not rerun. Four real CPU renders same analytic shape, coarse vs anisotropic, show isolated oval ridge and concentrated zebra bands.",
+      "limits": "Partial recovery, local hashes not missing-manifest authentication; same-author visual critique, no industrial calibrated or independent art. No claim of fixing original REV9 spline angular failure.",
+      "reuse": "Block full promotion when bytes/evidence missing; retain negative results and distinguish approximation fidelity from design quality. Recover full checkpoint before asserting historical regression closure.",
+      "source": {
+        "pr": 4,
+        "sha": "3a34e960c582e92b788c7b389dba66ba667c48f3",
+        "path": "docs/memory-14-rev10-angular-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3a34e960c582e92b788c7b389dba66ba667c48f3/docs/memory-14-rev10-angular-skills.md"
+      }
     }
   ]
 }
