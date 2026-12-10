@@ -776,3 +776,14 @@ Controlled numerical integration passed; independent artistic assessment and phy
 
 ## Surface Mastery 1.9
 [Eight scoped cards, reproduction and negatives](../../docs/surface-mastery-19-skills.md). Current catalog 611 records (SCOPED 395; PRELIMINARY 76; INCONCLUSIVE 9; NEGATIVE_CONTROL 121; OPEN 10). No promotion.
+
+
+## ASL REV2-C2A
+[Scoped evidence](../../docs/asl-061c-rev2c2a-variational-fairing.md). Current registry snapshot: 618 records.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| ASL-061CR2C2-SUPPORT | Compact quintic spline corrections with protected interfaces | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/224c74f79242ae41b5cd66a1e91b9f7b799ed9ae/docs/asl-061c-rev2c2a-variational-fairing.md) |
+| ASL-061CR2C2-FAIRING | Five constrained spline families fail dual fairing target | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/224c74f79242ae41b5cd66a1e91b9f7b799ed9ae/docs/asl-061c-rev2c2a-variational-fairing.md) |
+| ASL-061CR2C2-WINDING | Engine winding convention in native face matching | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/224c74f79242ae41b5cd66a1e91b9f7b799ed9ae/docs/asl-061c-rev2c2a-variational-fairing.md) |
+| ASL-061CR2C2-DECODED | Exact static contact audit on actual decoded binary32 meshes | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/224c74f79242ae41b5cd66a1e91b9f7b799ed9ae/docs/asl-061c-rev2c2a-variational-fairing.md) |

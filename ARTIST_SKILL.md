@@ -286,3 +286,7 @@ Read [SM19-01–08](docs/surface-mastery-19-skills.md). Inverse fit actual nativ
 
 ## FORGE REV8 recovery
 Read [FORGE-28–30](docs/forge-rev8-native-normal-skills.md). Evaluated native normals and reversible bounded corrections, minimax ranking not approval; preserve negative anisotropic results, shifted-grid scope and original thresholds. No promotion.
+
+
+## ASL REV2-C2A — constrained variational correction and native identity
+Read [the new fairing and decoded-safety cards](docs/asl-061c-rev2c2a-variational-fairing.md). Preserve protected two-jets using compact support. Require both fixed and updated metric reductions and original fidelity gates; optimizer convergence does not establish fairness. Match native orientation by engine convention and check exact decoded corner identity before exact contact audit. Keep Blender normal and fairing failures, no production promotion.

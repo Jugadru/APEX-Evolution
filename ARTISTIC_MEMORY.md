@@ -449,3 +449,7 @@ Owner explicitly requested native Blender and application of localized deformati
 
 ## FORGE REV8 — native normal optimization (recovered 2026-12-10)
 [FORGE-28–30](docs/forge-rev8-native-normal-skills.md) recovered from backup branch, preserving concurrent registry entries. 117 directed tests, all 34 variants rejected under original gates. Native slope integration, anisotropic negative control and continuous recertification; no promotion or weights.
+
+
+## ASL 0.6.1-C REV2-C2A — variational fairing and decoded safety
+[Four operational cards](docs/asl-061c-rev2c2a-variational-fairing.md). 164 prior +11 new tests, 5 compact spline candidates 0/5 pass dual 10% fairing target, best 8.159977%, C1 geometry retained. 20 fresh default native imports, 540645 exact decoded self-contact candidates on four meshes, zero improper contacts. Initial Godot comparator winding failure corrected using documented clockwise convention; Blender OBJ normal transport still fails. No new optics/feature topology/DSL or independent art, combined/global safety or 0.7 approval. No weights/production changes.
