@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 268 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 276 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -354,3 +354,17 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | CRITIC088-05 | Directional fairing with reflective QA | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1d11644055482b2878bd49d72bd8f4ea40491fc2/docs/critic-088-multiscale-reflection-skills.md) |
 | CRITIC088-06 | Regional G3 reflection false negative | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1d11644055482b2878bd49d72bd8f4ea40491fc2/docs/critic-088-multiscale-reflection-skills.md) |
 | CRITIC088-07 | Integrated artistic qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/1d11644055482b2878bd49d72bd8f4ea40491fc2/docs/critic-088-multiscale-reflection-skills.md) |
+
+
+## CRITIC 0.8.9
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| CRITIC089-01 | Robust background competition | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df/docs/critic-089-intrinsic-feature-network-skills.md) |
+| CRITIC089-02 | Direction-free connected curvature bands | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df/docs/critic-089-intrinsic-feature-network-skills.md) |
+| CRITIC089-03 | Adaptive declared-side barrier | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df/docs/critic-089-intrinsic-feature-network-skills.md) |
+| CRITIC089-04 | Shifted and paired structural competition | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df/docs/critic-089-intrinsic-feature-network-skills.md) |
+| CRITIC089-05 | Registered reflective optimization | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df/docs/critic-089-intrinsic-feature-network-skills.md) |
+| CRITIC089-06 | Reflection gate impossibility witness | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df/docs/critic-089-intrinsic-feature-network-skills.md) |
+| CRITIC089-07 | Registered spectral review indicator | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df/docs/critic-089-intrinsic-feature-network-skills.md) |
+| CRITIC089-08 | Integrated independent artistic qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df/docs/critic-089-intrinsic-feature-network-skills.md) |

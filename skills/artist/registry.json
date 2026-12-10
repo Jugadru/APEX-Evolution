@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 174,
-    "PRELIMINARY": 40,
+    "SCOPED": 179,
+    "PRELIMINARY": 41,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 32,
-    "OPEN": 15
+    "NEGATIVE_CONTROL": 33,
+    "OPEN": 16
   },
   "records": [
     {
@@ -5108,6 +5108,158 @@
         "sha": "1d11644055482b2878bd49d72bd8f4ea40491fc2",
         "path": "docs/critic-088-multiscale-reflection-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/1d11644055482b2878bd49d72bd8f4ea40491fc2/docs/critic-088-multiscale-reflection-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC089-01",
+      "title": "Robust background competition",
+      "status": "SCOPED",
+      "tags": [
+        "character",
+        "background",
+        "scale"
+      ],
+      "evidence": "Original 9/15, Huber10/15; trimmed supplementary18/21; sloped weak valley recovered.",
+      "limits": "Known chart and direction, post-primary revision; broad ridge erased, branch and interruption fail.",
+      "reuse": "Compare background families without truth-based selection; preserve broad feature negative.",
+      "source": {
+        "pr": null,
+        "sha": "0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df",
+        "path": "docs/critic-089-intrinsic-feature-network-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df/docs/critic-089-intrinsic-feature-network-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC089-02",
+      "title": "Direction-free connected curvature bands",
+      "status": "PRELIMINARY",
+      "tags": [
+        "mesh",
+        "curvature",
+        "graph"
+      ],
+      "evidence": "4/12 accuracy, close layers isolated; 39 boundary ties resolved, 12/12 rotated masks equal.",
+      "limits": "Clipped cotangent mean curvature proxy, not intrinsic principal curvature; weak valley and branch fail.",
+      "reuse": "Separate accuracy, mask equivariance and connected topology; retain abstentions/negatives.",
+      "source": {
+        "pr": null,
+        "sha": "0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df",
+        "path": "docs/critic-089-intrinsic-feature-network-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df/docs/critic-089-intrinsic-feature-network-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC089-03",
+      "title": "Adaptive declared-side barrier",
+      "status": "SCOPED",
+      "tags": [
+        "barrier",
+        "graph",
+        "neighborhood"
+      ],
+      "evidence": "9/9 zero opposite faces vs fixed leaks7/9.",
+      "limits": "Known side and same graph, may retain only11 faces; no continuous geodesic.",
+      "reuse": "Bound radius by first opposite-side distance, independently check enough support.",
+      "source": {
+        "pr": null,
+        "sha": "0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df",
+        "path": "docs/critic-089-intrinsic-feature-network-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df/docs/critic-089-intrinsic-feature-network-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC089-04",
+      "title": "Shifted and paired structural competition",
+      "status": "SCOPED",
+      "tags": [
+        "reconstruction",
+        "selection",
+        "character"
+      ],
+      "evidence": "4/7 complete gates, shifted case recovered; double reflection7.00789deg FAIL.",
+      "limits": "Declared chart, mask and Gaussian bank; hidden and off-bank fail.",
+      "reuse": "Keep 2mm/5deg/5deg reflection; validate using exterior only and retain negatives.",
+      "source": {
+        "pr": null,
+        "sha": "0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df",
+        "path": "docs/critic-089-intrinsic-feature-network-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df/docs/critic-089-intrinsic-feature-network-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC089-05",
+      "title": "Registered reflective optimization",
+      "status": "SCOPED",
+      "tags": [
+        "reflection",
+        "optimization",
+        "repair"
+      ],
+      "evidence": "Nonlinear and gradient integration 3/3 each; ridge26.4691deg to .0040044/.0471615deg.",
+      "limits": "Privileged exact target normals, same reference for QA; scalar graph, no arbitrary safety or blind correction.",
+      "reuse": "Compare linear baseline, bound updates, preserve protected points, validate independent targets when available.",
+      "source": {
+        "pr": null,
+        "sha": "0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df",
+        "path": "docs/critic-089-intrinsic-feature-network-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df/docs/critic-089-intrinsic-feature-network-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC089-06",
+      "title": "Reflection gate impossibility witness",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "G3",
+        "reflection",
+        "negative"
+      ],
+      "evidence": "Second fender max normal2.477009deg implies reflection <=4.954018deg; old 5deg cannot detect. Low coverage.",
+      "limits": "Specific registered injection, not general optical proof.",
+      "reuse": "Preserve threshold and combine independent geometric evidence without claiming old gate passes.",
+      "source": {
+        "pr": null,
+        "sha": "0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df",
+        "path": "docs/critic-089-intrinsic-feature-network-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df/docs/critic-089-intrinsic-feature-network-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC089-07",
+      "title": "Registered spectral review indicator",
+      "status": "SCOPED",
+      "tags": [
+        "G3",
+        "spectral",
+        "diagnostic"
+      ],
+      "evidence": "4/4 injected ripple flags, 0/6 smooth controls, 2/2 identical authorized oscillations also flagged.",
+      "limits": "Known axis and envelope, new amplitude measure, no semantic or physical proof.",
+      "reuse": "Use as review evidence only; do not equate periodic shape with unauthorized defect.",
+      "source": {
+        "pr": null,
+        "sha": "0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df",
+        "path": "docs/critic-089-intrinsic-feature-network-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df/docs/critic-089-intrinsic-feature-network-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC089-08",
+      "title": "Integrated independent artistic qualification",
+      "status": "OPEN",
+      "tags": [
+        "human",
+        "native",
+        "production"
+      ],
+      "evidence": "250 tests, 7/7 imports each, 12/12 coupon readbacks.",
+      "limits": "No new optics, human/industrial or arbitrary safety, no general character recognition.",
+      "reuse": "Preserve DV26/DV29, optical and 0.9 gates.",
+      "source": {
+        "pr": null,
+        "sha": "0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df",
+        "path": "docs/critic-089-intrinsic-feature-network-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df/docs/critic-089-intrinsic-feature-network-skills.md"
       }
     }
   ]
