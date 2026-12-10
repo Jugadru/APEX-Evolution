@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 686 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 697 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -859,3 +859,7 @@ Original synthetic intake and socket studies. Section nesting and axial clearanc
 | DV60-R01-NATIVE-UV | Per-mesh exported UV2 and native tangent audit | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5d3248c6be733ff75175ff93b52a7f86656e072f/docs/prometheus-dv56-60-repair-r01.md) |
 
 Scoped static geometry, nominal mounting, adaptive station allocation, duct LOD and per-mesh native UV evidence. Preserve the failed 12-interval prototype LOD. Production, physical reference, CFD, arbitrary dynamic collision, full PBR bake and independent art remain open.
+
+
+## GE03K / GE03L recovery
+[GE-OPS-57–62](../../docs/ge03k-precision-artistic-identity.md) recovered verbatim; [GE03L-PROBE-01–05](../../docs/ge03l-scoped-artistic-fidelity-probe.md) are separate scoped synthetic experiments. Preserve original BMW and singular gates. 0.3K archive unavailable; historical regressions not rerun. No production or automatic merge.
