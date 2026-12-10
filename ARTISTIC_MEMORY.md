@@ -499,3 +499,7 @@ Owner explicitly authorized Blender. Recovered memory ee0b8e3e225686ac59725caa1d
 
 ## Prometheus DV56–60 repair R01 — 2026-12-10
 [Evidence and reproduction](docs/prometheus-dv56-60-repair-r01.md). 145/145 historical artifact checks, 13/13 new, 28 main + 2 coupon native imports per engine. 26 individual static meshes certified, 6 mm skin separation, nominal flanges/fasteners/gasket, optimized equal-budget rings, fixed-interface duct LOD and sampled helical coupon. 28/28 main per-mesh UV2/PBR-factor audits. Retain failed 12-interval prototype LOD. No full production, physical metrology, CFD, independent art or arbitrary dynamic collision closure. DV61–65 not executed. No merge.
+
+
+## GE03L — scoped probe
+[Original GE03K cards](docs/ge03k-precision-artistic-identity.md); [new evidence](docs/ge03l-scoped-artistic-fidelity-probe.md). Historical archive missing; no BMW or singular rerun. 36 coefficient contest: position 3/3, P95 3/3, max 2/3, negative preserved. Three-level THB rank169, native nine meshes exact after reopen, two reflection MatCaps. Exact compact flat-graph bound; OCCT tangent point missed by curve count. Evolutionary prototypes isolated. GE04 and production blocked.
