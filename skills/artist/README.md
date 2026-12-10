@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 247 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 255 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -315,3 +315,17 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | CRITIC085-06 | Registered local-frame residual transport | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9fc913710ad05841b291f0b9b47ee693f78c20e4/docs/critic-085-structural-discovery-skills.md) |
 | CRITIC085-07 | Native readback and configuration control | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9fc913710ad05841b291f0b9b47ee693f78c20e4/docs/critic-085-structural-discovery-skills.md) |
 | CRITIC085-08 | Integrated reconstruction qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/9fc913710ad05841b291f0b9b47ee693f78c20e4/docs/critic-085-structural-discovery-skills.md) |
+
+
+## CRITIC 0.8.6
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| CRITIC086-01 | Registered strip second-difference ARAP | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d6e120ef8b74c4945260272973f8f8f3b1c9434e/docs/critic-086-adaptive-sculpture-skills.md) |
+| CRITIC086-02 | Acquisition rank and full-rank baseline | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d6e120ef8b74c4945260272973f8f8f3b1c9434e/docs/critic-086-adaptive-sculpture-skills.md) |
+| CRITIC086-03 | Mixed simulated measurement channels | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d6e120ef8b74c4945260272973f8f8f3b1c9434e/docs/critic-086-adaptive-sculpture-skills.md) |
+| CRITIC086-04 | Estimated local frames and noise | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d6e120ef8b74c4945260272973f8f8f3b1c9434e/docs/critic-086-adaptive-sculpture-skills.md) |
+| CRITIC086-05 | Feature-aware local frames and fairing | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d6e120ef8b74c4945260272973f8f8f3b1c9434e/docs/critic-086-adaptive-sculpture-skills.md) |
+| CRITIC086-06 | Full rank does not establish shape | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d6e120ef8b74c4945260272973f8f8f3b1c9434e/docs/critic-086-adaptive-sculpture-skills.md) |
+| CRITIC086-07 | Native readback and visual limitations | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d6e120ef8b74c4945260272973f8f8f3b1c9434e/docs/critic-086-adaptive-sculpture-skills.md) |
+| CRITIC086-08 | Integrated and independent qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d6e120ef8b74c4945260272973f8f8f3b1c9434e/docs/critic-086-adaptive-sculpture-skills.md) |

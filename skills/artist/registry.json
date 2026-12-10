@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 159,
+    "SCOPED": 165,
     "PRELIMINARY": 40,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 29,
-    "OPEN": 12
+    "NEGATIVE_CONTROL": 30,
+    "OPEN": 13
   },
   "records": [
     {
@@ -4709,6 +4709,158 @@
         "sha": "9fc913710ad05841b291f0b9b47ee693f78c20e4",
         "path": "docs/critic-085-structural-discovery-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/9fc913710ad05841b291f0b9b47ee693f78c20e4/docs/critic-085-structural-discovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC086-01",
+      "title": "Registered strip second-difference ARAP",
+      "status": "SCOPED",
+      "tags": [
+        "arap",
+        "sculpt",
+        "curvature"
+      ],
+      "evidence": "4/7 scoped QA; historical two bends and twist recovered under 27 anchors and fitted strip prior.",
+      "limits": "Directional second differences, known chart, no physical curvature tensor or arbitrary CCD.",
+      "reuse": "Compare direct fit and same-anchor ARAP; preserve 2mm/5deg and separate regularity.",
+      "source": {
+        "pr": null,
+        "sha": "d6e120ef8b74c4945260272973f8f8f3b1c9434e",
+        "path": "docs/critic-086-adaptive-sculpture-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d6e120ef8b74c4945260272973f8f8f3b1c9434e/docs/critic-086-adaptive-sculpture-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC086-02",
+      "title": "Acquisition rank and full-rank baseline",
+      "status": "SCOPED",
+      "tags": [
+        "acquisition",
+        "rank",
+        "anchors"
+      ],
+      "evidence": "Initial fixed rank10, leverage rank12. Full-rank fixed and leverage direct/hybrid both 4/7 clean/noisy; rank12 after 8 extra positions.",
+      "limits": "Design-only leverage; minimum rank count not minimum geometric intervention.",
+      "reuse": "Check rank and condition; compare competent equal-budget fixed baseline, no advantage claim.",
+      "source": {
+        "pr": null,
+        "sha": "d6e120ef8b74c4945260272973f8f8f3b1c9434e",
+        "path": "docs/critic-086-adaptive-sculpture-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d6e120ef8b74c4945260272973f8f8f3b1c9434e/docs/critic-086-adaptive-sculpture-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC086-03",
+      "title": "Mixed simulated measurement channels",
+      "status": "SCOPED",
+      "tags": [
+        "acquisition",
+        "derivatives",
+        "design"
+      ],
+      "evidence": "Fixed and greedy designs rank11; joint 2048-triple design rank12, 3/4 complete gates.",
+      "limits": "Exact privileged derivatives; no real sensor or equal physical cost.",
+      "reuse": "Select design before truth; count position/tangent/second derivative channels separately.",
+      "source": {
+        "pr": null,
+        "sha": "d6e120ef8b74c4945260272973f8f8f3b1c9434e",
+        "path": "docs/critic-086-adaptive-sculpture-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d6e120ef8b74c4945260272973f8f8f3b1c9434e/docs/critic-086-adaptive-sculpture-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC086-04",
+      "title": "Estimated local frames and noise",
+      "status": "SCOPED",
+      "tags": [
+        "frames",
+        "detail",
+        "noise"
+      ],
+      "evidence": "Noiseless 9/9 vs world 0/9; noisy differences 0/12 vs local quadratic 11/12.",
+      "limits": "Known chart, one smooth bend, one .1053mm failure.",
+      "reuse": "Use physically scaled local regression and validate noise and boundaries, not only clean samples.",
+      "source": {
+        "pr": null,
+        "sha": "d6e120ef8b74c4945260272973f8f8f3b1c9434e",
+        "path": "docs/critic-086-adaptive-sculpture-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d6e120ef8b74c4945260272973f8f8f3b1c9434e/docs/critic-086-adaptive-sculpture-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC086-05",
+      "title": "Feature-aware local frames and fairing",
+      "status": "SCOPED",
+      "tags": [
+        "crease",
+        "fairing",
+        "frames"
+      ],
+      "evidence": "Known side .712494mm to numerical zero off ridge; piecewise quadratic 2/3 vs harmonic 1/3/global quadratic 0/3.",
+      "limits": "Known masks and sides, 17 ambiguous ridge sites excluded, hidden feature fails.",
+      "reuse": "Preserve semantic boundaries and sample IDs; do not average across known crease.",
+      "source": {
+        "pr": null,
+        "sha": "d6e120ef8b74c4945260272973f8f8f3b1c9434e",
+        "path": "docs/critic-086-adaptive-sculpture-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d6e120ef8b74c4945260272973f8f8f3b1c9434e/docs/critic-086-adaptive-sculpture-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC086-06",
+      "title": "Full rank does not establish shape",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "hidden",
+        "uncertainty",
+        "negative"
+      ],
+      "evidence": "8mm hidden bump identical 27-site data, minimax >=4mm; transverse bulge fails.",
+      "limits": "Constructed off-family example, not general error magnitude.",
+      "reuse": "Acquire new independent observations or abstain; rank and energy do not establish fidelity.",
+      "source": {
+        "pr": null,
+        "sha": "d6e120ef8b74c4945260272973f8f8f3b1c9434e",
+        "path": "docs/critic-086-adaptive-sculpture-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d6e120ef8b74c4945260272973f8f8f3b1c9434e/docs/critic-086-adaptive-sculpture-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC086-07",
+      "title": "Native readback and visual limitations",
+      "status": "SCOPED",
+      "tags": [
+        "blender",
+        "godot",
+        "qa"
+      ],
+      "evidence": "12/12 imports each, 22/22 triangle readbacks, G3 unchanged.",
+      "limits": "No native optics/motion; low-contrast faceted render not art ranking.",
+      "reuse": "Check actual decoded geometry and retain visual criticism.",
+      "source": {
+        "pr": null,
+        "sha": "d6e120ef8b74c4945260272973f8f8f3b1c9434e",
+        "path": "docs/critic-086-adaptive-sculpture-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d6e120ef8b74c4945260272973f8f8f3b1c9434e/docs/critic-086-adaptive-sculpture-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC086-08",
+      "title": "Integrated and independent qualification",
+      "status": "OPEN",
+      "tags": [
+        "human",
+        "optics",
+        "production"
+      ],
+      "evidence": "208 software tests, no independent ratings or physical sensor.",
+      "limits": "Global safety, G3 coverage, optics, DV26/DV29 and 0.9 blocked.",
+      "reuse": "Keep all prior gates; no promotion by solver convergence.",
+      "source": {
+        "pr": null,
+        "sha": "d6e120ef8b74c4945260272973f8f8f3b1c9434e",
+        "path": "docs/critic-086-adaptive-sculpture-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d6e120ef8b74c4945260272973f8f8f3b1c9434e/docs/critic-086-adaptive-sculpture-skills.md"
       }
     }
   ]

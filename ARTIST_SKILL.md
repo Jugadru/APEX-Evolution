@@ -114,3 +114,7 @@ Recover [CRITIC084-01–07](docs/critic-084-volumetric-reconstruction-skills.md)
 
 ## CRITIC 0.8.5 — acquisition and constrained reconstruction
 Recover [CRITIC085-01–08](docs/critic-085-structural-discovery-skills.md). Separate observations, supplied family assumptions and held truth. Acquire by disagreement, count the budget, never treat committee agreement as complete uncertainty. Compare ARAP with same-anchor baseline and independently check target geometry, angular limits, regularity and safety. Preserve hidden-feature and shifted-character counterexamples; local-frame transport requires registered proper frames. No promotion by solver convergence, native import or self-evaluation. DV26/DV29, optics and production remain open.
+
+
+## CRITIC 0.8.6 — adaptive sculptural discipline
+Recover [CRITIC086-01–08](docs/critic-086-adaptive-sculpture-skills.md). Separate sampling design, rank, observed geometry, directional second differences and physical curvature. Compare competent full-rank fixed plans and direct fitting at equal observations; do not infer superiority from weak baselines. Use local chart regression with known side partitions, preserve ambiguous crease sites and noisy failures. Check independent reference, regularity, plane and global safety separately. Full rank does not establish hidden shape; no automatic repair or artistic/production promotion. Preserve DV26/DV29 and optical gates.
