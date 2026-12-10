@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "fb5ba14bc61245deb8e098a5e3d31202e3ae3fe2",
+  "snapshot": "26716bca8835acde32712be46a8bdfee4c271001",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence."
   },
   "counts": {
-    "SCOPED": 356,
+    "SCOPED": 359,
     "PRELIMINARY": 74,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 100,
+    "NEGATIVE_CONTROL": 102,
     "OPEN": 9
   },
   "records": [
@@ -10749,6 +10749,106 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/fb5ba14bc61245deb8e098a5e3d31202e3ae3fe2/docs/forge-rev7-differential-certificates.md"
       },
       "reuse": "Isolar cena, configurar escopo explícito do exportador, validar todos os meshes e contagens após reimportação. Falha do manifesto de entrada deve encerrar o teste explicitamente."
+    },
+    {
+      "id": "END-OPS-40",
+      "title": "Spatial UV2 triangle identity lookup counterexample",
+      "tags": [
+        "uv2",
+        "shader",
+        "provenance",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Per-surface UV2 BVH on original indexed LOD1/2, 293838 visible pixels over eight views. 300 wrong IDs including 47 unresolved and 253 wrong resolved. Padding only AABBs did not change counts.",
+      "limits": "Compared to explicit expanded face-ID diagnostic; no guarantee that interpolated UV uniquely identifies the rasterized triangle at boundaries. Not a PBR render.",
+      "source": {
+        "pr": 4,
+        "sha": "26716bca8835acde32712be46a8bdfee4c271001",
+        "path": "docs/endurance-g32-rev11-semantic-seam-identity.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/26716bca8835acde32712be46a8bdfee4c271001/docs/endurance-g32-rev11-semantic-seam-identity.md"
+      },
+      "reuse": "Preserve actual raster face provenance; distinguish exact chart inclusion from finite precision fragment identity."
+    },
+    {
+      "id": "END-OPS-41",
+      "title": "Maximum matching of provoking vertices and corner-order counterexample",
+      "tags": [
+        "mesh",
+        "indexing",
+        "shader",
+        "matching"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Maximum bipartite face/vertex matching and cyclic corner rotation: 1699/472 duplicate vertices, 36219/33472 total. Last-vertex flat interpolation native OpenGL llvmpipe; first-vertex negative fails. 0 differences vs expanded same-order reference, but six differences vs original raster face IDs across 293838 pixels.",
+      "limits": "Continuous triangle and winding equality does not imply pixel-identical rasterization. Software renderer only, no independent artwork or GPU timing.",
+      "source": {
+        "pr": 4,
+        "sha": "26716bca8835acde32712be46a8bdfee4c271001",
+        "path": "docs/endurance-g32-rev11-semantic-seam-identity.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/26716bca8835acde32712be46a8bdfee4c271001/docs/endurance-g32-rev11-semantic-seam-identity.md"
+      },
+      "reuse": "Use matching as efficiency bound, not promotion; keep original corner order if exact raster identity is required."
+    },
+    {
+      "id": "END-OPS-42",
+      "title": "Explicit fixed-order compact face provenance",
+      "tags": [
+        "lod",
+        "provenance",
+        "shader",
+        "mesh"
+      ],
+      "status": "SCOPED",
+      "evidence": "Keep original last corner and duplicate only repeated provoking vertex. 5847/4540 duplicates; 40367/37540 vertices vs full expansion 92160/83904 (56.199%/55.258% fewer). Scalar CUSTOM1 4 bytes per vertex. 293838/293838 native visible pixels match original expanded diagnostic, all masks equal. 152 meshes/166 surfaces per LOD.",
+      "limits": "Low-face raster identity only, eight exposed views, compatibility OpenGL llvmpipe. Not automatic high-face semantic correspondence, PBR, portability or physical GPU performance.",
+      "source": {
+        "pr": 4,
+        "sha": "26716bca8835acde32712be46a8bdfee4c271001",
+        "path": "docs/endurance-g32-rev11-semantic-seam-identity.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/26716bca8835acde32712be46a8bdfee4c271001/docs/endurance-g32-rev11-semantic-seam-identity.md"
+      },
+      "reuse": "Verify last-vertex convention in target renderer, keep corner sequence, compare explicit reference and count duplicate/storage costs."
+    },
+    {
+      "id": "END-OPS-43",
+      "title": "Preserving packed native normals and tangents during mesh augmentation",
+      "tags": [
+        "godot",
+        "tangents",
+        "precision",
+        "serialization"
+      ],
+      "status": "SCOPED",
+      "evidence": "Initial ArrayMesh rebuild changed 77 normal and 82 tangent surface arrays per LOD (max vector normal delta .000129503, tangent component .000137411). Restore packed 8-byte native normal/tangent records with checked offsets/strides including duplicates. Zero attribute mismatches, two saved and reopened scenes exact arrays and vertex/attribute/index data. 176064 corners and exact UV triangle order, all four pivots per LOD.",
+      "limits": "Scoped to audited uncompressed native layout, not arbitrary compressed data or future renderer version; raw manipulation requires validation. No AO/PBR changes.",
+      "source": {
+        "pr": 4,
+        "sha": "26716bca8835acde32712be46a8bdfee4c271001",
+        "path": "docs/endurance-g32-rev11-semantic-seam-identity.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/26716bca8835acde32712be46a8bdfee4c271001/docs/endurance-g32-rev11-semantic-seam-identity.md"
+      },
+      "reuse": "Audit stored layout and readback, preserve original bytes when adding metadata; never accept silent recoding as identical."
+    },
+    {
+      "id": "END-OPS-44",
+      "title": "Floating proposal with exact rational triangle AABB certification",
+      "tags": [
+        "projection",
+        "bvh",
+        "exact-predicates",
+        "hybrid"
+      ],
+      "status": "SCOPED",
+      "evidence": "27044 archived adversarial queries, C++ double proposal then exact dyadic incumbent and strict node/per-triangle AABB pruning; every exact minimum set and rational distance agrees with REV10, canonical normal max delta 0. Exact triangle evaluations 634466 to 115757 (-81.7552%); 1461148 exact box tests, 28 proposals not minima. 8/8 old unit tests rerun.",
+      "limits": "All queries still required other exact triangle evaluations; not a singleton fast path, not a GPU implementation or wall-clock speedup. Historical angular 743/712 failures remain. No semantic target replacement.",
+      "source": {
+        "pr": 4,
+        "sha": "26716bca8835acde32712be46a8bdfee4c271001",
+        "path": "docs/endurance-g32-rev11-semantic-seam-identity.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/26716bca8835acde32712be46a8bdfee4c271001/docs/endurance-g32-rev11-semantic-seam-identity.md"
+      },
+      "reuse": "Use approximate candidates solely as upper-bound seeds; verify exact bounds and retain all ties. Compare historical and mathematical targets separately."
     }
   ]
 }

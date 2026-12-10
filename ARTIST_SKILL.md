@@ -260,3 +260,7 @@ Read [SM18-01–08](docs/surface-mastery-18-skills.md). Reconstruct designated p
 
 ## FORGE REV7 — differential optimization and continuous error
 Consult [FORGE-24–27](docs/forge-rev7-differential-certificates.md). Protect original shape keys and boundary/landmarks. Local geometric/averaged-normal objectives do not guarantee actual global native metrics. Certify valid same-chart PL maps by exact overlays; derive justified Lipschitz-Jacobian bounds and rational interval vertex discrepancies for known analytic recipes. Never infer G2 or physical safety from positional bounds. Export active scene explicitly and verify native readback. Preserve all rejected candidates and historical gates; no automatic promotion or weights.
+
+
+## Endurance REV11 — END-OPS-40–44
+Recover [REV11 evidence](docs/endurance-g32-rev11-semantic-seam-identity.md) before spatial LOD transfer. A face ID must follow actual rasterized corner provenance. Do not infer it solely from interpolated UV, nor assume cyclic corner rotation preserves every pixel. Verify provoking vertex convention, preserve original corner order and native packed attributes; test serialized readback. Float proposal may seed exact nearest certification, but retain ties and strict exact bounds. Historical angular and semantic ground-truth gates remain open; no production or weight training.

@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 544 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 553 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -705,3 +705,14 @@ Recover [AM-067–072](../../docs/memory-14-rev7-feature-aligned-skills.md) for 
 | SM18-06 | Free cage basis mismatch | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3d2e398ccea2b0c8b7044fb8f602a44e743a8d4b/docs/surface-mastery-18-skills.md) |
 | SM18-07 | Projected full-space dual fairing negative | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3d2e398ccea2b0c8b7044fb8f602a44e743a8d4b/docs/surface-mastery-18-skills.md) |
 | SM18-08 | Regional reconstruction reflection counterexample | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3d2e398ccea2b0c8b7044fb8f602a44e743a8d4b/docs/surface-mastery-18-skills.md) |
+
+
+## Endurance REV11 — semantic seam identity
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| END-OPS-40 | Spatial UV2 triangle identity lookup counterexample | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/26716bca8835acde32712be46a8bdfee4c271001/docs/endurance-g32-rev11-semantic-seam-identity.md) |
+| END-OPS-41 | Maximum matching of provoking vertices and corner-order counterexample | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/26716bca8835acde32712be46a8bdfee4c271001/docs/endurance-g32-rev11-semantic-seam-identity.md) |
+| END-OPS-42 | Explicit fixed-order compact face provenance | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/26716bca8835acde32712be46a8bdfee4c271001/docs/endurance-g32-rev11-semantic-seam-identity.md) |
+| END-OPS-43 | Preserving packed native normals and tangents during mesh augmentation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/26716bca8835acde32712be46a8bdfee4c271001/docs/endurance-g32-rev11-semantic-seam-identity.md) |
+| END-OPS-44 | Floating proposal with exact rational triangle AABB certification | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/26716bca8835acde32712be46a8bdfee4c271001/docs/endurance-g32-rev11-semantic-seam-identity.md) |
