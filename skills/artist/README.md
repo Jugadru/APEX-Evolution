@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 678 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 686 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -844,3 +844,18 @@ Original synthetic intake and socket studies. Section nesting and axial clearanc
 
 ## Surface Mastery 1.10
 [Eight scoped cards, evidence and limitations](../../docs/surface-mastery-110-skills.md). Registry 678 records (SCOPED 442; PRELIMINARY 82; INCONCLUSIVE 9; NEGATIVE_CONTROL 135; OPEN 10). Research only, no production promotion.
+
+## Prometheus DV56–60 repair R01
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| DV58-R01-SKIN-SEPARATION | Conservative all-pair discrete skin separation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5d3248c6be733ff75175ff93b52a7f86656e072f/docs/prometheus-dv56-60-repair-r01.md) |
+| DV58-R01-STATIC-ADJ | Static adjacent and nonincident face separation with rounding bounds | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5d3248c6be733ff75175ff93b52a7f86656e072f/docs/prometheus-dv56-60-repair-r01.md) |
+| DV56-R01-FLANGE | Integral perforated flanges and nominal mounting contracts | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5d3248c6be733ff75175ff93b52a7f86656e072f/docs/prometheus-dv56-60-repair-r01.md) |
+| DV59-R01-DP-RINGS | Equal-budget dynamic programming axial station allocation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5d3248c6be733ff75175ff93b52a7f86656e072f/docs/prometheus-dv56-60-repair-r01.md) |
+| DV59-R01-LOD-INTERFACE | Duct LOD with fixed interface geometry and skin clearance | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5d3248c6be733ff75175ff93b52a7f86656e072f/docs/prometheus-dv56-60-repair-r01.md) |
+| DV59-R01-LOD-NEG | Accurate LOD can lose clearance certificate | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5d3248c6be733ff75175ff93b52a7f86656e072f/docs/prometheus-dv56-60-repair-r01.md) |
+| DV60-R01-HELIX | Nominal helical mating coupon with sampled screw poses | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5d3248c6be733ff75175ff93b52a7f86656e072f/docs/prometheus-dv56-60-repair-r01.md) |
+| DV60-R01-NATIVE-UV | Per-mesh exported UV2 and native tangent audit | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/5d3248c6be733ff75175ff93b52a7f86656e072f/docs/prometheus-dv56-60-repair-r01.md) |
+
+Scoped static geometry, nominal mounting, adaptive station allocation, duct LOD and per-mesh native UV evidence. Preserve the failed 12-interval prototype LOD. Production, physical reference, CFD, arbitrary dynamic collision, full PBR bake and independent art remain open.
