@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits."
   },
   "counts": {
-    "SCOPED": 404,
+    "SCOPED": 410,
     "PRELIMINARY": 77,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 125,
+    "NEGATIVE_CONTROL": 126,
     "OPEN": 10
   },
   "records": [
@@ -12284,6 +12284,139 @@
         "path": "docs/memory-14-rev9-curvature-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/b6867674a4d51ccb8cff7c28139c28e93000ab8f/docs/memory-14-rev9-curvature-skills.md"
       }
+    },
+    {
+      "id": "DV56-INTAKE-HIERARCHY",
+      "title": "Hierarchical editable intake assemblies",
+      "tags": [
+        "anatomy",
+        "duct",
+        "hierarchy"
+      ],
+      "status": "SCOPED",
+      "evidence": "Two synthetic concepts, four closed quad meshes; two parented meshes retained per assembly GLB in Blender, 4 mm axial separation.",
+      "limits": "No physical attachment, seals, real installation, CFD or global collision certificate.",
+      "source": {
+        "pr": 4,
+        "sha": "23d593547e91552569a430206cc7ab185a23e61d",
+        "path": "docs/prometheus-dv56-60.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/23d593547e91552569a430206cc7ab185a23e61d/docs/prometheus-dv56-60.md"
+      },
+      "reuse": "Review frozen protocol, evidence and limits; verify fresh compatible cases, preserve prior gates and failures. No production promotion."
+    },
+    {
+      "id": "DV57-QUINTIC-VOLUME",
+      "title": "Quintic easing of curved section volumes",
+      "tags": [
+        "surface",
+        "volume",
+        "splines"
+      ],
+      "status": "SCOPED",
+      "evidence": "Two original variable-width twisted intake shells; scalar first/second endpoint derivatives zero, sampled range [0,1].",
+      "limits": "Scalar profile continuity not whole-surface G2/Class-A; related synthetic families.",
+      "source": {
+        "pr": 4,
+        "sha": "23d593547e91552569a430206cc7ab185a23e61d",
+        "path": "docs/prometheus-dv56-60.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/23d593547e91552569a430206cc7ab185a23e61d/docs/prometheus-dv56-60.md"
+      },
+      "reuse": "Review frozen protocol, evidence and limits; verify fresh compatible cases, preserve prior gates and failures. No production promotion."
+    },
+    {
+      "id": "DV58-RING-SHELL",
+      "title": "Shared-ring rounded hollow shell and section nesting",
+      "tags": [
+        "shell",
+        "duct",
+        "thickness"
+      ],
+      "status": "SCOPED",
+      "evidence": "Four closed oriented single-component Euler-zero meshes; 402/402 sampled nested sections, minimum section boundary distance 7.982624 mm; axial gap control rejected.",
+      "limits": "Sampled cross sections, not global 3D thickness/self-intersection certificate; no attachment proof.",
+      "source": {
+        "pr": 4,
+        "sha": "23d593547e91552569a430206cc7ab185a23e61d",
+        "path": "docs/prometheus-dv56-60.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/23d593547e91552569a430206cc7ab185a23e61d/docs/prometheus-dv56-60.md"
+      },
+      "reuse": "Review frozen protocol, evidence and limits; verify fresh compatible cases, preserve prior gates and failures. No production promotion."
+    },
+    {
+      "id": "DV59-FEATURE-RINGS",
+      "title": "Equal-budget section ring concentration",
+      "tags": [
+        "retopology",
+        "sampling",
+        "features"
+      ],
+      "status": "SCOPED",
+      "evidence": "24 axial intervals and 96 angular samples; parameter-paired triangle RMS .300585 to .193363 mm and .309666 to .198878 mm; feature max <=1.067590 mm.",
+      "limits": "Fixed allocation, sampled paired error on two related shapes, standalone triangulation only; not symmetric Hausdorff or arbitrary adaptation.",
+      "source": {
+        "pr": 4,
+        "sha": "23d593547e91552569a430206cc7ab185a23e61d",
+        "path": "docs/prometheus-dv56-60.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/23d593547e91552569a430206cc7ab185a23e61d/docs/prometheus-dv56-60.md"
+      },
+      "reuse": "Review frozen protocol, evidence and limits; verify fresh compatible cases, preserve prior gates and failures. No production promotion."
+    },
+    {
+      "id": "DV59-DIAGONAL-NEG",
+      "title": "Winding reversal invalidates assumed triangulation diagonal",
+      "tags": [
+        "topology",
+        "audit",
+        "counterexample"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Initial outer-skin interpolation audit assumed wrong diagonal after reversal; retained original and corrected against actual standalone face order.",
+      "limits": "Audit correction not a geometry regression; rederive correspondence for each export triangulation.",
+      "source": {
+        "pr": 4,
+        "sha": "23d593547e91552569a430206cc7ab185a23e61d",
+        "path": "docs/prometheus-dv56-60.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/23d593547e91552569a430206cc7ab185a23e61d/docs/prometheus-dv56-60.md"
+      },
+      "reuse": "Review frozen protocol, evidence and limits; verify fresh compatible cases, preserve prior gates and failures. No production promotion."
+    },
+    {
+      "id": "DV60-SOCKET-FIT",
+      "title": "Noisy radial observations to blind hex socket geometry",
+      "tags": [
+        "detail",
+        "reconstruction",
+        "cad"
+      ],
+      "status": "SCOPED",
+      "evidence": "24 noisy synthetic radial observations per head; fit radius/phase; 1000 reserved angles; circle RMS .393438/.531764 mm to hex .003320/.002048 mm; nominal depth 12.5 mm.",
+      "limits": "Hex family, depth and axial profile supplied; no real industrial metrology, strength, threads or fit certification.",
+      "source": {
+        "pr": 4,
+        "sha": "23d593547e91552569a430206cc7ab185a23e61d",
+        "path": "docs/prometheus-dv56-60.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/23d593547e91552569a430206cc7ab185a23e61d/docs/prometheus-dv56-60.md"
+      },
+      "reuse": "Review frozen protocol, evidence and limits; verify fresh compatible cases, preserve prior gates and failures. No production promotion."
+    },
+    {
+      "id": "DV60-FLAT-NORMALS",
+      "title": "Protect planar socket faces from smooth shading",
+      "tags": [
+        "detail",
+        "normals",
+        "critic"
+      ],
+      "status": "SCOPED",
+      "evidence": "Initial native render smoothed hex planes; corrected Blender editable shading with flat planar and recess facets; initial and final render retained.",
+      "limits": "Visual diagnosis only; standalone Trimesh GLBs geometry-only, no native shading equivalence or professional review.",
+      "source": {
+        "pr": 4,
+        "sha": "23d593547e91552569a430206cc7ab185a23e61d",
+        "path": "docs/prometheus-dv56-60.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/23d593547e91552569a430206cc7ab185a23e61d/docs/prometheus-dv56-60.md"
+      },
+      "reuse": "Review frozen protocol, evidence and limits; verify fresh compatible cases, preserve prior gates and failures. No production promotion."
     }
   ]
 }
