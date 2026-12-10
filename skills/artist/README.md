@@ -881,3 +881,7 @@ Scoped static geometry, nominal mounting, adaptive station allocation, duct LOD 
 
 ## MEMORY REV10 — partial angular certification
 Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact graph gradient bounds, quantization-aware anisotropy, nonlinear chart G3, tensor dual fairness negative and missing-archive recovery discipline. Preserve original REV9 failures and require full archive before claiming regression closure. No production or art approval.
+
+
+## Surface Mastery 1.11
+[Nine scoped cards, evidence and limitations](../../docs/surface-mastery-111-skills.md). Registry 731 records (SCOPED 482; PRELIMINARY 84; INCONCLUSIVE 9; NEGATIVE_CONTROL 146; OPEN 10). Research only; no production promotion.
