@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 255 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 261 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -329,3 +329,15 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | CRITIC086-06 | Full rank does not establish shape | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d6e120ef8b74c4945260272973f8f8f3b1c9434e/docs/critic-086-adaptive-sculpture-skills.md) |
 | CRITIC086-07 | Native readback and visual limitations | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d6e120ef8b74c4945260272973f8f8f3b1c9434e/docs/critic-086-adaptive-sculpture-skills.md) |
 | CRITIC086-08 | Integrated and independent qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/d6e120ef8b74c4945260272973f8f8f3b1c9434e/docs/critic-086-adaptive-sculpture-skills.md) |
+
+
+## CRITIC 0.8.7
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| CRITIC087-01 | Local physical-frame differential estimation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/836ddf4ea562e462c2aa4a4c3548b9df82c10c46/docs/critic-087-intrinsic-curvature-skills.md) |
+| CRITIC087-02 | Connected neighborhoods and sharp-feature ambiguity | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/836ddf4ea562e462c2aa4a4c3548b9df82c10c46/docs/critic-087-intrinsic-curvature-skills.md) |
+| CRITIC087-03 | Curvature extrema do not establish intent | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/836ddf4ea562e462c2aa4a4c3548b9df82c10c46/docs/critic-087-intrinsic-curvature-skills.md) |
+| CRITIC087-04 | Observed-only structural selection | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/836ddf4ea562e462c2aa4a4c3548b9df82c10c46/docs/critic-087-intrinsic-curvature-skills.md) |
+| CRITIC087-05 | Registered reflection and single-phase zebra alias | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/836ddf4ea562e462c2aa4a4c3548b9df82c10c46/docs/critic-087-intrinsic-curvature-skills.md) |
+| CRITIC087-06 | Integrated artistic and native qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/836ddf4ea562e462c2aa4a4c3548b9df82c10c46/docs/critic-087-intrinsic-curvature-skills.md) |
