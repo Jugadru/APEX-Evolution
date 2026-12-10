@@ -9,7 +9,7 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits."
   },
   "counts": {
-    "SCOPED": 431,
+    "SCOPED": 436,
     "PRELIMINARY": 81,
     "INCONCLUSIVE": 9,
     "NEGATIVE_CONTROL": 134,
@@ -13075,6 +13075,104 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/af7b44b1611a1028f3cc66983449bea131dd8423/docs/vision-0293-multifeature-absolute-skills.md"
       },
       "reuse": "Bound all domains with positive weights, exact witness for contact or insufficient gap, abstain when unresolved."
+    },
+    {
+      "id": "ACA-L-061",
+      "title": "Triangulação por faixas racionais conformes",
+      "tags": [
+        "topology",
+        "mesh",
+        "exact",
+        "holes"
+      ],
+      "status": "SCOPED",
+      "evidence": "4/4 simple polygon domains, 116 vertices,154 triangles,178 exact overlap comparisons, zero positive overlap, exact boundary partition.",
+      "limits": "Assumes simple disjoint rings; no generic CDT, curved domain or solid.",
+      "source": {
+        "pr": 4,
+        "sha": "1418153dc60ac4a99da29be87b4c32461580f1af",
+        "path": "docs/academy-aca01-r14-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1418153dc60ac4a99da29be87b4c32461580f1af/docs/academy-aca01-r14-skills.md"
+      },
+      "reuse": "Recuperar R14 e critérios, preservar controles negativos, revalidar em nova família e representação. Sem promoção automática ou retreinamento."
+    },
+    {
+      "id": "ACA-L-062",
+      "title": "Interfaces preenchidas e microfuros triangulares",
+      "tags": [
+        "topology",
+        "precision",
+        "mesh",
+        "holes"
+      ],
+      "status": "SCOPED",
+      "evidence": "8 charts, six holes, 27 global degenerates to zero local, zero decoded/raw shared-coordinate disagreement in four cases.",
+      "limits": "R13 197 raw disagreements preserved; no globally welded ordinary mesh or universal certification.",
+      "source": {
+        "pr": 4,
+        "sha": "1418153dc60ac4a99da29be87b4c32461580f1af",
+        "path": "docs/academy-aca01-r14-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1418153dc60ac4a99da29be87b4c32461580f1af/docs/academy-aca01-r14-skills.md"
+      },
+      "reuse": "Recuperar R14 e critérios, preservar controles negativos, revalidar em nova família e representação. Sem promoção automática ou retreinamento."
+    },
+    {
+      "id": "ACA-L-063",
+      "title": "Múltiplos impactos para paredes inclinadas",
+      "tags": [
+        "vision",
+        "acquisition",
+        "contours"
+      ],
+      "status": "SCOPED",
+      "evidence": "55 runs 25+12; 2035/2035 ray audits; reserved slanted single slot native 99.999994698% IoU and structural PASS, original visibility FAIL.",
+      "limits": "Opposite/multiple FAIL; no policy dominates; rectangular support prior, no physical sensor, no blind claim.",
+      "source": {
+        "pr": 4,
+        "sha": "1418153dc60ac4a99da29be87b4c32461580f1af",
+        "path": "docs/academy-aca01-r14-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1418153dc60ac4a99da29be87b4c32461580f1af/docs/academy-aca01-r14-skills.md"
+      },
+      "reuse": "Recuperar R14 e critérios, preservar controles negativos, revalidar em nova família e representação. Sem promoção automática ou retreinamento."
+    },
+    {
+      "id": "ACA-L-064",
+      "title": "Partição racional de espaço livre e margem conservadora",
+      "tags": [
+        "vision",
+        "exact",
+        "sdf",
+        "uncertainty"
+      ],
+      "status": "SCOPED",
+      "evidence": "12/12 selected small-intrusion corrections zero positive rational intrusion; final 7/55 combined, slanted 99.999750754%; 444 reused segments, no new queries.",
+      "limits": "Post-audit 1um erosion changes geometry; represented truncated segments only; hidden hole ambiguity and broad SDF, never erase real microholes.",
+      "source": {
+        "pr": 4,
+        "sha": "1418153dc60ac4a99da29be87b4c32461580f1af",
+        "path": "docs/academy-aca01-r14-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1418153dc60ac4a99da29be87b4c32461580f1af/docs/academy-aca01-r14-skills.md"
+      },
+      "reuse": "Recuperar R14 e critérios, preservar controles negativos, revalidar em nova família e representação. Sem promoção automática ou retreinamento."
+    },
+    {
+      "id": "ACA-L-065",
+      "title": "Bissetrizes de segmentos e vértices reflexos",
+      "tags": [
+        "vision",
+        "medial_axis",
+        "geometry"
+      ],
+      "status": "SCOPED",
+      "evidence": "Native 8/8 fresh irregular convex and rotated L under 20mm, raster 0/8; U four exploratory vs fine raster.",
+      "limits": "Known cyclic order, sampled loci, no accepted point-point branch or continuous/general medial certificate.",
+      "source": {
+        "pr": 4,
+        "sha": "1418153dc60ac4a99da29be87b4c32461580f1af",
+        "path": "docs/academy-aca01-r14-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1418153dc60ac4a99da29be87b4c32461580f1af/docs/academy-aca01-r14-skills.md"
+      },
+      "reuse": "Recuperar R14 e critérios, preservar controles negativos, revalidar em nova família e representação. Sem promoção automática ou retreinamento."
     }
   ]
 }
