@@ -271,3 +271,6 @@ Recover [AM-073–079](docs/memory-14-rev8-primary-volume-skills.md) before prim
 
 ## ASL REV2-C1 — reflection intelligence
 Read [dual refinement and reflection cards](docs/asl-061c-rev2c1-reflection-intelligence.md). Never equate interpolated shading with geometric face quality. Preserve hard walls, use bijective native corner readback, test both face and shading normals, report density tradeoff. Blender direct authoring is not OBJ importer correction; fairing remains failed in tested family. Preserve all negative controls and independent art gates.
+
+## FORGE REV8 — native normal and joint score discipline
+Consult [FORGE-28–30](docs/forge-rev8-native-normal-skills.md). Use evaluated normals, bounded graph slope integration and reversible corrections with hard locks. Local anisotropic diagonal score does not guarantee global improvement. Minimax normalized native metrics rank alternatives but cannot waive original gates. Preserve the shifted-grid result separately from the old failed grid; recertify ideal continuous position and native intersections. No weight update or promotion.
