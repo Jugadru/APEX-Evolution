@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 553 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 565 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -716,3 +716,14 @@ Recover [AM-067–072](../../docs/memory-14-rev7-feature-aligned-skills.md) for 
 | END-OPS-42 | Explicit fixed-order compact face provenance | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/26716bca8835acde32712be46a8bdfee4c271001/docs/endurance-g32-rev11-semantic-seam-identity.md) |
 | END-OPS-43 | Preserving packed native normals and tangents during mesh augmentation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/26716bca8835acde32712be46a8bdfee4c271001/docs/endurance-g32-rev11-semantic-seam-identity.md) |
 | END-OPS-44 | Floating proposal with exact rational triangle AABB certification | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/26716bca8835acde32712be46a8bdfee4c271001/docs/endurance-g32-rev11-semantic-seam-identity.md) |
+
+## Renaissance DV46–50 repair R01
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| DV46-R01-DIRECTIONAL | Directional contrast and chain detection for shallow creases | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/fb86be2516a071573e5b79db5a6f2ad3ac00bee5/docs/renaissance-dv46-50-repair.md) |
+| DV46-R01-ISOTROPIC-NEG | Isotropic weak-edge contrast misclassifies coarse curvature | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/fb86be2516a071573e5b79db5a6f2ad3ac00bee5/docs/renaissance-dv46-50-repair.md) |
+| DV48-R01-ROUTING | Route based on revised feature patches | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/fb86be2516a071573e5b79db5a6f2ad3ac00bee5/docs/renaissance-dv46-50-repair.md) |
+| DV50-R01-REFERENCE | Reference-conditioned organic surface inspection | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/fb86be2516a071573e5b79db5a6f2ad3ac00bee5/docs/renaissance-dv46-50-repair.md) |
+
+Directional weak-edge detection and registered nominal reference inspection are scoped corrections. Preserve prior counterexamples and abstain when intent/reference is unknown. No production promotion.
