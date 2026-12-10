@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence."
   },
   "counts": {
-    "SCOPED": 359,
+    "SCOPED": 365,
     "PRELIMINARY": 74,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 102,
+    "NEGATIVE_CONTROL": 104,
     "OPEN": 9
   },
   "records": [
@@ -10849,6 +10849,163 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/26716bca8835acde32712be46a8bdfee4c271001/docs/endurance-g32-rev11-semantic-seam-identity.md"
       },
       "reuse": "Use approximate candidates solely as upper-bound seeds; verify exact bounds and retain all ties. Compare historical and mathematical targets separately."
+    },
+    {
+      "id": "GE08R2-SPLINE-CERT",
+      "title": "Exact rational same-knot spline chart-pair certificate",
+      "status": "SCOPED",
+      "tags": [
+        "NURBS",
+        "B-spline",
+        "Bernstein",
+        "interval",
+        "curvature"
+      ],
+      "evidence": "Three cubic pairs 27/27 spans; quadratic quarter cylinder 94 adaptive terminal cells; max curvature bound .04657603/m. Exact extraction and rational quotient derivatives.",
+      "limits": "Regular corresponding charts, same exact clamped knot vectors and degree, C2 and positive denominator coefficients; no global injectivity or general trims.",
+      "reuse": "Verify denominator, extraction, regularity and actual domain; retain large translation, collapsed chart and negative weights.",
+      "source": {
+        "pr": 4,
+        "sha": "3d5220c76c6e81bef8db3bdcdc09e5e321b58121",
+        "path": "docs/ge08-rev2-spline-reconstruction-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3d5220c76c6e81bef8db3bdcdc09e5e321b58121/docs/ge08-rev2-spline-reconstruction-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R2-C3-JETS",
+      "title": "Compact noisy feature fitting with direct differential acquisition",
+      "status": "SCOPED",
+      "tags": [
+        "C3",
+        "noise",
+        "differential",
+        "reconstruction"
+      ],
+      "evidence": "2/12 at81 and 8/12 at289 additional direct simulated jet sites; best extended curvature .02099372/.01325116/.05013357 per m across three families; exterior sampled jets zero.",
+      "limits": "Known support/base and UV, simulated independent first/second derivatives; not real scanner evidence.",
+      "reuse": "Match observation budgets and noise; compare control count and preserve positional baseline.",
+      "source": {
+        "pr": 4,
+        "sha": "3d5220c76c6e81bef8db3bdcdc09e5e321b58121",
+        "path": "docs/ge08-rev2-spline-reconstruction-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3d5220c76c6e81bef8db3bdcdc09e5e321b58121/docs/ge08-rev2-spline-reconstruction-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R2-C3-POSITION",
+      "title": "Compact position-only noise counterexample",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "noise",
+        "C3",
+        "reconstruction"
+      ],
+      "evidence": "0/12 weighted QR positional fits with 1mm noise, across four basis sizes and three forms.",
+      "limits": "Specific exposed fixtures; does not exclude all estimators.",
+      "reuse": "Do not infer derivative accuracy from small positional residual or clean fit.",
+      "source": {
+        "pr": 4,
+        "sha": "3d5220c76c6e81bef8db3bdcdc09e5e321b58121",
+        "path": "docs/ge08-rev2-spline-reconstruction-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3d5220c76c6e81bef8db3bdcdc09e5e321b58121/docs/ge08-rev2-spline-reconstruction-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R2-SKIN-GAP",
+      "title": "Strongly monotone projection opposing-skin separation",
+      "status": "SCOPED",
+      "tags": [
+        "clearance",
+        "walls",
+        "certification",
+        "projection"
+      ],
+      "evidence": "Analytic separation lower 2.2735538mm, stored mesh opposing skin lower 1.977553799999976mm; 10737 source face certificates rerun.",
+      "limits": "Known translated folded chart, 842 walls excluded; not normal thickness or full shell safety, not 2mm stored gap proof.",
+      "reuse": "Prove monotonicity on convex full chart, subtract certified tessellation and translation errors, audit walls separately.",
+      "source": {
+        "pr": 4,
+        "sha": "3d5220c76c6e81bef8db3bdcdc09e5e321b58121",
+        "path": "docs/ge08-rev2-spline-reconstruction-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3d5220c76c6e81bef8db3bdcdc09e5e321b58121/docs/ge08-rev2-spline-reconstruction-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R2-PROJECTION",
+      "title": "Known design-projection inverse chart reconstruction",
+      "status": "SCOPED",
+      "tags": [
+        "point-cloud",
+        "projection",
+        "reconstruction"
+      ],
+      "evidence": "3/8 clean inverse configurations pass across two matrices; best extended curvature .00133516/m. Exact supplied design projection, 13 anchors.",
+      "limits": "Not unknown-atlas reconstruction; structural prior and clean synthetic observations.",
+      "reuse": "Separate chart recovery from representation capacity, compare known-UV oracle and preserve first failed matrix.",
+      "source": {
+        "pr": 4,
+        "sha": "3d5220c76c6e81bef8db3bdcdc09e5e321b58121",
+        "path": "docs/ge08-rev2-spline-reconstruction-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3d5220c76c6e81bef8db3bdcdc09e5e321b58121/docs/ge08-rev2-spline-reconstruction-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R2-PROJECTION-NOISE",
+      "title": "Projection inversion and high-degree noisy fit counterexample",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "point-cloud",
+        "noise",
+        "reconstruction"
+      ],
+      "evidence": "0/16 noisy configurations across oracle and inverse arms; inverse chart error .0064764, best extended curvature .4491704/m.",
+      "limits": "Supplied projection, specific noise and regularization; no general impossibility claim.",
+      "reuse": "Test uncertainty in recovered chart and derivative stability, not only fit residual.",
+      "source": {
+        "pr": 4,
+        "sha": "3d5220c76c6e81bef8db3bdcdc09e5e321b58121",
+        "path": "docs/ge08-rev2-spline-reconstruction-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3d5220c76c6e81bef8db3bdcdc09e5e321b58121/docs/ge08-rev2-spline-reconstruction-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R2-MESH-DENSITY",
+      "title": "Physical-angle spacing and feature-concentrated tessellation",
+      "status": "SCOPED",
+      "tags": [
+        "tessellation",
+        "normals",
+        "adaptive"
+      ],
+      "evidence": "Equal 1536-face cylinder: uniform parameter 1.193490deg fails, angle .937508deg passes. Refined feature 51200 faces .767686deg on 2816000 reserve probes.",
+      "limits": "Known chart/support, sampled; no continuous spline mesh certificate or minimal triangle count.",
+      "reuse": "Audit faces separately from analytic fit; retain failed regular grids.",
+      "source": {
+        "pr": 4,
+        "sha": "3d5220c76c6e81bef8db3bdcdc09e5e321b58121",
+        "path": "docs/ge08-rev2-spline-reconstruction-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3d5220c76c6e81bef8db3bdcdc09e5e321b58121/docs/ge08-rev2-spline-reconstruction-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R2-NATIVE-NORMALS",
+      "title": "Raw native vertex normal readback with matched shading diagnostics",
+      "status": "SCOPED",
+      "tags": [
+        "Blender",
+        "Godot",
+        "normals",
+        "zebra"
+      ],
+      "evidence": "Six actual renders; 2 meshes 52736 triangles, raw GLB oriented match, zero degenerates, custom vertex normal error <=.026680deg.",
+      "limits": "Vertex-level readback, not continuous face proof or independent artistic certification.",
+      "reuse": "Compare identical geometry under flat/smooth shading, verify decoded attributes and keep geometric gates independent.",
+      "source": {
+        "pr": 4,
+        "sha": "3d5220c76c6e81bef8db3bdcdc09e5e321b58121",
+        "path": "docs/ge08-rev2-spline-reconstruction-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3d5220c76c6e81bef8db3bdcdc09e5e321b58121/docs/ge08-rev2-spline-reconstruction-transfer.md"
+      }
     }
   ]
 }
