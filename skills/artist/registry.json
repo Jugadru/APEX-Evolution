@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained."
   },
   "counts": {
-    "SCOPED": 442,
+    "SCOPED": 449,
     "PRELIMINARY": 82,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 135,
+    "NEGATIVE_CONTROL": 136,
     "OPEN": 10
   },
   "records": [
@@ -13332,6 +13332,159 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/04d78a88d7634b8e56be494f62e56ea34fa32d21/docs/surface-mastery-110-skills.md"
       },
       "reuse": "Recover exact source and scope, preserve historical thresholds and negative controls, verify fresh geometry before reuse. No automatic production approval."
+    },
+    {
+      "id": "DV58-R01-SKIN-SEPARATION",
+      "title": "Conservative all-pair discrete skin separation",
+      "tags": [
+        "collision",
+        "thickness",
+        "duct"
+      ],
+      "status": "SCOPED",
+      "evidence": "Original and adaptive shells, 21,233,664 pairs per shell, 6 mm certified separation with exact integer projection and rounding margin.",
+      "limits": "Piecewise linear separate skins, intentional lips excluded; not analytical wall thickness or dynamic CCD.",
+      "source": {
+        "pr": 4,
+        "sha": "5d3248c6be733ff75175ff93b52a7f86656e072f",
+        "path": "docs/prometheus-dv56-60-repair-r01.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5d3248c6be733ff75175ff93b52a7f86656e072f/docs/prometheus-dv56-60-repair-r01.md"
+      },
+      "reuse": "Read frozen protocol, evidence, limits and counterexamples. Verify compatible new cases; no production promotion."
+    },
+    {
+      "id": "DV58-R01-STATIC-ADJ",
+      "title": "Static adjacent and nonincident face separation with rounding bounds",
+      "tags": [
+        "collision",
+        "topology",
+        "verification"
+      ],
+      "status": "SCOPED",
+      "evidence": "26 individual meshes, 394,558,352 possible pairs, zero uncertified; two contact/overlap controls blocked.",
+      "limits": "Individual static surfaces; no all-part containment, assembly-wide CCD, independent verifier or persisted pair witnesses.",
+      "source": {
+        "pr": 4,
+        "sha": "5d3248c6be733ff75175ff93b52a7f86656e072f",
+        "path": "docs/prometheus-dv56-60-repair-r01.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5d3248c6be733ff75175ff93b52a7f86656e072f/docs/prometheus-dv56-60-repair-r01.md"
+      },
+      "reuse": "Read frozen protocol, evidence, limits and counterexamples. Verify compatible new cases; no production promotion."
+    },
+    {
+      "id": "DV56-R01-FLANGE",
+      "title": "Integral perforated flanges and nominal mounting contracts",
+      "tags": [
+        "anatomy",
+        "assembly",
+        "mechanical"
+      ],
+      "status": "SCOPED",
+      "evidence": "Two 11-part assemblies, 4 mm flange gap, 6.5 mm ligament, .498929 mm radial shank clearance, nominal gasket, shifted shank and oversized tool rejected.",
+      "limits": "Synthetic geometry, smooth unthreaded assembly fasteners; no load path, torque, gasket compression or physical reference.",
+      "source": {
+        "pr": 4,
+        "sha": "5d3248c6be733ff75175ff93b52a7f86656e072f",
+        "path": "docs/prometheus-dv56-60-repair-r01.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5d3248c6be733ff75175ff93b52a7f86656e072f/docs/prometheus-dv56-60-repair-r01.md"
+      },
+      "reuse": "Read frozen protocol, evidence, limits and counterexamples. Verify compatible new cases; no production promotion."
+    },
+    {
+      "id": "DV59-R01-DP-RINGS",
+      "title": "Equal-budget dynamic programming axial station allocation",
+      "tags": [
+        "retopology",
+        "sampling",
+        "optimization"
+      ],
+      "status": "SCOPED",
+      "evidence": "6144 quads each; same reserved sampling RMS .193654/.203500 to .132580/.137704 mm; 6 mm separation retained.",
+      "limits": "Known section parameterization and candidate lattice; no arbitrary branching retopology or symmetric Hausdorff.",
+      "source": {
+        "pr": 4,
+        "sha": "5d3248c6be733ff75175ff93b52a7f86656e072f",
+        "path": "docs/prometheus-dv56-60-repair-r01.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5d3248c6be733ff75175ff93b52a7f86656e072f/docs/prometheus-dv56-60-repair-r01.md"
+      },
+      "reuse": "Read frozen protocol, evidence, limits and counterexamples. Verify compatible new cases; no production promotion."
+    },
+    {
+      "id": "DV59-R01-LOD-INTERFACE",
+      "title": "Duct LOD with fixed interface geometry and skin clearance",
+      "tags": [
+        "lod",
+        "clearance",
+        "topology"
+      ],
+      "status": "SCOPED",
+      "evidence": "12064 triangles to 7456/8992, both 744 interface vertices exact, RMS .412394/.270521 mm and 6 mm separation.",
+      "limits": "Duct-only LOD, differing axial interval budgets; no whole-assembly transition, screen-space or runtime qualification.",
+      "source": {
+        "pr": 4,
+        "sha": "5d3248c6be733ff75175ff93b52a7f86656e072f",
+        "path": "docs/prometheus-dv56-60-repair-r01.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5d3248c6be733ff75175ff93b52a7f86656e072f/docs/prometheus-dv56-60-repair-r01.md"
+      },
+      "reuse": "Read frozen protocol, evidence, limits and counterexamples. Verify compatible new cases; no production promotion."
+    },
+    {
+      "id": "DV59-R01-LOD-NEG",
+      "title": "Accurate LOD can lose clearance certificate",
+      "tags": [
+        "lod",
+        "collision",
+        "counterexample"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Prototype 12 axial intervals left 54 pairs uncertified despite passing sampled error; 16-interval fallback passes.",
+      "limits": "Uncertified does not prove actual violation; preserve failed candidate and never substitute RMS for clearance.",
+      "source": {
+        "pr": 4,
+        "sha": "5d3248c6be733ff75175ff93b52a7f86656e072f",
+        "path": "docs/prometheus-dv56-60-repair-r01.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5d3248c6be733ff75175ff93b52a7f86656e072f/docs/prometheus-dv56-60-repair-r01.md"
+      },
+      "reuse": "Read frozen protocol, evidence, limits and counterexamples. Verify compatible new cases; no production promotion."
+    },
+    {
+      "id": "DV60-R01-HELIX",
+      "title": "Nominal helical mating coupon with sampled screw poses",
+      "tags": [
+        "mechanical",
+        "detail",
+        "collision"
+      ],
+      "status": "SCOPED",
+      "evidence": "Three poses certify .05 mm separation, wrong phase radial interference .45 mm; 2/2 native imports each engine.",
+      "limits": "Synthetic sinusoidal profile, not ISO, not installed on main assembly; no continuous screw path or physical torque/strength.",
+      "source": {
+        "pr": 4,
+        "sha": "5d3248c6be733ff75175ff93b52a7f86656e072f",
+        "path": "docs/prometheus-dv56-60-repair-r01.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5d3248c6be733ff75175ff93b52a7f86656e072f/docs/prometheus-dv56-60-repair-r01.md"
+      },
+      "reuse": "Read frozen protocol, evidence, limits and counterexamples. Verify compatible new cases; no production promotion."
+    },
+    {
+      "id": "DV60-R01-NATIVE-UV",
+      "title": "Per-mesh exported UV2 and native tangent audit",
+      "tags": [
+        "uv2",
+        "pbr",
+        "godot",
+        "normals"
+      ],
+      "status": "SCOPED",
+      "evidence": "28/28 main GLBs, 48 mesh occurrences, zero UV2 degeneracy/overlap above tolerances, >=2 px island margin at 2048, 28/28 Godot channel checks.",
+      "limits": "UV2 copied from UV0, occupancy 7.05–68.86%, no efficiency gate, shared atlas, bake, mip-safe certification or GPU performance.",
+      "source": {
+        "pr": 4,
+        "sha": "5d3248c6be733ff75175ff93b52a7f86656e072f",
+        "path": "docs/prometheus-dv56-60-repair-r01.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/5d3248c6be733ff75175ff93b52a7f86656e072f/docs/prometheus-dv56-60-repair-r01.md"
+      },
+      "reuse": "Read frozen protocol, evidence, limits and counterexamples. Verify compatible new cases; no production promotion."
     }
   ]
 }
