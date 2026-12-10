@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence."
   },
   "counts": {
-    "SCOPED": 368,
-    "PRELIMINARY": 74,
+    "SCOPED": 371,
+    "PRELIMINARY": 75,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 105,
+    "NEGATIVE_CONTROL": 108,
     "OPEN": 9
   },
   "records": [
@@ -11082,6 +11082,148 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/fb86be2516a071573e5b79db5a6f2ad3ac00bee5/docs/renaissance-dv46-50-repair.md"
       },
       "reuse": "Read protocol and evidence. Preserve original thresholds and counterexamples, verify fresh compatible cases, no production promotion."
+    },
+    {
+      "id": "AM-073",
+      "title": "Semantic coordinate and concentrated spline knots",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "spline",
+        "semantic",
+        "feature",
+        "surface"
+      ],
+      "evidence": "289 coefficients, 1681 common physical observations, 5329 and 11449 reserves. Uniform/guide/local fresh max fender .811766/.528288/.250693mm, haunch 2.256038/.359695/.209831mm. Local normals 4.057216/3.331701deg; all six fail .5mm/2deg.",
+      "limits": "Supplied guide, local knot placement selected after first failure; synthetic surfaces and finite probes, no general G2 or blind recovery.",
+      "reuse": "Compare equal-DOF/equal-data methods, include normals and independent reserves; positional gains alone do not establish approval.",
+      "source": {
+        "pr": 4,
+        "sha": "998812652eb2bf23b96a9a97157db61f8fe8090f",
+        "path": "docs/memory-14-rev8-primary-volume-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/998812652eb2bf23b96a9a97157db61f8fe8090f/docs/memory-14-rev8-primary-volume-skills.md"
+      }
+    },
+    {
+      "id": "AM-074",
+      "title": "Feature-aligned inverse SubD transfer counterexample",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "SubD",
+        "inverse",
+        "transfer",
+        "support-loops"
+      ],
+      "evidence": "425 controls, 8450 common observations and 5618 reserves plus odd vertices. Inverse/regularized L3/L4 0/16 pass. L4 fender uniform .111844mm/2.005671deg vs aligned .269047mm/6.456312deg; haunch uniform .545679mm/6.671835deg vs aligned .099328mm/3.921118deg.",
+      "limits": "Known feature, synthetic regular rectangular cages; alignment changes sampling/stencils, not a universal solution. REV7 passing fixture preserved.",
+      "reuse": "Measure conditioning, width and curvature of features, compare equal-budget uniform inverse fits; do not use REV7 success as general approval.",
+      "source": {
+        "pr": 4,
+        "sha": "998812652eb2bf23b96a9a97157db61f8fe8090f",
+        "path": "docs/memory-14-rev8-primary-volume-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/998812652eb2bf23b96a9a97157db61f8fe8090f/docs/memory-14-rev8-primary-volume-skills.md"
+      }
+    },
+    {
+      "id": "AM-075",
+      "title": "Expanded compact dual-metric fairness remains blocked",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "fairness",
+        "curvature",
+        "G2",
+        "reflection"
+      ],
+      "evidence": "8 correction modes, 12 candidates, 0 pass simultaneous 10% fixed/updated bending and .5mm/2deg. Best geometry-admissible min-dual fixed 5.860296%, updated 5.043765%, reflection 2.420765%, drift .116300mm/1.907418deg. 32 exact support two-jet checks, crest unchanged.",
+      "limits": "Restricted graph subspace; some optimizers not converged, finite reserve evaluation. No proof of infeasibility or arbitrary G2.",
+      "reuse": "Retain both metrics, crest and boundary jets and original displacement/angle gates; reject partial gains.",
+      "source": {
+        "pr": 4,
+        "sha": "998812652eb2bf23b96a9a97157db61f8fe8090f",
+        "path": "docs/memory-14-rev8-primary-volume-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/998812652eb2bf23b96a9a97157db61f8fe8090f/docs/memory-14-rev8-primary-volume-skills.md"
+      }
+    },
+    {
+      "id": "AM-076",
+      "title": "Common-chart primary-volume construction",
+      "status": "SCOPED",
+      "tags": [
+        "primary-volume",
+        "body",
+        "chart",
+        "G2",
+        "regularity"
+      ],
+      "evidence": "Original open front upper skin; common perimeter stations, width rational Bernstein lower .68m for stored cubics, projected determinant lower 1.054 for ideal X=1.55u. Ideal C2 spline/compact relief, shared chart restrictions; binary64 knot-jet residuals up to 2.584e-14.",
+      "limits": "Not arbitrary joined patches or exact global C2 stored coefficient proof, no closed body, physical wheelhouse, lamp/duct integration, calibrated reference or encoded global safety. Separate designs differ up to .182471m.",
+      "reuse": "Build primary rails and common surface first; verify rank, shared edges and physical derivatives independently, distinguish redesign from fidelity.",
+      "source": {
+        "pr": 4,
+        "sha": "998812652eb2bf23b96a9a97157db61f8fe8090f",
+        "path": "docs/memory-14-rev8-primary-volume-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/998812652eb2bf23b96a9a97157db61f8fe8090f/docs/memory-14-rev8-primary-volume-skills.md"
+      }
+    },
+    {
+      "id": "AM-077",
+      "title": "Normal-variation redistributed tensor stations",
+      "status": "SCOPED",
+      "tags": [
+        "tessellation",
+        "normal",
+        "primary-volume",
+        "adaptive"
+      ],
+      "evidence": "Same semantic source: uniform 207360 tris .207130mm/1.846878deg; redistributed 126560 tris .475783mm/1.623815deg, 885920 probes, 38.97% fewer faces. Initial 93120 faces .643110mm FAIL; 165120 pass.",
+      "limits": "Sampled density heuristic, tensor stations not quadtree or continuous certificate. Development selection on known source.",
+      "reuse": "Preserve mandatory stations and topology, evaluate same-source angle/chord at actual triangle probes; retain coarse negative.",
+      "source": {
+        "pr": 4,
+        "sha": "998812652eb2bf23b96a9a97157db61f8fe8090f",
+        "path": "docs/memory-14-rev8-primary-volume-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/998812652eb2bf23b96a9a97157db61f8fe8090f/docs/memory-14-rev8-primary-volume-skills.md"
+      }
+    },
+    {
+      "id": "AM-078",
+      "title": "Exact seam identity under native quantization",
+      "status": "SCOPED",
+      "tags": [
+        "Godot",
+        "compression",
+        "seams",
+        "lineage",
+        "shared-indices"
+      ],
+      "evidence": "562/562 exact source vertices, separate compressed 0/562 exact (max .015104457mm gap), uncompressed 562/562. Seven objects individually pass oriented UV/XYZ bijection and area in both modes. Shared-index native compressed master 63787 vertices/126560 tris, Euler1, 560/560 internal seam edges incidence 2; direct sampled .483551mm/1.768762deg, 885920 probes.",
+      "limits": "Shared representation has external region lineage and no independently removable panels, no native material segmentation. Exact seam requirement new, not historical universal gate. Sampled error, no full analytic or collision safety.",
+      "reuse": "Do not infer seam integrity from individual mesh imports; test actual decoded correspondence. Use exact known source IDs or disable compression for independent pieces, not arbitrary tolerance welding.",
+      "source": {
+        "pr": 4,
+        "sha": "998812652eb2bf23b96a9a97157db61f8fe8090f",
+        "path": "docs/memory-14-rev8-primary-volume-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/998812652eb2bf23b96a9a97157db61f8fe8090f/docs/memory-14-rev8-primary-volume-skills.md"
+      }
+    },
+    {
+      "id": "AM-079",
+      "title": "Primary-volume styling and reflection critique",
+      "status": "PRELIMINARY",
+      "tags": [
+        "sculpture",
+        "reflection",
+        "silhouette",
+        "art"
+      ],
+      "evidence": "Six native common-camera clay/side/zebra CPU renders. New shoulders better defined but detached bulges, generic arch, unclosed nose and stripe concentration remain. Reflection physical-coordinate RMS 5.075740->6.163914/m (worse), redesign drift .182471m.",
+      "limits": "Qualitative official Porsche/Aston Martin study, no external geometry/photos embedded or calibrated industrial reference; same-author critique, no art approval.",
+      "reuse": "Do not confuse stronger volumes with better fairness or faithful correction; inspect primary silhouette and reflected bands before adding details, preserve DV26/DV29.",
+      "source": {
+        "pr": 4,
+        "sha": "998812652eb2bf23b96a9a97157db61f8fe8090f",
+        "path": "docs/memory-14-rev8-primary-volume-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/998812652eb2bf23b96a9a97157db61f8fe8090f/docs/memory-14-rev8-primary-volume-skills.md"
+      }
     }
   ]
 }
