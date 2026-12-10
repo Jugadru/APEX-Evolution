@@ -118,3 +118,7 @@ Recover [CRITIC085-01–08](docs/critic-085-structural-discovery-skills.md). Sep
 
 ## CRITIC 0.8.6 — adaptive sculptural discipline
 Recover [CRITIC086-01–08](docs/critic-086-adaptive-sculpture-skills.md). Separate sampling design, rank, observed geometry, directional second differences and physical curvature. Compare competent full-rank fixed plans and direct fitting at equal observations; do not infer superiority from weak baselines. Use local chart regression with known side partitions, preserve ambiguous crease sites and noisy failures. Check independent reference, regularity, plane and global safety separately. Full rank does not establish hidden shape; no automatic repair or artistic/production promotion. Preserve DV26/DV29 and optical gates.
+
+
+## CRITIC 0.8.7 — differential and reflection critique
+Recover [CRITIC087-01–06](docs/critic-087-intrinsic-curvature-skills.md). Estimate metric-frame tensors, retain noise/coverage abstentions, avoid mixing disconnected layers or known sharp sides. A global region partition is not a guaranteed local crease barrier. Distinguish sampled curvature extrema from intended character; preserve weak valley and side-lobe failures. Select reconstruction by observed-only validation, require independent positional/angular and safety gates. Single-phase zebra can conceal orientation differences; inspect multiple phases/continuous vectors and actual native buffers. No automatic artistic or production promotion, preserve DV26/DV29 and optical gates.
