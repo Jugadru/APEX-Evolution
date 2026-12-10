@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 499 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 506 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -633,3 +633,17 @@ Recover [AM-060–066](../../docs/memory-14-rev6-semantic-skills.md) for dense l
 | END-OPS-37 | Historical nearest oracle nonminimum and normal ambiguity | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/240b041270ad8752c48f85f215090abee05bfa4c/docs/endurance-g32-rev10-certified-seam-predicates.md) |
 | END-OPS-38 | Native point transfer of exact CPU candidates | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/240b041270ad8752c48f85f215090abee05bfa4c/docs/endurance-g32-rev10-certified-seam-predicates.md) |
 | END-OPS-39 | Known-side rational hard-edge transport | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/240b041270ad8752c48f85f215090abee05bfa4c/docs/endurance-g32-rev10-certified-seam-predicates.md) |
+
+## Renaissance DV46–50 — geometry recognition and multiscale review
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| DV46-MESH-DESCRIPTORS | Observed topology and dihedral feature descriptors | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/8acaedeed24e9dd5417fc22006cc6c49ba2c04ea/docs/renaissance-dv46-50.md) |
+| DV47-SHARP-PATCH | Geometric patch segmentation across feature edges | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/8acaedeed24e9dd5417fc22006cc6c49ba2c04ea/docs/renaissance-dv46-50.md) |
+| DV48-OBSERVED-ROUTE | Routing with observed mesh descriptors | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/8acaedeed24e9dd5417fc22006cc6c49ba2c04ea/docs/renaissance-dv46-50.md) |
+| DV49-INTENT-AMBIGUITY | Identical geometry can encode different intentions | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/8acaedeed24e9dd5417fc22006cc6c49ba2c04ea/docs/renaissance-dv46-50.md) |
+| DV50-MULTISCALE-QUADRATIC | Two-scale robust quadratic inspection | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/8acaedeed24e9dd5417fc22006cc6c49ba2c04ea/docs/renaissance-dv46-50.md) |
+| DV50-ORGANIC-NEG | Coarse prior misclassifies intended organic geometry | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/8acaedeed24e9dd5417fc22006cc6c49ba2c04ea/docs/renaissance-dv46-50.md) |
+| DV46-SHALLOW-CREASE-NEG | Fixed-angle segmentation misses shallow crease | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/8acaedeed24e9dd5417fc22006cc6c49ba2c04ea/docs/renaissance-dv46-50.md) |
+
+Geometric regions are not semantic anatomy. Multiscale scores are inspection signals only; preserve the organic and shallow-crease counterexamples. DV51–55 and production gates remain open.
