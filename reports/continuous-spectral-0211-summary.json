@@ -1,0 +1,127 @@
+{
+  "base": "1504c85a4c49de50fc0af7d010796c272087bfb9",
+  "artistic_memory": {
+    "sha": "af1e995c5f629239c3020f26e2b6ea41657c4b8f",
+    "records": 565
+  },
+  "tests": {
+    "prior": 70,
+    "new": 6,
+    "passed": 76
+  },
+  "seeds": [
+    2465842281,
+    128910779,
+    3257609978,
+    931454045
+  ],
+  "revision_seed": 2257381489,
+  "prior_manifest": 219,
+  "e0_identical": true,
+  "spectral": {
+    "historical_native": 1,
+    "fresh_native": 6,
+    "baseline_dense_pass": 0,
+    "same_site_baseline_historical": 0.0372428857143946,
+    "historical_dense": 1.1102230246251565e-15,
+    "max_dense": 2.55351295663786e-15,
+    "max_c2": 0.0010918700422370975,
+    "optimizer_success": 7
+  },
+  "hidden": {
+    "exact_no_support": true,
+    "center": [
+      0.16666666666666666,
+      0.5796019900497512
+    ],
+    "radius": 0.036031889651455366,
+    "observations": 246,
+    "max_observed_difference": 0.0,
+    "peak": 0.002,
+    "gate": 0.0001
+  },
+  "thb": {
+    "fixed": 1,
+    "discovered": 5,
+    "oracle": 8,
+    "first_total": 8,
+    "revision_reg_original": 5,
+    "revision_reg_new": 6,
+    "revision_fresh_original": 7,
+    "revision_fresh_new": 8,
+    "gaussian_new": 0
+  },
+  "bias": {
+    "matched": {
+      "reversal": 0.0006235548689444242,
+      "third_scene": 0.0006147402910233997,
+      "coupon": 0.0008324065582254141
+    },
+    "mismatched": {
+      "reversal": 0.000949875762027136,
+      "third_scene": 0.0009208617876507924,
+      "coupon": 0.0012285041591275504
+    }
+  },
+  "tess": {
+    "historical": 3,
+    "fresh": 2,
+    "triangles_per_candidate": 262144,
+    "triangles_per_reference": 131072,
+    "maximum_bound": 4.601021317955815e-05,
+    "maximum_vertex_bound": 3.725290298461914e-08,
+    "maximum_depth": 0.0003352165222167969,
+    "maximum_normal": 0.24829775725950082,
+    "min_iou": 1,
+    "min_ray_iou": 1,
+    "reference_historical_identical": 3,
+    "exact_ray_pass": 15,
+    "exact_ray_total": 15,
+    "triangles_tested": 23680,
+    "max_exact_depth": 0.00033509635056467473,
+    "max_native_hit_error": 9.867626662440898e-07
+  },
+  "native": {
+    "blender": "5.3.0 Release Candidate",
+    "build_hash": "f78a5e153839",
+    "seconds": 47.62772576799989,
+    "models": 31,
+    "renders": 93,
+    "rays": 595200
+  },
+  "oracle": {
+    "sites": 54,
+    "max_abs_bound": 9.106655983896194e-07,
+    "max_truncation": 9.106652641262024e-07,
+    "contains_zero": true,
+    "legacy": {
+      "weights": [
+        3.0,
+        -8.0,
+        7.0,
+        -2.0
+      ],
+      "reference": 8.149946581760389,
+      "uncertainty": 2.304e-45,
+      "max_change": 3.6,
+      "lower": 4.5499465817603895,
+      "limit": 0.003
+    }
+  },
+  "source_blob_sha": {
+    "continuous/batch.py": "ecf2e3f85850c2f1859d805b3a414daebc621e89",
+    "continuous/ray_capture.py": "c3b37ac664add698ee6e866ca2541b216188e455",
+    "continuous/ray_exact.py": "ce08b26f018b6e22ae51d95a2927aae65bece34f",
+    "continuous/run.py": "71806543dcca45d51788d330e7aa02b4f508d124",
+    "continuous/study.py": "ce40d24191d132c020d2ae94d6ab8edc4e4ec8a2",
+    "continuous/tess.py": "7fb889e8bed35e1d30b94c88f9707084bc900420",
+    "continuous/thb_revision.py": "9f448a134a836f9cf2105c5a5f327da8ce2c7f26",
+    "test_continuous.py": "dbfd24108d9b373787f73b85fe782a7f11310208",
+    "test_continuous_ray.py": "2cfc5ca623b959656c5f1e1014216cfb74075a33"
+  },
+  "memory_sha256": {
+    "discovery": "024417b0c806c15e7736709542c1f35bff5d0db3ae0db2b58cfc57f97253e6d8",
+    "academy": "c4f2af2b6a5b2f97fc4aaceea076b6777f23734aa1446b9ce15680ebedbf398b"
+  },
+  "status": "BLOCKED"
+}
