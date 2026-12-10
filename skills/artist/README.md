@@ -705,3 +705,15 @@ Recover [AM-067–072](../../docs/memory-14-rev7-feature-aligned-skills.md) for 
 | SM18-06 | Free cage basis mismatch | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3d2e398ccea2b0c8b7044fb8f602a44e743a8d4b/docs/surface-mastery-18-skills.md) |
 | SM18-07 | Projected full-space dual fairing negative | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3d2e398ccea2b0c8b7044fb8f602a44e743a8d4b/docs/surface-mastery-18-skills.md) |
 | SM18-08 | Regional reconstruction reflection counterexample | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/3d2e398ccea2b0c8b7044fb8f602a44e743a8d4b/docs/surface-mastery-18-skills.md) |
+
+## AGL REV16 — four new records
+[Evidence and limits](../../docs/agl-rev16-bulk-transport-latency.md). 24 missing earlier AGL records copied by immutable reference from PR #39.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| AGL-ABI-25 | Same-architecture native bulk submission comparison | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ea62e8031469147d52b8e4811018e35daedadd09/docs/agl-rev16-bulk-transport-latency.md) |
+| AGL-TAIL-26 | Short and longer tail-latency protocols with incomplete-run accounting | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ea62e8031469147d52b8e4811018e35daedadd09/docs/agl-rev16-bulk-transport-latency.md) |
+| AGL-FILTER-27 | Half-coverage albedo ablation retains failure despite improved score | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ea62e8031469147d52b8e4811018e35daedadd09/docs/agl-rev16-bulk-transport-latency.md) |
+| AGL-QA-28 | Independent qualification of shared diagnostic geometry | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/ea62e8031469147d52b8e4811018e35daedadd09/docs/agl-rev16-bulk-transport-latency.md) |
+
+Registry total at this snapshot: 576.
