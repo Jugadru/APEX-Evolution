@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "04d78a88d7634b8e56be494f62e56ea34fa32d21",
+  "snapshot": "80c5244a6ea8061a46cb4284a469d34c0a068750",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun."
   },
   "counts": {
-    "SCOPED": 470,
+    "SCOPED": 472,
     "PRELIMINARY": 83,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 142,
+    "NEGATIVE_CONTROL": 143,
     "OPEN": 10
   },
   "records": [
@@ -14044,6 +14044,66 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/50d61c31dd56762a6dadda2129d58103e0014954/docs/academy-aca01-r15-skills.md"
       },
       "reuse": "Recuperar checkpoint R15 e critérios; revalidar em nova família e representação; preservar controles negativos. Sem promoção automática ou retreinamento."
+    },
+    {
+      "id": "FORGE-34",
+      "title": "Otimização conjunta em grades nativas com travas",
+      "tags": [
+        "normals",
+        "multi-grid",
+        "trust-region",
+        "shape-keys"
+      ],
+      "status": "SCOPED",
+      "evidence": "Duas grades de desenvolvimento, 65x65 original e 64x64 deslocada; proposta usa banda ativa geométrica e adjunto aproximado de diferenças dos resíduos suaves, com correspondências congeladas e reavaliação real Blender. 31 alternativas, incluindo cinco anteriores reavaliadas. A 15/17 gates originais e 6/17 ambas grades; selecionado razão máxima 0,999008952, P95 geométrico original 2,811202° e deslocado 2,655266°. Travas em 673 vértices, deslocamento cumulativo mantido, candidato REV8.1 arquivado com posições e triângulos ordenados idênticos.",
+      "limits": "Busca em poucas direções com raio de confiança, não solver KKT/convergência nem gradiente exato da BVH. Terceira grade pós-seleção falha em A. Não homologar nem generalizar.",
+      "source": {
+        "pr": 4,
+        "sha": "80c5244a6ea8061a46cb4284a469d34c0a068750",
+        "path": "docs/forge-rev82-robust-multigrid-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/80c5244a6ea8061a46cb4284a469d34c0a068750/docs/forge-rev82-robust-multigrid-skills.md"
+      },
+      "reuse": "Manter todos os gates originais, acrescentar grades sem compensar falhas, usar direções de erro espacial e medir objetivos nativos completos; proteger shape keys e arquivar o candidato anterior."
+    },
+    {
+      "id": "FORGE-35",
+      "title": "Reserva multigrid e conflito conectividade-variação",
+      "tags": [
+        "multi-grid",
+        "variation",
+        "connectivity",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "A passa duas grades, mas na reserva 63x63 pós-seleção P95 geométrico 2,704555→2,711415°. Em E, propostas de 56/30 flips pioram objetivo conjunto; busca diferencial reduz razão máxima 1,074064→1,064025, 0/14 combinados, P95 geométrico original piora 2,106405→2,117221° apesar de redução da variação .095530→.094637. Reserva E também falha em normal geométrica e variação.",
+      "limits": "Reserva no mesmo fixture não é prova artística independente; não confundir redução do máximo com melhoria uniforme. Não demonstrada inviabilidade nem equivalência.",
+      "source": {
+        "pr": 4,
+        "sha": "80c5244a6ea8061a46cb4284a469d34c0a068750",
+        "path": "docs/forge-rev82-robust-multigrid-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/80c5244a6ea8061a46cb4284a469d34c0a068750/docs/forge-rev82-robust-multigrid-skills.md"
+      },
+      "reuse": "Congelar seleção antes da reserva; preservar conflitos por métrica, limites e alternativas negativas. Investigar direções/connectividade novas sob o mesmo orçamento, não absorver a reserva retrospectivamente."
+    },
+    {
+      "id": "FORGE-36",
+      "title": "Retomada determinística e regressão geométrica exata",
+      "tags": [
+        "reproducibility",
+        "nearest",
+        "continuous-error",
+        "native"
+      ],
+      "status": "SCOPED",
+      "evidence": "Execução inicial interrompida antes de salvar; reconstrução das escolhas A e primeiro passo E reproduz métricas nativas e deslocadas, termina seis alternativas E. 117 testes dirigidos, nove auditorias anteriores e dez novas PASS; 25.350 consultas racionais REV6 recuperadas em seis peles, todos os campos não temporais idênticos, 4.145 empates, 543 escolhas BVH não minimizantes e 486 permutações. Limites contínuos ideais A/E 1,994233125/1,964727641mm, 40.400 subtriângulos, zero inconclusivos; 169.359 pares exatos, zero inválidos; dois imports estáticos por motor.",
+      "limits": "Não preservou todos os meshes das alternativas antes do timeout; preservou JSON/log/código e reconstituiu os selecionados. Certificados ideais posicionais, não normais contínuas, G2 ou segurança geral. Histórico completo Foundation/Surface/Godot ainda bloqueado por DNS, arte independente aberta.",
+      "source": {
+        "pr": 4,
+        "sha": "80c5244a6ea8061a46cb4284a469d34c0a068750",
+        "path": "docs/forge-rev82-robust-multigrid-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/80c5244a6ea8061a46cb4284a469d34c0a068750/docs/forge-rev82-robust-multigrid-skills.md"
+      },
+      "reuse": "Gravar resultados incrementais, reconstruir trajetórias determinísticas e conferir métricas/posições reais antes de continuar; executar regressões exatas com arquivos de referência originais, separar tempo dos resultados e preservar negativos."
     }
   ]
 }
