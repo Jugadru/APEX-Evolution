@@ -271,3 +271,7 @@ Recover [AM-073–079](docs/memory-14-rev8-primary-volume-skills.md) before prim
 
 ## ASL REV2-C1 — reflection intelligence
 Read [dual refinement and reflection cards](docs/asl-061c-rev2c1-reflection-intelligence.md). Never equate interpolated shading with geometric face quality. Preserve hard walls, use bijective native corner readback, test both face and shading normals, report density tradeoff. Blender direct authoring is not OBJ importer correction; fairing remains failed in tested family. Preserve all negative controls and independent art gates.
+
+
+## VISION 0.2.9.2 — integrity and adaptive precision
+Recover [P69–P74](docs/vision-0292-reference-precision-skills.md). Verify independent metric and absolute reference, preserve rigid gauge failure. Freeze scene-level calibration policy before captures; report OOD and ID failures. Keep case39 original FAIL. THB conditioning and structural prior require direct-fit baseline and double/ridge controls. Transform exact jets in physical coordinates, align native seams, certify separation by rational enclosure or exact witness; unresolved abstain. No general SSI, Class-A or production qualification.
