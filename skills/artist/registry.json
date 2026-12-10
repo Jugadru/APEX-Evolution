@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only."
   },
   "counts": {
-    "SCOPED": 325,
+    "SCOPED": 329,
     "PRELIMINARY": 68,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 88,
+    "NEGATIVE_CONTROL": 91,
     "OPEN": 9
   },
   "records": [
@@ -9766,6 +9766,139 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/240b041270ad8752c48f85f215090abee05bfa4c/docs/endurance-g32-rev10-certified-seam-predicates.md"
       },
       "reuse": "Keep face-side identity at hard joins, verify both sides and barycentric position equality; separate representational transport from automatic semantic correspondence."
+    },
+    {
+      "id": "DV46-MESH-DESCRIPTORS",
+      "title": "Observed topology and dihedral feature descriptors",
+      "tags": [
+        "vision",
+        "topology",
+        "features"
+      ],
+      "status": "SCOPED",
+      "evidence": "6/6 topology controls, 78/78 sharp edges, zero FP/FN initial fixtures; five rigid invariance checks.",
+      "limits": "Controlled manifold triangulations and fixed 25-degree threshold; no global intersection or comprehensive validation.",
+      "source": {
+        "pr": 4,
+        "sha": "8acaedeed24e9dd5417fc22006cc6c49ba2c04ea",
+        "path": "docs/renaissance-dv46-50.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/8acaedeed24e9dd5417fc22006cc6c49ba2c04ea/docs/renaissance-dv46-50.md"
+      },
+      "reuse": "Review frozen protocol, evidence and scope; preserve counterexamples, verify compatible fresh cases before use. No production promotion."
+    },
+    {
+      "id": "DV47-SHARP-PATCH",
+      "title": "Geometric patch segmentation across feature edges",
+      "tags": [
+        "segmentation",
+        "features",
+        "topology"
+      ],
+      "status": "SCOPED",
+      "evidence": "Smooth/single/crossed crease panels yielded 1/2/4 regions; annulus and sphere one.",
+      "limits": "Geometric patches are not semantic anatomy; no independent real model.",
+      "source": {
+        "pr": 4,
+        "sha": "8acaedeed24e9dd5417fc22006cc6c49ba2c04ea",
+        "path": "docs/renaissance-dv46-50.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/8acaedeed24e9dd5417fc22006cc6c49ba2c04ea/docs/renaissance-dv46-50.md"
+      },
+      "reuse": "Review frozen protocol, evidence and scope; preserve counterexamples, verify compatible fresh cases before use. No production promotion."
+    },
+    {
+      "id": "DV48-OBSERVED-ROUTE",
+      "title": "Routing with observed mesh descriptors",
+      "tags": [
+        "selection",
+        "operators",
+        "topology"
+      ],
+      "status": "SCOPED",
+      "evidence": "7/7 route decisions including four abstentions; topology and patch count derived from mesh.",
+      "limits": "Intent, corners and trim declaration supplied; no downstream execution or autonomous selection.",
+      "source": {
+        "pr": 4,
+        "sha": "8acaedeed24e9dd5417fc22006cc6c49ba2c04ea",
+        "path": "docs/renaissance-dv46-50.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/8acaedeed24e9dd5417fc22006cc6c49ba2c04ea/docs/renaissance-dv46-50.md"
+      },
+      "reuse": "Review frozen protocol, evidence and scope; preserve counterexamples, verify compatible fresh cases before use. No production promotion."
+    },
+    {
+      "id": "DV49-INTENT-AMBIGUITY",
+      "title": "Identical geometry can encode different intentions",
+      "tags": [
+        "critic",
+        "features",
+        "semantic"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Identical bump scores with incompatible intended roles; explicit unknown intent policy REVIEW, feature PRESERVE, smooth target INSPECT.",
+      "limits": "Intent not inferred; no automatic edit authorization.",
+      "source": {
+        "pr": 4,
+        "sha": "8acaedeed24e9dd5417fc22006cc6c49ba2c04ea",
+        "path": "docs/renaissance-dv46-50.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/8acaedeed24e9dd5417fc22006cc6c49ba2c04ea/docs/renaissance-dv46-50.md"
+      },
+      "reuse": "Review frozen protocol, evidence and scope; preserve counterexamples, verify compatible fresh cases before use. No production promotion."
+    },
+    {
+      "id": "DV50-MULTISCALE-QUADRATIC",
+      "title": "Two-scale robust quadratic inspection",
+      "tags": [
+        "critic",
+        "defect",
+        "multiscale"
+      ],
+      "status": "SCOPED",
+      "evidence": "Five controlled charts passed; broad core local 0/84 and 0/171 vs combined 84/84 and 171/171; mixed 8/92 to 92/92; no background FP.",
+      "limits": "Quadratic shape prior, synthetic related charts, core/background bands; not general semantic defect inference.",
+      "source": {
+        "pr": 4,
+        "sha": "8acaedeed24e9dd5417fc22006cc6c49ba2c04ea",
+        "path": "docs/renaissance-dv46-50.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/8acaedeed24e9dd5417fc22006cc6c49ba2c04ea/docs/renaissance-dv46-50.md"
+      },
+      "reuse": "Review frozen protocol, evidence and scope; preserve counterexamples, verify compatible fresh cases before use. No production promotion."
+    },
+    {
+      "id": "DV50-ORGANIC-NEG",
+      "title": "Coarse prior misclassifies intended organic geometry",
+      "tags": [
+        "critic",
+        "defect",
+        "multiscale"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Combined detector flagged 1414/2009 correct organic vertices; local zero; coarse max 10.3504 mm.",
+      "limits": "Preserve counterexample; inspect only, never automatic repair based on these scores.",
+      "source": {
+        "pr": 4,
+        "sha": "8acaedeed24e9dd5417fc22006cc6c49ba2c04ea",
+        "path": "docs/renaissance-dv46-50.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/8acaedeed24e9dd5417fc22006cc6c49ba2c04ea/docs/renaissance-dv46-50.md"
+      },
+      "reuse": "Review frozen protocol, evidence and scope; preserve counterexamples, verify compatible fresh cases before use. No production promotion."
+    },
+    {
+      "id": "DV46-SHALLOW-CREASE-NEG",
+      "title": "Fixed-angle segmentation misses shallow crease",
+      "tags": [
+        "features",
+        "segmentation",
+        "topology"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "18.18055-degree crease: zero of 16 edges detected at 21/41/81 resolutions with fixed 25-degree threshold.",
+      "limits": "Refinement alone does not solve threshold failure; do not lower retrospectively.",
+      "source": {
+        "pr": 4,
+        "sha": "8acaedeed24e9dd5417fc22006cc6c49ba2c04ea",
+        "path": "docs/renaissance-dv46-50.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/8acaedeed24e9dd5417fc22006cc6c49ba2c04ea/docs/renaissance-dv46-50.md"
+      },
+      "reuse": "Review frozen protocol, evidence and scope; preserve counterexamples, verify compatible fresh cases before use. No production promotion."
     }
   ]
 }
