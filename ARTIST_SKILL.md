@@ -110,3 +110,7 @@ Recover [CRITIC083-01–07](docs/critic-083-causal-safety-skills.md). Use truste
 
 ## CRITIC 0.8.4 — volumetric and reconstruction discipline
 Recover [CRITIC084-01–07](docs/critic-084-volumetric-reconstruction-skills.md). Validate occupied-shell intent, topology and surface contacts before parity; separate swept regularity from pairwise clearance. Reconstruct only from observed data and explicit priors with hard anchors; preserve failed hidden-feature ambiguity and acquire observations or abstain. Do not claim general ARAP, CSG, physical wall gauge or full safety from these fixtures. DV26/DV29, optical and production gates remain open.
+
+
+## CRITIC 0.8.5 — acquisition and constrained reconstruction
+Recover [CRITIC085-01–08](docs/critic-085-structural-discovery-skills.md). Separate observations, supplied family assumptions and held truth. Acquire by disagreement, count the budget, never treat committee agreement as complete uncertainty. Compare ARAP with same-anchor baseline and independently check target geometry, angular limits, regularity and safety. Preserve hidden-feature and shifted-character counterexamples; local-frame transport requires registered proper frames. No promotion by solver convergence, native import or self-evaluation. DV26/DV29, optics and production remain open.
