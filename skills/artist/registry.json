@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 165,
+    "SCOPED": 169,
     "PRELIMINARY": 40,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 30,
-    "OPEN": 13
+    "NEGATIVE_CONTROL": 31,
+    "OPEN": 14
   },
   "records": [
     {
@@ -4861,6 +4861,120 @@
         "sha": "d6e120ef8b74c4945260272973f8f8f3b1c9434e",
         "path": "docs/critic-086-adaptive-sculpture-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/d6e120ef8b74c4945260272973f8f8f3b1c9434e/docs/critic-086-adaptive-sculpture-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC087-01",
+      "title": "Local physical-frame differential estimation",
+      "status": "SCOPED",
+      "tags": [
+        "curvature",
+        "tensor",
+        "noise"
+      ],
+      "evidence": "96 method/case rows; spatial 24/24, connected methods 20/24 with four outlier abstentions each.",
+      "limits": "Related analytic surfaces, shared tensor conversion, finite probes, one seed.",
+      "reuse": "Use metric QR tensor, report full coverage and angular tails; preserve old gates.",
+      "source": {
+        "pr": null,
+        "sha": "836ddf4ea562e462c2aa4a4c3548b9df82c10c46",
+        "path": "docs/critic-087-intrinsic-curvature-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/836ddf4ea562e462c2aa4a4c3548b9df82c10c46/docs/critic-087-intrinsic-curvature-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC087-02",
+      "title": "Connected neighborhoods and sharp-feature ambiguity",
+      "status": "SCOPED",
+      "tags": [
+        "neighborhood",
+        "crease",
+        "provenance"
+      ],
+      "evidence": "137 spatial wrong-layer samples vs zero connected; 24 center sharp edges; 21 crease probes abstain. Declared smooth alternate 8/8.",
+      "limits": "Global face regions and edge distances; finite crease bypass possible, noise fragments regions.",
+      "reuse": "Use topology and explicit smooth/feature contract, never bypass unknown crease silently.",
+      "source": {
+        "pr": null,
+        "sha": "836ddf4ea562e462c2aa4a4c3548b9df82c10c46",
+        "path": "docs/critic-087-intrinsic-curvature-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/836ddf4ea562e462c2aa4a4c3548b9df82c10c46/docs/critic-087-intrinsic-curvature-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC087-03",
+      "title": "Curvature extrema do not establish intent",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "character",
+        "curvature",
+        "negative"
+      ],
+      "evidence": "Strong ridge and valley 105 near-center candidates each plus 140 others; weak valley missed; ripple 840.",
+      "limits": "Synthetic regular panels, spatial probes, no continuous ridge tracing.",
+      "reuse": "Preserve weak feature and false side lobe failures; separate geometry from intent.",
+      "source": {
+        "pr": null,
+        "sha": "836ddf4ea562e462c2aa4a4c3548b9df82c10c46",
+        "path": "docs/critic-087-intrinsic-curvature-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/836ddf4ea562e462c2aa4a4c3548b9df82c10c46/docs/critic-087-intrinsic-curvature-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC087-04",
+      "title": "Observed-only structural selection",
+      "status": "SCOPED",
+      "tags": [
+        "reconstruction",
+        "selection",
+        "features"
+      ],
+      "evidence": "2/4 at 2mm/5deg; smooth ridge and hidden bump fail; protected outside exact.",
+      "limits": "Known XY, mask and hinge location, no general discovery or clearance.",
+      "reuse": "Select only by visible validation, retain off-family failures and seek new observations.",
+      "source": {
+        "pr": null,
+        "sha": "836ddf4ea562e462c2aa4a4c3548b9df82c10c46",
+        "path": "docs/critic-087-intrinsic-curvature-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/836ddf4ea562e462c2aa4a4c3548b9df82c10c46/docs/critic-087-intrinsic-curvature-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC087-05",
+      "title": "Registered reflection and single-phase zebra alias",
+      "status": "SCOPED",
+      "tags": [
+        "reflection",
+        "zebra",
+        "negative"
+      ],
+      "evidence": "3/3 controls and 3/3 ripple detections; native single-phase crease same color both sides.",
+      "limits": "Fixed incident direction, indexed face normals; not physical optics or perception.",
+      "reuse": "Use continuous reflected vectors and multiple phases; preserve single-pattern counterexample.",
+      "source": {
+        "pr": null,
+        "sha": "836ddf4ea562e462c2aa4a4c3548b9df82c10c46",
+        "path": "docs/critic-087-intrinsic-curvature-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/836ddf4ea562e462c2aa4a4c3548b9df82c10c46/docs/critic-087-intrinsic-curvature-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC087-06",
+      "title": "Integrated artistic and native qualification",
+      "status": "OPEN",
+      "tags": [
+        "native",
+        "human",
+        "production"
+      ],
+      "evidence": "222 tests, 10/10 imports each, 18/18 coupon readbacks.",
+      "limits": "No native full-vehicle curvature, optics, physical/human assessment or global safety.",
+      "reuse": "Keep DV26/DV29, optical and 0.9 gates blocked.",
+      "source": {
+        "pr": null,
+        "sha": "836ddf4ea562e462c2aa4a4c3548b9df82c10c46",
+        "path": "docs/critic-087-intrinsic-curvature-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/836ddf4ea562e462c2aa4a4c3548b9df82c10c46/docs/critic-087-intrinsic-curvature-skills.md"
       }
     }
   ]
