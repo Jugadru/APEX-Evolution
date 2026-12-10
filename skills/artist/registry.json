@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures."
   },
   "counts": {
-    "SCOPED": 377,
+    "SCOPED": 382,
     "PRELIMINARY": 75,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 112,
-    "OPEN": 9
+    "NEGATIVE_CONTROL": 113,
+    "OPEN": 10
   },
   "records": [
     {
@@ -11426,6 +11426,139 @@
         "path": "docs/ge08-rev3-mixed-spline-network-certificates.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/3bed98b049f575cdd981e47a2c1e4bf5f3f16dfc/docs/ge08-rev3-mixed-spline-network-certificates.md"
       }
+    },
+    {
+      "id": "DV51-FEATURE-WELD",
+      "title": "Feature-aligned harmonic charts with shared welded seam",
+      "tags": [
+        "retopology",
+        "features",
+        "topology"
+      ],
+      "status": "SCOPED",
+      "evidence": "Three single-crease panels, 768 quads per alternative; RMS .179053/.469658/.427563 to .016520/.322355/.080613 mm; sampled seam coverage <=.176440 mm.",
+      "limits": "Four supplied corners, one unbranched crease, fixed chart allocation, sampled one-way distances; no arbitrary anatomy, branching or global intersection proof.",
+      "source": {
+        "pr": 4,
+        "sha": "32bde2e4592cbd7218617344d47816330c0147bb",
+        "path": "docs/renaissance-dv51-55.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/32bde2e4592cbd7218617344d47816330c0147bb/docs/renaissance-dv51-55.md"
+      },
+      "reuse": "Review frozen protocol, evidence and limits; verify new compatible cases, preserve negative controls and prior gates. No production promotion."
+    },
+    {
+      "id": "DV52-CALIBRATED-DLT",
+      "title": "Registered multiview digital triangulation and spline fitting",
+      "tags": [
+        "vision",
+        "reference",
+        "reconstruction"
+      ],
+      "status": "SCOPED",
+      "evidence": "3/3 synthetic cases, 143 registered points and 500 reserved samples, 3 training and 2 reserved cameras; RMS .240302–.354071 mm, reserved reprojection RMS <=.174459 px. Degenerate cameras and shifted matches rejected.",
+      "limits": "Known calibrated camera matrices, scale, correspondences and sample grid; synthetic projected landmarks not photographs or autonomous image matching.",
+      "source": {
+        "pr": 4,
+        "sha": "32bde2e4592cbd7218617344d47816330c0147bb",
+        "path": "docs/renaissance-dv51-55.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/32bde2e4592cbd7218617344d47816330c0147bb/docs/renaissance-dv51-55.md"
+      },
+      "reuse": "Review frozen protocol, evidence and limits; verify new compatible cases, preserve negative controls and prior gates. No production promotion."
+    },
+    {
+      "id": "DV52-DIGITAL-ROOF",
+      "title": "Calibrated digital reference transfer with source visibility checks",
+      "tags": [
+        "reference",
+        "vision",
+        "reconstruction"
+      ],
+      "status": "SCOPED",
+      "evidence": "Previously studied licensed digital roof source, new subset and samples, 429/429 training and 1000/1000 reserved shell visibility checks, RMS .190762 scene milliunits, max .498975.",
+      "limits": "Same known digital source, physical scale unknown, supplied correspondences; not independent industrial photographs, full scene occlusion or physical accuracy.",
+      "source": {
+        "pr": 4,
+        "sha": "32bde2e4592cbd7218617344d47816330c0147bb",
+        "path": "docs/renaissance-dv51-55.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/32bde2e4592cbd7218617344d47816330c0147bb/docs/renaissance-dv51-55.md"
+      },
+      "reuse": "Review frozen protocol, evidence and limits; verify new compatible cases, preserve negative controls and prior gates. No production promotion."
+    },
+    {
+      "id": "DV53-CONSTRAINED-FEEDBACK",
+      "title": "Reference repair with bounded neighboring edit regularization",
+      "tags": [
+        "repair",
+        "critic",
+        "optimization"
+      ],
+      "status": "SCOPED",
+      "evidence": "Direct replacement 3/3; second constrained candidate on exposed fixtures 3/3, max adjacent edit difference reduced 26.25–27.08%, zero outside mask motion, reserved reprojection reduction 62.92–68.10%.",
+      "limits": "Known registration and reference, synthetic related development fixtures, more residual than direct replacement; edit gradient not curvature or Class-A; no global CCD.",
+      "source": {
+        "pr": 4,
+        "sha": "32bde2e4592cbd7218617344d47816330c0147bb",
+        "path": "docs/renaissance-dv51-55.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/32bde2e4592cbd7218617344d47816330c0147bb/docs/renaissance-dv51-55.md"
+      },
+      "reuse": "Review frozen protocol, evidence and limits; verify new compatible cases, preserve negative controls and prior gates. No production promotion."
+    },
+    {
+      "id": "DV53-TAPER-NEG",
+      "title": "Simple displacement taper worsens edit transition metric",
+      "tags": [
+        "repair",
+        "critic",
+        "counterexample"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Smoothstep 2.5–4 mm taper failed extra gradient gate 0/3, increasing maximum adjacent edit difference 11.97–19.59%.",
+      "limits": "Specific mask and parameterization; preserve failed candidate and do not treat any taper as universally beneficial.",
+      "source": {
+        "pr": 4,
+        "sha": "32bde2e4592cbd7218617344d47816330c0147bb",
+        "path": "docs/renaissance-dv51-55.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/32bde2e4592cbd7218617344d47816330c0147bb/docs/renaissance-dv51-55.md"
+      },
+      "reuse": "Review frozen protocol, evidence and limits; verify new compatible cases, preserve negative controls and prior gates. No production promotion."
+    },
+    {
+      "id": "DV54-RELATED-TRANSFER",
+      "title": "Scoped transfer of geometry and reference operators",
+      "tags": [
+        "generalization",
+        "retopology",
+        "vision"
+      ],
+      "status": "SCOPED",
+      "evidence": "Three crease retopologies, three calibrated synthetic panel reconstructions and digital roof proxy passed scoped gates.",
+      "limits": "Related original synthetic families and previously used digital source; not blind cross-family artistic generalization.",
+      "source": {
+        "pr": 4,
+        "sha": "32bde2e4592cbd7218617344d47816330c0147bb",
+        "path": "docs/renaissance-dv51-55.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/32bde2e4592cbd7218617344d47816330c0147bb/docs/renaissance-dv51-55.md"
+      },
+      "reuse": "Review frozen protocol, evidence and limits; verify new compatible cases, preserve negative controls and prior gates. No production promotion."
+    },
+    {
+      "id": "DV55-INDEPENDENT-ART",
+      "title": "Independent industrial artistic evaluation gate",
+      "tags": [
+        "art",
+        "critic",
+        "reference"
+      ],
+      "status": "OPEN",
+      "evidence": "Controlled integration executed; 12/12 new verification tests, 24/24 native imports per engine. Independent artistic review not run.",
+      "limits": "Physical calibrated imagery, independent professional review, general DV38, UV2, LOD, PBR and production gates remain open. No promotion.",
+      "source": {
+        "pr": 4,
+        "sha": "32bde2e4592cbd7218617344d47816330c0147bb",
+        "path": "docs/renaissance-dv51-55.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/32bde2e4592cbd7218617344d47816330c0147bb/docs/renaissance-dv51-55.md"
+      },
+      "reuse": "Review frozen protocol, evidence and limits; verify new compatible cases, preserve negative controls and prior gates. No production promotion."
     }
   ]
 }
