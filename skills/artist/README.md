@@ -804,3 +804,7 @@ Recover [AM-080–086](../../docs/memory-14-rev9-curvature-skills.md) for slope-
 | DV60-FLAT-NORMALS | Protect planar socket faces from smooth shading | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/23d593547e91552569a430206cc7ab185a23e61d/docs/prometheus-dv56-60.md) |
 
 Original synthetic intake and socket studies. Section nesting and axial clearance are not global collision/thickness certificates. Industrial reconstruction and artistic homologation remain open. No production promotion.
+
+
+## GE03J recovery
+[GE-OPS-51–56](../../docs/ge03j-multiscale-sculptural-intelligence.md) — exact original cards from d58732e364c51daa5dbd51ad4b5328fb7f8d9c61.

@@ -293,3 +293,7 @@ Read [the new fairing and decoded-safety cards](docs/asl-061c-rev2c2a-variationa
 
 ## MEMORY REV9 — curvature construction and angular fidelity
 Recover [AM-080–086](docs/memory-14-rev9-curvature-skills.md) before Class-A research. Account for slope information separately from positions; compare same-budget layouts, measure condition and actual decoded normals. Native spline approximation can fail even with passing analytic derivatives; preserve refined failures. Inverse SubD hybrid layout and face-slope supervision can recover exposed cases, not arbitrary transfer. Transform derivatives through third order into common physical charts; exact native seam identity does not establish G3. Keep dual-metric fairness gates and crest protection despite unsuccessful optimization. Compare broad polynomial profile to simple conventional baseline, distinguish redesign from correction, inspect clay/zebra and reject premature aesthetic claims. Redistribute tensor stations and audit after compression, not just per-object import. DV26/DV29 and production remain open, no weight changes.
+
+
+## GE03J — recovered GE-OPS-51–56
+[Original evidence](docs/ge03j-multiscale-sculptural-intelligence.md). Reconciled verbatim six records from d58732e364c51daa5dbd51ad4b5328fb7f8d9c61; preserve BMW position guard FAIL, curved-background and branching negatives, finite singular Hessian not a mesh certificate, hidden acquisition ambiguity. No promotion, merge or weight training.

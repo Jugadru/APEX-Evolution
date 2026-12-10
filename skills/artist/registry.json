@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "224c74f79242ae41b5cd66a1e91b9f7b799ed9ae",
+  "snapshot": "d58732e364c51daa5dbd51ad4b5328fb7f8d9c61",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,8 +9,8 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits."
   },
   "counts": {
-    "SCOPED": 413,
-    "PRELIMINARY": 77,
+    "SCOPED": 417,
+    "PRELIMINARY": 79,
     "INCONCLUSIVE": 9,
     "NEGATIVE_CONTROL": 128,
     "OPEN": 10
@@ -12515,6 +12515,126 @@
         "path": "docs/ge08-rev4-rational-face-shell-transfer.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/538df3e5b2220321fa2b2f164997eef114ff86f1/docs/ge08-rev4-rational-face-shell-transfer.md"
       }
+    },
+    {
+      "id": "GE-OPS-51",
+      "title": "Signed multiscale curvature with robust background separation",
+      "tags": [
+        "character",
+        "curvature",
+        "multiscale",
+        "negative"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03J: same 1089 heights, robust bilinear IRLS background plus signed prominence and local multiscale principal-curvature maxima. Recovers old weak valley (258 points) and crest (256), both 100% within .04. Prior balanced/single/flat controls pass. Frozen new fixtures 2/3 both signs pass; curved background .497925/.540909 fractions FAIL.",
+      "limits": "Initial Gaussian background created side-lobe false positives. Revised detector tuned after exposed cases, cross crest .875887<.9; Y skeleton 7 ends/15 branch pixels, not correct semantic topology. Distance precision not coverage. Not arbitrary graph or industrial semantics.",
+      "source": {
+        "pr": 4,
+        "sha": "7e4911b9a65612bf58dc767b8efa32d0bdc2ebc3",
+        "path": "docs/ge03j-multiscale-sculptural-intelligence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7e4911b9a65612bf58dc767b8efa32d0bdc2ebc3/docs/ge03j-multiscale-sculptural-intelligence.md"
+      },
+      "reuse": "Use robust background separation only where supported, compare prior detector, test different curvature backgrounds and sign/scale imbalance; preserve failures, abstain on ambiguous topology. semantic_j.py, reserved_j.py."
+    },
+    {
+      "id": "GE-OPS-52",
+      "title": "Eight-station disagreement acquisition and invisible detail",
+      "tags": [
+        "rings",
+        "acquisition",
+        "uncertainty",
+        "negative"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03J: four profiles x four schedules, each 8 stations/48 scalar values; 16/16 sampled numeric, G2 and mesh gates. Historical mean held RMSE uniform .00187688 vs disagreement .00166538; new weak .00078420 vs .00024743; new double frozen schedule .00157047 beats disagreement .00190242. Exact invisible compact bump on [1/16,3/16], peak 1/100, equal queried two-jets; minimax error >=1/200 at peak.",
+      "limits": "Quintic/cubic disagreement not calibrated uncertainty, finite radial rings not canonical guided subdivision. Adversarial bump constructed after schedule; proves ambiguity within constructed family, not a blind recovery trial. Visually concentrated rings persist.",
+      "source": {
+        "pr": 4,
+        "sha": "7e4911b9a65612bf58dc767b8efa32d0bdc2ebc3",
+        "path": "docs/ge03j-multiscale-sculptural-intelligence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7e4911b9a65612bf58dc767b8efa32d0bdc2ebc3/docs/ge03j-multiscale-sculptural-intelligence.md"
+      },
+      "reuse": "Count all observations, compare equal budgets, distinguish approximation of true profile from tessellation, include compatible unseen-shape controls. rings_j.py."
+    },
+    {
+      "id": "GE-OPS-53",
+      "title": "Corner blow-up factorization of historical singular polygon",
+      "tags": [
+        "rational",
+        "hessian",
+        "interval",
+        "certificate"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03J: for H ideal compact octagon, factor r^3 at each vertex, bound A(r,t) and jets in regularized chart, transform Hessian to XY. Exact partition area/center checks. rho1/4 corner bound 16217.062966; regular 16384 cells max 59833.045540, no unresolved denominators; first global bound ~1.6482e10. Historical evaluator 5000 sample max abs-sum 16.923508.",
+      "limits": "Ideal exact stored vertices/coefficients and rederived side distances only, IEEE outward assumptions, not independent formal proof. 15811/16384 regular local interpolation upper bounds >.001, worst 2.380857. No certified mesh under 150000 cap, no end-to-end rounding or general rational curvature certificate.",
+      "source": {
+        "pr": 4,
+        "sha": "7e4911b9a65612bf58dc767b8efa32d0bdc2ebc3",
+        "path": "docs/ge03j-multiscale-sculptural-intelligence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7e4911b9a65612bf58dc767b8efa32d0bdc2ebc3/docs/ge03j-multiscale-sculptural-intelligence.md"
+      },
+      "reuse": "Factor radial vanishing orders before differentiation; cover corners with nonsingular scaled weights, regular area with ratios. Separate finite conservative Hessian from feasible tessellation and native quantization. singular_j.py, singular_audit_j.py."
+    },
+    {
+      "id": "GE-OPS-54",
+      "title": "Exact critical sections for nonlinear bivariate factors",
+      "tags": [
+        "intersection",
+        "sturm",
+        "tangency",
+        "cad"
+      ],
+      "status": "SCOPED",
+      "evidence": "GE03J: rational factor degree<=2 in v, leading coefficient, boundary and discriminant events; exact slab root counts and rational event sections. Ellipse 0/2/0, cusp, double parabola multiplicity2; OCCT curves 1/1/0. Separated and coincident distinguished; irrational event sections and cubic v INCONCLUSIVE.",
+      "limits": "Shared identity XY graph only. Critical sections are not general component gluing or arbitrary four-parameter SSI; section root vs factor multiplicity distinct. Native zero curves not proof of no contact.",
+      "source": {
+        "pr": 4,
+        "sha": "7e4911b9a65612bf58dc767b8efa32d0bdc2ebc3",
+        "path": "docs/ge03j-multiscale-sculptural-intelligence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7e4911b9a65612bf58dc767b8efa32d0bdc2ebc3/docs/ge03j-multiscale-sculptural-intelligence.md"
+      },
+      "reuse": "Use exact event isolation and Sturm count, retain unresolved algebraic events; distinguish contact components from native curves. contact_j.py."
+    },
+    {
+      "id": "GE-OPS-55",
+      "title": "Equal-budget two-level local spline and directional acquisition",
+      "tags": [
+        "spline",
+        "acquisition",
+        "reflection",
+        "automotive"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "GE03J: 545 common initial +256 new observations per schedule, same 801 train each; 36 global vs 25 coarse+11 fine selected functions rank36. 12 CV options per family, 4000 fresh rays after freeze. 8/8 legacy sampled numeric passes. Spectral uniform local reflection .187094/.183935 vs global .210521/.206291; BMW gains small. Adaptive schedule not consistently better.",
+      "limits": "Same known digital charts, not new vehicles, selected fine supports via all initial train before CV, not nested CV. Additive hierarchical enrichment not canonical THB or calibrated UQ. Generic local BMW highlight still missing.",
+      "source": {
+        "pr": 4,
+        "sha": "7e4911b9a65612bf58dc767b8efa32d0bdc2ebc3",
+        "path": "docs/ge03j-multiscale-sculptural-intelligence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7e4911b9a65612bf58dc767b8efa32d0bdc2ebc3/docs/ge03j-multiscale-sculptural-intelligence.md"
+      },
+      "reuse": "Select compact fine functions and measure actual acquisition cost; compare same linear rank, fixed held rays and visible shape. Preserve acquisition and BMW counterexamples. digital_j.py, reference_j.py."
+    },
+    {
+      "id": "GE-OPS-56",
+      "title": "Narrow curved Gaussian guide recovers BMW highlight with position trade-off",
+      "tags": [
+        "character",
+        "reflection",
+        "automotive",
+        "negative"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "GE03J: 25 coarse +7 signed/asymmetric Gaussian linear controls +4 line params (36 DOF), 801 same adaptive train, 18 bounded variable-projection starts, freeze then 2000 fresh native rays. BMW line width .014015 in chart v, native highlight recovered visually; reflection .181099/.169414 vs global .214088/.239019. Position .00195243/.00193358 vs .00089902/.00095270, exceeds F extra 10% deterioration guard; legacy numeric/tess pass .000415189.",
+      "limits": "Gaussian decays but not exact compact support. Different search cost; same known chart and faceted reference proxy; same-author visual critique not independent approval. Normal tail worsens, broad reflection differs. No general recovered identity or Class-A.",
+      "source": {
+        "pr": 4,
+        "sha": "7e4911b9a65612bf58dc767b8efa32d0bdc2ebc3",
+        "path": "docs/ge03j-multiscale-sculptural-intelligence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7e4911b9a65612bf58dc767b8efa32d0bdc2ebc3/docs/ge03j-multiscale-sculptural-intelligence.md"
+      },
+      "reuse": "Use train-only variable projection with signed profile and path hypotheses, freeze before new rays; compare matched DOF and preserve position/reflection trade-off. Do not promote on visible highlight alone. narrow_j.py, reference_narrow_j.py."
     }
   ]
 }
