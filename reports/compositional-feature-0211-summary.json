@@ -1,0 +1,134 @@
+{
+  "base": "9f66648b538d36869fcd46d08a4e080db2273cbb",
+  "memory": {
+    "sha": "e8f85f4c3ebd5d9d401b2b1ee9b66b4df110d827",
+    "records": 843
+  },
+  "seeds": {
+    "fit": 1330135615,
+    "cert": 443634876,
+    "bias": 2802920567,
+    "revision": 1782855674
+  },
+  "tests": {
+    "prior": 90,
+    "new": 5,
+    "passed": 95
+  },
+  "prior_archive_sha256": "90620da3088cf63844251ec55a05231c5cf1329b447fbca36129e66a2a0b468a",
+  "prior_manifest": 217,
+  "e0_identical": true,
+  "fit": {
+    "readings": 246,
+    "total": 8,
+    "random_position_pass": 5,
+    "structural_position_pass": 5,
+    "random_full_pass": 2,
+    "structural_full_pass": 3,
+    "historical_reference_vertex_difference": 0,
+    "historical_random_dense": 0.024424333304393864,
+    "historical_structural_dense": 9.992007221626409e-15,
+    "historical_native_vertex_difference": 0,
+    "fresh_structural_pass": 2,
+    "fresh_total": 6,
+    "structural_dense": [
+      9.992007221626409e-15,
+      5.551115123125783e-16,
+      5.551115123125783e-16,
+      6.661338147750939e-16,
+      2.220446049250313e-16,
+      0.0035865503013704503,
+      0.003787783750355711,
+      0.04782038731921867
+    ],
+    "reference_c2": [
+      3.319408826696346e-7,
+      1.2842589979852668,
+      5.4386402936756895e-8,
+      3.4061895914927476e-7,
+      0.05408210576787972,
+      0.8202114119140591,
+      0.4412050725556424,
+      0.005302587296419414
+    ]
+  },
+  "graphs": {
+    "flat": {
+      "position_pass": 3,
+      "angular_pass": 3,
+      "native_pass": 0,
+      "total": 3
+    },
+    "affine": {
+      "position_pass": 3,
+      "angular_pass": 3,
+      "native_pass": 3,
+      "total": 3,
+      "triangles": 32768,
+      "reference_triangles": 131072,
+      "max_position": 0.000010781749589117293,
+      "max_angular_deg": 0.2736359779044231,
+      "max_depth": 0.000018596649169921875,
+      "min_iou": 1,
+      "min_ray_iou": 1
+    }
+  },
+  "bias": {
+    "matched": {
+      "linear": 0.000969063191771427,
+      "separate": 0.0004429760021515828,
+      "contrast": 0.0004903672217926982
+    },
+    "mismatch": {
+      "linear": 0.0011711147389010504,
+      "separate": 0.0008680024508114343,
+      "contrast": 0.0008705839588000037
+    },
+    "pass": 0,
+    "total": 24,
+    "readings": 768
+  },
+  "rays": {
+    "configurations": 8,
+    "four_roots": 8,
+    "two_tangencies": 8,
+    "miss": 8,
+    "max_interval_width": 2.9103830456733704e-11
+  },
+  "historical": {
+    "dual": 7,
+    "angular": 10,
+    "triangles": 833784,
+    "old_reference_triangles": 1835008,
+    "max_angular_deg": 0.9852901904439695,
+    "oracle_lower": 4.5499465817603895,
+    "narrow_bound": 9.106655983896194e-7
+  },
+  "native": {
+    "models": 36,
+    "renders": 108,
+    "rays": 691200,
+    "seconds": 24.71784202799998,
+    "blender": "5.3.0 Release Candidate",
+    "build": "f78a5e153839"
+  },
+  "source_blob_sha": {
+    "compositional/bias.py": "152e88a61f76d9d0bf0d192f68456b5ead11fcda",
+    "compositional/certificate.py": "b5a0f92e8b367a6ac8b6154c126f25350f120212",
+    "compositional/evaluate.py": "cd0d4908b0123add9fa465f95e00b787ff1d473c",
+    "compositional/fit.py": "c608b9d56a82b2061f22f7995476ae0918aeaa0a",
+    "compositional/revision.py": "7f66130eedb319c927d3a8734ec3e712e6ec2f89",
+    "test_compositional.py": "746f2a3dfaeb6e20e253e1d81b2430aa72b0fe44"
+  },
+  "memory_sha256": {
+    "discovery": "024417b0c806c15e7736709542c1f35bff5d0db3ae0db2b58cfc57f97253e6d8",
+    "academy": "c4f2af2b6a5b2f97fc4aaceea076b6777f23734aa1446b9ce15680ebedbf398b"
+  },
+  "archive": {
+    "entries": 241,
+    "manifest": 240,
+    "bytes": 18536851,
+    "sha256": "ffe1500b933771babdf9343774317f6424561d2278af3253bb8cc7c2fa21e0c2"
+  },
+  "status": "BLOCKED"
+}
