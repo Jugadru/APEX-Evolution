@@ -380,3 +380,6 @@ Consult [FORGE-40–42](docs/forge-rev84-local-differential-repair.md). Refine o
 
 ## GE03L REV3
 Read [REV3](docs/ge03l-rev3-semantic-patches-unilateral-normals.md). Preserve proven two-line BMW operator. Distinguish continuous one-sided graph proof from native BMW. Use held-out external digital references and retain THB, empirical coverage and native patch negatives. Equal scalar count and evaluation microbenchmark are not full complexity equivalence. No promotion.
+
+## FORGE REV8.5 — angular recovery under hard locks
+Read [FORGE-43–45](docs/forge-rev85-angular-fidelity-recovery.md). Localize inherited angular violations and inspect locked degrees of freedom before adjusting geometry. Near-full topology does not guarantee BVH or smooth fidelity. Use bounded partial reversion and native slope/face proposals, retain all legacy and supplemental constraints; check cumulative cap against original ID anchors. Keep rejected near-full results and reserves. No automatic promotion or weights.

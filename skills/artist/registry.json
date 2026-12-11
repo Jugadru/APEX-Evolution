@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "18423829c5a0d05051af30cf1e3fbcc93aaada20",
+  "snapshot": "e873f14bcc06b77e1a19fc1a47fefe41a07cbd8f",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits. ASL REV2-C2C: 186 prior +18 new methods, sampled dual fairing recovered, corrected remesh/native exact per-part scopes; Blender OBJ wall failure retained. ASL REV2-D2: 221 baseline hashes, 214 prior + 21 new methods, exact continuous cone for stored reflector faces, native optical and geometry probes; default Godot compression and full assembly/continuous C2C/art gates remain open."
   },
   "counts": {
-    "SCOPED": 564,
+    "SCOPED": 566,
     "PRELIMINARY": 90,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 180,
+    "NEGATIVE_CONTROL": 181,
     "OPEN": 11
   },
   "records": [
@@ -16767,6 +16767,65 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/18423829c5a0d05051af30cf1e3fbcc93aaada20/docs/asl-061c-rev2d2-advanced-optical-sculpting.md"
       },
       "reuse": "Require actual constraints, contact and native assembly validation before promotion."
+    },
+    {
+      "id": "FORGE-43",
+      "title": "Diagnóstico de violações angulares sob travas rígidas",
+      "tags": [
+        "angular",
+        "provenance",
+        "constraints"
+      ],
+      "status": "SCOPED",
+      "evidence": "A REV84 preservado exatamente. No certificado de profundidade5, quatro faces extremas contribuem 53/21/21/53 unidades, total148 de4718592. Todos os três vértices de cada face satisfazem a trava histórica da borda de duas células. As posições não foram modificadas. Gates legados A PASS; novas reservas53/73 geométrico FAIL e 53 variação FAIL.",
+      "limits": "A inviabilidade é apenas para movimentar os vértices das quatro faces sob a conectividade fixa; não prova impossibilidade de subdivisão conformante com vértices antigos preservados. Área paramétrica, receita ideal, sem G2 ou aprovação artística.",
+      "source": {
+        "pr": 4,
+        "sha": "e873f14bcc06b77e1a19fc1a47fefe41a07cbd8f",
+        "path": "docs/forge-rev85-angular-fidelity-recovery.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e873f14bcc06b77e1a19fc1a47fefe41a07cbd8f/docs/forge-rev85-angular-fidelity-recovery.md"
+      },
+      "reuse": "Localizar a falha por IDs e examinar primeiro o conjunto de graus de liberdade permitidos. Não tentar melhorar uma face protegida movimentando os seus vértices. Investigar subdivisão compatível com bordas e controles, em separado."
+    },
+    {
+      "id": "FORGE-44",
+      "title": "Restauração quase integral não garante recuperação angular",
+      "tags": [
+        "retopology",
+        "normals",
+        "native",
+        "negative-control"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Doze blocos 2x2 elegíveis no chart E com centro já ausente e desbloqueado, nove alturas originais zero. Três blocos fixados espacialmente, restauração para4606 de4608 tris, ordem original por chart (não busca por ordem BVH). Sem reset, normais suaves e variação passam, face falha; com reversão limitada, face passa e suave falha. Reversão de9 patches: face2,076193° PASS, suave .395871 e variação .091516 FAIL. Primeira tentativa integral violou guard de .126mm, rejeitada.",
+      "limits": "Não prova inviabilidade, nem equivalência de todos os estados das chaves ou independência de ordem da BVH. Guard acumulado relativo REV7 explícito no poll final, etapas de reversion guard de movimento local. Não ajustar gates pela proximidade numérica.",
+      "source": {
+        "pr": 4,
+        "sha": "e873f14bcc06b77e1a19fc1a47fefe41a07cbd8f",
+        "path": "docs/forge-rev85-angular-fidelity-recovery.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e873f14bcc06b77e1a19fc1a47fefe41a07cbd8f/docs/forge-rev85-angular-fidelity-recovery.md"
+      },
+      "reuse": "Comparar custo de reconstrução, alterações de posições e normais separadamente. Manter negativos quase idênticos e limites; não promover pelo número pequeno de faces removidas. Testar reversion parcial e variação nativa como restrição."
+    },
+    {
+      "id": "FORGE-45",
+      "title": "Reversão parcial e correções nativas de escala micrométrica",
+      "tags": [
+        "normal-fidelity",
+        "trust-region",
+        "multi-grid",
+        "shape-keys"
+      ],
+      "status": "SCOPED",
+      "evidence": "24 alternativas novas E mais3 controles, nenhuma passa todos os gates. Reversion parcial .25/.5/.75/.9 e propostas joint_face/slope com3,90625/7,8125µm. Selecionado9 patches, 4554 vs4608 tris, max razão conjunta1,025708→1,010526. P95 geométrico2,122759→2,099663° ainda >2,082150; suave .346855<.395460, variação .085147<.088942, todos cinco grids complementares suave/variação PASS. Reserva53 PASS e73 geométrico FAIL. 140 dirigidos,26 anteriores+7 auditorias novas,25350 consultas idênticas,39516 células posicionais ideais zero inconclusivas,170545 pares exatos zero inválidos; 2/2 imports estáticos por motor.",
+      "limits": "Objetivo minimax sob restrições de normais suaves e variação em seis grades, não solver global. Near-full 1,005461 rejeitado por restrições suplementares. Variação piora frente a REV84 embora passe. Sem robustez geral, arte, segurança, morphs, G2 ou suíte histórica integral.",
+      "source": {
+        "pr": 4,
+        "sha": "e873f14bcc06b77e1a19fc1a47fefe41a07cbd8f",
+        "path": "docs/forge-rev85-angular-fidelity-recovery.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e873f14bcc06b77e1a19fc1a47fefe41a07cbd8f/docs/forge-rev85-angular-fidelity-recovery.md"
+      },
+      "reuse": "Conservar o resultado diferencial já aprovado, rejeitar propostas que perdem gates de qualquer grade. Usar chaves aditivas e guard acumulado com IDs originais; reabrir e comparar estados e certificados contínuos. Registrar cada tradeoff e preservar original."
     }
   ]
 }

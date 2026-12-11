@@ -587,3 +587,6 @@ Owner authorized a separate experiment without inherited dimensional restriction
 
 ## GE03L REV3
 [Evidence](docs/ge03l-rev3-semantic-patches-unilateral-normals.md). 47 prior and17 new evidence contracts. REV2 BMW gates5/5 plus separate evolution reserve, new patch rejected. Selective graph seams and unilateral bounds, Spectral digital transfer passes six metrics, THB and coverage negatives. Original 0.3K missing; GE04 blocked.
+
+## FORGE REV8.5 — angular fidelity recovery (2026-12-11)
+[FORGE-43–45](docs/forge-rev85-angular-fidelity-recovery.md) indexed. Four inherited extreme A faces have all vertices locked; A unchanged and reserve failures retained. E 24 alternatives+3 controls, 0 all gates; 4554-triangle selected minimax1.010526, legacy geom FAIL, smooth/variation pass all six development grids. 140 directed,26 prior+7 new artifact audits,25350 nearest queries identical,39516 ideal positional cells zero unresolved,170545 exact pairs zero invalid,2/2 static imports per engine. Near-full restoration and bounded reset negatives preserved. No independent art, full historical native, production, weight change, merge or FORGE0.2.
