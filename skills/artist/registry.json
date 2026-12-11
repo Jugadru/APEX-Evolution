@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 195,
+    "SCOPED": 199,
     "PRELIMINARY": 42,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 40,
-    "OPEN": 20
+    "NEGATIVE_CONTROL": 42,
+    "OPEN": 21
   },
   "records": [
     {
@@ -5792,6 +5792,132 @@
         "sha": "f989ad6235c7d96ee92ad2c3f5041d6530502792",
         "path": "docs/critic-0813-interface-discovery-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/f989ad6235c7d96ee92ad2c3f5041d6530502792/docs/critic-0813-interface-discovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0814-01",
+      "title": "Initial cross-piece contact census",
+      "status": "SCOPED",
+      "tags": [
+        "contact",
+        "G3"
+      ],
+      "evidence": "1113 exact cross candidates, 5 improper pairs, all share two registered IDs.",
+      "limits": "Artificial damage, not original car defect; cross-piece initial scope.",
+      "reuse": "Enumerate all candidates, retain witnesses.",
+      "source": {
+        "pr": null,
+        "sha": "039043165d1cd10c8842ce4becdaba02e1e250d6",
+        "path": "docs/critic-0814-contact-recovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/039043165d1cd10c8842ce4becdaba02e1e250d6/docs/critic-0814-contact-recovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0814-02",
+      "title": "Affine seam closure negative",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "ccd",
+        "seam"
+      ],
+      "evidence": "All 15 pair paths fail even at t=127/128.",
+      "limits": "No exact first/last time.",
+      "reuse": "Do not infer safety from final coincidence.",
+      "source": {
+        "pr": null,
+        "sha": "039043165d1cd10c8842ce4becdaba02e1e250d6",
+        "path": "docs/critic-0814-contact-recovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/039043165d1cd10c8842ce4becdaba02e1e250d6/docs/critic-0814-contact-recovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0814-03",
+      "title": "Seam-first static recovery",
+      "status": "SCOPED",
+      "tags": [
+        "seam",
+        "untangling"
+      ],
+      "evidence": "16462 static candidate pairs, zero improper contacts, 2712 regular faces, .341267mm max seam adjustment; three clean final configurations.",
+      "limits": "External registration; initial stage not continuously certified.",
+      "reuse": "Establish authorized identities before sculptural deformation.",
+      "source": {
+        "pr": null,
+        "sha": "039043165d1cd10c8842ce4becdaba02e1e250d6",
+        "path": "docs/critic-0814-contact-recovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/039043165d1cd10c8842ce4becdaba02e1e250d6/docs/critic-0814-contact-recovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0814-04",
+      "title": "Closed-edge continuous determinant certificate",
+      "status": "SCOPED",
+      "tags": [
+        "ccd",
+        "bernstein"
+      ],
+      "evidence": "15/15 known pair certificates, independently verified by multilinear expansion; 2712 regular faces per suffix.",
+      "limits": "Only five known edge pairs; no global swept proof.",
+      "reuse": "Check strict same-sign Bernstein coefficients and seam coincidence.",
+      "source": {
+        "pr": null,
+        "sha": "039043165d1cd10c8842ce4becdaba02e1e250d6",
+        "path": "docs/critic-0814-contact-recovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/039043165d1cd10c8842ce4becdaba02e1e250d6/docs/critic-0814-contact-recovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0814-05",
+      "title": "Acquisition mixture negative",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "normals",
+        "acquisition"
+      ],
+      "evidence": "63 rows,126 regional tests; 512 vulnerability-only positions with full normals passes6/6, 256/384 passes4/6; partial normals fail main.",
+      "limits": "Exact simulated observations; no sensor or optimality claim.",
+      "reuse": "Compare equal budgets; preserve partial-data counterexamples.",
+      "source": {
+        "pr": null,
+        "sha": "039043165d1cd10c8842ce4becdaba02e1e250d6",
+        "path": "docs/critic-0814-contact-recovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/039043165d1cd10c8842ce4becdaba02e1e250d6/docs/critic-0814-contact-recovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0814-06",
+      "title": "Native coupon buffers",
+      "status": "SCOPED",
+      "tags": [
+        "blender",
+        "godot"
+      ],
+      "evidence": "Six coupon GLBs each engine,12/12 native geometry readbacks at 1um/.01deg.",
+      "limits": "No materials, motion, art or production proof.",
+      "reuse": "Audit decoded triangle positions and orientation.",
+      "source": {
+        "pr": null,
+        "sha": "039043165d1cd10c8842ce4becdaba02e1e250d6",
+        "path": "docs/critic-0814-contact-recovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/039043165d1cd10c8842ce4becdaba02e1e250d6/docs/critic-0814-contact-recovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0814-07",
+      "title": "Integrated recovery qualification",
+      "status": "OPEN",
+      "tags": [
+        "safety",
+        "production"
+      ],
+      "evidence": "339 tests exit0; initial contacts and global safety remain blocked.",
+      "limits": "Semantic authorization, partial observations, other vehicles, optical, DV26/DV29 open.",
+      "reuse": "Do not promote, merge or update weights.",
+      "source": {
+        "pr": null,
+        "sha": "039043165d1cd10c8842ce4becdaba02e1e250d6",
+        "path": "docs/critic-0814-contact-recovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/039043165d1cd10c8842ce4becdaba02e1e250d6/docs/critic-0814-contact-recovery-skills.md"
       }
     }
   ]
