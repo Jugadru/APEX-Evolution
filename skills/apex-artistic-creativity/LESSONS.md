@@ -56,3 +56,6 @@ Consulte [CREATIVITY_15.md](CREATIVITY_15.md). Solucionador de jatos Gregory com
 
 ## Atualização C16
 Consulte [CREATIVITY_16.md](CREATIVITY_16.md). Correção dos 24 contatos do QuadriFlow na gaiola original de 3122 quads, sem equivalência integral; ordem angular de contorno radial, recuperação de tensor nodal, tabela de ciclos 256 casos, certificados de translação curva e abstenção por sensibilidade de profundidade. Preserve negativos, inclusive a perda total de cobertura na região secundária e o RMS bruto do toro. Não confundir correção SAT com homologação.
+
+## Atualização C17
+Consulte [CREATIVITY_17.md](CREATIVITY_17.md). A ordem de vértices e faces influencia a amostragem; a ordenação canônica reproduz o RMS dos OBJ idênticos, mas não satisfaz o gate bruto anterior. A tabela C16 coincide em 256 partições com implementação independente. Mandíbula contínua, restrições de deformação exatas em duas revisões, transições Gregory recuperadas de jatos e CCD de trajetórias quadráticas por vértice. Manter falhas, especialmente QuadriFlow e outliers fotográficos.
