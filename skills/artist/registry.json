@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits. ASL REV2-C2C: 186 prior +18 new methods, sampled dual fairing recovered, corrected remesh/native exact per-part scopes; Blender OBJ wall failure retained. ASL REV2-D2: 221 baseline hashes, 214 prior + 21 new methods, exact continuous cone for stored reflector faces, native optical and geometry probes; default Godot compression and full assembly/continuous C2C/art gates remain open. Endurance REV16/16.1: 37 manifest entries and two CRCs verified; three Python experiments rerun with matching outputs, archived native tests not rerun. See END-OPS-65–71; no vehicle approval."
   },
   "counts": {
-    "SCOPED": 585,
+    "SCOPED": 591,
     "PRELIMINARY": 91,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 190,
+    "NEGATIVE_CONTROL": 194,
     "OPEN": 11
   },
   "records": [
@@ -17385,6 +17385,199 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/d61a3c40f7b624d97c861ff9ddfce62f584f878c/docs/endurance-g32-rev16-provenance-strategy.md"
       },
       "reuse": "Small synthetic domain, not general QEM optimization. Reject infeasible candidates rather than relaxing budget; compare alternative representations and actual asset value."
+    },
+    {
+      "id": "GE03L-R5-01",
+      "title": "Frozen BMW ten-reserve and Spectral replay",
+      "status": "SCOPED",
+      "tags": [
+        "BMW",
+        "Spectral",
+        "native",
+        "replay"
+      ],
+      "evidence": "10/10 previous gates,61440 observations; exact Spectral REV3 metrics; original THB six metrics pass fresh8192.",
+      "limits": "Original 0.3K missing; native BMW archived not rerendered.",
+      "reuse": "Protect frozen coefficients and historical evidence, sample fresh after freeze.",
+      "source": {
+        "pr": 4,
+        "sha": "e22d83ee6e9f1b279851e7fa6ee2f51a72fef266",
+        "path": "docs/ge03l-rev5-robust-semantic-competitive-splines.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e22d83ee6e9f1b279851e7fa6ee2f51a72fef266/docs/ge03l-rev5-robust-semantic-competitive-splines.md"
+      }
+    },
+    {
+      "id": "GE03L-R5-02",
+      "title": "Metric-aware multiscale signed feature graph",
+      "status": "SCOPED",
+      "tags": [
+        "curvature",
+        "ridge",
+        "valley",
+        "junction"
+      ],
+      "evidence": "20/20 clean/noisy controls, prior noisy Y recovered, precision/recall1 at .035.",
+      "limits": "Graph height charts, not canonical mesh ridge extrema or real semantic labels.",
+      "reuse": "Combine metric-aware curvature and scale consensus; retain all old controls.",
+      "source": {
+        "pr": 4,
+        "sha": "e22d83ee6e9f1b279851e7fa6ee2f51a72fef266",
+        "path": "docs/ge03l-rev5-robust-semantic-competitive-splines.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e22d83ee6e9f1b279851e7fa6ee2f51a72fef266/docs/ge03l-rev5-robust-semantic-competitive-splines.md"
+      }
+    },
+    {
+      "id": "GE03L-R5-03",
+      "title": "Occlusion nonidentifiability and conditional Y hypothesis",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "occlusion",
+        "uncertainty",
+        "junction"
+      ],
+      "evidence": "Observed3/6/0, conditional center residual .35835px;16020 identical visible,621 hidden with differences.",
+      "limits": "Abrupt masked alternative, no unique topology; no general smooth proof.",
+      "reuse": "Keep disconnected and connected hypotheses, do not bridge without evidence.",
+      "source": {
+        "pr": 4,
+        "sha": "e22d83ee6e9f1b279851e7fa6ee2f51a72fef266",
+        "path": "docs/ge03l-rev5-robust-semantic-competitive-splines.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e22d83ee6e9f1b279851e7fa6ee2f51a72fef266/docs/ge03l-rev5-robust-semantic-competitive-splines.md"
+      }
+    },
+    {
+      "id": "GE03L-R5-04",
+      "title": "Competitive global versus THB selection",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "THB",
+        "adaptive",
+        "spline",
+        "selection"
+      ],
+      "evidence": "268 configs, both selectors global; no THB selection feasible. Fresh second selected fails3 maxima; best THB angle7.889→2.462deg but fails full gate.",
+      "limits": "169 coefficients plus warp choices; same asset new reserves; no universal selection.",
+      "reuse": "Compare all six criteria on fresh sets, retain original REV4 and strong global.",
+      "source": {
+        "pr": 4,
+        "sha": "e22d83ee6e9f1b279851e7fa6ee2f51a72fef266",
+        "path": "docs/ge03l-rev5-robust-semantic-competitive-splines.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e22d83ee6e9f1b279851e7fa6ee2f51a72fef266/docs/ge03l-rev5-robust-semantic-competitive-splines.md"
+      }
+    },
+    {
+      "id": "GE03L-R5-05",
+      "title": "Native second-chart reflection negative",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "native",
+        "reflection",
+        "fidelity"
+      ],
+      "evidence": "4 meshes32768 tris exact reopen; THB5 face max1.986 vs global2.501deg but P95 worse; MatCap ripples persist.",
+      "limits": "Digital local chart, no independent art or Class-A.",
+      "reuse": "Compare both tails and inspect actual visual diagnostics.",
+      "source": {
+        "pr": 4,
+        "sha": "e22d83ee6e9f1b279851e7fa6ee2f51a72fef266",
+        "path": "docs/ge03l-rev5-robust-semantic-competitive-splines.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e22d83ee6e9f1b279851e7fa6ee2f51a72fef266/docs/ge03l-rev5-robust-semantic-competitive-splines.md"
+      }
+    },
+    {
+      "id": "GE03L-R5-06",
+      "title": "Frozen group calibration replay",
+      "status": "SCOPED",
+      "tags": [
+        "calibration",
+        "acquisition"
+      ],
+      "evidence": "New8192 per chart coverage98.035/98.560%, min groups96.577/97.629%, peak active < uniform.",
+      "limits": "Fixed predictor, iid groups; no pointwise guarantee or new acquisition policy.",
+      "reuse": "Preserve radii, evaluate fresh without tuning.",
+      "source": {
+        "pr": 4,
+        "sha": "e22d83ee6e9f1b279851e7fa6ee2f51a72fef266",
+        "path": "docs/ge03l-rev5-robust-semantic-competitive-splines.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e22d83ee6e9f1b279851e7fa6ee2f51a72fef266/docs/ge03l-rev5-robust-semantic-competitive-splines.md"
+      }
+    },
+    {
+      "id": "GE03L-R5-07",
+      "title": "Anisotropic compact unilateral seam certificate",
+      "status": "SCOPED",
+      "tags": [
+        "continuity",
+        "normal",
+        "Bernstein"
+      ],
+      "evidence": "Exact C0/C1/C2 bounds197/1200000,13787/172800000,225263/5322240000 rad.",
+      "limits": "Known regular graph seams only, not native continuous BMW proof.",
+      "reuse": "Retain physical chart derivative lower bounds and endpoint support.",
+      "source": {
+        "pr": 4,
+        "sha": "e22d83ee6e9f1b279851e7fa6ee2f51a72fef266",
+        "path": "docs/ge03l-rev5-robust-semantic-competitive-splines.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e22d83ee6e9f1b279851e7fa6ee2f51a72fef266/docs/ge03l-rev5-robust-semantic-competitive-splines.md"
+      }
+    },
+    {
+      "id": "GE03L-R5-08",
+      "title": "Folded SSI parametric versus physical topology",
+      "status": "SCOPED",
+      "tags": [
+        "SSI",
+        "topology",
+        "OCCT"
+      ],
+      "evidence": "Two parameter components one physical line, exact rank3 witnesses,300 unresolved Bernstein boxes; OCCT torus controls2/2/1/0.",
+      "limits": "Specific polynomial fold, not general SSI.",
+      "reuse": "Deduplicate physical components, preserve uncertainty and distinguish parameter multiplicity.",
+      "source": {
+        "pr": 4,
+        "sha": "e22d83ee6e9f1b279851e7fa6ee2f51a72fef266",
+        "path": "docs/ge03l-rev5-robust-semantic-competitive-splines.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e22d83ee6e9f1b279851e7fa6ee2f51a72fef266/docs/ge03l-rev5-robust-semantic-competitive-splines.md"
+      }
+    },
+    {
+      "id": "GE03L-R5-09",
+      "title": "Additional multi-seed evolution negative",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "NSGA-II",
+        "CMA-ES",
+        "MOME",
+        "viability"
+      ],
+      "evidence": "1920 new calls,9/12 fresh gates, random3/3 vs other each2/3; none dominate REV2.",
+      "limits": "Local prototypes, not canonical or historical integration.",
+      "reuse": "Keep random comparator and frozen baseline; no dominance claim.",
+      "source": {
+        "pr": 4,
+        "sha": "e22d83ee6e9f1b279851e7fa6ee2f51a72fef266",
+        "path": "docs/ge03l-rev5-robust-semantic-competitive-splines.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e22d83ee6e9f1b279851e7fa6ee2f51a72fef266/docs/ge03l-rev5-robust-semantic-competitive-splines.md"
+      }
+    },
+    {
+      "id": "GE03L-R5-10",
+      "title": "Sparse evaluation and full-cost limits",
+      "status": "SCOPED",
+      "tags": [
+        "sparse",
+        "complexity",
+        "THB"
+      ],
+      "evidence": "Dense agreement<=1.72e-14; second8192 medians global8.547/selected9.398/THB9.211ms, setup7.377ms THB, arrays28840 vs3848B.",
+      "limits": "Search/setup/storage not equivalent, no native runtime proof.",
+      "reuse": "Report measured costs separately and avoid full-equivalence claim.",
+      "source": {
+        "pr": 4,
+        "sha": "e22d83ee6e9f1b279851e7fa6ee2f51a72fef266",
+        "path": "docs/ge03l-rev5-robust-semantic-competitive-splines.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e22d83ee6e9f1b279851e7fa6ee2f51a72fef266/docs/ge03l-rev5-robust-semantic-competitive-splines.md"
+      }
     }
   ]
 }
