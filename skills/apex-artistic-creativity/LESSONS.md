@@ -53,3 +53,6 @@ Consulte [CREATIVITY_14.md](CREATIVITY_14.md). Integração recursiva MDC com cr
 
 ## Atualização C15
 Consulte [CREATIVITY_15.md](CREATIVITY_15.md). Solucionador de jatos Gregory com transição fornecida, recorrência MDC de 13 números comparada com oráculo direto, restrições CCD relativas à origem global, classificação de contenção por paridade exata, cavidades faciais e articulação ideal. Preserve o contraexemplo QuadriFlow FINISHED com 24 contatos e os outliers fotográficos mesmo após filtragem; não confundir abstenção com fidelidade.
+
+## Atualização C16
+Consulte [CREATIVITY_16.md](CREATIVITY_16.md). Correção dos 24 contatos do QuadriFlow na gaiola original de 3122 quads, sem equivalência integral; ordem angular de contorno radial, recuperação de tensor nodal, tabela de ciclos 256 casos, certificados de translação curva e abstenção por sensibilidade de profundidade. Preserve negativos, inclusive a perda total de cobertura na região secundária e o RMS bruto do toro. Não confundir correção SAT com homologação.
