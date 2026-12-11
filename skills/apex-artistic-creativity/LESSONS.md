@@ -50,3 +50,6 @@ Consulte [CREATIVITY_13.md](CREATIVITY_13.md). Certificados de separação e def
 
 ## Atualização C14
 Consulte [CREATIVITY_14.md](CREATIVITY_14.md). Integração recursiva MDC com critérios topológicos; avaliador da representação Gregory de 52 controles; certificados diádicos com área mínima histórica; reconstrução real parcial Middlebury e proteção de features. Os limites e controles negativos continuam obrigatórios; não confundir avaliador de patch ou ensaio com solucionador geral.
+
+## Atualização C15
+Consulte [CREATIVITY_15.md](CREATIVITY_15.md). Solucionador de jatos Gregory com transição fornecida, recorrência MDC de 13 números comparada com oráculo direto, restrições CCD relativas à origem global, classificação de contenção por paridade exata, cavidades faciais e articulação ideal. Preserve o contraexemplo QuadriFlow FINISHED com 24 contatos e os outliers fotográficos mesmo após filtragem; não confundir abstenção com fidelidade.
