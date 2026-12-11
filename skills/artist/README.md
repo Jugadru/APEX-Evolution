@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 283 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 290 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -381,3 +381,16 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | CRITIC0810-05 | Conservative evidence routing | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f3a37b68f880d0fd7d701a6065f1e795bea7fdf4/docs/critic-0810-hierarchical-recognition-skills.md) |
 | CRITIC0810-06 | Native readback and zebra inspection | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f3a37b68f880d0fd7d701a6065f1e795bea7fdf4/docs/critic-0810-hierarchical-recognition-skills.md) |
 | CRITIC0810-07 | Integrated artistic qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f3a37b68f880d0fd7d701a6065f1e795bea7fdf4/docs/critic-0810-hierarchical-recognition-skills.md) |
+
+
+## CRITIC 0.8.11
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| CRITIC0811-01 | Curved and symmetric branch structural competition | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/702d25cf4d1ad498006185429e8a69cfc582238b/docs/critic-0811-sculptural-network-skills.md) |
+| CRITIC0811-02 | Asymmetric and hidden network negatives | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/702d25cf4d1ad498006185429e8a69cfc582238b/docs/critic-0811-sculptural-network-skills.md) |
+| CRITIC0811-03 | Greedy determinant observation design | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/702d25cf4d1ad498006185429e8a69cfc582238b/docs/critic-0811-sculptural-network-skills.md) |
+| CRITIC0811-04 | Damaged-normal direction limitation on G3 | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/702d25cf4d1ad498006185429e8a69cfc582238b/docs/critic-0811-sculptural-network-skills.md) |
+| CRITIC0811-05 | Labeled graph provenance and structured graph guard | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/702d25cf4d1ad498006185429e8a69cfc582238b/docs/critic-0811-sculptural-network-skills.md) |
+| CRITIC0811-06 | Native buffer and visual readback | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/702d25cf4d1ad498006185429e8a69cfc582238b/docs/critic-0811-sculptural-network-skills.md) |
+| CRITIC0811-07 | Integrated artistic qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/702d25cf4d1ad498006185429e8a69cfc582238b/docs/critic-0811-sculptural-network-skills.md) |
