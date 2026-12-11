@@ -47,3 +47,6 @@ Consulte [CREATIVITY_12.md](CREATIVITY_12.md). Testes de adjacências lineares, 
 
 ## Atualização C13
 Consulte [CREATIVITY_13.md](CREATIVITY_13.md). Certificados de separação e deformação em aritmética inteira/racional nos controles, critério topológico MDC direto, correspondência SIFT sem IDs sintéticos e proteção de arestas de característica. Preservar outliers, falhas de qualidade e limitações; não declarar homologação geral.
+
+## Atualização C14
+Consulte [CREATIVITY_14.md](CREATIVITY_14.md). Integração recursiva MDC com critérios topológicos; avaliador da representação Gregory de 52 controles; certificados diádicos com área mínima histórica; reconstrução real parcial Middlebury e proteção de features. Os limites e controles negativos continuam obrigatórios; não confundir avaliador de patch ou ensaio com solucionador geral.
