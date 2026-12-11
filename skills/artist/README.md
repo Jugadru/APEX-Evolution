@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 772 records as of 2026-12-11; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 779 records as of 2026-12-11; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -912,3 +912,7 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 
 ## SURFACE MASTERY 1.12 REV2
 [Freeform research, constrained profile fairing and native negatives](../../docs/surface-mastery-112-rev2-freeform-probe.md): SM112R2-01–05 (three scoped cards, two negative controls). Historical recovery, tessellation, art and production remain blocked.
+
+
+## SURFACE MASTERY 1.12 REV3
+[Adaptive topology, inverse SubD and surface fairing research](../../docs/surface-mastery-112-rev3-adaptive-probe.md): SM112R3-01–07 (five scoped records, two negative controls). Historic recovery, continuous certification, budget and art remain blocked.
