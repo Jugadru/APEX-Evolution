@@ -922,3 +922,7 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 | END-OPS-62 | Outward-rounded interval screening with exact fallback | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/220673b6c26ee4b6114544f9e6a043016077d13f/docs/endurance-g32-rev15-independent-semantic.md) |
 | END-OPS-63 | Rational angular incompatibility certificate | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/220673b6c26ee4b6114544f9e6a043016077d13f/docs/endurance-g32-rev15-independent-semantic.md) |
 | END-OPS-64 | Native coupon readback and compression precision control | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/220673b6c26ee4b6114544f9e6a043016077d13f/docs/endurance-g32-rev15-independent-semantic.md) |
+
+
+## GE03L REV2
+[Eight scoped cards](../../docs/ge03l-rev2-character-line-normal-fidelity.md) — two-line local BMW gates, exact restricted normal and SSI bounds, adaptive THB, acquisition/guided negatives, evolutionary evidence. Registry 812 at this revision. No promotion.
