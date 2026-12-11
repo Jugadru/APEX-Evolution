@@ -59,3 +59,6 @@ Consulte [CREATIVITY_16.md](CREATIVITY_16.md). Correção dos 24 contatos do Qua
 
 ## Atualização C17
 Consulte [CREATIVITY_17.md](CREATIVITY_17.md). A ordem de vértices e faces influencia a amostragem; a ordenação canônica reproduz o RMS dos OBJ idênticos, mas não satisfaz o gate bruto anterior. A tabela C16 coincide em 256 partições com implementação independente. Mandíbula contínua, restrições de deformação exatas em duas revisões, transições Gregory recuperadas de jatos e CCD de trajetórias quadráticas por vértice. Manter falhas, especialmente QuadriFlow e outliers fotográficos.
+
+## Atualização C18
+Consulte [CREATIVITY_18.md](CREATIVITY_18.md). Grade diádica e certificados exatos cobrem todos os pares da cabeça Vesper no caminho linear exportado de 8 graus; não extrapolar à montagem ou curvas. Otimização limitada dos representantes corrigiu RMS/volume do toro com orçamento igual. Preserve os 20 contatos da triangulação nativa QuadriFlow e os negativos do prior estéreo. Regularidade de fronteira e orientação são gates adicionais a resíduos G2 nulos. Não confundir casos certificados com homologação geral.
