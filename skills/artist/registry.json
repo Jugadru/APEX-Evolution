@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "4ee0891728115635ccfcd3d2093a086de9c5e962",
+  "snapshot": "09fb52e1736e2ca03b03dc50dbc34abe1c8ddb18",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits. ASL REV2-C2C: 186 prior +18 new methods, sampled dual fairing recovered, corrected remesh/native exact per-part scopes; Blender OBJ wall failure retained."
   },
   "counts": {
-    "SCOPED": 557,
+    "SCOPED": 559,
     "PRELIMINARY": 89,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 177,
+    "NEGATIVE_CONTROL": 179,
     "OPEN": 11
   },
   "records": [
@@ -16557,6 +16557,84 @@
         "path": "docs/ge03l-rev3-semantic-patches-unilateral-normals.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/10c3e80e427bbc6315ec08e8c08b41784f4309df/docs/ge03l-rev3-semantic-patches-unilateral-normals.md"
       }
+    },
+    {
+      "id": "R022-DUAL",
+      "title": "Exact rational witness of fixed mipmap representation limit",
+      "status": "SCOPED",
+      "tags": [
+        "mipmap",
+        "ao",
+        "optimization",
+        "qa"
+      ],
+      "evidence": "Four independent rational dual witness checks; AO mip4 lower bounds 25.21555,24.77769,21.54425 twice exceed16.",
+      "limits": "Specific AO64 source, UV samples, 32x32 and bilinear bounded texels; not impossibility of physical rendering or other representations.",
+      "source": {
+        "pr": 4,
+        "sha": "09fb52e1736e2ca03b03dc50dbc34abe1c8ddb18",
+        "path": "docs/prometheus-dv61-65-repair-r022.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/09fb52e1736e2ca03b03dc50dbc34abe1c8ddb18/docs/prometheus-dv61-65-repair-r022.md"
+      },
+      "reuse": "Recover exact R02.1 and R02.2 archives and preserve original thresholds; revalidate relevant native and independent checks. No production promotion."
+    },
+    {
+      "id": "R022-ISLAND",
+      "title": "Isolated filtering does not ensure isolated bilinear sampling",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "uv",
+        "pbr",
+        "mipmap"
+      ],
+      "evidence": "Red/blue control passes; 1458 sampled crossing footprints at mip4, AO max153.04 vs72.26; separate-chart sampling still63.32.",
+      "limits": "Offline samples only; no native shader validation.",
+      "source": {
+        "pr": 4,
+        "sha": "09fb52e1736e2ca03b03dc50dbc34abe1c8ddb18",
+        "path": "docs/prometheus-dv61-65-repair-r022.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/09fb52e1736e2ca03b03dc50dbc34abe1c8ddb18/docs/prometheus-dv61-65-repair-r022.md"
+      },
+      "reuse": "Recover exact R02.1 and R02.2 archives and preserve original thresholds; revalidate relevant native and independent checks. No production promotion."
+    },
+    {
+      "id": "R022-FOOTPRINT",
+      "title": "Resolution comparison must preserve filter footprint",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "mipmap",
+        "pbr",
+        "qa"
+      ],
+      "evidence": "2048 upsampling AO indexed maximum20.09 but matched footprint72.26.",
+      "limits": "Bilinear upsampling, not new baking or a universal resolution result.",
+      "source": {
+        "pr": 4,
+        "sha": "09fb52e1736e2ca03b03dc50dbc34abe1c8ddb18",
+        "path": "docs/prometheus-dv61-65-repair-r022.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/09fb52e1736e2ca03b03dc50dbc34abe1c8ddb18/docs/prometheus-dv61-65-repair-r022.md"
+      },
+      "reuse": "Recover exact R02.1 and R02.2 archives and preserve original thresholds; revalidate relevant native and independent checks. No production promotion."
+    },
+    {
+      "id": "R022-NATIVE",
+      "title": "Custom mip chain readback and material binding",
+      "status": "SCOPED",
+      "tags": [
+        "godot",
+        "pbr",
+        "mipmap",
+        "native"
+      ],
+      "evidence": "16 RGBA8 chains 10 levels byte-exact readback and material binding; UV2/tangents present; Blender 2/2 unchanged GLBs.",
+      "limits": "llvmpipe software, no shader sampling or GPU physical verification; mips5–9 conventional fallback.",
+      "source": {
+        "pr": 4,
+        "sha": "09fb52e1736e2ca03b03dc50dbc34abe1c8ddb18",
+        "path": "docs/prometheus-dv61-65-repair-r022.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/09fb52e1736e2ca03b03dc50dbc34abe1c8ddb18/docs/prometheus-dv61-65-repair-r022.md"
+      },
+      "reuse": "Recover exact R02.1 and R02.2 archives and preserve original thresholds; revalidate relevant native and independent checks. No production promotion."
     }
   ]
 }
