@@ -1,0 +1,134 @@
+{
+  "base": "3fbadb4846741ccf5a70e826aafef0eb4e4c91eb",
+  "memory": {
+    "sha": "9ded9845fb9c9eaf7a83eaaea836be11dae1806a",
+    "records": 854
+  },
+  "seeds": {
+    "first": 3071297944,
+    "rays": 1293218194,
+    "noise": 2182815223,
+    "revision": 4085943520
+  },
+  "tests": {
+    "prior": 95,
+    "new": 5,
+    "passed": 100
+  },
+  "prior_archive_sha256": "ffe1500b933771babdf9343774317f6424561d2278af3253bb8cc7c2fa21e0c2",
+  "prior_manifest": 240,
+  "e0_identical": true,
+  "first": {
+    "readings": 246,
+    "total": 7,
+    "random_dense_pass": 3,
+    "active_dense_pass": 2,
+    "random_full": 1,
+    "active_full": 1,
+    "historical_triple_dense": [
+      1.1102230246251565e-15,
+      3.5797476094501235e-11
+    ],
+    "historical_triple_c2": [
+      0.005302561226046125,
+      0.0053026017602182795
+    ]
+  },
+  "revision": {
+    "readings": 246,
+    "total": 6,
+    "baseline_full": 0,
+    "candidate_full": 2,
+    "historical_full": 1,
+    "fresh_full": 1,
+    "regression_dense_errors": [
+      3.3306690738754696e-16,
+      7.771561172376096e-16,
+      1.7910117833253025e-12
+    ],
+    "reserve_dense_errors": [
+      5.495603971894525e-13,
+      2.3314683517128287e-15,
+      0.006619027412396505
+    ],
+    "exact_reference_vertex_matches": 3
+  },
+  "conditional": {
+    "first_pass_models": 5,
+    "revision_pass_models": 6,
+    "max_gradient_l1": 0.00012303699345255143,
+    "not_certificate_from_data": true
+  },
+  "stencils": {
+    "all_bounds_valid": 12,
+    "coarse_pass": 0,
+    "coarse_total": 4,
+    "fine_pass": 8,
+    "fine_total": 8,
+    "historical_reference_lower": [
+      0.8202114135244033,
+      0.44120507933985104,
+      0.005302573727845218
+    ],
+    "historical_sine_lower": 4.5499465817603895
+  },
+  "rays": {
+    "configurations": 12,
+    "unique_simple_root_intervals": 18,
+    "unresolved_tangent_cells": 3,
+    "miss_controls": 3,
+    "interval_width": 0.000003814697265625
+  },
+  "noise": {
+    "matched": {
+      "linear": 0.0009100949217104685,
+      "robust": 0.0004694117310226168,
+      "gls": 0.0009569133145959121,
+      "robust_gls": 0.0003949298174017387
+    },
+    "mismatch": {
+      "linear": 0.0012161759139194738,
+      "robust": 0.0009290298931952217,
+      "gls": 0.001383037604656633,
+      "robust_gls": 0.0009271986654256514
+    },
+    "pass": 0,
+    "total": 24,
+    "readings": 768
+  },
+  "historical": {
+    "dual_pass": 10,
+    "angular_pass": 10,
+    "triangles": 833784,
+    "reference_triangles": 1835008,
+    "max_angular_deg": 0.9852901904439695
+  },
+  "native": {
+    "models": 39,
+    "renders": 117,
+    "rays": 748800,
+    "seconds": 22.78261095000002,
+    "blender": "5.3.0 Release Candidate",
+    "build": "f78a5e153839"
+  },
+  "source_blob_sha": {
+    "structural/study.py": "ac6c03b3bfc0a15cc661a4d9e7b97cd86158cac4",
+    "structural/differential.py": "d99974bb33e4a0c9f600f08e6519c45594d8f327",
+    "structural/noise.py": "d23906bd69f06b5cb04f6506f7bb576aeffc4e21",
+    "structural/revision.py": "0c9b6ad71821d0fd2d6a0ca3fd7d31c7e5f11a2a",
+    "structural/audit.py": "0c3f01889f2cad9a2f4c0b93c246123eb185163d",
+    "structural/parameter_audit.py": "0b0424d4d0b5eb4b20b6745db9581f2e91c2584b",
+    "test_structural.py": "a382e3cc83f22221e4f48e3ebb850420bc16598d"
+  },
+  "memory_sha256": {
+    "discovery": "024417b0c806c15e7736709542c1f35bff5d0db3ae0db2b58cfc57f97253e6d8",
+    "academy": "c4f2af2b6a5b2f97fc4aaceea076b6777f23734aa1446b9ce15680ebedbf398b"
+  },
+  "archive": {
+    "entries": 243,
+    "manifest": 242,
+    "bytes": 2216296,
+    "sha256": "b60bc421b9703749c4fc01918cd29924c7920f576e55688d940a762ab32a6422"
+  },
+  "status": "BLOCKED"
+}
