@@ -1,0 +1,7 @@
+# Adaptive Certified Geometry — research cards
+- EVO-STRIP-HESSIAN (SCOPED / NEGATIVE_CONTROL): local rational strip bounds + native vertex error, 5/5 local/visual with 47.37% fewer triangles, prior global bound 0/5; never replace older gate automatically.
+- EVO-TESS-DUAL-CAP (SCOPED): width cap from original global Hessian budget plus rational local constraint, 7/7 both certificates/visual, 54.56% reduction; 2 new reserve, exact prior certificate rerun. Known graph lattice only; oversize fine negative retained.
+- EVO-RAY-NONUNIFORM (SCOPED): exact prior ray oracle on adaptive lattice, 72/72 selected worst/min-incidence records, 94136 candidate triangles; min incidence .006495535. Coplanar unresolved. Not all rays or analytic first-hit certificate.
+- EVO-THB-JOINT-DESIGN (SCOPED): mean normalized leverage across nine hypotheses, choose after acquisition, 8/8 historical and fresh vs 6/8 and7/8, same246 readings. Gaussian 0/2 and known-basis generation, no native THB approval.
+- EVO-HIDDEN-COVER (PRELIMINARY / NEGATIVE_CONTROL): finite prior coverage 20/300 vs18/300 maximin and11/300 random on second fresh lot; first maximin worse than random, 280/300 misses remain. Exact invisible bump after 246 observations. No universal reconstruction.
+- EVO-BIAS-DESIGN (SCOPED comparative / NEGATIVE_CONTROL): information-selected three-channel readings reduce mean maximum error vs random under modeled field, all 0/24 at tolerance. Reference mismatch, noise and no physical calibration; no promotion.
