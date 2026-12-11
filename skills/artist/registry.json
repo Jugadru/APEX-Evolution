@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 191,
+    "SCOPED": 195,
     "PRELIMINARY": 42,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 38,
-    "OPEN": 19
+    "NEGATIVE_CONTROL": 40,
+    "OPEN": 20
   },
   "records": [
     {
@@ -5659,6 +5659,139 @@
         "sha": "46c71b3667851733e5df5e864e4d8b16fe0805f2",
         "path": "docs/critic-0812-vectorial-reconstruction-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/46c71b3667851733e5df5e864e4d8b16fe0805f2/docs/critic-0812-vectorial-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0813-01",
+      "title": "Boundary correspondence proposals",
+      "status": "SCOPED",
+      "tags": [
+        "seam",
+        "discovery",
+        "boundary"
+      ],
+      "evidence": "146/146 historical,0FP; noisy145/145/141 true; identical separate-trim intent false proposals146.",
+      "limits": "Known source mesh identities used for post-proposal authorization, same sampling; no semantics or completeness proof.",
+      "reuse": "Use mutual nearest plus edge support, abstain on ambiguity and validate authority before welding.",
+      "source": {
+        "pr": null,
+        "sha": "f989ad6235c7d96ee92ad2c3f5041d6530502792",
+        "path": "docs/critic-0813-interface-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f989ad6235c7d96ee92ad2c3f5041d6530502792/docs/critic-0813-interface-discovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0813-02",
+      "title": "Robust normal integration limits",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "normals",
+        "noise",
+        "optimization"
+      ],
+      "evidence": "90 assessments; plain/normalized/Huber7/18 each; smooth and soft96 positions6/18 each.",
+      "limits": "Two related pieces and bounded simulated noise, no universal impossibility.",
+      "reuse": "Compare identical budgets, preserve all old gates and do not infer success from smaller residual.",
+      "source": {
+        "pr": null,
+        "sha": "f989ad6235c7d96ee92ad2c3f5041d6530502792",
+        "path": "docs/critic-0813-interface-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f989ad6235c7d96ee92ad2c3f5041d6530502792/docs/critic-0813-interface-discovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0813-03",
+      "title": "Vulnerable-face positional acquisition",
+      "status": "SCOPED",
+      "tags": [
+        "acquisition",
+        "triangles",
+        "observability"
+      ],
+      "evidence": "1950 normals+512 positions selected by smallest altitude6/6 vs farthest4/6; partial norms fail main.",
+      "limits": "Exact simulated target positions, not blind reconstruction or optimum cost.",
+      "reuse": "Prioritize small-altitude triangles on damaged geometry, compare equal budgets and retain partial failures.",
+      "source": {
+        "pr": null,
+        "sha": "f989ad6235c7d96ee92ad2c3f5041d6530502792",
+        "path": "docs/critic-0813-interface-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f989ad6235c7d96ee92ad2c3f5041d6530502792/docs/critic-0813-interface-discovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0813-04",
+      "title": "Related regional transfer",
+      "status": "SCOPED",
+      "tags": [
+        "G3",
+        "transfer",
+        "seams"
+      ],
+      "evidence": "Three further regions146/146 seam proposals each,12/12 geometric outcomes.",
+      "limits": "Same vehicle and injection, mirrored parts, CPU only.",
+      "reuse": "Freeze proposal/solver, validate other regions without claiming independent model generalization.",
+      "source": {
+        "pr": null,
+        "sha": "f989ad6235c7d96ee92ad2c3f5041d6530502792",
+        "path": "docs/critic-0813-interface-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f989ad6235c7d96ee92ad2c3f5041d6530502792/docs/critic-0813-interface-discovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0813-05",
+      "title": "Actual initial contact witness",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "safety",
+        "ccd",
+        "contact"
+      ],
+      "evidence": "Three paths2712 noncollapse each, all improper initial cross-contact faces395/2464, .048906336mm segment independently verified.",
+      "limits": "Artificial damage, not original defect; no complete continuous proof.",
+      "reuse": "Reject whole-path safety on initial witness, distinguish noncollapse from collision freedom.",
+      "source": {
+        "pr": null,
+        "sha": "f989ad6235c7d96ee92ad2c3f5041d6530502792",
+        "path": "docs/critic-0813-interface-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f989ad6235c7d96ee92ad2c3f5041d6530502792/docs/critic-0813-interface-discovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0813-06",
+      "title": "Native seam and buffer readback",
+      "status": "SCOPED",
+      "tags": [
+        "blender",
+        "godot",
+        "native"
+      ],
+      "evidence": "11/11 imports each,20/20 geometry readbacks,146/146 exact seam pairs for both alternatives.",
+      "limits": "Static geometry only; no new render, optics, dynamic or artistic validation.",
+      "reuse": "Audit decoded triangle buffers and seam identities, retain failed geometry imports.",
+      "source": {
+        "pr": null,
+        "sha": "f989ad6235c7d96ee92ad2c3f5041d6530502792",
+        "path": "docs/critic-0813-interface-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f989ad6235c7d96ee92ad2c3f5041d6530502792/docs/critic-0813-interface-discovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0813-07",
+      "title": "Integrated qualification",
+      "status": "OPEN",
+      "tags": [
+        "safety",
+        "human",
+        "production"
+      ],
+      "evidence": "327 tests,1868 verified hashes, all1811 historical files intact.",
+      "limits": "Partial normals, semantic authority, global contact, optical, human/industrial and intrinsic recognition unresolved.",
+      "reuse": "Preserve all old gates, DV26/DV29 and0.9 blocks.",
+      "source": {
+        "pr": null,
+        "sha": "f989ad6235c7d96ee92ad2c3f5041d6530502792",
+        "path": "docs/critic-0813-interface-discovery-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f989ad6235c7d96ee92ad2c3f5041d6530502792/docs/critic-0813-interface-discovery-skills.md"
       }
     }
   ]
