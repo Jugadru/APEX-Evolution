@@ -938,3 +938,7 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 | ASL-061CR2C2C-REMESH | Reusing approved topology can fail after a small shape correction | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/00fbf8a10952070d8b16fff947f9f501a8062414/docs/asl-061c-rev2c2c-local-freeform.md) |
 | ASL-061CR2C2C-NATIVE | Native readback of genuinely corrected freeform surfaces | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/00fbf8a10952070d8b16fff947f9f501a8062414/docs/asl-061c-rev2c2c-local-freeform.md) |
 | ASL-061CR2C2C-ART | Numerical fairing pass remains distinct from sculptural identity | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/00fbf8a10952070d8b16fff947f9f501a8062414/docs/asl-061c-rev2c2c-local-freeform.md) |
+
+
+## GE03L REV3
+[Nine cards](../../docs/ge03l-rev3-semantic-patches-unilateral-normals.md) — selective seams, unilateral bounds, BMW frozen preservation, external-to-BMW digital reference, THB/acquisition negatives, regular guide and restricted SSI, feasible evolution and cost. Registry 843 at this revision. No promotion.
