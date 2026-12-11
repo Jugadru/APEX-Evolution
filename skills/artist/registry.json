@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 199,
+    "SCOPED": 205,
     "PRELIMINARY": 42,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 42,
-    "OPEN": 21
+    "NEGATIVE_CONTROL": 44,
+    "OPEN": 22
   },
   "records": [
     {
@@ -5918,6 +5918,169 @@
         "sha": "039043165d1cd10c8842ce4becdaba02e1e250d6",
         "path": "docs/critic-0814-contact-recovery-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/039043165d1cd10c8842ce4becdaba02e1e250d6/docs/critic-0814-contact-recovery-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0815-01",
+      "title": "Swept BVH enumeration",
+      "status": "SCOPED",
+      "tags": [
+        "BVH",
+        "CCD"
+      ],
+      "evidence": "24 archived matrices, all candidate sets equal exhaustive enumeration.",
+      "limits": "Affine stored-coordinate scope; duplicate revisions are not distinct cases.",
+      "reuse": "Include touching bounds and incident pairs.",
+      "source": {
+        "pr": null,
+        "sha": "6374bfffebb92fc544f485b963571aa1ee53292f",
+        "path": "docs/critic-0815-global-contact-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6374bfffebb92fc544f485b963571aa1ee53292f/docs/critic-0815-global-contact-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0815-02",
+      "title": "Exact global suffix separation",
+      "status": "SCOPED",
+      "tags": [
+        "CCD",
+        "Bernstein"
+      ],
+      "evidence": "52835/52835 historical G3 suffix pairs; independent checks, all 2712 faces regular each.",
+      "limits": "Two pieces only, no containment or positive physical clearance guarantee.",
+      "reuse": "Use exact fixed/affine axes, edge determinants and fail-closed subdivision.",
+      "source": {
+        "pr": null,
+        "sha": "6374bfffebb92fc544f485b963571aa1ee53292f",
+        "path": "docs/critic-0815-global-contact-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6374bfffebb92fc544f485b963571aa1ee53292f/docs/critic-0815-global-contact-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0815-03",
+      "title": "Direct closure counterexample",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "contact",
+        "replay"
+      ],
+      "evidence": "Five initial plus two new midpoint contact pairs, 32 inconclusive refined; 6/15 exact old coefficient matches, 15/15 regenerated verified.",
+      "limits": "Nine historical coefficients differ; archive preserved.",
+      "reuse": "Never equate endpoint separation with trajectory safety.",
+      "source": {
+        "pr": null,
+        "sha": "6374bfffebb92fc544f485b963571aa1ee53292f",
+        "path": "docs/critic-0815-global-contact-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6374bfffebb92fc544f485b963571aa1ee53292f/docs/critic-0815-global-contact-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0815-04",
+      "title": "Contact-constrained waypoint",
+      "status": "SCOPED",
+      "tags": [
+        "seam",
+        "optimization"
+      ],
+      "evidence": "Four vertices, max midpoint change 1.353um; 16150 pass/5 historical fail first segment, 16425 pass/5 historical fail/35 unknown second; both new pairs certified.",
+      "limits": "Initial invalidity and unknowns block whole path; authorized seam identities.",
+      "reuse": "Optimize constraints then independently certify all pairs.",
+      "source": {
+        "pr": null,
+        "sha": "6374bfffebb92fc544f485b963571aa1ee53292f",
+        "path": "docs/critic-0815-global-contact-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6374bfffebb92fc544f485b963571aa1ee53292f/docs/critic-0815-global-contact-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0815-05",
+      "title": "Coplanar and rational translation controls",
+      "status": "SCOPED",
+      "tags": [
+        "CCD",
+        "coplanar"
+      ],
+      "evidence": "Coplanar, duplicate, wrong-side and unregistered controls; exact t=1/3 translation witness.",
+      "limits": "General deforming non-dyadic roots incomplete.",
+      "reuse": "Use strict support tests; report unproved cases.",
+      "source": {
+        "pr": null,
+        "sha": "6374bfffebb92fc544f485b963571aa1ee53292f",
+        "path": "docs/critic-0815-global-contact-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6374bfffebb92fc544f485b963571aa1ee53292f/docs/critic-0815-global-contact-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0815-06",
+      "title": "Conditional covariance acquisition",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "observability",
+        "acquisition"
+      ],
+      "evidence": "45 conditions/90 regional assessments; no consistent superiority, 50% normals main fails at768.",
+      "limits": "Simulated exact positions, stochastic regularized proxy.",
+      "reuse": "Use equal budgets and preserve partial failure.",
+      "source": {
+        "pr": null,
+        "sha": "6374bfffebb92fc544f485b963571aa1ee53292f",
+        "path": "docs/critic-0815-global-contact-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6374bfffebb92fc544f485b963571aa1ee53292f/docs/critic-0815-global-contact-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0815-07",
+      "title": "Stronger tangent prior and transfer",
+      "status": "SCOPED",
+      "tags": [
+        "normals",
+        "transfer"
+      ],
+      "evidence": "Frozen 3.0 penalty: new seeds G3 6/6 at256 positions, 52884 safe suffix pairs, worst .319677467mm; GT 6/6 without positions, 19756 safe pairs, worst .196189mm.",
+      "limits": "Full simulated normals, shared damage family, same meshes as development, narrow G3 margin.",
+      "reuse": "Revalidate per model and perturbation; no automatic promotion.",
+      "source": {
+        "pr": null,
+        "sha": "6374bfffebb92fc544f485b963571aa1ee53292f",
+        "path": "docs/critic-0815-global-contact-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6374bfffebb92fc544f485b963571aa1ee53292f/docs/critic-0815-global-contact-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0815-08",
+      "title": "Native buffer and stripe diagnostics",
+      "status": "SCOPED",
+      "tags": [
+        "blender",
+        "godot",
+        "reflection"
+      ],
+      "evidence": "16 imports each engine, 32/32 readbacks within 1um/.01deg, eight Blender CPU renders.",
+      "limits": "Flat reflection diagnostic, not optical, PBR or art qualification.",
+      "reuse": "Keep native readback separate from reference reconstruction.",
+      "source": {
+        "pr": null,
+        "sha": "6374bfffebb92fc544f485b963571aa1ee53292f",
+        "path": "docs/critic-0815-global-contact-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6374bfffebb92fc544f485b963571aa1ee53292f/docs/critic-0815-global-contact-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0815-09",
+      "title": "Integrated qualification",
+      "status": "OPEN",
+      "tags": [
+        "safety",
+        "production"
+      ],
+      "evidence": "361 tests exit0, 339 prior preserved. 24 matrices proof consumer no invalid proofs; closure still FAIL/unknown.",
+      "limits": "DV26/DV29, partial normals, semantics, optical and whole vehicle unresolved.",
+      "reuse": "No merge, release or weight changes.",
+      "source": {
+        "pr": null,
+        "sha": "6374bfffebb92fc544f485b963571aa1ee53292f",
+        "path": "docs/critic-0815-global-contact-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6374bfffebb92fc544f485b963571aa1ee53292f/docs/critic-0815-global-contact-skills.md"
       }
     }
   ]
