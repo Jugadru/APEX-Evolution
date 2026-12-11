@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits."
   },
   "counts": {
-    "SCOPED": 513,
+    "SCOPED": 518,
     "PRELIMINARY": 85,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 161,
+    "NEGATIVE_CONTROL": 162,
     "OPEN": 11
   },
   "records": [
@@ -15328,6 +15328,124 @@
         "sha": "efa23946a2552c56a231c06e6e0b0b13238f02a6",
         "path": "docs/ge08-rev7-harmonic-abstention-ridge-transfer.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/efa23946a2552c56a231c06e6e0b0b13238f02a6/docs/ge08-rev7-harmonic-abstention-ridge-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R8-COMPOSITION",
+      "title": "Greedy multiharmonic reconstruction with differential evidence",
+      "status": "SCOPED",
+      "tags": [
+        "harmonic",
+        "composition",
+        "normals",
+        "reconstruction"
+      ],
+      "evidence": "48 fits, geometry2/12,8/12,10/12,12/12 at0/81/289/625 sites; all625 structures correct, worst curvature .067589389/m.",
+      "limits": "Known circular family and finite harmonic bank; additional simulated normals, not physical scanner or arbitrary discovery.",
+      "reuse": "Separate selection and fitting observations, preserve weak/mixed lower-budget controls.",
+      "source": {
+        "pr": 4,
+        "sha": "12e5f18f9b6dc1aead3b81592114f7aa0550d24c",
+        "path": "docs/ge08-rev8-compositional-geometry-quality.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/12e5f18f9b6dc1aead3b81592114f7aa0550d24c/docs/ge08-rev8-compositional-geometry-quality.md"
+      }
+    },
+    {
+      "id": "GE08R8-JOINT-SELECTION",
+      "title": "Equal-budget differential selection ablation",
+      "status": "SCOPED",
+      "tags": [
+        "model-selection",
+        "normals",
+        "evidence"
+      ],
+      "evidence": "At289 positional selection2/10 vs joint8/10; at625 4/10 vs10/10 with identical observations and refit.",
+      "limits": "Same exposed comparison families, approximate paired screen reused in greedy rounds; no calibrated confidence.",
+      "reuse": "Keep fixed acquisition budget and compare selection alone; revalidate new structural priors.",
+      "source": {
+        "pr": 4,
+        "sha": "12e5f18f9b6dc1aead3b81592114f7aa0550d24c",
+        "path": "docs/ge08-rev8-compositional-geometry-quality.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/12e5f18f9b6dc1aead3b81592114f7aa0550d24c/docs/ge08-rev8-compositional-geometry-quality.md"
+      }
+    },
+    {
+      "id": "GE08R8-ACQUISITION-STRESS",
+      "title": "Differential acquisition degradation negative controls",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "noise",
+        "uncertainty",
+        "harmonic"
+      ],
+      "evidence": "16 stress fits: doubled coordinate jitter7/8; tripled angular noise4/8 vs nominal8/8; false21 and omitted23.",
+      "limits": "Nominal weights unchanged; specific synthetic stress, not arbitrary bias.",
+      "reuse": "Preserve acquisition limits; do not label nominal success general robustness.",
+      "source": {
+        "pr": 4,
+        "sha": "12e5f18f9b6dc1aead3b81592114f7aa0550d24c",
+        "path": "docs/ge08-rev8-compositional-geometry-quality.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/12e5f18f9b6dc1aead3b81592114f7aa0550d24c/docs/ge08-rev8-compositional-geometry-quality.md"
+      }
+    },
+    {
+      "id": "GE08R8-RIDGE-NORMAL",
+      "title": "Expanded independent normal acquisition for Gaussian ridge",
+      "status": "SCOPED",
+      "tags": [
+        "ridge",
+        "normals",
+        "noise",
+        "sculpt"
+      ],
+      "evidence": "625 sites,9/12 optimizer+geometry; .002 slope weight4/4, worst curvature .098713536/m.",
+      "limits": "Two exposed families, two seeds; weight selected post-exposure, no physical sensing or arbitrary crease.",
+      "reuse": "Freeze selected weight before fresh validation and retain failed weights.",
+      "source": {
+        "pr": 4,
+        "sha": "12e5f18f9b6dc1aead3b81592114f7aa0550d24c",
+        "path": "docs/ge08-rev8-compositional-geometry-quality.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/12e5f18f9b6dc1aead3b81592114f7aa0550d24c/docs/ge08-rev8-compositional-geometry-quality.md"
+      }
+    },
+    {
+      "id": "GE08R8-BALANCED-QUALITY",
+      "title": "Balanced quadtree ridge tessellation with shared midpoints",
+      "status": "SCOPED",
+      "tags": [
+        "tessellation",
+        "quality",
+        "quadtree",
+        "sculpt"
+      ],
+      "evidence": "Same REV7 surface, q .1857626→.784525162,73688 faces vs36096,2652768 sampled probes .798550534deg/.047015323mm, UV area1.",
+      "limits": "Face count +104.14%, rectangular chart and sampled geometry, not minimum density or continuous proof.",
+      "reuse": "Balance neighbors and preserve shared IDs; audit quality and geometric error together.",
+      "source": {
+        "pr": 4,
+        "sha": "12e5f18f9b6dc1aead3b81592114f7aa0550d24c",
+        "path": "docs/ge08-rev8-compositional-geometry-quality.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/12e5f18f9b6dc1aead3b81592114f7aa0550d24c/docs/ge08-rev8-compositional-geometry-quality.md"
+      }
+    },
+    {
+      "id": "GE08R8-NATIVE",
+      "title": "Decoded geometric face and vertex audit with curvature diagnostics",
+      "status": "SCOPED",
+      "tags": [
+        "Blender",
+        "Godot",
+        "normals",
+        "tessellation"
+      ],
+      "evidence": "3 meshes139224 faces; 5012064 decoded probes; worst angle .798458062deg, q>=.780793642, no degenerates;13 native renders.",
+      "limits": "Known source chart correspondence; sampled not continuous; Godot import checks only, no independent art.",
+      "reuse": "Re-evaluate decoded triangles; separate curvature of fitted smooth shape from geometric/shading normals.",
+      "source": {
+        "pr": 4,
+        "sha": "12e5f18f9b6dc1aead3b81592114f7aa0550d24c",
+        "path": "docs/ge08-rev8-compositional-geometry-quality.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/12e5f18f9b6dc1aead3b81592114f7aa0550d24c/docs/ge08-rev8-compositional-geometry-quality.md"
       }
     }
   ]
