@@ -6,13 +6,13 @@
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls."
   },
   "counts": {
-    "SCOPED": 492,
+    "SCOPED": 497,
     "PRELIMINARY": 84,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 151,
+    "NEGATIVE_CONTROL": 154,
     "OPEN": 11
   },
   "records": [
@@ -14693,6 +14693,163 @@
         "sha": "21c657105002a888ffc3e18dda6a9a3fb6a0055c",
         "path": "docs/ge08-rev6-multichart-harmonic-quality.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/21c657105002a888ffc3e18dda6a9a3fb6a0055c/docs/ge08-rev6-multichart-harmonic-quality.md"
+      }
+    },
+    {
+      "id": "GE03L-R1-01",
+      "title": "Counted nonlinear feature reconstruction",
+      "status": "SCOPED",
+      "tags": [
+        "normal",
+        "compact",
+        "Gaussian",
+        "complexity"
+      ],
+      "evidence": "36 total fitted scalars; 5/5 analytic cases both reserve gates; max angle <1e-10 deg; 15 native meshes/122880 tris, 15/15 exact reopen.",
+      "limits": "Family-informed analytic fixtures, not arbitrary shapes or full computational equivalence; minimax negative retained.",
+      "reuse": "Count centers/radii/amplitude; compare actual native and reserved error; don't claim general art.",
+      "source": {
+        "pr": 4,
+        "sha": "0dc0c73cfbc4e34f5dcb69d3f02246558f34bfdb",
+        "path": "docs/ge03l-rev1-normal-semantic-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0dc0c73cfbc4e34f5dcb69d3f02246558f34bfdb/docs/ge03l-rev1-normal-semantic-reconstruction.md"
+      }
+    },
+    {
+      "id": "GE03L-R1-02",
+      "title": "BMW independent chart normal and reflection tail counterexample",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "BMW",
+        "normal",
+        "reflection",
+        "native"
+      ],
+      "evidence": "First reserve max33.840982→28.722265 deg, second43.148852→46.230652 FAIL; native face max31.107075→34.481569 FAIL; reflection RMS improves, second maximum worsens.",
+      "limits": "New local digital chart, not GE03K; artificial highlight loops; no industrial metrology, calibration or independent critic.",
+      "reuse": "Protect longitudinal crease identity; require multiple independent reserves and native tail gates, not average.",
+      "source": {
+        "pr": 4,
+        "sha": "0dc0c73cfbc4e34f5dcb69d3f02246558f34bfdb",
+        "path": "docs/ge03l-rev1-normal-semantic-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0dc0c73cfbc4e34f5dcb69d3f02246558f34bfdb/docs/ge03l-rev1-normal-semantic-reconstruction.md"
+      }
+    },
+    {
+      "id": "GE03L-R1-03",
+      "title": "Radius-limited ridge graph topology",
+      "status": "SCOPED",
+      "tags": [
+        "semantic",
+        "fork",
+        "graph",
+        "occlusion"
+      ],
+      "evidence": "5/6 exact branch topology controls; occluded fork 3 components,6 ends,0 branches FAIL.",
+      "limits": "Ridge point observations supplied, not extraction from raw surface; no original fork replay.",
+      "reuse": "Do not infer hidden junction without evidence; measure components and degrees.",
+      "source": {
+        "pr": 4,
+        "sha": "0dc0c73cfbc4e34f5dcb69d3f02246558f34bfdb",
+        "path": "docs/ge03l-rev1-normal-semantic-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0dc0c73cfbc4e34f5dcb69d3f02246558f34bfdb/docs/ge03l-rev1-normal-semantic-reconstruction.md"
+      }
+    },
+    {
+      "id": "GE03L-R1-04",
+      "title": "Three-level THB equal-control fitting",
+      "status": "SCOPED",
+      "tags": [
+        "THB",
+        "spline",
+        "multilevel"
+      ],
+      "evidence": "169 vs169, rank169; THB RMSE better2/4, peak better1/4, narrow ridge peak .013560842→.019180513 FAIL.",
+      "limits": "Known rectangular refinement and numerical basis; not general native spline conversion.",
+      "reuse": "Check conditioning and both tails, choose refinement domain from evidence.",
+      "source": {
+        "pr": 4,
+        "sha": "0dc0c73cfbc4e34f5dcb69d3f02246558f34bfdb",
+        "path": "docs/ge03l-rev1-normal-semantic-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0dc0c73cfbc4e34f5dcb69d3f02246558f34bfdb/docs/ge03l-rev1-normal-semantic-reconstruction.md"
+      }
+    },
+    {
+      "id": "GE03L-R1-05",
+      "title": "Exact radial graph curvature energy reduction",
+      "status": "SCOPED",
+      "tags": [
+        "fairing",
+        "curvature",
+        "certificate",
+        "compact"
+      ],
+      "evidence": "Exact rational continuous energy interval /pi base [.02608058696,.03197], candidate [.00838962078,.00893]; strict reduction >=65.75997%, protected two-jets, displacement .005.",
+      "limits": "Known radial graph and compact support; no general fairing, BMW or singular certificate.",
+      "reuse": "Separate actual metric-aware curvature energy from Hessian surrogate; certify interval separation and fidelity separately.",
+      "source": {
+        "pr": 4,
+        "sha": "0dc0c73cfbc4e34f5dcb69d3f02246558f34bfdb",
+        "path": "docs/ge03l-rev1-normal-semantic-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0dc0c73cfbc4e34f5dcb69d3f02246558f34bfdb/docs/ge03l-rev1-normal-semantic-reconstruction.md"
+      }
+    },
+    {
+      "id": "GE03L-R1-06",
+      "title": "Equal-budget guided and acquisition negatives",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "guided",
+        "tessellation",
+        "acquisition"
+      ],
+      "evidence": "2048 tris per candidate, guided both max errors better2/3; convex case worse. Leverage-only RMSE and peak worse3/3 at 256 observations.",
+      "limits": "Station redistribution not canonical guided SubD; no calibrated uncertainty.",
+      "reuse": "Keep uniform control and hidden-detail negative; audit worst regional error.",
+      "source": {
+        "pr": 4,
+        "sha": "0dc0c73cfbc4e34f5dcb69d3f02246558f34bfdb",
+        "path": "docs/ge03l-rev1-normal-semantic-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0dc0c73cfbc4e34f5dcb69d3f02246558f34bfdb/docs/ge03l-rev1-normal-semantic-reconstruction.md"
+      }
+    },
+    {
+      "id": "GE03L-R1-07",
+      "title": "Rational four-parameter nonlinear contact witnesses",
+      "status": "SCOPED",
+      "tags": [
+        "intersection",
+        "Bernstein",
+        "certificate"
+      ],
+      "evidence": "Exact 4D Bernstein disjoint95 nodes/0 unresolved; tangent16 unresolved, unique by SOS rank2; crossing116 unresolved, exact rank3 witness.",
+      "limits": "Special polynomial charts; no arbitrary SSI or component completeness.",
+      "reuse": "Keep uncertain boxes; exact point witness separate from exhaustive topology.",
+      "source": {
+        "pr": 4,
+        "sha": "0dc0c73cfbc4e34f5dcb69d3f02246558f34bfdb",
+        "path": "docs/ge03l-rev1-normal-semantic-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0dc0c73cfbc4e34f5dcb69d3f02246558f34bfdb/docs/ge03l-rev1-normal-semantic-reconstruction.md"
+      }
+    },
+    {
+      "id": "GE03L-R1-08",
+      "title": "Evolutionary variable-projection normal-tail negative",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "NSGA-II",
+        "CMA-ES",
+        "MOME",
+        "optimization"
+      ],
+      "evidence": "3840 objective calls, same 36 scalars and new native reserve. All 8 group median maxima >43.148852 deg global; position and reflection RMS better.",
+      "limits": "Local Scoped Probe optimizers reused, not historical GE03K or canonical algorithms; MOME descriptors changed.",
+      "reuse": "Don't optimize average alone; enforce feasible tails and compare independent reserve.",
+      "source": {
+        "pr": 4,
+        "sha": "0dc0c73cfbc4e34f5dcb69d3f02246558f34bfdb",
+        "path": "docs/ge03l-rev1-normal-semantic-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0dc0c73cfbc4e34f5dcb69d3f02246558f34bfdb/docs/ge03l-rev1-normal-semantic-reconstruction.md"
       }
     }
   ]
