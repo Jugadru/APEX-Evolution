@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "41e7b4b16f10c5031bc1aa8b298626fb7c79cad9",
+  "snapshot": "f8a1a31fb63131b08cb13f24da90b0c0c29087e4",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits. ASL REV2-C2C: 186 prior +18 new methods, sampled dual fairing recovered, corrected remesh/native exact per-part scopes; Blender OBJ wall failure retained. ASL REV2-D2: 221 baseline hashes, 214 prior + 21 new methods, exact continuous cone for stored reflector faces, native optical and geometry probes; default Godot compression and full assembly/continuous C2C/art gates remain open."
   },
   "counts": {
-    "SCOPED": 577,
+    "SCOPED": 581,
     "PRELIMINARY": 91,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 185,
+    "NEGATIVE_CONTROL": 187,
     "OPEN": 11
   },
   "records": [
@@ -17135,6 +17135,123 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/41e7b4b16f10c5031bc1aa8b298626fb7c79cad9/docs/prometheus-dv61-65-repair-r023.md"
       },
       "reuse": "Recover exact R02.3 and prerequisite archives, keep original thresholds and counterexamples, distinguish point reconstruction from actual footprint; no production promotion."
+    },
+    {
+      "id": "R024-DISTRIBUTION",
+      "title": "Distribution-aware direct BRDF patch filtering",
+      "status": "SCOPED",
+      "tags": [
+        "brdf",
+        "pbr",
+        "normal",
+        "filtering"
+      ],
+      "evidence": "384 UV patches, 43008 texel centers; GGX RMS .101651 mean, .032475 scalar Toksvig-inspired, .014803 Gaussian slope quadrature.",
+      "limits": "Discrete fixed-view reference, not full canonical methods or physical pixel filtering; historical mip gates remain failed.",
+      "source": {
+        "pr": 4,
+        "sha": "f8a1a31fb63131b08cb13f24da90b0c0c29087e4",
+        "path": "docs/prometheus-dv61-65-repair-r024.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f8a1a31fb63131b08cb13f24da90b0c0c29087e4/docs/prometheus-dv61-65-repair-r024.md"
+      },
+      "reuse": "Recover exact R02.4 and prior archives; keep historical gates and controls; revalidate relevant native/independent checks; no production promotion."
+    },
+    {
+      "id": "R024-BIMODAL",
+      "title": "Single Gaussian moments lose multimodal reflection lobes",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "normal",
+        "distribution",
+        "brdf"
+      ],
+      "evidence": "Bimodal control RMS Gaussian1.99362 vs scalar1.20892 and reference RMS1.22631.",
+      "limits": "Synthetic two-mode control; no universal winner.",
+      "source": {
+        "pr": 4,
+        "sha": "f8a1a31fb63131b08cb13f24da90b0c0c29087e4",
+        "path": "docs/prometheus-dv61-65-repair-r024.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f8a1a31fb63131b08cb13f24da90b0c0c29087e4/docs/prometheus-dv61-65-repair-r024.md"
+      },
+      "reuse": "Recover exact R02.4 and prior archives; keep historical gates and controls; revalidate relevant native/independent checks; no production promotion."
+    },
+    {
+      "id": "R024-FRAME",
+      "title": "Common frame transport before averaging normals",
+      "status": "SCOPED",
+      "tags": [
+        "tangent",
+        "normal",
+        "geometry"
+      ],
+      "evidence": "Barycentric GLB frames with handedness; rotated control length local1 vs transported sqrt(.75); max source angle9.7648deg.",
+      "limits": "CPU diagnostic only, no geodesic/native transport.",
+      "source": {
+        "pr": 4,
+        "sha": "f8a1a31fb63131b08cb13f24da90b0c0c29087e4",
+        "path": "docs/prometheus-dv61-65-repair-r024.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f8a1a31fb63131b08cb13f24da90b0c0c29087e4/docs/prometheus-dv61-65-repair-r024.md"
+      },
+      "reuse": "Recover exact R02.4 and prior archives; keep historical gates and controls; revalidate relevant native/independent checks; no production promotion."
+    },
+    {
+      "id": "R024-SPATIAL-RAW",
+      "title": "Spatial readback gate detects shared output discrepancy",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "godot",
+        "shader",
+        "qa",
+        "brdf"
+      ],
+      "evidence": "384 spatial queries raw max5.99578/255 vs gate2, same passthrough max; native-vs-passthrough1/255; scalar oracle agrees.",
+      "limits": "Output discrepancy cause unresolved; llvmpipe only; raw FAIL.",
+      "source": {
+        "pr": 4,
+        "sha": "f8a1a31fb63131b08cb13f24da90b0c0c29087e4",
+        "path": "docs/prometheus-dv61-65-repair-r024.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f8a1a31fb63131b08cb13f24da90b0c0c29087e4/docs/prometheus-dv61-65-repair-r024.md"
+      },
+      "reuse": "Recover exact R02.4 and prior archives; keep historical gates and controls; revalidate relevant native/independent checks; no production promotion."
+    },
+    {
+      "id": "R024-SPATIAL-PBR",
+      "title": "Explicit normal moments reach native lit material",
+      "status": "SCOPED",
+      "tags": [
+        "godot",
+        "pbr",
+        "normal"
+      ],
+      "evidence": "Actual LOD0 assembly 2 meshes/20736 triangles; implicit images identical, explicit 32x32 map changes764 pixels max3/255.",
+      "limits": "Fixed LOD4 local tangent moments, no visual superiority/native LEAN/derivative or GPU qualification.",
+      "source": {
+        "pr": 4,
+        "sha": "f8a1a31fb63131b08cb13f24da90b0c0c29087e4",
+        "path": "docs/prometheus-dv61-65-repair-r024.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f8a1a31fb63131b08cb13f24da90b0c0c29087e4/docs/prometheus-dv61-65-repair-r024.md"
+      },
+      "reuse": "Recover exact R02.4 and prior archives; keep historical gates and controls; revalidate relevant native/independent checks; no production promotion."
+    },
+    {
+      "id": "R024-AO",
+      "title": "First-hit hierarchical AO across geometric radii",
+      "status": "SCOPED",
+      "tags": [
+        "blender",
+        "ao",
+        "bvh",
+        "multiscale"
+      ],
+      "evidence": "131072 primary rays, 10240 direct comparisons zero differences, monotone visibility, analytic roof max .00053828.",
+      "limits": "At100mm discrepancy .848438/.481026 from unapproved AO64; no Cycles equivalence or replacement.",
+      "source": {
+        "pr": 4,
+        "sha": "f8a1a31fb63131b08cb13f24da90b0c0c29087e4",
+        "path": "docs/prometheus-dv61-65-repair-r024.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f8a1a31fb63131b08cb13f24da90b0c0c29087e4/docs/prometheus-dv61-65-repair-r024.md"
+      },
+      "reuse": "Recover exact R02.4 and prior archives; keep historical gates and controls; revalidate relevant native/independent checks; no production promotion."
     }
   ]
 }
