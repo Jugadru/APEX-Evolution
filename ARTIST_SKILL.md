@@ -365,3 +365,7 @@ Read [FORGE-37–39](docs/forge-rev83-continuous-differential-skills.md). Separa
 
 ## Endurance REV15 — END-OPS-60–64
 Recover [REV15 evidence](docs/endurance-g32-rev15-independent-semantic.md) before transfer along curved seams. Regional identity is insufficient under tangential drift; compare independently known source parameter targets and actual nearest, preserve failures on original source geometry and do not confuse supplied weights with recovered mapping. Use outward intervals only with conservative bounds, exact fallback and tie retention. Certify angular incompatibility via rational squared cosine and preserve old gates. Audit decoded compression and raw importer separately. External semantic/artist validation still required. No automatic promotion or weight training.
+
+
+## GE03L REV2
+Read [REV2](docs/ge03l-rev2-character-line-normal-fidelity.md). Align operators with character curves; distinguish continuous normal certificates from sampled native face normals. Preserve single-line and crossing counterexamples; equal scalar count is not full complexity. Original historical tests remain blocked.
