@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "af8465803be2e920f7ea90a41f9559aeea34de94",
+  "snapshot": "7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits."
   },
   "counts": {
-    "SCOPED": 524,
+    "SCOPED": 529,
     "PRELIMINARY": 84,
     "INCONCLUSIVE": 10,
-    "NEGATIVE_CONTROL": 167,
+    "NEGATIVE_CONTROL": 172,
     "OPEN": 11
   },
   "records": [
@@ -15632,6 +15632,196 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/af8465803be2e920f7ea90a41f9559aeea34de94/docs/surface-mastery-112-rev5-certified-probe.md"
       },
       "reuse": "Read pinned evidence; apply only within demonstrated scope, preserve original gates and all negatives; no promotion."
+    },
+    {
+      "id": "SM112R6-01",
+      "title": "Exact rational graph certificate with positive denominator",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "certificate",
+        "rational",
+        "interval"
+      ],
+      "evidence": "2048->512 tris continuous chord .326752723mm/normal2.311823887deg; four native identities, 400k numerical checks; coarse fails.",
+      "limits": "Regular rational graph only, not arbitrary vector rational or vehicle certificate.",
+      "source": {
+        "sha": "7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6",
+        "path": "docs/surface-mastery-112-rev6-parametric-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6/docs/surface-mastery-112-rev6-parametric-probe.md"
+      },
+      "reuse": "Read pinned evidence; apply only within demonstrated scope; retain original gates and negative controls; no promotion."
+    },
+    {
+      "id": "SM112R6-02",
+      "title": "Constrained C2 graph fan fit from independent targets",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "g2",
+        "network",
+        "valence"
+      ],
+      "evidence": "Exact rational closure nullspace; valence3/5/7/9, anchor0, sampled world curvature gap1.020094e-13/m; 24 native identities.",
+      "limits": "Fixed planar graph fans; not general Gregory or exact interpolation.",
+      "source": {
+        "sha": "7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6",
+        "path": "docs/surface-mastery-112-rev6-parametric-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6/docs/surface-mastery-112-rev6-parametric-probe.md"
+      },
+      "reuse": "Read pinned evidence; apply only within demonstrated scope; retain original gates and negative controls; no promotion."
+    },
+    {
+      "id": "SM112R6-03",
+      "title": "Network fairing with target fit negative",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "surface-mastery",
+        "fairing",
+        "network",
+        "negative"
+      ],
+      "evidence": "Reserve proxy improvements >=12.834758%/11.893824%; all four maximum target errors exceed8mm; valence5 RMS2.241787mm.",
+      "limits": "Combined fit fails, proxy not historical or actual vehicle fairing.",
+      "source": {
+        "sha": "7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6",
+        "path": "docs/surface-mastery-112-rev6-parametric-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6/docs/surface-mastery-112-rev6-parametric-probe.md"
+      },
+      "reuse": "Read pinned evidence; apply only within demonstrated scope; retain original gates and negative controls; no promotion."
+    },
+    {
+      "id": "SM112R6-04",
+      "title": "UV projection transport with retained foldovers",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "surface-mastery",
+        "uv",
+        "transport",
+        "negative"
+      ],
+      "evidence": "E229388 tris, 13628 exact perimeter segments; 3 negative UV triangles; chord5.703164mm/angle86.053086deg.",
+      "limits": "Projection does not ensure injectivity or geometric precision.",
+      "source": {
+        "sha": "7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6",
+        "path": "docs/surface-mastery-112-rev6-parametric-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6/docs/surface-mastery-112-rev6-parametric-probe.md"
+      },
+      "reuse": "Read pinned evidence; apply only within demonstrated scope; retain original gates and negative controls; no promotion."
+    },
+    {
+      "id": "SM112R6-05",
+      "title": "Local UV Delaunay refinement failure",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "surface-mastery",
+        "remesh",
+        "anisotropy",
+        "negative"
+      ],
+      "evidence": "Eight representative charts; side normal56.678667/61.285327deg at58422/60568 tris.",
+      "limits": "Median differential axis scaling, not principal curvature metric; final arrays and iteration records only.",
+      "source": {
+        "sha": "7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6",
+        "path": "docs/surface-mastery-112-rev6-parametric-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6/docs/surface-mastery-112-rev6-parametric-probe.md"
+      },
+      "reuse": "Read pinned evidence; apply only within demonstrated scope; retain original gates and negative controls; no promotion."
+    },
+    {
+      "id": "SM112R6-06",
+      "title": "Localized deck UV remeshing",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "remesh",
+        "uv",
+        "deck"
+      ],
+      "evidence": "END deck16192->13072 triangles, exact perimeter, fresh .466469mm/3.346179deg.",
+      "limits": "One panel sampled, combined F fails budget and angle.",
+      "source": {
+        "sha": "7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6",
+        "path": "docs/surface-mastery-112-rev6-parametric-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6/docs/surface-mastery-112-rev6-parametric-probe.md"
+      },
+      "reuse": "Read pinned evidence; apply only within demonstrated scope; retain original gates and negative controls; no promotion."
+    },
+    {
+      "id": "SM112R6-07",
+      "title": "D reduction and new reserve failures",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "surface-mastery",
+        "budget",
+        "normal",
+        "negative"
+      ],
+      "evidence": "F241742 tris reduction21128, max6.214558deg; G244602 reduction18268, max7.270291deg. Unchanged D charts fail new reserves; roof dissolve rejected.",
+      "limits": "No joint budget/precision approval, D prior sampled pass not universal.",
+      "source": {
+        "sha": "7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6",
+        "path": "docs/surface-mastery-112-rev6-parametric-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6/docs/surface-mastery-112-rev6-parametric-probe.md"
+      },
+      "reuse": "Read pinned evidence; apply only within demonstrated scope; retain original gates and negative controls; no promotion."
+    },
+    {
+      "id": "SM112R6-08",
+      "title": "Native candidate preservation and directed clearance",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "native",
+        "clearance",
+        "identity"
+      ],
+      "evidence": "E/F/G 302 each and 906 readbacks, prior6173/3180/3483 exact; 13628 perimeter segments each; radial22.891922/22.893875mm, zero selected pairs and lamp0/620 each.",
+      "limits": "Directed static only; no global, dynamic, historical, structural, optical or aero certificate.",
+      "source": {
+        "sha": "7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6",
+        "path": "docs/surface-mastery-112-rev6-parametric-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6/docs/surface-mastery-112-rev6-parametric-probe.md"
+      },
+      "reuse": "Read pinned evidence; apply only within demonstrated scope; retain original gates and negative controls; no promotion."
+    },
+    {
+      "id": "SM112R6-09",
+      "title": "Independently authored front clip anatomy",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "anatomy",
+        "lamps",
+        "duct"
+      ],
+      "evidence": "22 meshes39408 triangles each GT/END, 44 exact native identities, 1290 directed junction points exact, real annular openings and recessed lenses.",
+      "limits": "Separate front clips, not integrated or budget qualified; no full physical or curvature certificate.",
+      "source": {
+        "sha": "7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6",
+        "path": "docs/surface-mastery-112-rev6-parametric-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6/docs/surface-mastery-112-rev6-parametric-probe.md"
+      },
+      "reuse": "Read pinned evidence; apply only within demonstrated scope; retain original gates and negative controls; no promotion."
+    },
+    {
+      "id": "SM112R6-10",
+      "title": "Independent front clip visual and seam negative",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "surface-mastery",
+        "art",
+        "seam",
+        "negative"
+      ],
+      "evidence": "External side/fascia nonmatching samples26.2/32.486mm nearest vertex, abrupt edges and wavy reflections; no wheel arches or cabin.",
+      "limits": "No independent art, calibrated imagery, Class-A, or production pass.",
+      "source": {
+        "sha": "7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6",
+        "path": "docs/surface-mastery-112-rev6-parametric-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/7ea8287ff3ff581f3c0b745e200d7cae72f8e7c6/docs/surface-mastery-112-rev6-parametric-probe.md"
+      },
+      "reuse": "Read pinned evidence; apply only within demonstrated scope; retain original gates and negative controls; no promotion."
     }
   ]
 }
