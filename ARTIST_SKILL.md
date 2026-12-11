@@ -380,3 +380,7 @@ Consult [FORGE-40–42](docs/forge-rev84-local-differential-repair.md). Refine o
 
 ## GE03L REV3
 Read [REV3](docs/ge03l-rev3-semantic-patches-unilateral-normals.md). Preserve proven two-line BMW operator. Distinguish continuous one-sided graph proof from native BMW. Use held-out external digital references and retain THB, empirical coverage and native patch negatives. Equal scalar count and evaluation microbenchmark are not full complexity equivalence. No promotion.
+
+
+## MEMORY REV10 R02
+Read [AM-092–096](docs/memory-14-rev10-r02-certified-adaptive.md). Keep known-source spline fitting separate from analytic-to-PL certification; refine interval proof independently of geometric tessellation. Preserve parameter stations across quantization, verify actual decoded face normals and seam identity, and keep the independent compressor and dual fairness failures. No full REV9 recovery, Class-A or promotion.
