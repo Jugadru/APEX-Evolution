@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87",
+  "snapshot": "26ae9c9ffd3bbaf9000e8fe217ad605760e0fc77",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits."
   },
   "counts": {
-    "SCOPED": 500,
-    "PRELIMINARY": 84,
+    "SCOPED": 503,
+    "PRELIMINARY": 85,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 155,
+    "NEGATIVE_CONTROL": 156,
     "OPEN": 11
   },
   "records": [
@@ -14935,6 +14935,106 @@
         "path": "docs/asl-061c-rev2c2b-nonlinear-fairing.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87/docs/asl-061c-rev2c2b-nonlinear-fairing.md"
       }
+    },
+    {
+      "id": "END-OPS-55",
+      "title": "Regional BVH for feature-aware spatial transfer",
+      "tags": [
+        "lod",
+        "seams",
+        "bvh",
+        "shader"
+      ],
+      "status": "SCOPED",
+      "evidence": "1219 source UV regions, 42496 source triangles exactly once, 27821 nodes depth10. Native 569118 visible pixels in 16 views, zero wrong region/low ID and zero >1 degree vs regional CPU, max .004628007 degrees. Historical 24-bit failures in old 12 views 31814→10; 2 additional failures in four new views. Actual float failures12 total.",
+      "limits": "502 hit ID differences vs double regional CPU; source labels are structural, not artist-authored truth. Old position captures reused for same scenes/cameras; new four views capture exact float bits. Physical GPU/full PBR not certified. Historical gate FAIL.",
+      "source": {
+        "pr": 4,
+        "sha": "26ae9c9ffd3bbaf9000e8fe217ad605760e0fc77",
+        "path": "docs/endurance-g32-rev14-feature-aware-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/26ae9c9ffd3bbaf9000e8fe217ad605760e0fc77/docs/endurance-g32-rev14-feature-aware-transfer.md"
+      },
+      "reuse": "Use ancestry to select region tree, audit coverage and native face IDs, retain original historical reference and fresh edge probes."
+    },
+    {
+      "id": "END-OPS-56",
+      "title": "Region index storage and orientation-filter counterexample",
+      "tags": [
+        "projection",
+        "orientation",
+        "memory",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Regional index plus actual 16-byte low-face root records 1999264 B vs REV13 pruned table+global index10898848 B (-81.656%). 176064 new uniform queries all regional vs historical <=1 degree; 176064 edge-biased queries 118 failures max121.391007 degrees. Extra geometric orientation >=cos45 adds errors: old screen670 vs regional8; uniform9 vs0; edge132 vs118, no abstentions.",
+      "limits": "Logical storage excludes shared triangles/AO and padding, not VRAM or FPS. Orientation filter diagnostic only. CPU point tests not native shader tests; no gate relaxation.",
+      "source": {
+        "pr": 4,
+        "sha": "26ae9c9ffd3bbaf9000e8fe217ad605760e0fc77",
+        "path": "docs/endurance-g32-rev14-feature-aware-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/26ae9c9ffd3bbaf9000e8fe217ad605760e0fc77/docs/endurance-g32-rev14-feature-aware-transfer.md"
+      },
+      "reuse": "Separate orientation from semantic identity; reject filter if it worsens reference results. Preserve edge adversarial samples and compare actual storage layouts."
+    },
+    {
+      "id": "END-OPS-57",
+      "title": "Exact regional minimum and incompatible angular reference sets",
+      "tags": [
+        "exact-predicates",
+        "seams",
+        "projection",
+        "qa"
+      ],
+      "status": "SCOPED",
+      "evidence": "768 random/tail queries, 408203 rational exhaustive evaluations, 2 exact ties, all regional float proposals in minimum sets. 14 union screen witnesses (12 actual-float and12 old24-bit failures): actual-float exact search finds12 strictly farther regional minima, 10 cases every regional/global minimizer-normal pair separated >2 degrees, max minimum separation22.1206364 degrees. Native all14 within1 degree of some exact regional minimum.",
+      "limits": "Exact stored positions/distances; angles numerical; sample outcomes repeated across LODs. Angular triangle inequality precludes satisfying both references within1 degree in those cases, not proof of intended artistic side. Historical remains frozen.",
+      "source": {
+        "pr": 4,
+        "sha": "26ae9c9ffd3bbaf9000e8fe217ad605760e0fc77",
+        "path": "docs/endurance-g32-rev14-feature-aware-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/26ae9c9ffd3bbaf9000e8fe217ad605760e0fc77/docs/endurance-g32-rev14-feature-aware-transfer.md"
+      },
+      "reuse": "Preserve both minimizer sets and distance witnesses; require explicit independently justified contract review rather than silently redefining target."
+    },
+    {
+      "id": "END-OPS-58",
+      "title": "Independently labeled folded-panel transfer fixture",
+      "tags": [
+        "seams",
+        "provenance",
+        "synthetic",
+        "projection"
+      ],
+      "status": "SCOPED",
+      "evidence": "Two connected rectangles with 90-degree crease; imposed8mm normal offset to each known source panel,1700 labeled queries. Unrestricted nearest527 wrong side and >1 degree (max90 degrees); supplied-region nearest0.",
+      "limits": "Analytic planes, side labels supplied by construction; does not establish ability to infer semantic identity or real car fidelity. Not a new acceptance contract.",
+      "source": {
+        "pr": 4,
+        "sha": "26ae9c9ffd3bbaf9000e8fe217ad605760e0fc77",
+        "path": "docs/endurance-g32-rev14-feature-aware-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/26ae9c9ffd3bbaf9000e8fe217ad605760e0fc77/docs/endurance-g32-rev14-feature-aware-transfer.md"
+      },
+      "reuse": "Use independently specified side and controlled displacement to test projection behavior; extend to curved/real calibrated references without truth-based selection."
+    },
+    {
+      "id": "END-OPS-59",
+      "title": "Regional spatial transfer preserves prior AO and geometry",
+      "tags": [
+        "ao",
+        "pbr",
+        "renderer",
+        "regression"
+      ],
+      "status": "PRELIMINARY",
+      "evidence": "449243 old pixels encoded AO identical to REV13;119875 fresh pixels zero invalid AO or >1e-5 independent encoded filter error, max7.763517e-6. 2146 charts/15638 mips/11905449 strict centers. 303552 original corners,176064 candidate corners,152 meshes/166 surfaces/4 pivots each, zero attribute/UV/geometry errors,7488 sampled clearances,118 historical Factory and8 exact tests.",
+      "limits": "No new AO bake, actual EXR comparison, independent mip derivatives, physical GPU or complete current Factory/continuous mechanics/full PBR/transition qualification. Historical gate FAIL. No art approval.",
+      "source": {
+        "pr": 4,
+        "sha": "26ae9c9ffd3bbaf9000e8fe217ad605760e0fc77",
+        "path": "docs/endurance-g32-rev14-feature-aware-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/26ae9c9ffd3bbaf9000e8fe217ad605760e0fc77/docs/endurance-g32-rev14-feature-aware-transfer.md"
+      },
+      "reuse": "Audit source encoding and native readback separately from normal transfer; preserve regressions and record recovery errors, no promotion."
     }
   ]
 }

@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 755 records as of 2026-12-11; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 764 records as of 2026-12-11; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -900,3 +900,14 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 | ASL-061CR2C2B-MULTIGRID | Training fairing pass does not survive shifted validation | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87/docs/asl-061c-rev2c2b-nonlinear-fairing.md) |
 | ASL-061CR2C2B-LP | Optimistic fixed-metric LP bound with exact stored dual witness | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87/docs/asl-061c-rev2c2b-nonlinear-fairing.md) |
 | ASL-061CR2C2B-REPLAY | Native decoded safety reproducibility on unchanged C1 | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87/docs/asl-061c-rev2c2b-nonlinear-fairing.md) |
+
+
+## Endurance REV14 — feature-aware transfer
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| END-OPS-55 | Regional BVH for feature-aware spatial transfer | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/26ae9c9ffd3bbaf9000e8fe217ad605760e0fc77/docs/endurance-g32-rev14-feature-aware-transfer.md) |
+| END-OPS-56 | Region index storage and orientation-filter counterexample | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/26ae9c9ffd3bbaf9000e8fe217ad605760e0fc77/docs/endurance-g32-rev14-feature-aware-transfer.md) |
+| END-OPS-57 | Exact regional minimum and incompatible angular reference sets | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/26ae9c9ffd3bbaf9000e8fe217ad605760e0fc77/docs/endurance-g32-rev14-feature-aware-transfer.md) |
+| END-OPS-58 | Independently labeled folded-panel transfer fixture | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/26ae9c9ffd3bbaf9000e8fe217ad605760e0fc77/docs/endurance-g32-rev14-feature-aware-transfer.md) |
+| END-OPS-59 | Regional spatial transfer preserves prior AO and geometry | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/26ae9c9ffd3bbaf9000e8fe217ad605760e0fc77/docs/endurance-g32-rev14-feature-aware-transfer.md) |

@@ -350,3 +350,7 @@ Read [GE03L REV1](docs/ge03l-rev1-normal-semantic-reconstruction.md). Count nonl
 
 ## ASL REV2-C2B — nonlinear fairing and feasibility diagnosis
 Read [the new cards](docs/asl-061c-rev2c2b-nonlinear-fairing.md). Protect support and two-jets, distinguish train from shifted validation. For a stalled finite basis, use optimistic necessary constraints and verify the stored dual witness; never generalize numeric LP construction to exact continuous geometry. All new shape candidates rejected, native C1 replay only. Preserve old fidelity gates, Blender importer failure, DV26/DV29 and no promotion.
+
+
+## Endurance REV14 — END-OPS-55–59
+Recover [REV14 evidence](docs/endurance-g32-rev14-feature-aware-transfer.md) before seam-sensitive spatial projection. Use ancestry to select feature-region trees, audit actual region roots and native pixels. Do not assume a geometric orientation filter fixes identity; preserve the negative. Exact nearest sets may be incompatible across region/unrestricted policies; keep both witnesses and the frozen historical gate, require independently justified semantic review. Known-side synthetic labels do not prove real vehicle intention. No automatic promotion or weights.
