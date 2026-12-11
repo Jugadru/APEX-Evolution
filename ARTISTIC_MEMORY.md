@@ -583,3 +583,7 @@ Owner authorized a separate experiment without inherited dimensional restriction
 
 ## FORGE REV8.4 — local differential repair (2026-12-11)
 [FORGE-40–42](docs/forge-rev84-local-differential-repair.md) indexed. 140 directed tests,19 prior+7 new artifact checks,25350 nearest queries identical non-time fields. Adaptive angular localization separates inherited extreme A corner from correction-induced tail; local reversal restores REV3 extreme-area counts, A original+64+59 PASS but63/61/67 face FAIL. E patch restoration recovers old variation and five supplemental variation gates; geometric P95 still FAIL, +178 triangles vs REV83, still reduced vs REV3. Prior keys/candidates preserved; ideal positional certificates39516 cells zero unresolved; static imports2/2 per engine. No independent art, complete historical native or production. Preserve all old gates and negatives; no merge, weights or FORGE 0.2.
+
+
+## GE03L REV3
+[Evidence](docs/ge03l-rev3-semantic-patches-unilateral-normals.md). 47 prior and17 new evidence contracts. REV2 BMW gates5/5 plus separate evolution reserve, new patch rejected. Selective graph seams and unilateral bounds, Spectral digital transfer passes six metrics, THB and coverage negatives. Original 0.3K missing; GE04 blocked.
