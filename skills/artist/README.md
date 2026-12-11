@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 731 records as of 2026-12-10; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 755 records as of 2026-12-11; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -885,3 +885,7 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 
 ## Surface Mastery 1.11
 [Nine scoped cards, evidence and limitations](../../docs/surface-mastery-111-skills.md). Registry 731 records (SCOPED 482; PRELIMINARY 84; INCONCLUSIVE 9; NEGATIVE_CONTROL 146; OPEN 10). Research only; no production promotion.
+
+
+## GE03L REV1
+[GE03L-R1-01–08](../../docs/ge03l-rev1-normal-semantic-reconstruction.md) — counted feature reconstruction, BMW normal-tail failure, topology, equal-control THB, continuous curvature, guided/acquisition negatives and rational SSI. No GE04 or promotion.
