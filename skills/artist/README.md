@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 297 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 304 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -407,3 +407,16 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | CRITIC0812-05 | Rational actual-path face regularity and static contacts | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/46c71b3667851733e5df5e864e4d8b16fe0805f2/docs/critic-0812-vectorial-reconstruction-skills.md) |
 | CRITIC0812-06 | Native registered seam readback | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/46c71b3667851733e5df5e864e4d8b16fe0805f2/docs/critic-0812-vectorial-reconstruction-skills.md) |
 | CRITIC0812-07 | Integrated artistic qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/46c71b3667851733e5df5e864e4d8b16fe0805f2/docs/critic-0812-vectorial-reconstruction-skills.md) |
+
+
+## CRITIC 0.8.13
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| CRITIC0813-01 | Boundary correspondence proposals | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f989ad6235c7d96ee92ad2c3f5041d6530502792/docs/critic-0813-interface-discovery-skills.md) |
+| CRITIC0813-02 | Robust normal integration limits | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f989ad6235c7d96ee92ad2c3f5041d6530502792/docs/critic-0813-interface-discovery-skills.md) |
+| CRITIC0813-03 | Vulnerable-face positional acquisition | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f989ad6235c7d96ee92ad2c3f5041d6530502792/docs/critic-0813-interface-discovery-skills.md) |
+| CRITIC0813-04 | Related regional transfer | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f989ad6235c7d96ee92ad2c3f5041d6530502792/docs/critic-0813-interface-discovery-skills.md) |
+| CRITIC0813-05 | Actual initial contact witness | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f989ad6235c7d96ee92ad2c3f5041d6530502792/docs/critic-0813-interface-discovery-skills.md) |
+| CRITIC0813-06 | Native seam and buffer readback | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f989ad6235c7d96ee92ad2c3f5041d6530502792/docs/critic-0813-interface-discovery-skills.md) |
+| CRITIC0813-07 | Integrated qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f989ad6235c7d96ee92ad2c3f5041d6530502792/docs/critic-0813-interface-discovery-skills.md) |
