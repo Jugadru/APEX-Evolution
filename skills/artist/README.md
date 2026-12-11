@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 290 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 297 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -394,3 +394,16 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | CRITIC0811-05 | Labeled graph provenance and structured graph guard | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/702d25cf4d1ad498006185429e8a69cfc582238b/docs/critic-0811-sculptural-network-skills.md) |
 | CRITIC0811-06 | Native buffer and visual readback | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/702d25cf4d1ad498006185429e8a69cfc582238b/docs/critic-0811-sculptural-network-skills.md) |
 | CRITIC0811-07 | Integrated artistic qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/702d25cf4d1ad498006185429e8a69cfc582238b/docs/critic-0811-sculptural-network-skills.md) |
+
+
+## CRITIC 0.8.12
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| CRITIC0812-01 | Independent vector and position acquisition limits | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/46c71b3667851733e5df5e864e4d8b16fe0805f2/docs/critic-0812-vectorial-reconstruction-skills.md) |
+| CRITIC0812-02 | Shared registered interface vector prior | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/46c71b3667851733e5df5e864e4d8b16fe0805f2/docs/critic-0812-vectorial-reconstruction-skills.md) |
+| CRITIC0812-03 | Noise and tangential identifiability limits | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/46c71b3667851733e5df5e864e4d8b16fe0805f2/docs/critic-0812-vectorial-reconstruction-skills.md) |
+| CRITIC0812-04 | Asymmetric branch structural fit | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/46c71b3667851733e5df5e864e4d8b16fe0805f2/docs/critic-0812-vectorial-reconstruction-skills.md) |
+| CRITIC0812-05 | Rational actual-path face regularity and static contacts | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/46c71b3667851733e5df5e864e4d8b16fe0805f2/docs/critic-0812-vectorial-reconstruction-skills.md) |
+| CRITIC0812-06 | Native registered seam readback | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/46c71b3667851733e5df5e864e4d8b16fe0805f2/docs/critic-0812-vectorial-reconstruction-skills.md) |
+| CRITIC0812-07 | Integrated artistic qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/46c71b3667851733e5df5e864e4d8b16fe0805f2/docs/critic-0812-vectorial-reconstruction-skills.md) |
