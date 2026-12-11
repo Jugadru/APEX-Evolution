@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "ec9ca5edfc4d5e261f2195d38ed840bed0ea8be8",
+  "snapshot": "e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits."
   },
   "counts": {
-    "SCOPED": 497,
+    "SCOPED": 500,
     "PRELIMINARY": 84,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 154,
+    "NEGATIVE_CONTROL": 155,
     "OPEN": 11
   },
   "records": [
@@ -14850,6 +14850,90 @@
         "sha": "0dc0c73cfbc4e34f5dcb69d3f02246558f34bfdb",
         "path": "docs/ge03l-rev1-normal-semantic-reconstruction.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/0dc0c73cfbc4e34f5dcb69d3f02246558f34bfdb/docs/ge03l-rev1-normal-semantic-reconstruction.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2C2B-TENSOR",
+      "title": "Protected tensor-modulated spline and actual angular cuts",
+      "tags": [
+        "asl",
+        "fairing",
+        "spline",
+        "tensor",
+        "normals"
+      ],
+      "status": "SCOPED",
+      "evidence": "27 compact quintic distance basis functions modulated by 1,x/240,y/80 (81 coefficients); shared correction and protected H/outer boundary retained. Actual normal-angle cone supporting linear cuts replace conservative slope magnitude surrogate. Analytic basis and energy derivatives checked by finite differences; endpoint two-jets and protected value/gradient controls pass.",
+      "limits": "Scalar graph and separable modulation, not arbitrary 3D or hierarchical B-splines. Sampled angular constraints, no continuous certificate. All tested correction candidates rejected.",
+      "reuse": "Use actual-angle cone constraints where graph normal depends affinely on slope, keep protected support and independent dense validation; do not confuse a solver's train objective with final fidelity.",
+      "source": {
+        "pr": 4,
+        "sha": "e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87",
+        "path": "docs/asl-061c-rev2c2b-nonlinear-fairing.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87/docs/asl-061c-rev2c2b-nonlinear-fairing.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2C2B-MULTIGRID",
+      "title": "Training fairing pass does not survive shifted validation",
+      "tags": [
+        "asl",
+        "fairing",
+        "nonlinear",
+        "negative-control",
+        "sampling"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Same 2mm training grids: 27 fixed training 9.231730%, validation 8.644591%, drift .156830mm and angle 2.494934deg; fixed81 training 10.038455%, validation 9.310396%, drift .356216mm and angle 2.754920deg. Nonlinear dual-metric81 on 37179 train positions and 149300 development angle constraints: train 9.524328%, worst validation 9.075221%, .355688mm, 2.148357deg. All 0/3 pass original 10%/.5mm/2deg gates. Supplemental fixed81 fresh checks fail; initial fresh selection fallback checked 27 when neither eligible.",
+      "limits": "Restricted coefficient box, finite lattices, exposed earlier geometry and partially reused development grids. No optimization of general THB or independent 3D sculptural design. C1 unchanged.",
+      "reuse": "Optimize both physical energies jointly and audit off-grid maxima. Preserve failed candidates and selection fallback; report common minimum energy improvement and maximum drift, not isolated train pass.",
+      "source": {
+        "pr": 4,
+        "sha": "e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87",
+        "path": "docs/asl-061c-rev2c2b-nonlinear-fairing.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87/docs/asl-061c-rev2c2b-nonlinear-fairing.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2C2B-LP",
+      "title": "Optimistic fixed-metric LP bound with exact stored dual witness",
+      "tags": [
+        "asl",
+        "feasibility",
+        "fairing",
+        "optimization",
+        "rational"
+      ],
+      "status": "SCOPED",
+      "evidence": "Six 1mm lattices (224234 positions, 94544 active) for both graphs, coefficient box [-4,4], final .5mm/2deg. Concave quadratic energy tangent upper bounds and necessary angular/displacement cuts, dropping updated metric. Twelve LP iterations yield upper bound 9.9252508869%; second run identical report. 3528 rows, 82 columns, 82 nonzero dual multipliers. Exact rational verification of encoded LP dual residual box bound: 18132213027623520069196783694556417692695386945/182687704666362864775460604089535377456991567872 <1/10. Q PSD and fixed energy crosscheck pass.",
+      "limits": "Exact arithmetic verifies encoded float64 LP only. Construction of angle cuts, Hessians, basis and energy quadrature numerical, tiny support values omitted at 1e-14. Not exact certificate of physical spline infeasibility, global continuous proof or other bases/coefficient boxes. Optimistic relaxation is analysis, not an acceptance gate.",
+      "reuse": "When constrained fairing repeatedly stalls, build valid necessary relaxations and preserve dual witness; independently verify stored inequalities and distinguish numerical model construction from exact arithmetic. Change representation rather than silently lower target.",
+      "source": {
+        "pr": 4,
+        "sha": "e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87",
+        "path": "docs/asl-061c-rev2c2b-nonlinear-fairing.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87/docs/asl-061c-rev2c2b-nonlinear-fairing.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2C2B-REPLAY",
+      "title": "Native decoded safety reproducibility on unchanged C1",
+      "tags": [
+        "asl",
+        "native",
+        "intersection",
+        "replay",
+        "precision"
+      ],
+      "status": "SCOPED",
+      "evidence": "175 historical verification methods rerun, 11 new. 20 fresh default OBJ imports (Blender 5.3 RC/Godot 4.7.2), four decoded position/normal buffers byte-identical to C2A. Repeated exact individual self-contact audit 540645 AABB pairs, zero improper contacts, report identical. Godot normal transport passes; Blender OBJ walls .757068/.758469deg >.5deg remain FAIL.",
+      "limits": "Unchanged C1 assembly (44670 triangles), no corrected fairing candidate mesh, direct Blender authoring not rerun; historical methods include report checks, not all optimization replay. No combined assembly/continuous safety, physical reference, optics, independent art or full 0.6.1/0.7.",
+      "reuse": "Reimport immutable source and verify actual buffers and repeated exact audit, retain separate importer normal failure, never present unchanged control as approval of a rejected new shape.",
+      "source": {
+        "pr": 4,
+        "sha": "e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87",
+        "path": "docs/asl-061c-rev2c2b-nonlinear-fairing.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87/docs/asl-061c-rev2c2b-nonlinear-fairing.md"
       }
     }
   ]

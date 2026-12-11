@@ -889,3 +889,14 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 
 ## GE03L REV1
 [GE03L-R1-01–08](../../docs/ge03l-rev1-normal-semantic-reconstruction.md) — counted feature reconstruction, BMW normal-tail failure, topology, equal-control THB, continuous curvature, guided/acquisition negatives and rational SSI. No GE04 or promotion.
+
+
+## ASL REV2-C2B
+[Scoped evidence](../../docs/asl-061c-rev2c2b-nonlinear-fairing.md). Registry snapshot: 759 records.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| ASL-061CR2C2B-TENSOR | Protected tensor-modulated spline and actual angular cuts | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87/docs/asl-061c-rev2c2b-nonlinear-fairing.md) |
+| ASL-061CR2C2B-MULTIGRID | Training fairing pass does not survive shifted validation | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87/docs/asl-061c-rev2c2b-nonlinear-fairing.md) |
+| ASL-061CR2C2B-LP | Optimistic fixed-metric LP bound with exact stored dual witness | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87/docs/asl-061c-rev2c2b-nonlinear-fairing.md) |
+| ASL-061CR2C2B-REPLAY | Native decoded safety reproducibility on unchanged C1 | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87/docs/asl-061c-rev2c2b-nonlinear-fairing.md) |

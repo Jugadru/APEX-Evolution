@@ -346,3 +346,7 @@ Recover [SM111-01–09](docs/surface-mastery-111-skills.md). Partition a known P
 
 ## GE03L REV1
 Read [GE03L REV1](docs/ge03l-rev1-normal-semantic-reconstruction.md). Count nonlinear shape parameters, compare analytic and decoded native normals, require fresh reserved views and continuous character lines. Preserve occluded fork, THB ridge, guided and acquisition negatives. Curvature energy enclosure requires metric and area, contact witness does not certify full topology. No generalization from known analytic family; original 0.3K and independent artistic review remain required.
+
+
+## ASL REV2-C2B — nonlinear fairing and feasibility diagnosis
+Read [the new cards](docs/asl-061c-rev2c2b-nonlinear-fairing.md). Protect support and two-jets, distinguish train from shifted validation. For a stalled finite basis, use optimistic necessary constraints and verify the stored dual witness; never generalize numeric LP construction to exact continuous geometry. All new shape candidates rejected, native C1 replay only. Preserve old fidelity gates, Blender importer failure, DV26/DV29 and no promotion.

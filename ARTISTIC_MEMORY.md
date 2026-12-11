@@ -533,3 +533,7 @@ Owner explicitly authorized Blender. Recovered memory ee0b8e3e225686ac59725caa1d
 
 ## GE03L REV1 — 2026-12-11
 [Eight scoped cards](docs/ge03l-rev1-normal-semantic-reconstruction.md). Scoped Probe 25/25 hashes and 14/14 prior contracts rerun, 18 new evidence contracts. Count all 36 scalars; 5 analytic cases pass, BMW first reserve improves but second maximum and native face maximum FAIL. 5/6 ridge topology, THB peak improves1/4, guided2/3, acquisition0/3. Exact radial energy reduction >=65.76%, rational 4D separation and scoped contact witnesses. 3840 evolutionary evaluations; all eight group medians fail normal maximum. Original 0.3K unavailable, GE04/full vehicle blocked. No merge, assets or weights.
+
+
+## ASL 0.6.1-C REV2-C2B — nonlinear fairing and feasibility
+[Four operational cards](docs/asl-061c-rev2c2b-nonlinear-fairing.md). 175 prior +11 new checks, 0/3 tensor fairing candidates pass; 81-coefficient train 10.038455%, validation 9.310396%/2.754920deg. Nonlinear dual 9.075221%/2.148357deg. Optimistic sampled fixed-energy LP upper 9.9252508869%, exact rational witness on encoded LP only; numerical constraint construction, no universal impossibility. C1 retained, 20 fresh default imports, four buffers byte-identical and 540645 decoded pair audit repeated. Blender OBJ wall failure preserved. No optics, independent art, generic DSL, 0.7, weights or production.
