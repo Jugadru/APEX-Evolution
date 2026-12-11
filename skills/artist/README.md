@@ -942,3 +942,7 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 
 ## GE03L REV3
 [Nine cards](../../docs/ge03l-rev3-semantic-patches-unilateral-normals.md) — selective seams, unilateral bounds, BMW frozen preservation, external-to-BMW digital reference, THB/acquisition negatives, regular guide and restricted SSI, feasible evolution and cost. Registry 843 at this revision. No promotion.
+
+
+## GE03L REV4
+[Ten evidence cards](../../docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md) — frozen BMW, anisotropic THB original-chart gain and transfer negative, group calibration, height graph, certificates, evolution and sparse cost. Registry 867 at this revision. No promotion.
