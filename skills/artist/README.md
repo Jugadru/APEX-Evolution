@@ -942,3 +942,7 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 
 ## GE03L REV3
 [Nine cards](../../docs/ge03l-rev3-semantic-patches-unilateral-normals.md) — selective seams, unilateral bounds, BMW frozen preservation, external-to-BMW digital reference, THB/acquisition negatives, regular guide and restricted SSI, feasible evolution and cost. Registry 843 at this revision. No promotion.
+
+
+## MEMORY 1.4 REV10 R02
+[Five scoped/negative cards](../../docs/memory-14-rev10-r02-certified-adaptive.md) — AM-092–096. Registry 852 records (847 preserved +5). Reconstructed REV8 source splines, continuous interval certificate of actual decoded triangles, adaptive refinement, parameter-grid quantization with independent compressor failure preserved, and constrained dual fairness still blocked. No promotion.
