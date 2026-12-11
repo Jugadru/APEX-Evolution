@@ -1,0 +1,67 @@
+name: Compositional Feature Discovery
+on:
+  pull_request:
+    branches: [feat/evolution-multiscale-feature-0211]
+  push:
+    branches: [feat/evolution-compositional-feature-0211]
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install -r discovery/requirements.txt
+      - run: .venv/bin/python -m unittest -v
+      - run: |
+          node experiments/e0.js > /tmp/e0.json
+          .venv/bin/python -c 'import json; assert json.load(open("/tmp/e0.json")) == json.load(open("reports/e0-reproduced.json"))'
+      - run: |
+          .venv/bin/python -m discovery.run /tmp/discovery021
+          .venv/bin/python -c 'import json; r=json.load(open("/tmp/discovery021/math.json")); assert r["episodes"]==12 and all(r["promoted"].values()); assert all(x["policies"]["memory"]["qa"]["pass_geometry"] for x in r["records"] if x["split"]=="heldout"); assert all(not x["policies"]["memory"]["qa"]["legacy_pass"] for x in r["records"] if x["split"]=="regression"); assert all(not x["policies"]["memory"]["qa"]["pass_geometry"] for x in r["records"] if x["split"]=="ood")'
+      - run: |
+          .venv/bin/python -m freeform.bench prepare /tmp/freeform-reg regression
+          .venv/bin/python -m freeform.bench prepare /tmp/freeform-fresh 3149875982
+          .venv/bin/python -m freeform.legacy_check /tmp/freeform-reg /tmp/freeform-fresh > /tmp/freeform-oracle.json
+          .venv/bin/python -c 'import json; r=json.load(open("/tmp/freeform-reg/math.json")); f=json.load(open("/tmp/freeform-fresh/math.json")); assert r["certificate"]["lower"]>4.54; assert all(x["adaptive"]["pass_math"] for x in r["records"]); assert all(not x["adaptive"]["legacy_pass"] for x in r["records"][:2]); assert all(x["adaptive"]["pass_math"] for x in f["records"][:-1]); assert not f["records"][-1]["adaptive"]["pass_math"]; assert all(y["pass_original_stencil"] for x in json.load(open("/tmp/freeform-oracle.json"))["runs"] for y in x["rows"])'
+      - run: |
+          .venv/bin/python -m robust.thb > /tmp/thb.json
+          .venv/bin/python -m robust.bench prepare /tmp/robust-reg 0
+          .venv/bin/python -m robust.bench prepare /tmp/robust-fresh 2501109582
+          .venv/bin/python -m robust.xyz prepare /tmp/robust-xyz 2501109582
+          .venv/bin/python -c 'import json; r=json.load(open("/tmp/robust-reg/math.json")); f=json.load(open("/tmp/robust-fresh/math.json")); t=json.load(open("/tmp/thb.json")); x=json.load(open("/tmp/robust-xyz/xyz.json")); assert r["records"][0]["adaptive"]["pass_math"]; assert not f["records"][0]["reference"]["pass_math"]; assert f["records"][1]["adaptive"]["dense_error"]<=1e-4; assert t["partition_error"]<=1e-12 and t["rank"]==t["columns"]; assert all(z["adaptive"]["dense_error"]<=1e-4 and z["adaptive"]["min_jacobian"]>.1 for z in x["records"])'
+      - run: |
+          .venv/bin/python -m certified.reproduce prepare /tmp/certified 1203623807 924515147 1530740642
+          .venv/bin/python -c 'import json; p="/tmp/certified/"; o=json.load(open(p+"oracle.json")); t=json.load(open(p+"thb.json")); s=json.load(open(p+"selection.json")); x=json.load(open(p+"xyz/xyz.json")); assert o["legacy"]["lower"]>4.54 and o["max_abs_bound"]<.003 and o["contains_zero"]; assert t["rank"]==t["columns"] and t["partition"]<=1e-12 and all(r["error"]>1e-4 for r in t["fits"]); assert all(r["raw"]<=768 for r in s["rows"]) and s["selected_pass"]==0 and s["shift_coverage"]==0; assert all(r["adaptive"]["error"]<=1e-4 and r["adaptive"]["min_jacobian"]>.1 and r["baseline"]["seam_C2_jump"]>.003 for r in x)'
+      - run: |
+          .venv/bin/python -m information.run prepare /tmp/info 421072353 2401464843 1880028806 4210446260
+          .venv/bin/python -c 'import json; p="/tmp/info/"; s=json.load(open(p+"spline.json")); u=json.load(open(p+"uncertainty.json")); o=json.load(open(p+"oracle.json")); x=json.load(open(p+"xyz.json")); assert all(r["initial_rank"]==72 and r["policies"]["fixed"]["rank"]==80 and all(r["policies"][m]["rank"]==82 and r["policies"][m]["readings"]==246 for m in ("leverage","hybrid")) for r in s); assert all(r["policies"]["hybrid"]["passed"] and r["policies"]["leverage"]["passed"] and not r["policies"]["fixed"]["passed"] for r in s[:6]); assert all(not m["passed"] for r in s[6:] for m in r["policies"].values()); assert all(r["models"]["anchored"]["error"]>1e-4 and r["readings"]==768 for g in u["groups"].values() for r in g); assert o["legacy"]["lower"]>4.54 and o["contains_zero"]; assert all(r["adaptive"]["dense"]<=1e-4 and r["negative"]["dense"]>1e-4 for r in x)'
+      - run: |
+          .venv/bin/python -m representation.run prepare /tmp/representation 365996528 529743374 4271009766
+          .venv/bin/python -m representation.revision prepare /tmp/representation-revision 2890916586
+          .venv/bin/python -c 'import json; p="/tmp/representation/"; q="/tmp/representation-revision/"; a=json.load(open(p+"math.json")); b=json.load(open(q+"math.json")); n=json.load(open(p+"noise.json")); s=json.load(open(p+"seams.json"))+json.load(open(q+"seams.json")); assert all(x["math_pass"] for x in a[:6]) and all(not x["math_pass"] for x in a[6:]); assert all(x["pass_math"] for x in b[:-2]) and all(not x["pass_math"] for x in b[-2:]); assert all(x["paired"]>1e-4 and x["readings"]==768 for x in n["rows"]); assert all(x["metrics"]["adaptive"]["tensor_jump"]<=.003 and x["metrics"]["negative"]["negative_direction_lower"]>.003 for x in s)'
+      - run: |
+          .venv/bin/python -m spectral.run prepare /tmp/spectral 98869559 676954793 102262664 1797035081
+          .venv/bin/python -c 'import json; p="/tmp/spectral/"; w=json.load(open(p+"waves.json")); t=json.load(open(p+"thb.json")); m=json.load(open(p+"metric.json")); n=json.load(open(p+"noise.json")); o=json.load(open(p+"oracle.json")); assert all(r["passed"] and r["readings"]==246 for r in w[:-1]) and not w[-1]["passed"]; assert all(r["matched"]["rank"]==100 and r["matched"]["error"]<=1e-4 and r["old"]["error"]>1e-4 for r in t); assert all(r["readings"]==768 and r["reversal"]>1e-4 for r in n); assert all(r["certificate"]["pass_positive"] and r["certificate"]["reject_negative"] for r in m); assert o["legacy"]["lower"]>4.54 and o["contains_zero"]'
+      - run: |
+          .venv/bin/python -m continuous.run prepare /tmp/continuous 2465842281 128910779 3257609978 931454045
+          .venv/bin/python -m continuous.thb_revision 128910779 reg > /tmp/thb-reg.json
+          .venv/bin/python -m continuous.thb_revision 2257381489 > /tmp/thb-fresh.json
+          .venv/bin/python -c 'import json; p="/tmp/continuous/"; w=json.load(open(p+"waves.json")); h=json.load(open(p+"hidden.json")); t=json.load(open(p+"thb.json")); b=json.load(open(p+"bias.json")); o=json.load(open(p+"oracle.json")); r=json.load(open("/tmp/thb-reg.json")); f=json.load(open("/tmp/thb-fresh.json")); assert len(w)==7 and all(x["passed"] and x["optimizer_success"] and x["readings"]==246 and x["baseline"]>1e-4 for x in w); assert h["exact_no_support"] and h["max_observed_difference"]==0 and h["peak"]>2*h["gate"]; assert sum(x["discovered"]["passed"] for x in t)==5 and all(x["oracle"]["passed"] for x in t); assert sum(x["redistributed"]["passed"] for x in r)==6 and all(x["redistributed"]["passed"] for x in f[:8]) and all(not x["redistributed"]["passed"] for x in f[8:]); assert all(x["readings"]==768 and x["coupon"]>1e-4 and x["third_scene"]>1e-4 for x in b); assert o["legacy"]["lower"]>4.54 and o["contains_zero"]'
+      - run: |
+          .venv/bin/python -c 'from adaptive.study import region,bias,hidden; from adaptive.coverage import study; a=region(128910779,True); b=region(2916860838); assert all(r["joint"]["passed"] and r["readings"]==246 for r in a+b[:8]); assert all(not r["joint"]["passed"] for r in b[8:]); assert sum(r["baseline"]["passed"] for r in a)==6 and sum(r["baseline"]["passed"] for r in b[:8])==7; n=bias(2916860840); assert all(r["readings"]==768 and all(e>1e-4 for e in r["errors"].values()) for r in n); h=hidden(2916860839); c=study(3364292213); assert len(h["rows"])==len(c["rows"])==300 and c["witness"]["exact_no_support"] and c["witness"]["peak"]>2e-4'
+      - run: |
+          .venv/bin/python -c 'from adaptive.revision import generate; from adaptive.tess import certify; from continuous.tess import certify_vertices; from representation.seam import study; import numpy as np; tasks=study(2890916586)[0]+study(2916860841)[0][:2]+study(434687947)[0][:2]; assert len(tasks)==7; exec("for r in tasks:\n a=r[\"amplitude\"]; n,(u,v)=generate(a); n[\"vertices\"]=np.asarray(n[\"vertices\"],dtype=np.float32).astype(float).tolist(); n[\"triangles\"]=2*len(n[\"faces\"]); assert n[\"triangles\"]<262144 and certify(n,u,v,a)[\"passed\"] and certify_vertices(n[\"vertices\"],u,v,a)[\"pass_bound\"]")'
+      - run: |
+          .venv/bin/python -m multiscale.run prepare /tmp/multiscale 3489911426
+          .venv/bin/python -c 'import json; p="/tmp/multiscale/"; r=json.load(open(p+"hybrid.json")); h=json.load(open(p+"hidden.json")); b=json.load(open(p+"bias.json")); g=json.load(open(p+"grazing.json")); assert all(x["passed"] and x["optimizer_success"] and x["readings"]==246 and x["baseline"]>1e-4 for x in r[:6]); assert not r[-1]["passed"]; assert len(h)==300 and all(x["readings"]==246 for x in h); assert sum(x["fixed_detect"] for x in h)==sum(x["adaptive_detect"] for x in h)==31; assert all(x["linear"]>1e-4 and x["robust"]>1e-4 and x["readings"]==768 for x in b); assert len(g)==36 and all(x["kind"]=={"hit":"two","tangent":"tangent","miss":"miss"}[x["control"]] for x in g)'
+      - run: |
+          .venv/bin/python -c 'from adaptive.revision import generate; from multiscale.certify import differential; from multiscale.angular import certify; import numpy as np; a=list(np.random.default_rng(3489911430).uniform(.08,.18,2))+[float(np.random.default_rng(3689546829).uniform(.08,.18))]; exec("for x in a:\n n,(u,v)=generate(float(x)); n[\"vertices\"]=np.asarray(n[\"vertices\"],dtype=np.float32).astype(float).tolist(); n[\"triangles\"]=2*len(n[\"faces\"]); assert differential(n,u,v,float(x))[\"dual_pass\"] and certify(n,u,v,float(x))[\"angular_pass\"] and n[\"triangles\"]<262144")'
+      - run: |
+          .venv/bin/python -c 'from compositional.fit import study; r,_=study(1330135615); assert len(r)==8 and all(x["readings"]==246 for x in r); assert r[0]["structural"]["passed"] and not r[0]["random"]["passed"]; assert all(r[i]["structural"]["dense"]<=1e-4 for i in range(5)); assert all(r[i]["structural"]["passed"] for i in (0,2,3)); assert all(not r[i]["structural"]["passed"] for i in (1,4,5,6,7))'
+          .venv/bin/python -c 'from compositional.certificate import rays; from compositional.bias import study; r=rays(443634877); assert [len(x["intervals"]) for x in r]==[4,2,0]*8; b=study(2802920567); assert len(b)==24 and all(x["readings"]==768 and all(m["error"]>1e-4 for m in x["methods"].values()) for x in b)'
