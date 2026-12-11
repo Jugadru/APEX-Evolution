@@ -946,3 +946,17 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 
 ## GE03L REV4
 [Ten evidence cards](../../docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md) — frozen BMW, anisotropic THB original-chart gain and transfer negative, group calibration, height graph, certificates, evolution and sparse cost. Registry 867 at this revision. No promotion.
+
+
+## Endurance REV16 / REV16.1
+[Seven evidence cards and owner-approved 50/30/20 strategy](https://github.com/Jugadru/APEX-Evolution/blob/d61a3c40f7b624d97c861ff9ddfce62f584f878c/docs/endurance-g32-rev16-provenance-strategy.md). Scoped, not production. Registry uses unique IDs; consult current counts.
+
+| ID | Technique | Status |
+|---|---|---|
+| END-OPS-65 | Common-chart rational coverage and composed barycentric transport | SCOPED |
+| END-OPS-66 | Material identity under tangential drift | NEGATIVE_CONTROL |
+| END-OPS-67 | Native decoded position compression control | SCOPED |
+| END-OPS-68 | Correspondence does not bound geometry | NEGATIVE_CONTROL |
+| END-OPS-69 | Automatic local coordinate-plane chart selection | SCOPED |
+| END-OPS-70 | Exact continuous displacement on common piecewise-affine chart | SCOPED |
+| END-OPS-71 | QEM-only ranking cannot guarantee displacement | NEGATIVE_CONTROL |
