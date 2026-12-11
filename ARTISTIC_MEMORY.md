@@ -587,3 +587,7 @@ Owner authorized a separate experiment without inherited dimensional restriction
 
 ## GE03L REV3
 [Evidence](docs/ge03l-rev3-semantic-patches-unilateral-normals.md). 47 prior and17 new evidence contracts. REV2 BMW gates5/5 plus separate evolution reserve, new patch rejected. Selective graph seams and unilateral bounds, Spectral digital transfer passes six metrics, THB and coverage negatives. Original 0.3K missing; GE04 blocked.
+
+
+## MEMORY 1.4 REV10 R02
+[Evidence](docs/memory-14-rev10-r02-certified-adaptive.md) (AM-092–096). 1096 historical manifest entries and 267 software checks +14 new methods passed; 8 Blender reimports, 16 Godot mode observations. Default compressed reconstructed graphs continuously certified .057045mm/1.611488deg and .056746mm/1.702413deg. Explicitly decoded parameter codes without recompression preserve 310/310 seam vertices and angle; default independent compression only 3/310, fairness 0/6. Original REV9 archive and 24 methods remain blocked; no full historical native replay or production approval.
