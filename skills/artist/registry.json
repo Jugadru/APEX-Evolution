@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 183,
+    "SCOPED": 187,
     "PRELIMINARY": 42,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 34,
-    "OPEN": 17
+    "NEGATIVE_CONTROL": 36,
+    "OPEN": 18
   },
   "records": [
     {
@@ -5393,6 +5393,139 @@
         "sha": "f3a37b68f880d0fd7d701a6065f1e795bea7fdf4",
         "path": "docs/critic-0810-hierarchical-recognition-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/f3a37b68f880d0fd7d701a6065f1e795bea7fdf4/docs/critic-0810-hierarchical-recognition-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0811-01",
+      "title": "Curved and symmetric branch structural competition",
+      "status": "SCOPED",
+      "tags": [
+        "network",
+        "reconstruction",
+        "variable-projection"
+      ],
+      "evidence": "19/22 vs11/22; historical curve and Y recovered including bounded noise.",
+      "limits": "Known chart, related synthetic families and shared branch width/amplitude; not arbitrary topology.",
+      "reuse": "Fit observed-only, preserve reserve and 2mm/5deg/5deg, validate separate safety.",
+      "source": {
+        "pr": null,
+        "sha": "702d25cf4d1ad498006185429e8a69cfc582238b",
+        "path": "docs/critic-0811-sculptural-network-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/702d25cf4d1ad498006185429e8a69cfc582238b/docs/critic-0811-sculptural-network-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0811-02",
+      "title": "Asymmetric and hidden network negatives",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "network",
+        "hidden",
+        "negative"
+      ],
+      "evidence": "Asymmetric Y2.3119mm/32.2389deg reflection; hidden8mm, hidden fork5.7109mm fail.",
+      "limits": "Known family and mask, no general semantic identity.",
+      "reuse": "Keep failed hypotheses and seek independent observations, never infer hidden branch from smoothness.",
+      "source": {
+        "pr": null,
+        "sha": "702d25cf4d1ad498006185429e8a69cfc582238b",
+        "path": "docs/critic-0811-sculptural-network-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/702d25cf4d1ad498006185429e8a69cfc582238b/docs/critic-0811-sculptural-network-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0811-03",
+      "title": "Greedy determinant observation design",
+      "status": "SCOPED",
+      "tags": [
+        "acquisition",
+        "conditioning",
+        "normals"
+      ],
+      "evidence": "144/576 normals: rank and determinant9/9, random0/9; worst reflection1.538284 vs.792965deg. At72 all fail.",
+      "limits": "Known graph and simulated normals, no measured-cost or data-adaptive proof.",
+      "reuse": "Compare equal budgets, record rank and conditioning, withhold target channels.",
+      "source": {
+        "pr": null,
+        "sha": "702d25cf4d1ad498006185429e8a69cfc582238b",
+        "path": "docs/critic-0811-sculptural-network-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/702d25cf4d1ad498006185429e8a69cfc582238b/docs/critic-0811-sculptural-network-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0811-04",
+      "title": "Damaged-normal direction limitation on G3",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "G3",
+        "repair",
+        "negative"
+      ],
+      "evidence": "All six partial/full damaged-direction repairs fail .32mm diagnostic target. Privileged original directions and full normals recover both numerically.",
+      "limits": "Local coordinate units, oracle direction, no autonomous repair or general safety.",
+      "reuse": "Diagnose update subspace independently of penalty; preserve historical reflective gate and regional failures.",
+      "source": {
+        "pr": null,
+        "sha": "702d25cf4d1ad498006185429e8a69cfc582238b",
+        "path": "docs/critic-0811-sculptural-network-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/702d25cf4d1ad498006185429e8a69cfc582238b/docs/critic-0811-sculptural-network-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0811-05",
+      "title": "Labeled graph provenance and structured graph guard",
+      "status": "SCOPED",
+      "tags": [
+        "provenance",
+        "graph",
+        "safety"
+      ],
+      "evidence": "Wrong incidence rejected, unknown abstains;22/22 fixed XY reference-to-reconstruction paths pass scoped plane gap.",
+      "limits": "Trusted expected digest, canonical chart and one declared plane only; not authentication or actual repair trajectory.",
+      "reuse": "Keep lineage distinct from geometric shape; check all relevant safety gates.",
+      "source": {
+        "pr": null,
+        "sha": "702d25cf4d1ad498006185429e8a69cfc582238b",
+        "path": "docs/critic-0811-sculptural-network-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/702d25cf4d1ad498006185429e8a69cfc582238b/docs/critic-0811-sculptural-network-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0811-06",
+      "title": "Native buffer and visual readback",
+      "status": "SCOPED",
+      "tags": [
+        "native",
+        "blender",
+        "godot"
+      ],
+      "evidence": "13/13 imports each,24/24 readbacks; native zebra inspected.",
+      "limits": "Single-phase diagnostic; failed geometry can import, no optics or independent art.",
+      "reuse": "Retain failed fixtures and audit actual decoded faces.",
+      "source": {
+        "pr": null,
+        "sha": "702d25cf4d1ad498006185429e8a69cfc582238b",
+        "path": "docs/critic-0811-sculptural-network-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/702d25cf4d1ad498006185429e8a69cfc582238b/docs/critic-0811-sculptural-network-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0811-07",
+      "title": "Integrated artistic qualification",
+      "status": "OPEN",
+      "tags": [
+        "human",
+        "safety",
+        "production"
+      ],
+      "evidence": "284 tests, exact17-row hierarchy replay; no new curvature matrix.",
+      "limits": "Asymmetric/hidden, G3 blind correction, general intent, optical and global safety unresolved.",
+      "reuse": "Preserve DV26/DV29, previous4/12 and0.9 blocks.",
+      "source": {
+        "pr": null,
+        "sha": "702d25cf4d1ad498006185429e8a69cfc582238b",
+        "path": "docs/critic-0811-sculptural-network-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/702d25cf4d1ad498006185429e8a69cfc582238b/docs/critic-0811-sculptural-network-skills.md"
       }
     }
   ]
