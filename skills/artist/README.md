@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 276 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 283 records as of 2026-12-09; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -368,3 +368,16 @@ DV36 / Heat FEM already has scoped reported evidence; recover its source and com
 | CRITIC089-06 | Reflection gate impossibility witness | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df/docs/critic-089-intrinsic-feature-network-skills.md) |
 | CRITIC089-07 | Registered spectral review indicator | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df/docs/critic-089-intrinsic-feature-network-skills.md) |
 | CRITIC089-08 | Integrated independent artistic qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df/docs/critic-089-intrinsic-feature-network-skills.md) |
+
+
+## CRITIC 0.8.10
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| CRITIC0810-01 | Observed-only continuous structural competition | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f3a37b68f880d0fd7d701a6065f1e795bea7fdf4/docs/critic-0810-hierarchical-recognition-skills.md) |
+| CRITIC0810-02 | Grounded incidence acquisition for partial normals | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f3a37b68f880d0fd7d701a6065f1e795bea7fdf4/docs/critic-0810-hierarchical-recognition-skills.md) |
+| CRITIC0810-03 | Principal tensor graph bands | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f3a37b68f880d0fd7d701a6065f1e795bea7fdf4/docs/critic-0810-hierarchical-recognition-skills.md) |
+| CRITIC0810-04 | Crossing versus bouncing and true Y | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f3a37b68f880d0fd7d701a6065f1e795bea7fdf4/docs/critic-0810-hierarchical-recognition-skills.md) |
+| CRITIC0810-05 | Conservative evidence routing | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f3a37b68f880d0fd7d701a6065f1e795bea7fdf4/docs/critic-0810-hierarchical-recognition-skills.md) |
+| CRITIC0810-06 | Native readback and zebra inspection | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f3a37b68f880d0fd7d701a6065f1e795bea7fdf4/docs/critic-0810-hierarchical-recognition-skills.md) |
+| CRITIC0810-07 | Integrated artistic qualification | OPEN | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/f3a37b68f880d0fd7d701a6065f1e795bea7fdf4/docs/critic-0810-hierarchical-recognition-skills.md) |
