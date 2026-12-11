@@ -391,3 +391,7 @@ Read [REV4](docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md). Preserve
 
 ## Endurance REV16 / REV16.1 — provenance and high-value modeling
 Read [END-OPS-65–71](https://github.com/Jugadru/APEX-Evolution/blob/d61a3c40f7b624d97c861ff9ddfce62f584f878c/docs/endurance-g32-rev16-provenance-strategy.md). Maintain semantic charts across simplification, certify coverage of both triangulations and exact displacement on convex overlay cells; do not equate known identity with inferred correspondence or QEM score with displacement. Abstain when local projection invalid. Recheck decoded native geometry, preserve compression counterexample, do not relax thresholds. Owner-approved Endurance research allocation: ~50% new modeling, 30% production/integration, 20% precision/corrections/regressions. Apply to portfolio planning, not required QA. Prioritize visible/functional capability in isolated editable components, independent reference and heldout views, then native validation; keep separate blocked production gates and other approved roadmaps.
+
+
+## GE03L REV5
+Read [REV5](docs/ge03l-rev5-robust-semantic-competitive-splines.md). Do not bridge occluded features without evidence. Compare six gates vs strong global and preserve frozen models; retain transfer and visual negatives. Distinguish parametric and physical SSI topology, count setup/storage/search costs, and use random evolutionary control. No promotion.
