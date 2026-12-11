@@ -376,3 +376,7 @@ Read [the new cards](docs/asl-061c-rev2c2c-local-freeform.md). Change finite bas
 
 ## FORGE REV8.4 — local provenance and differential repair
 Consult [FORGE-40–42](docs/forge-rev84-local-differential-repair.md). Refine only unknown angular regions with exact source-face area accounting, compare to original before blaming coarsening. Revert isolated correction with additive key and retain old reserves. Restore complete source-chart patches under exact coverage and directed incidence, preserve existing vertices/keys, compare triangle cost to actual native variation. P95 geometric still fails in E; do not promote or infer continuous G2, artistic equivalence or safety.
+
+
+## GE03L REV3
+Read [REV3](docs/ge03l-rev3-semantic-patches-unilateral-normals.md). Preserve proven two-line BMW operator. Distinguish continuous one-sided graph proof from native BMW. Use held-out external digital references and retain THB, empirical coverage and native patch negatives. Equal scalar count and evaluation microbenchmark are not full complexity equivalence. No promotion.
