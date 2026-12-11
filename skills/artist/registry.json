@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits."
   },
   "counts": {
-    "SCOPED": 531,
-    "PRELIMINARY": 85,
+    "SCOPED": 536,
+    "PRELIMINARY": 86,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 168,
+    "NEGATIVE_CONTROL": 170,
     "OPEN": 11
   },
   "records": [
@@ -15807,6 +15807,160 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/220673b6c26ee4b6114544f9e6a043016077d13f/docs/endurance-g32-rev15-independent-semantic.md"
       },
       "reuse": "Inspect native decoded arrays and raw import separately, preserve failed diagnostics; do not claim topological equality establishes coordinate precision."
+    },
+    {
+      "id": "GE03L-R2-01",
+      "title": "Longitudinal curved compact ridge counterexample",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "character-line",
+        "BMW",
+        "normal"
+      ],
+      "evidence": "48 candidates,36 scalars; first max33.841→20.965°, P95 fails3/3; native max32.118>31.107°.",
+      "limits": "Single-line visual continuity improves but over-wide reflection bands; not historical chart.",
+      "reuse": "Retain single-line negative and compare against two-line representation.",
+      "source": {
+        "pr": 4,
+        "sha": "86f75cce6d774b01ac1967e836fef518364be23c",
+        "path": "docs/ge03l-rev2-character-line-normal-fidelity.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/86f75cce6d774b01ac1967e836fef518364be23c/docs/ge03l-rev2-character-line-normal-fidelity.md"
+      }
+    },
+    {
+      "id": "GE03L-R2-02",
+      "title": "Two-line BMW local normal and reflection improvement",
+      "status": "SCOPED",
+      "tags": [
+        "BMW",
+        "character-line",
+        "native",
+        "anisotropy"
+      ],
+      "evidence": "36 scalars,30 candidates, four sets24576 rays all position/P95/max/reflection gates; native max31.107→28.662°, P95 4.575→2.482°,5/5 reopen.",
+      "limits": "Same REV1 digital chart, last8192 sampled after freeze; first new exposed before double fit; parameter equality only; no generalization or continuous certificate.",
+      "reuse": "Use line-oriented step and auxiliary profiles; preserve all gates and native visual diagnostics.",
+      "source": {
+        "pr": 4,
+        "sha": "86f75cce6d774b01ac1967e836fef518364be23c",
+        "path": "docs/ge03l-rev2-character-line-normal-fidelity.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/86f75cce6d774b01ac1967e836fef518364be23c/docs/ge03l-rev2-character-line-normal-fidelity.md"
+      }
+    },
+    {
+      "id": "GE03L-R2-03",
+      "title": "Native one-sided normal discontinuity",
+      "status": "SCOPED",
+      "tags": [
+        "normal",
+        "edge",
+        "oracle"
+      ],
+      "evidence": "395 chart edges,98/100 top candidates verified by ray IDs; polygon jump24.035°, sampled one-sided ray jump22.706°.",
+      "limits": "Finite offset samples, not complete global bound; normals differ between polygon and triangulated ray oracle.",
+      "reuse": "For true jumps continuous field sup error at least half jump; distinguish geometric face vs smooth normals.",
+      "source": {
+        "pr": 4,
+        "sha": "86f75cce6d774b01ac1967e836fef518364be23c",
+        "path": "docs/ge03l-rev2-character-line-normal-fidelity.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/86f75cce6d774b01ac1967e836fef518364be23c/docs/ge03l-rev2-character-line-normal-fidelity.md"
+      }
+    },
+    {
+      "id": "GE03L-R2-04",
+      "title": "Curved compact normal perturbation certificate",
+      "status": "SCOPED",
+      "tags": [
+        "compact",
+        "normal",
+        "certificate"
+      ],
+      "evidence": "Exact rational bound33/20000 rad<.094586°, protected two-jets; three analytic curved/crossing fixtures improve max normal.",
+      "limits": "Same-support amplitude perturbation; authored known families, not general BMW or junction proof.",
+      "reuse": "Use normal-map derivative bound and explicit support; certify geometry parameters independently.",
+      "source": {
+        "pr": 4,
+        "sha": "86f75cce6d774b01ac1967e836fef518364be23c",
+        "path": "docs/ge03l-rev2-character-line-normal-fidelity.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/86f75cce6d774b01ac1967e836fef518364be23c/docs/ge03l-rev2-character-line-normal-fidelity.md"
+      }
+    },
+    {
+      "id": "GE03L-R2-05",
+      "title": "Residual-driven shifted three-level THB",
+      "status": "SCOPED",
+      "tags": [
+        "THB",
+        "adaptive",
+        "spline"
+      ],
+      "evidence": "169 controls vs fixed169/global169; rank169, represented unity exact; RMS/max improve3/3.",
+      "limits": "Nine legal rectangular placements, all select same center, not general anisotropic/native THB.",
+      "reuse": "Allocate refinement by training residual, preserve count and independent reserved tests.",
+      "source": {
+        "pr": 4,
+        "sha": "86f75cce6d774b01ac1967e836fef518364be23c",
+        "path": "docs/ge03l-rev2-character-line-normal-fidelity.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/86f75cce6d774b01ac1967e836fef518364be23c/docs/ge03l-rev2-character-line-normal-fidelity.md"
+      }
+    },
+    {
+      "id": "GE03L-R2-06",
+      "title": "Curve-guided tessellation and uncertainty negatives",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "guided",
+        "acquisition",
+        "uncertainty"
+      ],
+      "evidence": "2048 triangles, max normal improves3/3, both position and normal2/3; bootstrap acquisition peak improves2/3, crossing FAIL.",
+      "limits": "Reference samples at grid nodes, not canonical SubD, uncertainty uncalibrated.",
+      "reuse": "Keep uniform control and crossing-line negative; use separate guide per feature.",
+      "source": {
+        "pr": 4,
+        "sha": "86f75cce6d774b01ac1967e836fef518364be23c",
+        "path": "docs/ge03l-rev2-character-line-normal-fidelity.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/86f75cce6d774b01ac1967e836fef518364be23c/docs/ge03l-rev2-character-line-normal-fidelity.md"
+      }
+    },
+    {
+      "id": "GE03L-R2-07",
+      "title": "Certified closed SSI component by elimination",
+      "status": "SCOPED",
+      "tags": [
+        "SSI",
+        "topology",
+        "certificate"
+      ],
+      "evidence": "Exact circle in independent parameters, projection det1, squared gradient1/4; one closed component. OCP controls1/0/0.",
+      "limits": "Specific polynomial charts only, tangent point missed by native curve count.",
+      "reuse": "Exploit invertible projection where provable, preserve unresolved general SSI.",
+      "source": {
+        "pr": 4,
+        "sha": "86f75cce6d774b01ac1967e836fef518364be23c",
+        "path": "docs/ge03l-rev2-character-line-normal-fidelity.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/86f75cce6d774b01ac1967e836fef518364be23c/docs/ge03l-rev2-character-line-normal-fidelity.md"
+      }
+    },
+    {
+      "id": "GE03L-R2-08",
+      "title": "Evolutionary compact line search with held-out tails",
+      "status": "PRELIMINARY",
+      "tags": [
+        "NSGA-II",
+        "CMA-ES",
+        "MOME",
+        "normal"
+      ],
+      "evidence": "1920 evaluations, new4096 native rays, max median better all4 methods; all gates5/12; CMA0/3, NSGA2/3, random2/3, MOME1/3.",
+      "limits": "Scoped Probe prototypes, not canonical/historical integration; no dominance.",
+      "reuse": "Require full feasibility and independent reserve, not scalar rank alone.",
+      "source": {
+        "pr": 4,
+        "sha": "86f75cce6d774b01ac1967e836fef518364be23c",
+        "path": "docs/ge03l-rev2-character-line-normal-fidelity.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/86f75cce6d774b01ac1967e836fef518364be23c/docs/ge03l-rev2-character-line-normal-fidelity.md"
+      }
     }
   ]
 }
