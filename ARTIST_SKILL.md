@@ -383,3 +383,7 @@ Read [REV3](docs/ge03l-rev3-semantic-patches-unilateral-normals.md). Preserve pr
 
 ## FORGE REV8.5 — angular recovery under hard locks
 Read [FORGE-43–45](docs/forge-rev85-angular-fidelity-recovery.md). Localize inherited angular violations and inspect locked degrees of freedom before adjusting geometry. Near-full topology does not guarantee BVH or smooth fidelity. Use bounded partial reversion and native slope/face proposals, retain all legacy and supplemental constraints; check cumulative cap against original ID anchors. Keep rejected near-full results and reserves. No automatic promotion or weights.
+
+
+## GE03L REV4
+Read [REV4](docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md). Preserve frozen BMW and Spectral. Compare gradient-informed global before selecting THB, report warp and expanded storage cost. Use conservative fixed-group calibration with explicit assumptions; retain noisy/occluded graph, transfer and visual negatives. Exact restricted certificates not general native proofs. No promotion.
