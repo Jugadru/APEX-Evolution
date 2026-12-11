@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits. ASL REV2-C2C: 186 prior +18 new methods, sampled dual fairing recovered, corrected remesh/native exact per-part scopes; Blender OBJ wall failure retained."
   },
   "counts": {
-    "SCOPED": 542,
+    "SCOPED": 549,
     "PRELIMINARY": 87,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 172,
+    "NEGATIVE_CONTROL": 175,
     "OPEN": 11
   },
   "records": [
@@ -16143,6 +16143,187 @@
         "sha": "00fbf8a10952070d8b16fff947f9f501a8062414",
         "path": "docs/asl-061c-rev2c2c-local-freeform.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/00fbf8a10952070d8b16fff947f9f501a8062414/docs/asl-061c-rev2c2c-local-freeform.md"
+      }
+    },
+    {
+      "id": "GE08R92-RESIDUAL-SPECTRAL",
+      "title": "Residual-driven spectral support expansion",
+      "status": "SCOPED",
+      "tags": [
+        "harmonic",
+        "selection"
+      ],
+      "evidence": "Pooled projected residual scanning, attenuation correction and confirmation pruning recover original REV9.1 families on development seeds; false high group in initial attempt preserved.",
+      "limits": "Known polar frame, simulated measurements, finite ceiling128 and six groups; no unbounded discovery or calibrated uncertainty.",
+      "reuse": "Keep nuisance projection and independent selection stages; reserve new-seed outcomes for audit.",
+      "source": {
+        "pr": 4,
+        "sha": "1e82bc38d526f5992a2724e8e8151eb7c7918887",
+        "path": "docs/ge08-rev92-open-structure-global-certificate.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1e82bc38d526f5992a2724e8e8151eb7c7918887/docs/ge08-rev92-open-structure-global-certificate.md"
+      }
+    },
+    {
+      "id": "GE08R92-STRUCTURE",
+      "title": "Count and sign selection of Gaussian and compact profiles",
+      "status": "SCOPED",
+      "tags": [
+        "ridge",
+        "compact",
+        "discovery"
+      ],
+      "evidence": "Residual dictionary starts, nonlinear joint fit and separate validation select flat, single and separated mixed features on scoped synthetic cases.",
+      "limits": "Two supplied families, known chart, larger acquisition budget; overlapping triple failures preserved.",
+      "reuse": "Compare count and family as explicit gates, not just position residual.",
+      "source": {
+        "pr": 4,
+        "sha": "1e82bc38d526f5992a2724e8e8151eb7c7918887",
+        "path": "docs/ge08-rev92-open-structure-global-certificate.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1e82bc38d526f5992a2724e8e8151eb7c7918887/docs/ge08-rev92-open-structure-global-certificate.md"
+      }
+    },
+    {
+      "id": "GE08R92-THB",
+      "title": "Analytic-plus-THB local residual fitting",
+      "status": "SCOPED",
+      "tags": [
+        "THB",
+        "hybrid"
+      ],
+      "evidence": "145 hierarchical basis functions fit independent compact correction over known Gaussian base; clean and low-noise curvature gates pass, coarse and absent residual fail.",
+      "limits": "Known base, scoped synthetic correction; not blind simultaneous fit or same previous noise.",
+      "reuse": "Use analytic and spline components for different spatial scales; compare equal-budget coarse.",
+      "source": {
+        "pr": 4,
+        "sha": "1e82bc38d526f5992a2724e8e8151eb7c7918887",
+        "path": "docs/ge08-rev92-open-structure-global-certificate.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1e82bc38d526f5992a2724e8e8151eb7c7918887/docs/ge08-rev92-open-structure-global-certificate.md"
+      }
+    },
+    {
+      "id": "GE08R92-INTERVAL",
+      "title": "Outward interval enclosure of Gaussian graph curvature",
+      "status": "SCOPED",
+      "tags": [
+        "certificate",
+        "interval"
+      ],
+      "evidence": "Explicit Taylor exp remainder, outward elementary arithmetic, parameter-segment derivative enclosure and symmetric shape operator bound certify full recovered separated chart.",
+      "limits": "Stored binary64 analytic parameters, IEEE assumptions, scoped graph, not arbitrary THB or formal runtime proof.",
+      "reuse": "Apply parameter-difference enclosure to avoid dependency explosion; preserve unresolved cases.",
+      "source": {
+        "pr": 4,
+        "sha": "1e82bc38d526f5992a2724e8e8151eb7c7918887",
+        "path": "docs/ge08-rev92-open-structure-global-certificate.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1e82bc38d526f5992a2724e8e8151eb7c7918887/docs/ge08-rev92-open-structure-global-certificate.md"
+      }
+    },
+    {
+      "id": "GE08R92-FACES",
+      "title": "Subtriangle interval coverage of decoded GLB",
+      "status": "SCOPED",
+      "tags": [
+        "mesh",
+        "certificate"
+      ],
+      "evidence": "Outward subtriangle cover resolves initial rectangle certificate gap; all 19528 decoded faces certified against analytic reference and fit for position, face normal and triangle quality.",
+      "limits": "Specific graph GLB, no discrete curvature or native internal Godot proof; no general mesh theorem.",
+      "reuse": "Subdivide proof domain without modifying mesh and retain initial unresolved count.",
+      "source": {
+        "pr": 4,
+        "sha": "1e82bc38d526f5992a2724e8e8151eb7c7918887",
+        "path": "docs/ge08-rev92-open-structure-global-certificate.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1e82bc38d526f5992a2724e8e8151eb7c7918887/docs/ge08-rev92-open-structure-global-certificate.md"
+      }
+    },
+    {
+      "id": "GE08R92-SLAB",
+      "title": "Global continuous normal slab injectivity for convex graph",
+      "status": "SCOPED",
+      "tags": [
+        "offset",
+        "certificate"
+      ],
+      "evidence": "Exact rational Hessian bounds give positive strict-convexity margin and local rank for signed normal slab of recovered Gaussian graph.",
+      "limits": "Convex graph domain, fixed coefficients, no arbitrary surface or tessellated wall contact; 100mm inconclusive.",
+      "reuse": "Prove uniqueness by squared-distance strict convexity; distinguish sufficient failure from collision.",
+      "source": {
+        "pr": 4,
+        "sha": "1e82bc38d526f5992a2724e8e8151eb7c7918887",
+        "path": "docs/ge08-rev92-open-structure-global-certificate.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1e82bc38d526f5992a2724e8e8151eb7c7918887/docs/ge08-rev92-open-structure-global-certificate.md"
+      }
+    },
+    {
+      "id": "GE08R92-ATLAS",
+      "title": "Shared exact C2 coefficient jet across chart fits",
+      "status": "SCOPED",
+      "tags": [
+        "atlas",
+        "C2"
+      ],
+      "evidence": "Separate polynomial chart observations with shared first three coefficient rows give exact seam jets, sampled geometry gates pass on polynomial fixture.",
+      "limits": "Constrained joint solve shares boundary variables, not arbitrary independent atlas; Gaussian fixture fails.",
+      "reuse": "Test seam continuity and geometric fidelity independently.",
+      "source": {
+        "pr": 4,
+        "sha": "1e82bc38d526f5992a2724e8e8151eb7c7918887",
+        "path": "docs/ge08-rev92-open-structure-global-certificate.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1e82bc38d526f5992a2724e8e8151eb7c7918887/docs/ge08-rev92-open-structure-global-certificate.md"
+      }
+    },
+    {
+      "id": "GE08R92-OVERLAP-NEG",
+      "title": "Greedy family search fails overlapping triples",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "ridge",
+        "negative"
+      ],
+      "evidence": "Extra components selected in overlapping three-feature study; both geometric/structure gates fail.",
+      "limits": "Synthetic profiles, known chart.",
+      "reuse": "Investigate split/merge, deletion and non-greedy joint model selection.",
+      "source": {
+        "pr": 4,
+        "sha": "1e82bc38d526f5992a2724e8e8151eb7c7918887",
+        "path": "docs/ge08-rev92-open-structure-global-certificate.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1e82bc38d526f5992a2724e8e8151eb7c7918887/docs/ge08-rev92-open-structure-global-certificate.md"
+      }
+    },
+    {
+      "id": "GE08R92-ATLAS-NEG",
+      "title": "Exact seam alone does not ensure sculptural fidelity",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "atlas",
+        "negative"
+      ],
+      "evidence": "Gaussian fixture has exact C2 seam but position, normal and curvature fail.",
+      "limits": "Limited polynomial basis.",
+      "reuse": "Preserve geometry gates alongside continuity.",
+      "source": {
+        "pr": 4,
+        "sha": "1e82bc38d526f5992a2724e8e8151eb7c7918887",
+        "path": "docs/ge08-rev92-open-structure-global-certificate.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1e82bc38d526f5992a2724e8e8151eb7c7918887/docs/ge08-rev92-open-structure-global-certificate.md"
+      }
+    },
+    {
+      "id": "GE08R92-RENDER-NEG",
+      "title": "Diagnostic lighting can hide geometry",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "art",
+        "reflection"
+      ],
+      "evidence": "Initial clay overexposed; revised clay reveals some ridges, but second zebra direction weak; no artistic approval.",
+      "limits": "Specific small-amplitude graph and camera.",
+      "reuse": "Use exposure-controlled grazing lights and multiple stripe frequencies/directions.",
+      "source": {
+        "pr": 4,
+        "sha": "1e82bc38d526f5992a2724e8e8151eb7c7918887",
+        "path": "docs/ge08-rev92-open-structure-global-certificate.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1e82bc38d526f5992a2724e8e8151eb7c7918887/docs/ge08-rev92-open-structure-global-certificate.md"
       }
     }
   ]
