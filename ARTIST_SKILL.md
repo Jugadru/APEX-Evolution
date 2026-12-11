@@ -369,3 +369,7 @@ Recover [REV15 evidence](docs/endurance-g32-rev15-independent-semantic.md) befor
 
 ## GE03L REV2
 Read [REV2](docs/ge03l-rev2-character-line-normal-fidelity.md). Align operators with character curves; distinguish continuous normal certificates from sampled native face normals. Preserve single-line and crossing counterexamples; equal scalar count is not full complexity. Original historical tests remain blocked.
+
+
+## ASL REV2-C2C — local constrained sculpture and remesh
+Read [the new cards](docs/asl-061c-rev2c2c-local-freeform.md). Change finite basis after feasibility stalls; use independent compact tensor controls and protect jets. Conservative amplitude selection must be followed by fresh denser dual-energy validation. Reusing approved connectivity after a shape change can fail shading; recheck geometric and shading gates, native transport and actual decoded safety. Preserve rejected candidates and separate scoped fairing approval from art, optics and production.

@@ -926,3 +926,15 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 
 ## GE03L REV2
 [Eight scoped cards](../../docs/ge03l-rev2-character-line-normal-fidelity.md) — two-line local BMW gates, exact restricted normal and SSI bounds, adaptive THB, acquisition/guided negatives, evolutionary evidence. Registry 812 at this revision. No promotion.
+
+
+## ASL REV2-C2C
+[Scoped evidence](../../docs/asl-061c-rev2c2c-local-freeform.md). Registry snapshot: 821 records.
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| ASL-061CR2C2C-LOCAL | Independent local tensor support exceeds prior energy barrier | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/00fbf8a10952070d8b16fff947f9f501a8062414/docs/asl-061c-rev2c2c-local-freeform.md) |
+| ASL-061CR2C2C-ATTENUATE | Sampled dual fairing recovery by conservative global attenuation | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/00fbf8a10952070d8b16fff947f9f501a8062414/docs/asl-061c-rev2c2c-local-freeform.md) |
+| ASL-061CR2C2C-REMESH | Reusing approved topology can fail after a small shape correction | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/00fbf8a10952070d8b16fff947f9f501a8062414/docs/asl-061c-rev2c2c-local-freeform.md) |
+| ASL-061CR2C2C-NATIVE | Native readback of genuinely corrected freeform surfaces | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/00fbf8a10952070d8b16fff947f9f501a8062414/docs/asl-061c-rev2c2c-local-freeform.md) |
+| ASL-061CR2C2C-ART | Numerical fairing pass remains distinct from sculptural identity | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/00fbf8a10952070d8b16fff947f9f501a8062414/docs/asl-061c-rev2c2c-local-freeform.md) |
