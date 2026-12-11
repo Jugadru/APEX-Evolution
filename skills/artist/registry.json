@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits. ASL REV2-C2C: 186 prior +18 new methods, sampled dual fairing recovered, corrected remesh/native exact per-part scopes; Blender OBJ wall failure retained. ASL REV2-D2: 221 baseline hashes, 214 prior + 21 new methods, exact continuous cone for stored reflector faces, native optical and geometry probes; default Godot compression and full assembly/continuous C2C/art gates remain open."
   },
   "counts": {
-    "SCOPED": 566,
-    "PRELIMINARY": 90,
+    "SCOPED": 574,
+    "PRELIMINARY": 91,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 181,
+    "NEGATIVE_CONTROL": 182,
     "OPEN": 11
   },
   "records": [
@@ -16826,6 +16826,198 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/e873f14bcc06b77e1a19fc1a47fefe41a07cbd8f/docs/forge-rev85-angular-fidelity-recovery.md"
       },
       "reuse": "Conservar o resultado diferencial já aprovado, rejeitar propostas que perdem gates de qualquer grade. Usar chaves aditivas e guard acumulado com IDs originais; reabrir e comparar estados e certificados contínuos. Registrar cada tradeoff e preservar original."
+    },
+    {
+      "id": "GE03L-R4-01",
+      "title": "Frozen BMW and Spectral replay plus fresh native reserves",
+      "status": "SCOPED",
+      "tags": [
+        "BMW",
+        "Spectral",
+        "replay",
+        "native"
+      ],
+      "evidence": "BMW eight sets 49152 points all previous gates pass; exact native metrics reproduced and reopen4/4. Spectral archived six metrics exactly replayed.",
+      "limits": "Same digital charts, not original 0.3K or industrial metrology.",
+      "reuse": "Freeze and preserve REV2; independently sample after freeze.",
+      "source": {
+        "pr": 4,
+        "sha": "1f970dba17b7cef47a1305bfe6d0dc45283c71d3",
+        "path": "docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1f970dba17b7cef47a1305bfe6d0dc45283c71d3/docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md"
+      }
+    },
+    {
+      "id": "GE03L-R4-02",
+      "title": "Feature-weighted anisotropic THB in original Spectral chart",
+      "status": "SCOPED",
+      "tags": [
+        "THB",
+        "anisotropy",
+        "spline"
+      ],
+      "evidence": "180 configs,44 eligible,169 coefficients rank169 represented unity; historical peak .001951523 old THB→.000696222; fresh8192 all6 improve vs both global controls; native face max2.318984deg.",
+      "limits": "Extra warp parameters, dense cost, reflection ripples remain; local chart only.",
+      "reuse": "Use residual+gradient features, compare strong global, native tails and visual quality.",
+      "source": {
+        "pr": 4,
+        "sha": "1f970dba17b7cef47a1305bfe6d0dc45283c71d3",
+        "path": "docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1f970dba17b7cef47a1305bfe6d0dc45283c71d3/docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md"
+      }
+    },
+    {
+      "id": "GE03L-R4-03",
+      "title": "Strong-global transfer counterexample",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "THB",
+        "transfer",
+        "global"
+      ],
+      "evidence": "New Spectral chart4096 reserve: THB max position .001129507 vs gradient-global .000441030; normal max7.141463 vs2.872822; all6 worse than strong global.",
+      "limits": "Same asset new fit, not independent third model; comparator selected from training/selection only in secondary analysis.",
+      "reuse": "Keep derivative-informed global comparator; no general THB dominance.",
+      "source": {
+        "pr": 4,
+        "sha": "1f970dba17b7cef47a1305bfe6d0dc45283c71d3",
+        "path": "docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1f970dba17b7cef47a1305bfe6d0dc45283c71d3/docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md"
+      }
+    },
+    {
+      "id": "GE03L-R4-04",
+      "title": "Groupwise conservative tolerance calibration",
+      "status": "SCOPED",
+      "tags": [
+        "acquisition",
+        "calibration",
+        "coverage"
+      ],
+      "evidence": "Same256 queries/512 calibration; active empirical coverage97.998%,98.279%,98.755%, all quadrants>=95%, peak better than uniform on three sets.",
+      "limits": "Wider intervals, iid fixed groups and fixed predictor; no pointwise or shift guarantee; same acquisition policy.",
+      "reuse": "Use binomial order-statistic ranks and union bound, report widths and empirical coverage.",
+      "source": {
+        "pr": 4,
+        "sha": "1f970dba17b7cef47a1305bfe6d0dc45283c71d3",
+        "path": "docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1f970dba17b7cef47a1305bfe6d0dc45283c71d3/docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md"
+      }
+    },
+    {
+      "id": "GE03L-R4-05",
+      "title": "Height-only graph discovery and noisy occluded negatives",
+      "status": "SCOPED",
+      "tags": [
+        "feature-graph",
+        "junction",
+        "height"
+      ],
+      "evidence": "5/7 topology exact, clean precision/recall1 within .035; occludedY3/9/3 and noisyY1/4/2 fail; unlabeled Spectral graph extracted.",
+      "limits": "Hessian proxy not canonical intrinsic ridge, authored controls, no semantic oracle on native chart.",
+      "reuse": "Extract from heights not supplied centerlines; avoid bridging unknown occlusion; preserve noisy negatives.",
+      "source": {
+        "pr": 4,
+        "sha": "1f970dba17b7cef47a1305bfe6d0dc45283c71d3",
+        "path": "docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1f970dba17b7cef47a1305bfe6d0dc45283c71d3/docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md"
+      }
+    },
+    {
+      "id": "GE03L-R4-06",
+      "title": "Anisotropic unilateral crossing certificate",
+      "status": "SCOPED",
+      "tags": [
+        "normal",
+        "Bernstein",
+        "continuity"
+      ],
+      "evidence": "Exact C2/C0 crossing, derivative>=3/4, four one-sided bounds0,1/750,81/64000,499/192000 rad.",
+      "limits": "Known polynomial seams and perturbation, not native BMW or general junction.",
+      "reuse": "Use physical chart Jacobian lower bound and exact Bernstein gradient envelopes.",
+      "source": {
+        "pr": 4,
+        "sha": "1f970dba17b7cef47a1305bfe6d0dc45283c71d3",
+        "path": "docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1f970dba17b7cef47a1305bfe6d0dc45283c71d3/docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md"
+      }
+    },
+    {
+      "id": "GE03L-R4-07",
+      "title": "Regular tensor quintic guide certificate",
+      "status": "SCOPED",
+      "tags": [
+        "guide",
+        "Hermite",
+        "C2"
+      ],
+      "evidence": "Exact tensor guide bound2e+e^2 with e=h^6/64 and shared two-jets, five levels.",
+      "limits": "Regular polynomial guide only, not canonical extraordinary vertex.",
+      "reuse": "Separate regular guide restriction from extraordinary ring construction.",
+      "source": {
+        "pr": 4,
+        "sha": "1f970dba17b7cef47a1305bfe6d0dc45283c71d3",
+        "path": "docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1f970dba17b7cef47a1305bfe6d0dc45283c71d3/docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md"
+      }
+    },
+    {
+      "id": "GE03L-R4-08",
+      "title": "Twisted projection SSI exact restricted topology",
+      "status": "SCOPED",
+      "tags": [
+        "SSI",
+        "Bernstein",
+        "topology"
+      ],
+      "evidence": "4D exact separation359 nodes0 unresolved, tangent41 and crossing163 unresolved; exact specific elimination rank2/3; det>=49/64. OCP all3 done curves2/0/0.",
+      "limits": "Specific injective graph projection, not general SSI; curve count not component certificate.",
+      "reuse": "Preserve unresolved boxes and native tangency limitation.",
+      "source": {
+        "pr": 4,
+        "sha": "1f970dba17b7cef47a1305bfe6d0dc45283c71d3",
+        "path": "docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1f970dba17b7cef47a1305bfe6d0dc45283c71d3/docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md"
+      }
+    },
+    {
+      "id": "GE03L-R4-09",
+      "title": "Three-seed feasibility-first evolutionary comparison",
+      "status": "PRELIMINARY",
+      "tags": [
+        "NSGA-II",
+        "CMA-ES",
+        "MOME",
+        "viability"
+      ],
+      "evidence": "1920 calls12 frozen solutions all previous gates on fresh4096 rays; none dominate REV2; random passes3/3 too.",
+      "limits": "Local prototypes, three seeds not statistical superiority; timeout logs preserved; original optimizer unavailable.",
+      "reuse": "Use isolated seed execution, equal budgets and frozen baseline, no promotion based on pass count alone.",
+      "source": {
+        "pr": 4,
+        "sha": "1f970dba17b7cef47a1305bfe6d0dc45283c71d3",
+        "path": "docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1f970dba17b7cef47a1305bfe6d0dc45283c71d3/docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md"
+      }
+    },
+    {
+      "id": "GE03L-R4-10",
+      "title": "Sparse local tensor evaluation of expanded THB",
+      "status": "SCOPED",
+      "tags": [
+        "THB",
+        "sparse",
+        "complexity"
+      ],
+      "evidence": "Dense/sparse max diff1.273981e-14; 8192-point medians8.870343ms global vs9.134117ms THB, both traced peak3020077B.",
+      "limits": "Expanded arrays28840 vs3848B, setup and search costs, Python-traced not RSS; no full complexity equivalence.",
+      "reuse": "Expand once, evaluate local basis and derivative arrays; measure storage and build separately.",
+      "source": {
+        "pr": 4,
+        "sha": "1f970dba17b7cef47a1305bfe6d0dc45283c71d3",
+        "path": "docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/1f970dba17b7cef47a1305bfe6d0dc45283c71d3/docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md"
+      }
     }
   ]
 }
