@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits."
   },
   "counts": {
-    "SCOPED": 509,
+    "SCOPED": 513,
     "PRELIMINARY": 85,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 158,
+    "NEGATIVE_CONTROL": 161,
     "OPEN": 11
   },
   "records": [
@@ -15194,6 +15194,141 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/1f429ad0b61a5c1a7dd88cbd38ce26b2da54dec1/docs/forge-rev83-continuous-differential-skills.md"
       },
       "reuse": "Comparar alternativas de conectividade sob os gates e limites de deslocamento originais; registrar cada métrica conflitante, congelar candidato aprovado e testar novas reservas antes de promoção. Recertificar posição e não substituir gates por novos limites."
+    },
+    {
+      "id": "GE08R7-HARMONIC-SCREEN",
+      "title": "Paired observed-validation harmonic abstention",
+      "status": "SCOPED",
+      "tags": [
+        "harmonic",
+        "uncertainty",
+        "model-selection"
+      ],
+      "evidence": "Four circular controls false frequency 4/4 to 0/4, ripple 5/12 unchanged.",
+      "limits": "Heuristic paired test with selection reuse and approximate assumptions; not calibrated uncertainty.",
+      "reuse": "Keep simple model and audit weak features; use independent differential selection.",
+      "source": {
+        "pr": 4,
+        "sha": "efa23946a2552c56a231c06e6e0b0b13238f02a6",
+        "path": "docs/ge08-rev7-harmonic-abstention-ridge-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/efa23946a2552c56a231c06e6e0b0b13238f02a6/docs/ge08-rev7-harmonic-abstention-ridge-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R7-NORMAL-HARMONIC",
+      "title": "Additional noisy normal constraints for harmonic reconstruction",
+      "status": "SCOPED",
+      "tags": [
+        "point-cloud",
+        "normals",
+        "harmonic",
+        "reconstruction"
+      ],
+      "evidence": "Ripple 11/12 at81 and12/12 at289 sites; worst .439172mm/.169031deg/.079101389/m at289; four circular controls pass.",
+      "limits": "Known circular/single harmonic prior; extra simulated normals with coordinate noise, not physical acquisition or equal observation budget.",
+      "reuse": "Verify independent channel and fresh structural variants; preserve all negatives.",
+      "source": {
+        "pr": 4,
+        "sha": "efa23946a2552c56a231c06e6e0b0b13238f02a6",
+        "path": "docs/ge08-rev7-harmonic-abstention-ridge-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/efa23946a2552c56a231c06e6e0b0b13238f02a6/docs/ge08-rev7-harmonic-abstention-ridge-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R7-WEAK-MIXED",
+      "title": "Weak and mixed frequency transfer counterexample",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "harmonic",
+        "model-selection",
+        "uncertainty"
+      ],
+      "evidence": "0/16 frozen transfer fits; real .1mm feature rejected, two-frequency shape missed.",
+      "limits": "Specific synthetic families and selection rule; no general impossibility.",
+      "reuse": "Do not claim universal rejection safety; expand feature hypotheses and validate differential evidence.",
+      "source": {
+        "pr": 4,
+        "sha": "efa23946a2552c56a231c06e6e0b0b13238f02a6",
+        "path": "docs/ge08-rev7-harmonic-abstention-ridge-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/efa23946a2552c56a231c06e6e0b0b13238f02a6/docs/ge08-rev7-harmonic-abstention-ridge-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R7-RIDGE",
+      "title": "Learned Gaussian ridge variable projection",
+      "status": "SCOPED",
+      "tags": [
+        "sculpt",
+        "ridge",
+        "reconstruction",
+        "variable-projection"
+      ],
+      "evidence": "4/4 clean feature fits vs0/4 clean Legendre9; fresh tilted max .03774076/m, learned angle/center/width.",
+      "limits": "Known Gaussian family, PCA chart, orientation normal; not arbitrary discovery or finite boundary recovery.",
+      "reuse": "Count linear and nonlinear parameters; preserve noisy cases and reserve evaluations.",
+      "source": {
+        "pr": 4,
+        "sha": "efa23946a2552c56a231c06e6e0b0b13238f02a6",
+        "path": "docs/ge08-rev7-harmonic-abstention-ridge-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/efa23946a2552c56a231c06e6e0b0b13238f02a6/docs/ge08-rev7-harmonic-abstention-ridge-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R7-RIDGE-NOISE",
+      "title": "Ridge noise and optimizer limits",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "ridge",
+        "noise",
+        "normals"
+      ],
+      "evidence": "0/4 noisy position-only; extra normals4/16 geometry,3/16 confirmed solver convergence plus geometry.",
+      "limits": "Specific seeds and heuristic weights; one optimizer did not converge.",
+      "reuse": "Separate geometry from convergence; do not infer robust curvature from small position error.",
+      "source": {
+        "pr": 4,
+        "sha": "efa23946a2552c56a231c06e6e0b0b13238f02a6",
+        "path": "docs/ge08-rev7-harmonic-abstention-ridge-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/efa23946a2552c56a231c06e6e0b0b13238f02a6/docs/ge08-rev7-harmonic-abstention-ridge-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R7-REFINE",
+      "title": "Conforming ridge face repair with shared edge refinement",
+      "status": "SCOPED",
+      "tags": [
+        "tessellation",
+        "normals",
+        "sculpt"
+      ],
+      "evidence": "36018-face initial FAIL,36096 revised PASS at .79988395deg/.04701532mm on1299456 sampled points.",
+      "limits": "Sampled source mesh against known fitted smooth shape; no continuous or post-export face proof, no global safety.",
+      "reuse": "Switch refinement strategy for persistent faces, retain failed mesh and audit reserve.",
+      "source": {
+        "pr": 4,
+        "sha": "efa23946a2552c56a231c06e6e0b0b13238f02a6",
+        "path": "docs/ge08-rev7-harmonic-abstention-ridge-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/efa23946a2552c56a231c06e6e0b0b13238f02a6/docs/ge08-rev7-harmonic-abstention-ridge-transfer.md"
+      }
+    },
+    {
+      "id": "GE08R7-MESH-QUALITY",
+      "title": "Ridge facet quality remains negative after normal gate repair",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "tessellation",
+        "triangle-quality",
+        "native"
+      ],
+      "evidence": "Final ridge min mean ratio .1857626; initial uniform32768 faces4.372434deg; native readback orientation and vertex attributes pass separately.",
+      "limits": "Not the previous network-specific quality gate; no claim of Class-A or complete mesh quality.",
+      "reuse": "Track aspect/mean ratio independently from normal error; preserve source and native diagnostics.",
+      "source": {
+        "pr": 4,
+        "sha": "efa23946a2552c56a231c06e6e0b0b13238f02a6",
+        "path": "docs/ge08-rev7-harmonic-abstention-ridge-transfer.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/efa23946a2552c56a231c06e6e0b0b13238f02a6/docs/ge08-rev7-harmonic-abstention-ridge-transfer.md"
+      }
     }
   ]
 }
