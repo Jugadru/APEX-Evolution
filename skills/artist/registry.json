@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits."
   },
   "counts": {
-    "SCOPED": 522,
+    "SCOPED": 528,
     "PRELIMINARY": 85,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 164,
+    "NEGATIVE_CONTROL": 166,
     "OPEN": 11
   },
   "records": [
@@ -15561,6 +15561,151 @@
         "sha": "5a8b40cc39a2b3fd6d747cf47c29d125445c9f13",
         "path": "docs/ge08-rev8-compositional-harmonic-balanced-mesh.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/5a8b40cc39a2b3fd6d747cf47c29d125445c9f13/docs/ge08-rev8-compositional-harmonic-balanced-mesh.md"
+      }
+    },
+    {
+      "id": "GE08R91-BAND",
+      "title": "Band-separated harmonic selection",
+      "status": "SCOPED",
+      "tags": [
+        "harmonic",
+        "selection"
+      ],
+      "evidence": "Wider bank alone loses weak low harmonics at reduced budget; high-band screening and nuisance-adjusted subtraction before low-band selection restores weak features in the synthetic study.",
+      "limits": "Known polar frame and finite integer bank; no unrestricted discovery or calibrated confidence.",
+      "reuse": "Retain original low-band detection, separate high-band screening and test negative controls.",
+      "source": {
+        "pr": 4,
+        "sha": "6ceb4c9df18f204763b120ee497fc6fd010b0e57",
+        "path": "docs/ge08-rev91-adaptive-structural-discovery.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6ceb4c9df18f204763b120ee497fc6fd010b0e57/docs/ge08-rev91-adaptive-structural-discovery.md"
+      }
+    },
+    {
+      "id": "GE08R91-RATIONAL",
+      "title": "Rational full-domain polar error bounds",
+      "status": "SCOPED",
+      "tags": [
+        "certificate",
+        "harmonic"
+      ],
+      "evidence": "Exact Fraction arithmetic and integer square-root upper enclosures on stored binary64 coefficient pairs; conservative position, normal and curvature thresholds.",
+      "limits": "Cylindrical radial family, stored coefficients only; no sensor uncertainty, mesh interior or general hybrid proof.",
+      "reuse": "Keep reference encoding explicit; use exact arithmetic for certification comparisons.",
+      "source": {
+        "pr": 4,
+        "sha": "6ceb4c9df18f204763b120ee497fc6fd010b0e57",
+        "path": "docs/ge08-rev91-adaptive-structural-discovery.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6ceb4c9df18f204763b120ee497fc6fd010b0e57/docs/ge08-rev91-adaptive-structural-discovery.md"
+      }
+    },
+    {
+      "id": "GE08R91-ACTIVE",
+      "title": "Local Jacobian acquisition with multistart",
+      "status": "SCOPED",
+      "tags": [
+        "ridge",
+        "channel",
+        "acquisition"
+      ],
+      "evidence": "Single-start overlap failures preserved; multistart chosen by data residual and equal-budget D-optimal selection improve the development experiment.",
+      "limits": "Known count, family and signs, synthetic gradients; heldout outcomes remain audit only.",
+      "reuse": "Compare with equal-budget controls and avoid oracle-driven acquisition.",
+      "source": {
+        "pr": 4,
+        "sha": "6ceb4c9df18f204763b120ee497fc6fd010b0e57",
+        "path": "docs/ge08-rev91-adaptive-structural-discovery.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6ceb4c9df18f204763b120ee497fc6fd010b0e57/docs/ge08-rev91-adaptive-structural-discovery.md"
+      }
+    },
+    {
+      "id": "GE08R91-THB",
+      "title": "Two-level tensor THB truncation",
+      "status": "SCOPED",
+      "tags": [
+        "THB",
+        "spline"
+      ],
+      "evidence": "121 coarse and 361 fine tensor functions, 145 truncated hierarchical functions; 14641 numerical sites, partition and derivative reproduction checks.",
+      "limits": "Basis experiment only; not an integrated hybrid fit or general proof.",
+      "reuse": "Use knot insertion/truncation and preserve partition and derivative reproduction tests.",
+      "source": {
+        "pr": 4,
+        "sha": "6ceb4c9df18f204763b120ee497fc6fd010b0e57",
+        "path": "docs/ge08-rev91-adaptive-structural-discovery.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6ceb4c9df18f204763b120ee497fc6fd010b0e57/docs/ge08-rev91-adaptive-structural-discovery.md"
+      }
+    },
+    {
+      "id": "GE08R91-MESH",
+      "title": "Fit-driven balanced graph quadtree",
+      "status": "SCOPED",
+      "tags": [
+        "tessellation",
+        "native"
+      ],
+      "evidence": "Development hybrid graph 19528 faces versus 65536 tested uniform, sampled quality and decoded native face checks passed.",
+      "limits": "Not original REV8 ridge; no continuous certificate or Class-A evaluation.",
+      "reuse": "Refine against reconstructed surface, reserve truth for evaluation, audit decoded faces.",
+      "source": {
+        "pr": 4,
+        "sha": "6ceb4c9df18f204763b120ee497fc6fd010b0e57",
+        "path": "docs/ge08-rev91-adaptive-structural-discovery.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6ceb4c9df18f204763b120ee497fc6fd010b0e57/docs/ge08-rev91-adaptive-structural-discovery.md"
+      }
+    },
+    {
+      "id": "GE08R91-WIDE-NEG",
+      "title": "Wide dictionary weak-signal failure",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "harmonic",
+        "negative"
+      ],
+      "evidence": "Wide 3..64 dictionary alone misses weak20/22 at reduced differential budget; original capped-band negative and new bandwidth limitation retained in audit.",
+      "limits": "Synthetic known polar frame; no arbitrary structural discovery.",
+      "reuse": "Do not equate a wider dictionary with improved weak-signal recovery.",
+      "source": {
+        "pr": 4,
+        "sha": "6ceb4c9df18f204763b120ee497fc6fd010b0e57",
+        "path": "docs/ge08-rev91-adaptive-structural-discovery.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6ceb4c9df18f204763b120ee497fc6fd010b0e57/docs/ge08-rev91-adaptive-structural-discovery.md"
+      }
+    },
+    {
+      "id": "GE08R91-ORACLE-NEG",
+      "title": "Oracle-driven refinement invalid as production method",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "tessellation",
+        "negative"
+      ],
+      "evidence": "Early quadtree refinement used reference truth; preserved separately, replaced by fit-driven refinement.",
+      "limits": "Synthetic comparator, not deployable.",
+      "reuse": "Keep reference truth out of refinement decisions.",
+      "source": {
+        "pr": 4,
+        "sha": "6ceb4c9df18f204763b120ee497fc6fd010b0e57",
+        "path": "docs/ge08-rev91-adaptive-structural-discovery.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6ceb4c9df18f204763b120ee497fc6fd010b0e57/docs/ge08-rev91-adaptive-structural-discovery.md"
+      }
+    },
+    {
+      "id": "GE08R91-OFFSET",
+      "title": "Local offset regularity bound",
+      "status": "SCOPED",
+      "tags": [
+        "offset",
+        "certificate"
+      ],
+      "evidence": "Exact rational local regularity margin for 20 mm offset of stored polar-cylinder candidate, positive margin; sphere collapse control.",
+      "limits": "No global injectivity, arbitrary walls, or offset collision certificate.",
+      "reuse": "Distinguish local differential regularity from global self-intersection.",
+      "source": {
+        "pr": 4,
+        "sha": "6ceb4c9df18f204763b120ee497fc6fd010b0e57",
+        "path": "docs/ge08-rev91-adaptive-structural-discovery.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/6ceb4c9df18f204763b120ee497fc6fd010b0e57/docs/ge08-rev91-adaptive-structural-discovery.md"
       }
     }
   ]
