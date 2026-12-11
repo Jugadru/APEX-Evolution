@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 187,
+    "SCOPED": 191,
     "PRELIMINARY": 42,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 36,
-    "OPEN": 18
+    "NEGATIVE_CONTROL": 38,
+    "OPEN": 19
   },
   "records": [
     {
@@ -5526,6 +5526,139 @@
         "sha": "702d25cf4d1ad498006185429e8a69cfc582238b",
         "path": "docs/critic-0811-sculptural-network-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/702d25cf4d1ad498006185429e8a69cfc582238b/docs/critic-0811-sculptural-network-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0812-01",
+      "title": "Independent vector and position acquisition limits",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "G3",
+        "vector",
+        "anchors"
+      ],
+      "evidence": "0/36 independent vector/scalar trials and 0/24 hard-anchor trials at preserved regional gates.",
+      "limits": "Two related source pieces; no general impossibility or physical sensor.",
+      "reuse": "Do not assume larger update subspace or more anchors resolves a missing interface constraint.",
+      "source": {
+        "pr": null,
+        "sha": "46c71b3667851733e5df5e864e4d8b16fe0805f2",
+        "path": "docs/critic-0812-vectorial-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/46c71b3667851733e5df5e864e4d8b16fe0805f2/docs/critic-0812-vectorial-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0812-02",
+      "title": "Shared registered interface vector prior",
+      "status": "SCOPED",
+      "tags": [
+        "G3",
+        "seam",
+        "vector"
+      ],
+      "evidence": "146 registered pairs; direction discrepancy82.0521/66.1527deg to13.2838deg; joint prior3/6 historical recoveries.",
+      "limits": "Privileged seam IDs and target normals; main full .318900670mm narrowly passes .32mm; post-primary selection.",
+      "reuse": "Share positional unknowns only with trusted registered interface; preserve original normal/reflection/position gates.",
+      "source": {
+        "pr": null,
+        "sha": "46c71b3667851733e5df5e864e4d8b16fe0805f2",
+        "path": "docs/critic-0812-vectorial-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/46c71b3667851733e5df5e864e4d8b16fe0805f2/docs/critic-0812-vectorial-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0812-03",
+      "title": "Noise and tangential identifiability limits",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "uncertainty",
+        "normals",
+        "noise"
+      ],
+      "evidence": "11/12 stress outcomes; noisy main102.06248deg reflection FAIL. Identical planar normals with1mm position ambiguity imply >=.5mm minimax.",
+      "limits": "Same-source stress and one constructed ambiguity, not universal bound.",
+      "reuse": "Require independent positional/identity evidence; retain noisy failure.",
+      "source": {
+        "pr": null,
+        "sha": "46c71b3667851733e5df5e864e4d8b16fe0805f2",
+        "path": "docs/critic-0812-vectorial-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/46c71b3667851733e5df5e864e4d8b16fe0805f2/docs/critic-0812-vectorial-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0812-04",
+      "title": "Asymmetric branch structural fit",
+      "status": "SCOPED",
+      "tags": [
+        "network",
+        "reconstruction",
+        "asymmetry"
+      ],
+      "evidence": "25/27 vs19/27; all19 prior successes retained; six asymmetric cases pass, two hidden fail.",
+      "limits": "Known chart, supplied family, frozen baseline choices and synthetic observations.",
+      "reuse": "Separate width/amplitude/slope per branch, select by observations only, preserve hidden controls.",
+      "source": {
+        "pr": null,
+        "sha": "46c71b3667851733e5df5e864e4d8b16fe0805f2",
+        "path": "docs/critic-0812-vectorial-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/46c71b3667851733e5df5e864e4d8b16fe0805f2/docs/critic-0812-vectorial-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0812-05",
+      "title": "Rational actual-path face regularity and static contacts",
+      "status": "SCOPED",
+      "tags": [
+        "safety",
+        "bernstein",
+        "contact"
+      ],
+      "evidence": "2712/2712 nondegenerate on affine repair path;17169 source and16483 corrected static candidates PASS.",
+      "limits": "No swept pair collision, global clearance, containment or arbitrary deformation proof.",
+      "reuse": "Check regularity and static contacts separately; malformed seam or indices reject.",
+      "source": {
+        "pr": null,
+        "sha": "46c71b3667851733e5df5e864e4d8b16fe0805f2",
+        "path": "docs/critic-0812-vectorial-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/46c71b3667851733e5df5e864e4d8b16fe0805f2/docs/critic-0812-vectorial-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0812-06",
+      "title": "Native registered seam readback",
+      "status": "SCOPED",
+      "tags": [
+        "blender",
+        "godot",
+        "seam"
+      ],
+      "evidence": "21/21 imports each,40/40 native geometry readbacks,146/146 exact seam pairs per engine.",
+      "limits": "No optical or dynamic verification, single-phase zebra not art proof.",
+      "reuse": "Audit decoded coordinates, orientations and explicit seam identities.",
+      "source": {
+        "pr": null,
+        "sha": "46c71b3667851733e5df5e864e4d8b16fe0805f2",
+        "path": "docs/critic-0812-vectorial-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/46c71b3667851733e5df5e864e4d8b16fe0805f2/docs/critic-0812-vectorial-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0812-07",
+      "title": "Integrated artistic qualification",
+      "status": "OPEN",
+      "tags": [
+        "human",
+        "optics",
+        "production"
+      ],
+      "evidence": "308 unittest OK summary; separate284+24 pass; external timeout retained.",
+      "limits": "Partial/noisy/hidden, arbitrary safety, DV26/DV29, optics and0.9 remain blocked.",
+      "reuse": "Never waive old gates or claim autonomous artistic reconstruction.",
+      "source": {
+        "pr": null,
+        "sha": "46c71b3667851733e5df5e864e4d8b16fe0805f2",
+        "path": "docs/critic-0812-vectorial-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/46c71b3667851733e5df5e864e4d8b16fe0805f2/docs/critic-0812-vectorial-reconstruction-skills.md"
       }
     }
   ]
