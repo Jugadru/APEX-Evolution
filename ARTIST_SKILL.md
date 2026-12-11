@@ -373,3 +373,6 @@ Read [REV2](docs/ge03l-rev2-character-line-normal-fidelity.md). Align operators 
 
 ## ASL REV2-C2C — local constrained sculpture and remesh
 Read [the new cards](docs/asl-061c-rev2c2c-local-freeform.md). Change finite basis after feasibility stalls; use independent compact tensor controls and protect jets. Conservative amplitude selection must be followed by fresh denser dual-energy validation. Reusing approved connectivity after a shape change can fail shading; recheck geometric and shading gates, native transport and actual decoded safety. Preserve rejected candidates and separate scoped fairing approval from art, optics and production.
+
+## FORGE REV8.4 — local provenance and differential repair
+Consult [FORGE-40–42](docs/forge-rev84-local-differential-repair.md). Refine only unknown angular regions with exact source-face area accounting, compare to original before blaming coarsening. Revert isolated correction with additive key and retain old reserves. Restore complete source-chart patches under exact coverage and directed incidence, preserve existing vertices/keys, compare triangle cost to actual native variation. P95 geometric still fails in E; do not promote or infer continuous G2, artistic equivalence or safety.
