@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "c00e694107a9d3365aff96bad821ccaa3b372f1c",
+  "snapshot": "69c9baf990740f36c2ede1413397655d7a150011",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits."
   },
   "counts": {
-    "SCOPED": 508,
+    "SCOPED": 513,
     "PRELIMINARY": 84,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 160,
+    "NEGATIVE_CONTROL": 162,
     "OPEN": 11
   },
   "records": [
@@ -15177,6 +15177,138 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/c00e694107a9d3365aff96bad821ccaa3b372f1c/docs/surface-mastery-112-rev2-freeform-probe.md"
       },
       "reuse": "Read pinned evidence; apply only within demonstrated scope, retain all negative controls and historical criteria, do not promote."
+    },
+    {
+      "id": "SM112R3-01",
+      "title": "Native inverse Catmull-Clark fitting with fixed corners",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "subd",
+        "inverse",
+        "native"
+      ],
+      "evidence": "16 controls, 4608 tris, two 6804-sample reserves, RMS/max 15.214059/27.255440 ->1.638822/4.801259mm, zero corner shift.",
+      "limits": "Authored Bezier target, unilateral distance and finite-level operator, not arbitrary topology or limit fit.",
+      "source": {
+        "sha": "69c9baf990740f36c2ede1413397655d7a150011",
+        "path": "docs/surface-mastery-112-rev3-adaptive-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/69c9baf990740f36c2ede1413397655d7a150011/docs/surface-mastery-112-rev3-adaptive-probe.md"
+      },
+      "reuse": "Read pinned evidence; use only in demonstrated scope, preserve original gates and all negatives; no promotion."
+    },
+    {
+      "id": "SM112R3-02",
+      "title": "World-space curvature tensor seam oracle",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "g2",
+        "curvature",
+        "coons"
+      ],
+      "evidence": "501 regular seam points, world operator 2.78e-16/m; G1-only negative .24/m. Coons edge exact, interior vertical RMS/max7.989099/14.999141mm.",
+      "limits": "Synthetic graph and vertical deviation, not general Gregory or integrated G2.",
+      "source": {
+        "sha": "69c9baf990740f36c2ede1413397655d7a150011",
+        "path": "docs/surface-mastery-112-rev3-adaptive-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/69c9baf990740f36c2ede1413397655d7a150011/docs/surface-mastery-112-rev3-adaptive-probe.md"
+      },
+      "reuse": "Read pinned evidence; use only in demonstrated scope, preserve original gates and all negatives; no promotion."
+    },
+    {
+      "id": "SM112R3-03",
+      "title": "Anchored bivariate constrained surface fairing",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "fairing",
+        "reflection"
+      ],
+      "evidence": "Two 20k reserves min improvements78.7544/56.8341%, vertical RMS/max .649771/2.181143mm, fixed boundary jets and anchor.",
+      "limits": "Synthetic proxies, not historic or vehicle-wide fairing.",
+      "source": {
+        "sha": "69c9baf990740f36c2ede1413397655d7a150011",
+        "path": "docs/surface-mastery-112-rev3-adaptive-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/69c9baf990740f36c2ede1413397655d7a150011/docs/surface-mastery-112-rev3-adaptive-probe.md"
+      },
+      "reuse": "Read pinned evidence; use only in demonstrated scope, preserve original gates and all negatives; no promotion."
+    },
+    {
+      "id": "SM112R3-04",
+      "title": "Normal-turn adaptive shared-lattice tessellation",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "adaptive",
+        "tessellation",
+        "normal"
+      ],
+      "evidence": "O 16 panels x8 seeds x2000, chord .155660mm and angle3.621174deg max; GT/END sides .097006/.114299mm.",
+      "limits": "Finite sampled unsigned normals and nearest BVH only, no continuous certificate; high budget.",
+      "source": {
+        "sha": "69c9baf990740f36c2ede1413397655d7a150011",
+        "path": "docs/surface-mastery-112-rev3-adaptive-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/69c9baf990740f36c2ede1413397655d7a150011/docs/surface-mastery-112-rev3-adaptive-probe.md"
+      },
+      "reuse": "Read pinned evidence; use only in demonstrated scope, preserve original gates and all negatives; no promotion."
+    },
+    {
+      "id": "SM112R3-05",
+      "title": "Native seam correspondence and projected radial clearance",
+      "status": "SCOPED",
+      "tags": [
+        "surface-mastery",
+        "seam",
+        "clearance",
+        "native"
+      ],
+      "evidence": "2416/2416 new digests, prior1244/1244 each; O7004 exact directed vertex queries, radial22.891922/22.893875mm, zero selected tire and diffuser BVH pairs, lamp rays0/228,0/392.",
+      "limits": "New targeted seams only, no global collision, dynamic clearance, solid, optics, aero or historical interface equivalence.",
+      "source": {
+        "sha": "69c9baf990740f36c2ede1413397655d7a150011",
+        "path": "docs/surface-mastery-112-rev3-adaptive-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/69c9baf990740f36c2ede1413397655d7a150011/docs/surface-mastery-112-rev3-adaptive-probe.md"
+      },
+      "reuse": "Read pinned evidence; use only in demonstrated scope, preserve original gates and all negatives; no promotion."
+    },
+    {
+      "id": "SM112R3-06",
+      "title": "Reserve-driven tessellation failures and budget negative",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "surface-mastery",
+        "tessellation",
+        "budget",
+        "negative"
+      ],
+      "evidence": "J fresh third reserve5.256548deg; K12.42335; L6.813839; M5.193497; N5.173863; O744852 tris vs REV2 229608 (+224.40%).",
+      "limits": "No historic budget recovery or equivalent art proof; preserve all negative candidates.",
+      "source": {
+        "sha": "69c9baf990740f36c2ede1413397655d7a150011",
+        "path": "docs/surface-mastery-112-rev3-adaptive-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/69c9baf990740f36c2ede1413397655d7a150011/docs/surface-mastery-112-rev3-adaptive-probe.md"
+      },
+      "reuse": "Read pinned evidence; use only in demonstrated scope, preserve original gates and all negatives; no promotion."
+    },
+    {
+      "id": "SM112R3-07",
+      "title": "Sculptural blockout and reflection negative",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "surface-mastery",
+        "art",
+        "reflection",
+        "negative"
+      ],
+      "evidence": "Generic lamps, slab rear/sill, irregular stripes, insufficient category distinction; K lofted sills and end-roll introduced new angular failure.",
+      "limits": "No calibrated photos, independent art, Class-A or production.",
+      "source": {
+        "sha": "69c9baf990740f36c2ede1413397655d7a150011",
+        "path": "docs/surface-mastery-112-rev3-adaptive-probe.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/69c9baf990740f36c2ede1413397655d7a150011/docs/surface-mastery-112-rev3-adaptive-probe.md"
+      },
+      "reuse": "Read pinned evidence; use only in demonstrated scope, preserve original gates and all negatives; no promotion."
     }
   ]
 }
