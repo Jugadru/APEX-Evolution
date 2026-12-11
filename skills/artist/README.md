@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 755 records as of 2026-12-11; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 763 records as of 2026-12-11; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -900,3 +900,7 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 | ASL-061CR2C2B-MULTIGRID | Training fairing pass does not survive shifted validation | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87/docs/asl-061c-rev2c2b-nonlinear-fairing.md) |
 | ASL-061CR2C2B-LP | Optimistic fixed-metric LP bound with exact stored dual witness | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87/docs/asl-061c-rev2c2b-nonlinear-fairing.md) |
 | ASL-061CR2C2B-REPLAY | Native decoded safety reproducibility on unchanged C1 | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/e7d5967b5a137068ada73a1df7fc0a2ddbe4ca87/docs/asl-061c-rev2c2b-nonlinear-fairing.md) |
+
+
+## Surface Mastery 1.12 — independent anatomy probe
+[Evidence and limitations](../../docs/surface-mastery-112-independent-probe.md): SM112-P01–P04 (three scoped research cards, one negative control). Original archives and integrated budget remain BLOCKED; no candidate promoted.
