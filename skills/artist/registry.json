@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "f8a1a31fb63131b08cb13f24da90b0c0c29087e4",
+  "snapshot": "d61a3c40f7b624d97c861ff9ddfce62f584f878c",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits. ASL REV2-C2C: 186 prior +18 new methods, sampled dual fairing recovered, corrected remesh/native exact per-part scopes; Blender OBJ wall failure retained. ASL REV2-D2: 221 baseline hashes, 214 prior + 21 new methods, exact continuous cone for stored reflector faces, native optical and geometry probes; default Godot compression and full assembly/continuous C2C/art gates remain open."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits. ASL REV2-C2C: 186 prior +18 new methods, sampled dual fairing recovered, corrected remesh/native exact per-part scopes; Blender OBJ wall failure retained. ASL REV2-D2: 221 baseline hashes, 214 prior + 21 new methods, exact continuous cone for stored reflector faces, native optical and geometry probes; default Godot compression and full assembly/continuous C2C/art gates remain open. Endurance REV16/16.1: 37 manifest entries and two CRCs verified; three Python experiments rerun with matching outputs, archived native tests not rerun. See END-OPS-65–71; no vehicle approval."
   },
   "counts": {
-    "SCOPED": 581,
+    "SCOPED": 585,
     "PRELIMINARY": 91,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 187,
+    "NEGATIVE_CONTROL": 190,
     "OPEN": 11
   },
   "records": [
@@ -17252,6 +17252,139 @@
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/f8a1a31fb63131b08cb13f24da90b0c0c29087e4/docs/prometheus-dv61-65-repair-r024.md"
       },
       "reuse": "Recover exact R02.4 and prior archives; keep historical gates and controls; revalidate relevant native/independent checks; no production promotion."
+    },
+    {
+      "id": "END-OPS-65",
+      "title": "Common-chart rational coverage and composed barycentric transport",
+      "status": "SCOPED",
+      "tags": [
+        "lod",
+        "provenance",
+        "exact-predicates"
+      ],
+      "evidence": "REV16 two charts; 32 collapses, 128→96→64 triangles, 1082 exact composition queries, 7/7 negative controls, 5 seam vertices per region retained. Independent Shapely area discrepancy <=3.47e-18.",
+      "limits": "Known charts, restricted internal collapses; no general bijectivity of arbitrary meshes or real vehicle. Certify orientation, coverage of both meshes, interior overlap, and boundary identities separately.",
+      "source": {
+        "pr": 4,
+        "sha": "d61a3c40f7b624d97c861ff9ddfce62f584f878c",
+        "path": "docs/endurance-g32-rev16-provenance-strategy.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d61a3c40f7b624d97c861ff9ddfce62f584f878c/docs/endurance-g32-rev16-provenance-strategy.md"
+      },
+      "reuse": "Known charts, restricted internal collapses; no general bijectivity of arbitrary meshes or real vehicle. Certify orientation, coverage of both meshes, interior overlap, and boundary identities separately."
+    },
+    {
+      "id": "END-OPS-66",
+      "title": "Material identity under tangential drift",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "normals",
+        "provenance",
+        "negative-control"
+      ],
+      "evidence": "Four perturbations, 1082 queries each; unrestricted failures >1 degree 5/7/57/996; regional 0/0/44/983; retained material identity 0/0/0/0.",
+      "limits": "Interpolated source normal, not independently inferred semantic truth. Keep angular gates and retain nearest and regional counterexamples.",
+      "source": {
+        "pr": 4,
+        "sha": "d61a3c40f7b624d97c861ff9ddfce62f584f878c",
+        "path": "docs/endurance-g32-rev16-provenance-strategy.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d61a3c40f7b624d97c861ff9ddfce62f584f878c/docs/endurance-g32-rev16-provenance-strategy.md"
+      },
+      "reuse": "Interpolated source normal, not independently inferred semantic truth. Keep angular gates and retain nearest and regional counterexamples."
+    },
+    {
+      "id": "END-OPS-67",
+      "title": "Native decoded position compression control",
+      "status": "SCOPED",
+      "tags": [
+        "godot",
+        "blender",
+        "compression"
+      ],
+      "evidence": "Archived Blender 5.3 RC/Godot 4.7.2, six meshes, 1082 queries per configuration. Default position max24.74361µm, 1076 failures >1µm; force_disable_compression max0.1365714µm, zero failures; angular max0.01406064/0.00937275 degrees.",
+      "limits": "Synthetic coupons only; native not rerun today; no UV2, tangent, memory or physical GPU proof. Keep default FAIL, test actual resource and cost.",
+      "source": {
+        "pr": 4,
+        "sha": "d61a3c40f7b624d97c861ff9ddfce62f584f878c",
+        "path": "docs/endurance-g32-rev16-provenance-strategy.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d61a3c40f7b624d97c861ff9ddfce62f584f878c/docs/endurance-g32-rev16-provenance-strategy.md"
+      },
+      "reuse": "Synthetic coupons only; native not rerun today; no UV2, tangent, memory or physical GPU proof. Keep default FAIL, test actual resource and cost."
+    },
+    {
+      "id": "END-OPS-68",
+      "title": "Correspondence does not bound geometry",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "geometry",
+        "provenance",
+        "negative-control"
+      ],
+      "evidence": "Exact chart correspondence with sampled total displacement 8.3mm, tangential6.11348mm, normal7.48258mm (separate maxima).",
+      "limits": "Independent geometric, artistic and mechanical budgets necessary; not a continuous distance certificate.",
+      "source": {
+        "pr": 4,
+        "sha": "d61a3c40f7b624d97c861ff9ddfce62f584f878c",
+        "path": "docs/endurance-g32-rev16-provenance-strategy.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d61a3c40f7b624d97c861ff9ddfce62f584f878c/docs/endurance-g32-rev16-provenance-strategy.md"
+      },
+      "reuse": "Independent geometric, artistic and mechanical budgets necessary; not a continuous distance certificate."
+    },
+    {
+      "id": "END-OPS-69",
+      "title": "Automatic local coordinate-plane chart selection",
+      "status": "SCOPED",
+      "tags": [
+        "parameterization",
+        "exact-predicates",
+        "lod"
+      ],
+      "evidence": "REV16.1 12 synthetic convex rings, three orientations, known region; choose projection with positive orientations and no positive overlap, maximize projected area. 36/36 hole/reversal/duplicate controls rejected across rings.",
+      "limits": "Presegmented rings only; no arbitrary chart segmentation or curved/nonconvex mesh guarantee. Abstain if no valid projection.",
+      "source": {
+        "pr": 4,
+        "sha": "d61a3c40f7b624d97c861ff9ddfce62f584f878c",
+        "path": "docs/endurance-g32-rev16-provenance-strategy.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d61a3c40f7b624d97c861ff9ddfce62f584f878c/docs/endurance-g32-rev16-provenance-strategy.md"
+      },
+      "reuse": "Presegmented rings only; no arbitrary chart segmentation or curved/nonconvex mesh guarantee. Abstain if no valid projection."
+    },
+    {
+      "id": "END-OPS-70",
+      "title": "Exact continuous displacement on common piecewise-affine chart",
+      "status": "SCOPED",
+      "tags": [
+        "lod",
+        "qem",
+        "continuous-certificates"
+      ],
+      "evidence": "Overlay rational convex cells; maximum squared norm of affine map difference attained at cell vertex; verify both coverage totals and independent Shapely areas. 1/2/5mm exploratory gates yield 1/1/5 accepted collapses out of12.",
+      "limits": "Exact for represented PL chart, not unknown design surface or Hausdorff/normal/UV guarantee. Preserve historical tolerances; use QEM ranking only after feasibility check.",
+      "source": {
+        "pr": 4,
+        "sha": "d61a3c40f7b624d97c861ff9ddfce62f584f878c",
+        "path": "docs/endurance-g32-rev16-provenance-strategy.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d61a3c40f7b624d97c861ff9ddfce62f584f878c/docs/endurance-g32-rev16-provenance-strategy.md"
+      },
+      "reuse": "Exact for represented PL chart, not unknown design surface or Hausdorff/normal/UV guarantee. Preserve historical tolerances; use QEM ranking only after feasibility check."
+    },
+    {
+      "id": "END-OPS-71",
+      "title": "QEM-only ranking cannot guarantee displacement",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "qem",
+        "lod",
+        "negative-control"
+      ],
+      "evidence": "12 local endpoint candidate sets; QEM-only winner exceeds 1/2/5mm exploratory budgets in11/11/7 cases. Constrained totals 72→70/70/62 triangles.",
+      "limits": "Small synthetic domain, not general QEM optimization. Reject infeasible candidates rather than relaxing budget; compare alternative representations and actual asset value.",
+      "source": {
+        "pr": 4,
+        "sha": "d61a3c40f7b624d97c861ff9ddfce62f584f878c",
+        "path": "docs/endurance-g32-rev16-provenance-strategy.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/d61a3c40f7b624d97c861ff9ddfce62f584f878c/docs/endurance-g32-rev16-provenance-strategy.md"
+      },
+      "reuse": "Small synthetic domain, not general QEM optimization. Reject infeasible candidates rather than relaxing budget; compare alternative representations and actual asset value."
     }
   ]
 }
