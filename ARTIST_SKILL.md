@@ -387,3 +387,7 @@ Read [FORGE-43–45](docs/forge-rev85-angular-fidelity-recovery.md). Localize in
 
 ## GE03L REV4
 Read [REV4](docs/ge03l-rev4-feature-graphs-adaptive-reconstruction.md). Preserve frozen BMW and Spectral. Compare gradient-informed global before selecting THB, report warp and expanded storage cost. Use conservative fixed-group calibration with explicit assumptions; retain noisy/occluded graph, transfer and visual negatives. Exact restricted certificates not general native proofs. No promotion.
+
+
+## Endurance REV16 / REV16.1 — provenance and high-value modeling
+Read [END-OPS-65–71](https://github.com/Jugadru/APEX-Evolution/blob/d61a3c40f7b624d97c861ff9ddfce62f584f878c/docs/endurance-g32-rev16-provenance-strategy.md). Maintain semantic charts across simplification, certify coverage of both triangulations and exact displacement on convex overlay cells; do not equate known identity with inferred correspondence or QEM score with displacement. Abstain when local projection invalid. Recheck decoded native geometry, preserve compression counterexample, do not relax thresholds. Owner-approved Endurance research allocation: ~50% new modeling, 30% production/integration, 20% precision/corrections/regressions. Apply to portfolio planning, not required QA. Prioritize visible/functional capability in isolated editable components, independent reference and heldout views, then native validation; keep separate blocked production gates and other approved roadmaps.
