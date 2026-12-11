@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 179,
-    "PRELIMINARY": 41,
+    "SCOPED": 183,
+    "PRELIMINARY": 42,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 33,
-    "OPEN": 16
+    "NEGATIVE_CONTROL": 34,
+    "OPEN": 17
   },
   "records": [
     {
@@ -5260,6 +5260,139 @@
         "sha": "0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df",
         "path": "docs/critic-089-intrinsic-feature-network-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/0f2bfcc435eae7d2f86dd9cc8cfc26976799b8df/docs/critic-089-intrinsic-feature-network-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0810-01",
+      "title": "Observed-only continuous structural competition",
+      "status": "SCOPED",
+      "tags": [
+        "hierarchy",
+        "reconstruction",
+        "variable-projection"
+      ],
+      "evidence": "15/17 legacy geometry/reflection gates; historical double and oblique recovered, broad and mixed widths pass.",
+      "limits": "Known chart and Gaussian prior; hidden and curved line fail. Broad recovery is reconstruction not historical detection.",
+      "reuse": "Separate train/selection/reserve/masked truth; preserve 2mm/5deg/5deg and independent safety.",
+      "source": {
+        "pr": null,
+        "sha": "f3a37b68f880d0fd7d701a6065f1e795bea7fdf4",
+        "path": "docs/critic-0810-hierarchical-recognition-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f3a37b68f880d0fd7d701a6065f1e795bea7fdf4/docs/critic-0810-hierarchical-recognition-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0810-02",
+      "title": "Grounded incidence acquisition for partial normals",
+      "status": "SCOPED",
+      "tags": [
+        "normals",
+        "rank",
+        "acquisition"
+      ],
+      "evidence": "At 144/576 observed normals rank256 and 6/6 clean/noisy; equal-budget random rank195 and0/6. Overall12/18 vs0/18.",
+      "limits": "Related known graph coupons, simulated normals, one noise seed; 72 faces fail.",
+      "reuse": "Select rank-increasing faces without target truth; preserve held-face checks, compare equal budget.",
+      "source": {
+        "pr": null,
+        "sha": "f3a37b68f880d0fd7d701a6065f1e795bea7fdf4",
+        "path": "docs/critic-0810-hierarchical-recognition-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f3a37b68f880d0fd7d701a6065f1e795bea7fdf4/docs/critic-0810-hierarchical-recognition-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0810-03",
+      "title": "Principal tensor graph bands",
+      "status": "PRELIMINARY",
+      "tags": [
+        "curvature",
+        "tensor",
+        "graph"
+      ],
+      "evidence": "Tensor bands3/12, NMS4/12; slope weak recovered, 12/12 rotation masks per method.",
+      "limits": "Ambient diffusion, not exact intrinsic transport; false side lobes and branch remain.",
+      "reuse": "Keep coverage and precision distinct, no superiority from rotation stability.",
+      "source": {
+        "pr": null,
+        "sha": "f3a37b68f880d0fd7d701a6065f1e795bea7fdf4",
+        "path": "docs/critic-0810-hierarchical-recognition-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f3a37b68f880d0fd7d701a6065f1e795bea7fdf4/docs/critic-0810-hierarchical-recognition-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0810-04",
+      "title": "Crossing versus bouncing and true Y",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "character",
+        "topology",
+        "negative"
+      ],
+      "evidence": "Crossing and bouncing guides identical; true Y fails4.881mm/41.672deg reflection.",
+      "limits": "Synthetic unordered Gaussian sums, no general topology proof.",
+      "reuse": "Do not infer guide identity from union geometry; preserve genuine junction failure.",
+      "source": {
+        "pr": null,
+        "sha": "f3a37b68f880d0fd7d701a6065f1e795bea7fdf4",
+        "path": "docs/critic-0810-hierarchical-recognition-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f3a37b68f880d0fd7d701a6065f1e795bea7fdf4/docs/critic-0810-hierarchical-recognition-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0810-05",
+      "title": "Conservative evidence routing",
+      "status": "SCOPED",
+      "tags": [
+        "semantics",
+        "qa",
+        "provenance"
+      ],
+      "evidence": "Unknown never passes, known failure preserved, missing clearance abstains.",
+      "limits": "Label routing only, not authentication, actual certificate or intent inference.",
+      "reuse": "Require all applicable independent gates and trusted provenance.",
+      "source": {
+        "pr": null,
+        "sha": "f3a37b68f880d0fd7d701a6065f1e795bea7fdf4",
+        "path": "docs/critic-0810-hierarchical-recognition-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f3a37b68f880d0fd7d701a6065f1e795bea7fdf4/docs/critic-0810-hierarchical-recognition-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0810-06",
+      "title": "Native readback and zebra inspection",
+      "status": "SCOPED",
+      "tags": [
+        "blender",
+        "godot",
+        "reflection"
+      ],
+      "evidence": "6/6 imports each,10/10 coupon readbacks; broad and hidden zebra panel.",
+      "limits": "Single phase diagnostic, no physical optics or independent art.",
+      "reuse": "Keep failed fixtures and distinguish import from approval.",
+      "source": {
+        "pr": null,
+        "sha": "f3a37b68f880d0fd7d701a6065f1e795bea7fdf4",
+        "path": "docs/critic-0810-hierarchical-recognition-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f3a37b68f880d0fd7d701a6065f1e795bea7fdf4/docs/critic-0810-hierarchical-recognition-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0810-07",
+      "title": "Integrated artistic qualification",
+      "status": "OPEN",
+      "tags": [
+        "human",
+        "safety",
+        "production"
+      ],
+      "evidence": "266 tests; historical G3 and optical failures retained.",
+      "limits": "No global safety, human/industrial, arbitrary feature recognition or optics.",
+      "reuse": "Preserve DV26/DV29 and0.9 blocks.",
+      "source": {
+        "pr": null,
+        "sha": "f3a37b68f880d0fd7d701a6065f1e795bea7fdf4",
+        "path": "docs/critic-0810-hierarchical-recognition-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/f3a37b68f880d0fd7d701a6065f1e795bea7fdf4/docs/critic-0810-hierarchical-recognition-skills.md"
       }
     }
   ]
