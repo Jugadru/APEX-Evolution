@@ -1,0 +1,124 @@
+{
+  "base": "6910342164a7df1db406ab6e3c6f6e1f604a8330",
+  "memory": {
+    "sha": "9a5b6f44b967efe3c2ee607ddd7e0155dda74198",
+    "records": 799
+  },
+  "seeds": [
+    3489911426,
+    3689546829
+  ],
+  "tests": {
+    "prior": 84,
+    "new": 6,
+    "passed": 90
+  },
+  "prior_archive_sha256": "18e130737f33556ef194ea09f1be8b387004d0b36067fe0f4c8bf24803a1792a",
+  "prior_manifest": 279,
+  "e0_git_blob": "4853965d8c1b8c04e35a5c025c775c13637152ff",
+  "hybrid": {
+    "historical": 2,
+    "fresh": 4,
+    "ood_pass": false,
+    "baseline_pass": 0,
+    "max_dense": 2.3159840711883817e-10,
+    "ood_dense": 0.016013793496232775
+  },
+  "hidden": {
+    "n": 300,
+    "fixed": 31,
+    "adaptive": 31,
+    "peak_improved": 27,
+    "by_radius": [
+      [
+        0.015,
+        3,
+        3,
+        2
+      ],
+      [
+        0.025,
+        6,
+        6,
+        5
+      ],
+      [
+        0.035,
+        22,
+        22,
+        20
+      ]
+    ]
+  },
+  "bias": {
+    "matched": {
+      "linear": 0.0009573350773418002,
+      "robust": 0.0004525043294423743
+    },
+    "mismatched": {
+      "linear": 0.0013694635397416251,
+      "robust": 0.0008983658443813323
+    },
+    "pass": 0,
+    "total": 24
+  },
+  "angular": {
+    "archive_pass": 7,
+    "new_pass": 3,
+    "max_local_deg": 0.9852901904439695,
+    "global_inconclusive": 6,
+    "curvature_upper": 4.24969529420679,
+    "negative_seam_lower": 0.019328791311182706
+  },
+  "tess": {
+    "prior_count": 833784,
+    "new_counts": [
+      141240,
+      131016,
+      95200
+    ],
+    "new_reduction": 0.5327555338541667,
+    "new_dual_pass": 3
+  },
+  "rays": {
+    "selected": 18,
+    "pass": 18,
+    "tested": 23180,
+    "min_incidence": 0.007531702518463135,
+    "max_exact": 0.0001886151459361241,
+    "quadratic": {
+      "two": 12,
+      "tangent": 12,
+      "miss": 12
+    }
+  },
+  "native": {
+    "models": 27,
+    "renders": 81,
+    "rays": 518400,
+    "seconds": 35.571484471999895,
+    "blender": "5.3.0 RC",
+    "build": "f78a5e153839"
+  },
+  "memory_sha256": {
+    "new/discovery.sqlite": "024417b0c806c15e7736709542c1f35bff5d0db3ae0db2b58cfc57f97253e6d8",
+    "replay/academy.sqlite": "c4f2af2b6a5b2f97fc4aaceea076b6777f23734aa1446b9ce15680ebedbf398b"
+  },
+  "source_blob_sha": {
+    "multiscale/reserve_prepare.py": "43bdbc25bc300f94b60132f7fc9418cafcf9054d",
+    "multiscale/reserve_evaluate.py": "205c5b27e365844e623598eba846a8cd8294eb9e",
+    "multiscale/certify.py": "a417d38d772440a2a5f4ba9051ed7a762a73a185",
+    "multiscale/archive_audit.py": "4ea058ea239a550693d48966a0c18ae56a01769e",
+    "multiscale/study.py": "3ec07fe9c8360dd5b1abaf7561576fb914636a46",
+    "multiscale/angular.py": "57c9907846b62e384663f2d193ef763ca3bcb204",
+    "multiscale/run.py": "21675d4109056ef9bab5dafdaf9bdfec8fd6bc05",
+    "test_multiscale.py": "83fbaf5050e47101df275e539111c16cb7d83d6f"
+  },
+  "archive": {
+    "sha256": "90620da3088cf63844251ec55a05231c5cf1329b447fbca36129e66a2a0b468a",
+    "bytes": 17825688,
+    "entries": 218,
+    "manifest": 217
+  },
+  "status": "BLOCKED"
+}
