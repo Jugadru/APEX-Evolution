@@ -361,3 +361,7 @@ Recover [ACA-L-071–075](docs/academy-aca01-r16-skills.md). Refine with shared 
 
 ## FORGE REV8.3 — continuous angular and differential certificates
 Read [FORGE-37–39](docs/forge-rev83-continuous-differential-skills.md). Separate known-chart ideal angular area enclosures from native BVH sample gates, classify unknown separately and preserve tiny proved violations. Bound normalization by positive vector norm and use justified chart singular-value/Hessian bounds for derivative envelopes; loose bounds are not RMS recovery. Preserve first passing A and new reserve failures; local quadrature/flip objectives do not guarantee global metric improvement. No promotion.
+
+
+## Endurance REV15 — END-OPS-60–64
+Recover [REV15 evidence](docs/endurance-g32-rev15-independent-semantic.md) before transfer along curved seams. Regional identity is insufficient under tangential drift; compare independently known source parameter targets and actual nearest, preserve failures on original source geometry and do not confuse supplied weights with recovered mapping. Use outward intervals only with conservative bounds, exact fallback and tie retention. Certify angular incompatibility via rational squared cosine and preserve old gates. Audit decoded compression and raw importer separately. External semantic/artist validation still required. No automatic promotion or weight training.

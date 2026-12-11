@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 764 records as of 2026-12-11; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 804 records as of 2026-12-11; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -911,3 +911,14 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 | END-OPS-57 | Exact regional minimum and incompatible angular reference sets | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/26ae9c9ffd3bbaf9000e8fe217ad605760e0fc77/docs/endurance-g32-rev14-feature-aware-transfer.md) |
 | END-OPS-58 | Independently labeled folded-panel transfer fixture | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/26ae9c9ffd3bbaf9000e8fe217ad605760e0fc77/docs/endurance-g32-rev14-feature-aware-transfer.md) |
 | END-OPS-59 | Regional spatial transfer preserves prior AO and geometry | PRELIMINARY | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/26ae9c9ffd3bbaf9000e8fe217ad605760e0fc77/docs/endurance-g32-rev14-feature-aware-transfer.md) |
+
+
+## Endurance REV15 — independent reference and interval screening
+
+| ID | Technique | Status | Source |
+|---|---|---|---|
+| END-OPS-60 | Analytic curved-seam source correspondence under known displacement | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/220673b6c26ee4b6114544f9e6a043016077d13f/docs/endurance-g32-rev15-independent-semantic.md) |
+| END-OPS-61 | Known-source transfer on archived vehicle triangles | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/220673b6c26ee4b6114544f9e6a043016077d13f/docs/endurance-g32-rev15-independent-semantic.md) |
+| END-OPS-62 | Outward-rounded interval screening with exact fallback | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/220673b6c26ee4b6114544f9e6a043016077d13f/docs/endurance-g32-rev15-independent-semantic.md) |
+| END-OPS-63 | Rational angular incompatibility certificate | SCOPED | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/220673b6c26ee4b6114544f9e6a043016077d13f/docs/endurance-g32-rev15-independent-semantic.md) |
+| END-OPS-64 | Native coupon readback and compression precision control | NEGATIVE_CONTROL | [Pinned evidence](https://github.com/Jugadru/APEX-Evolution/blob/220673b6c26ee4b6114544f9e6a043016077d13f/docs/endurance-g32-rev15-independent-semantic.md) |

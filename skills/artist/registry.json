@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "1f429ad0b61a5c1a7dd88cbd38ce26b2da54dec1",
+  "snapshot": "220673b6c26ee4b6114544f9e6a043016077d13f",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits."
   },
   "counts": {
-    "SCOPED": 528,
+    "SCOPED": 531,
     "PRELIMINARY": 85,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 166,
+    "NEGATIVE_CONTROL": 168,
     "OPEN": 11
   },
   "records": [
@@ -15707,6 +15707,106 @@
         "path": "docs/ge08-rev91-adaptive-structural-discovery.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/6ceb4c9df18f204763b120ee497fc6fd010b0e57/docs/ge08-rev91-adaptive-structural-discovery.md"
       }
+    },
+    {
+      "id": "END-OPS-60",
+      "title": "Analytic curved-seam source correspondence under known displacement",
+      "tags": [
+        "seams",
+        "normals",
+        "projection",
+        "synthetic"
+      ],
+      "status": "SCOPED",
+      "evidence": "Two quadratic folded-panel families, four Blender meshes/18432 triangles, 14400 native queries per method. Analytic normal >1-degree failures unrestricted8046, regional4733, supplied parameter0 max .003972669 degrees. Normal-only 8/20mm regional0/0; normal8+tangent8mm regional4733/4800. Blender BVHTree confirms counts using stored analytic corner normals.",
+      "limits": "Source chart and labels supplied by construction, not inferred, no blind industrial or real LOD ground truth. No spatial production transfer.",
+      "source": {
+        "pr": 4,
+        "sha": "220673b6c26ee4b6114544f9e6a043016077d13f",
+        "path": "docs/endurance-g32-rev15-independent-semantic.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/220673b6c26ee4b6114544f9e6a043016077d13f/docs/endurance-g32-rev15-independent-semantic.md"
+      },
+      "reuse": "Freeze source coordinates and evaluate normal/tangential perturbations separately. Correct region does not imply correct point correspondence."
+    },
+    {
+      "id": "END-OPS-61",
+      "title": "Known-source transfer on archived vehicle triangles",
+      "tags": [
+        "lod",
+        "provenance",
+        "normals",
+        "negative"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "42496 source triangles, seeded one interior point per face, 3 controlled offsets (1/8mm geometric normal and 1mm normal+tangent), 127488 Godot canvas queries per method. Against known source: unrestricted5581, regional5074, supplied face/weights0 >1 degree, max .001478112 degrees. Native unrestricted vs CPU73 failures; regional0. CPU regional wrong-region0.",
+      "limits": "Manufactured labels on actual source geometry, not actual low-LOD correspondence or independent artist annotation. Supplied weights by construction, no discovery, no vehicle spatial renderer or physical GPU.",
+      "source": {
+        "pr": 4,
+        "sha": "220673b6c26ee4b6114544f9e6a043016077d13f",
+        "path": "docs/endurance-g32-rev15-independent-semantic.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/220673b6c26ee4b6114544f9e6a043016077d13f/docs/endurance-g32-rev15-independent-semantic.md"
+      },
+      "reuse": "Preserve transport of exact source parameters during simplification, validate tangential drift and actual nearest separately; retain all failures."
+    },
+    {
+      "id": "END-OPS-62",
+      "title": "Outward-rounded interval screening with exact fallback",
+      "tags": [
+        "projection",
+        "interval",
+        "exact-predicates",
+        "precision"
+      ],
+      "status": "SCOPED",
+      "evidence": "260 inclusion controls checked against independent Fraction distances; 27044 REV10 archived queries reproduce every exact minimum set and squared distance. 15533 singleton candidates, 11511 multi-candidate exact fallbacks, max2 survivors. Exact triangle calls 115757→38555 vs REV11, 115757 interval calls, 14557224 AABB checks; 28 incorrect floating proposals recovered.",
+      "limits": "CPU binary64 finite represented inputs, directed nextafter, not GPU or universal IEEE environment guarantee. All singleton distances still verified rationally. No timing speedup or new historical angular PASS.",
+      "source": {
+        "pr": 4,
+        "sha": "220673b6c26ee4b6114544f9e6a043016077d13f",
+        "path": "docs/endurance-g32-rev15-independent-semantic.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/220673b6c26ee4b6114544f9e6a043016077d13f/docs/endurance-g32-rev15-independent-semantic.md"
+      },
+      "reuse": "Use conservative lower/upper intervals, never take plane upper bound if interior uncertain; retain ties and exact fallback, compare original oracle and operation costs."
+    },
+    {
+      "id": "END-OPS-63",
+      "title": "Rational angular incompatibility certificate",
+      "tags": [
+        "seams",
+        "exact-predicates",
+        "normals",
+        "qa"
+      ],
+      "status": "SCOPED",
+      "evidence": "14 archived REV14 screen witnesses: independent Fraction exhaustive 12880 distances, 14/14 exact minimum sets and squared distances identical, 12 regional strictly farther. For all normal pairs compare rational dot sign and squared cosine against 99104/99225, a strict lower bound for cos²2°. 10/14 all-pair incompatibilities proved without acos.",
+      "limits": "Exact rational interpolation of represented binary normals, not continuous surface or artist-intended reference. Four not certified incompatible by this test. No oracle migration.",
+      "source": {
+        "pr": 4,
+        "sha": "220673b6c26ee4b6114544f9e6a043016077d13f",
+        "path": "docs/endurance-g32-rev15-independent-semantic.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/220673b6c26ee4b6114544f9e6a043016077d13f/docs/endurance-g32-rev15-independent-semantic.md"
+      },
+      "reuse": "If exact sets incompatible by angular triangle inequality, preserve both targets and seek explicitly approved independent semantic reference; never weaken historical gate."
+    },
+    {
+      "id": "END-OPS-64",
+      "title": "Native coupon readback and compression precision control",
+      "tags": [
+        "blender",
+        "godot",
+        "compression",
+        "qa"
+      ],
+      "status": "NEGATIVE_CONTROL",
+      "evidence": "Four new analytic panel meshes, 9604 vertices/18432 triangles; default Godot import 0/4 meets new 1µm diagnostic, max3.322850µm, raw ImporterMesh readback4/4 max8.284764nm. Triangle sets equal, normals all<=1°, default max.223001°, raw .031964°.",
+      "limits": "New coupon gate, not original vehicle precision threshold. Raw importer readback not saved renderer resource, default compression not fixed. No independent visual approval.",
+      "source": {
+        "pr": 4,
+        "sha": "220673b6c26ee4b6114544f9e6a043016077d13f",
+        "path": "docs/endurance-g32-rev15-independent-semantic.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/220673b6c26ee4b6114544f9e6a043016077d13f/docs/endurance-g32-rev15-independent-semantic.md"
+      },
+      "reuse": "Inspect native decoded arrays and raw import separately, preserve failed diagnostics; do not claim topological equality establishes coordinate precision."
     }
   ]
 }
