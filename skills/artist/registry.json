@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 205,
+    "SCOPED": 213,
     "PRELIMINARY": 42,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 44,
-    "OPEN": 22
+    "NEGATIVE_CONTROL": 46,
+    "OPEN": 23
   },
   "records": [
     {
@@ -6081,6 +6081,206 @@
         "sha": "6374bfffebb92fc544f485b963571aa1ee53292f",
         "path": "docs/critic-0815-global-contact-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/6374bfffebb92fc544f485b963571aa1ee53292f/docs/critic-0815-global-contact-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0816-01",
+      "title": "Algebraic affine event partition",
+      "status": "SCOPED",
+      "tags": [
+        "CCD",
+        "algebraic"
+      ],
+      "evidence": "35/35 optimized and 32/32 direct formerly unresolved pairs PASS; 255 rational and 54 irrational independent comparisons.",
+      "limits": "Binary-rational input and affine nondegenerate triangles; no positive physical clearance or whole vehicle guarantee.",
+      "reuse": "Partition by all affine minors, classify minimal dependencies and independently solve barycentric systems.",
+      "source": {
+        "pr": null,
+        "sha": "e9168912f52a9ba23f0772c6bd458083d2b83ac0",
+        "path": "docs/critic-0816-algebraic-contact-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e9168912f52a9ba23f0772c6bd458083d2b83ac0/docs/critic-0816-algebraic-contact-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0816-02",
+      "title": "Irrational and isolated contact controls",
+      "status": "SCOPED",
+      "tags": [
+        "VF",
+        "EE",
+        "roots"
+      ],
+      "evidence": "Irrational VF and EE, isolated even-root VF at 1/3, non-dyadic EE, coplanar and authorized simplex controls passed.",
+      "limits": "Laboratory method, not exhaustive validation for production.",
+      "reuse": "Keep degenerate/duplicate/wrong-side negatives; reject invalid identities.",
+      "source": {
+        "pr": null,
+        "sha": "e9168912f52a9ba23f0772c6bd458083d2b83ac0",
+        "path": "docs/critic-0816-algebraic-contact-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e9168912f52a9ba23f0772c6bd458083d2b83ac0/docs/critic-0816-algebraic-contact-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0816-03",
+      "title": "Initial-invalid recovery event census",
+      "status": "SCOPED",
+      "tags": [
+        "contact",
+        "recovery"
+      ],
+      "evidence": "Archived waypoint segments16150/16460 PASS plus five historical FAIL each; direct16463 PASS plus seven FAIL; zero unknowns.",
+      "limits": "Historical contacts persist until final closure; no monotone penetration depth proof.",
+      "reuse": "Separate no-new-contact recovery from full-path collision freedom.",
+      "source": {
+        "pr": null,
+        "sha": "e9168912f52a9ba23f0772c6bd458083d2b83ac0",
+        "path": "docs/critic-0816-algebraic-contact-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e9168912f52a9ba23f0772c6bd458083d2b83ac0/docs/critic-0816-algebraic-contact-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0816-04",
+      "title": "Global sparse waypoint constraints",
+      "status": "SCOPED",
+      "tags": [
+        "optimization",
+        "CCD"
+      ],
+      "evidence": "211 vertices,863 disjoint pair constraints,5873 rows,1713 incident pair postchecks; max adjustment .0065743um vs1.352989um; 32610 positive proofs, historical five failures each segment, zero unknowns.",
+      "limits": "Single sparse L1 waypoint LP, prior feasible geometry and authorized identities required; not full nonlinear constrained solver.",
+      "reuse": "Recheck all swept candidates and face regularity after optimization.",
+      "source": {
+        "pr": null,
+        "sha": "e9168912f52a9ba23f0772c6bd458083d2b83ac0",
+        "path": "docs/critic-0816-algebraic-contact-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e9168912f52a9ba23f0772c6bd458083d2b83ac0/docs/critic-0816-algebraic-contact-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0816-05",
+      "title": "Adaptive tangent prior",
+      "status": "SCOPED",
+      "tags": [
+        "normals",
+        "curvature"
+      ],
+      "evidence": "Three new G3 seeds, full normals and256 exact positions: adaptive and fixed3 each6/6, worst .319739mm; smooth .1 5/6.",
+      "limits": "Same source/noise family; geometric gates only, narrow margin; no general superiority.",
+      "reuse": "Freeze parameter before validation and preserve old solver.",
+      "source": {
+        "pr": null,
+        "sha": "e9168912f52a9ba23f0772c6bd458083d2b83ac0",
+        "path": "docs/critic-0816-algebraic-contact-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e9168912f52a9ba23f0772c6bd458083d2b83ac0/docs/critic-0816-algebraic-contact-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0816-06",
+      "title": "Partial acquisition limitations",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "observability",
+        "partial"
+      ],
+      "evidence": "162 dev conditions,324 regional outcomes; 150 partial main cases all fail. New seeds rank+coverage 768 positions:25% 3/6,50% 4/6; worst50% position .234810mm, reflection7.995822deg.",
+      "limits": "Simulated exact observations; main partial geometry still blocked.",
+      "reuse": "Do not accept positional success when reflection fails.",
+      "source": {
+        "pr": null,
+        "sha": "e9168912f52a9ba23f0772c6bd458083d2b83ac0",
+        "path": "docs/critic-0816-algebraic-contact-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e9168912f52a9ba23f0772c6bd458083d2b83ac0/docs/critic-0816-algebraic-contact-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0816-07",
+      "title": "Historical exact replay discrepancy",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "replay",
+        "precision"
+      ],
+      "evidence": "Three thread settings reproduce 0.8.15 coordinates exactly; all15 initial coefficients equal;6/15 full 0.8.14 arrays match; nine differ max relative3.02033e-13, all regenerated verified.",
+      "limits": "Cause not established; thread count not explanatory in tested environment.",
+      "reuse": "Preserve original coefficients and never claim bit-identical old replay.",
+      "source": {
+        "pr": null,
+        "sha": "e9168912f52a9ba23f0772c6bd458083d2b83ac0",
+        "path": "docs/critic-0816-algebraic-contact-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e9168912f52a9ba23f0772c6bd458083d2b83ac0/docs/critic-0816-algebraic-contact-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0816-08",
+      "title": "New automotive component transfer",
+      "status": "SCOPED",
+      "tags": [
+        "transfer",
+        "normals"
+      ],
+      "evidence": "Two isolated components from independent source model and new compact bump+tangential drift,18 assessments. Fixed3 6/6 and16736/16736 pair certificates; adaptive6/6; fixed .1 5/6; worst fixed3 .140885mm, no exact positions.",
+      "limits": "Model unit not calibrated; complete simulated normals; two components only, CC BY-SA 3.0 source by Mike Pan.",
+      "reuse": "Validate new damage families and retain independent source license; no asset publication.",
+      "source": {
+        "pr": null,
+        "sha": "e9168912f52a9ba23f0772c6bd458083d2b83ac0",
+        "path": "docs/critic-0816-algebraic-contact-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e9168912f52a9ba23f0772c6bd458083d2b83ac0/docs/critic-0816-algebraic-contact-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0816-09",
+      "title": "Principal curvature diagnostics",
+      "status": "SCOPED",
+      "tags": [
+        "curvature",
+        "G2"
+      ],
+      "evidence": "Analytic plane/sphere/cylinder max error .001481/unit; seam controls0 vs3 curvature jump; component p95 deviations .138363→.007135 and .832912→.030151 per model unit.",
+      "limits": "Discrete local estimate, three vertices not evaluated; not exact G2 or physical scale certification.",
+      "reuse": "Use analytic controls and report conditioning/coverage.",
+      "source": {
+        "pr": null,
+        "sha": "e9168912f52a9ba23f0772c6bd458083d2b83ac0",
+        "path": "docs/critic-0816-algebraic-contact-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e9168912f52a9ba23f0772c6bd458083d2b83ac0/docs/critic-0816-algebraic-contact-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0816-10",
+      "title": "Native smooth reflection diagnostics",
+      "status": "SCOPED",
+      "tags": [
+        "blender",
+        "godot",
+        "reflection"
+      ],
+      "evidence": "6 imports each,12/12 decoded buffers,12 Blender CPU smooth-normal stripe renders in two directions.",
+      "limits": "No PBR/material/motion/optical/human artistic certification.",
+      "reuse": "Keep diagnostics distinct from geometric and industrial gates.",
+      "source": {
+        "pr": null,
+        "sha": "e9168912f52a9ba23f0772c6bd458083d2b83ac0",
+        "path": "docs/critic-0816-algebraic-contact-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e9168912f52a9ba23f0772c6bd458083d2b83ac0/docs/critic-0816-algebraic-contact-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0816-11",
+      "title": "Integrated qualification",
+      "status": "OPEN",
+      "tags": [
+        "safety",
+        "production"
+      ],
+      "evidence": "388 tests exit0, 361 prior preserved. Eleven path matrices independently checked; all classified, historical initial failures retained.",
+      "limits": "DV26/DV29,0.9, semantics, partial normals, exact old replay, optical/art and whole vehicle gates remain blocked.",
+      "reuse": "No merge, asset publication, release promotion or weight updates.",
+      "source": {
+        "pr": null,
+        "sha": "e9168912f52a9ba23f0772c6bd458083d2b83ac0",
+        "path": "docs/critic-0816-algebraic-contact-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e9168912f52a9ba23f0772c6bd458083d2b83ac0/docs/critic-0816-algebraic-contact-skills.md"
       }
     }
   ]
