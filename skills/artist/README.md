@@ -960,3 +960,7 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 | END-OPS-69 | Automatic local coordinate-plane chart selection | SCOPED |
 | END-OPS-70 | Exact continuous displacement on common piecewise-affine chart | SCOPED |
 | END-OPS-71 | QEM-only ranking cannot guarantee displacement | NEGATIVE_CONTROL |
+
+
+## MEMORY 1.4 REV10 R02–R03
+[R02](../../docs/memory-14-rev10-r02-certified-adaptive.md) and [R03](../../docs/memory-14-rev10-r03-shared-native.md), AM-092–101. R03 preserves 894 existing records, recovers five R02 records and adds five scoped/negative cards. Shared native compressed frame passes on two distinct RIDs; default GLB independent compression remains a negative. THB sampled fits and conservative coarsening pass within scope; dual fairness and missing original REV9 remain blocked. No merge or promotion.
