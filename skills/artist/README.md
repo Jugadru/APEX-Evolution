@@ -960,3 +960,7 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 | END-OPS-69 | Automatic local coordinate-plane chart selection | SCOPED |
 | END-OPS-70 | Exact continuous displacement on common piecewise-affine chart | SCOPED |
 | END-OPS-71 | QEM-only ranking cannot guarantee displacement | NEGATIVE_CONTROL |
+
+
+## GE03L REV5
+[Ten evidence cards](../../docs/ge03l-rev5-robust-semantic-competitive-splines.md) — frozen replay, robust noisy graphs, occlusion ambiguity, competitive splines, native negatives, calibration, certificates, evolution and costs. Registry 904 at this revision. No promotion.
