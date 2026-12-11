@@ -568,3 +568,7 @@ Owner authorized native Blender continuation with a more rectangular rather than
 
 ## Endurance REV15 — independent semantic reference and interval screening (2026-12-11)
 [END-OPS-60–64](docs/endurance-g32-rev15-independent-semantic.md). Two analytic curved families: 14400 queries/method, unrestricted8046/regional4733/supplied parameter0 failures >1°. Actual source triangles with controlled displacements:127488 queries/method, unrestricted5581/regional5074/known weights0. Known-origin tests do not recover actual LOD mapping. CPU interval filter reproduces all27044 exact sets and distances, 38555 rational evaluations, 260 controls. Rational angular certificate confirms ten incompatible historical screen witnesses. Native coupon default compression diagnostic fails4/4, raw4/4 pass. Original geometry and sampled regressions rerun; no external artist or physical reference, full PBR or production. No weights changed.
+
+
+## GE03L REV2
+[Evidence](docs/ge03l-rev2-character-line-normal-fidelity.md). REV1 integrity101/101, 32 prior and15 new evidence contracts. Two-line local BMW all four sample sets pass and native tails improve; single-line negative preserved. Exact scoped normal and SSI proofs, adaptive THB, acquisition and guided crossing negatives, 1920 evolutionary calls. Original 0.3K absent; GE04 blocked.
