@@ -1,6 +1,6 @@
 # APEX Artist Skill Library — START HERE
 
-Public, versioned technical research catalog. 814 records as of 2026-12-11; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
+Public, versioned technical research catalog. 823 records as of 2026-12-11; this is not a collection of independently homologated skills. No model weights, personal memories, private assets, binary files or external services.
 
 ## How to recover and apply
 1. Read destination AGENTS.md, check branch/SHA, permissions and current gates.
@@ -932,3 +932,7 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 
 ## SURFACE MASTERY 1.12 REV7
 [Vector rational certificate, UV repair and independent design](../../docs/surface-mastery-112-rev7-curvature-probe.md): SM112R7-01–08 (five scoped, three negative controls). Original REV4 and historic archive recovery, joint budget/precision, general Gregory and production art remain blocked.
+
+
+## SURFACE MASTERY 1.12 REV8
+[Exact UV, rational charts, compatible networks and concept refinement](../../docs/surface-mastery-112-rev8-intrinsic-probe.md): SM112R8-01–09 (six scoped records, three negative controls). Original REV4 and historical recovery, joint budget/precision and art remain blocked.
