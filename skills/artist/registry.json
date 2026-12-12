@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 220,
+    "SCOPED": 228,
     "PRELIMINARY": 42,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 50,
-    "OPEN": 24
+    "NEGATIVE_CONTROL": 53,
+    "OPEN": 25
   },
   "records": [
     {
@@ -6498,6 +6498,222 @@
         "sha": "ab881cb11ff4c418a60040919fd8d2cedae8d7e6",
         "path": "docs/critic-0817-differential-untangling-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/ab881cb11ff4c418a60040919fd8d2cedae8d7e6/docs/critic-0817-differential-untangling-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0818-01",
+      "title": "Partial-normal penalty recovery",
+      "status": "SCOPED",
+      "tags": [
+        "normals",
+        "acquisition"
+      ],
+      "evidence": "96 development conditions,192 regional assessments; 25% at768 exact simulated anchors, penalty .3 recovers4/6 to6/6; frozen new seeds6/6 and old validation6/6.",
+      "limits": "Lower budgets384/512/640 fail at25%; same G3 and noise family.",
+      "reuse": "Freeze selected policy before new seeds; retain old failures.",
+      "source": {
+        "pr": null,
+        "sha": "4f0809afea9819fec75d42ee44e2e5d12daf7e02",
+        "path": "docs/critic-0818-intrinsic-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f0809afea9819fec75d42ee44e2e5d12daf7e02/docs/critic-0818-intrinsic-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0818-02",
+      "title": "Reduced anchor budget",
+      "status": "SCOPED",
+      "tags": [
+        "observability",
+        "CCD"
+      ],
+      "evidence": "50% at640 anchors, penalty .3:6/6 development,new seeds,old validation each;16.67% fewer anchors. Two representative G3 suffixes35270/35270 positive independently checked.",
+      "limits": "Other ten new trajectories geometry-only; simulated normals/anchors.",
+      "reuse": "Compare budgets and retain .32mm/5deg gates.",
+      "source": {
+        "pr": null,
+        "sha": "4f0809afea9819fec75d42ee44e2e5d12daf7e02",
+        "path": "docs/critic-0818-intrinsic-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f0809afea9819fec75d42ee44e2e5d12daf7e02/docs/critic-0818-intrinsic-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0818-03",
+      "title": "Barycentric intersection excursion",
+      "status": "SCOPED",
+      "tags": [
+        "intersection",
+        "intrinsic"
+      ],
+      "evidence": "650 exact samples across10 historical segments; no sampled increase, all five pairs reach zero.",
+      "limits": "Dimensionless affine-invariant triangle-local proxy, boundary contacts may score zero, polygons>2 unknown; no continuous monotonic proof.",
+      "reuse": "Never substitute metric for CCD.",
+      "source": {
+        "pr": null,
+        "sha": "4f0809afea9819fec75d42ee44e2e5d12daf7e02",
+        "path": "docs/critic-0818-intrinsic-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f0809afea9819fec75d42ee44e2e5d12daf7e02/docs/critic-0818-intrinsic-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0818-04",
+      "title": "Nonlinear endpoint recovery",
+      "status": "SCOPED",
+      "tags": [
+        "contact",
+        "optimization"
+      ],
+      "evidence": "Window ten initial pairs→0 at endpoint including float32 export,16 active vertices,8 iterations, .000198302mm displacement/.354401deg reflection.",
+      "limits": "L2 endpoint solver, not full differential solver; trajectory FAIL.",
+      "reuse": "Jointly vary separating planes and vertex positions; exact postcheck mandatory.",
+      "source": {
+        "pr": null,
+        "sha": "4f0809afea9819fec75d42ee44e2e5d12daf7e02",
+        "path": "docs/critic-0818-intrinsic-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f0809afea9819fec75d42ee44e2e5d12daf7e02/docs/critic-0818-intrinsic-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0818-05",
+      "title": "Window transient contacts",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "CCD",
+        "untangling"
+      ],
+      "evidence": "1041 pairs:1015 PASS,26 FAIL (10 old+16 new), zero inconclusive after12 algebraic fallbacks.",
+      "limits": "Static clean endpoint not safe trajectory.",
+      "reuse": "Retain all new witnesses; recheck entire path.",
+      "source": {
+        "pr": null,
+        "sha": "4f0809afea9819fec75d42ee44e2e5d12daf7e02",
+        "path": "docs/critic-0818-intrinsic-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f0809afea9819fec75d42ee44e2e5d12daf7e02/docs/critic-0818-intrinsic-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0818-06",
+      "title": "New isolated component transfer",
+      "status": "SCOPED",
+      "tags": [
+        "transfer",
+        "normals"
+      ],
+      "evidence": "Exhaust and grille trim: fixed3 6/6 vs fixed.1 5/6; 30501/30501 independently verified continuous pair proofs.",
+      "limits": "Same licensed BMW model, nominal units, complete simulated normals, no real sensor or unseen vehicle.",
+      "reuse": "Audit original and damaged geometry before reconstruction.",
+      "source": {
+        "pr": null,
+        "sha": "4f0809afea9819fec75d42ee44e2e5d12daf7e02",
+        "path": "docs/critic-0818-intrinsic-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f0809afea9819fec75d42ee44e2e5d12daf7e02/docs/critic-0818-intrinsic-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0818-07",
+      "title": "Parametric reparameterization G2",
+      "status": "SCOPED",
+      "tags": [
+        "G2",
+        "parametric"
+      ],
+      "evidence": "Six controls, two pass with supplied polynomial transition, four rejected by contract.",
+      "limits": "No arbitrary map discovery or mesh G2; orientation reversal rejection not proof of impossibility.",
+      "reuse": "Check regularity, positive transition determinant and two-jets.",
+      "source": {
+        "pr": null,
+        "sha": "4f0809afea9819fec75d42ee44e2e5d12daf7e02",
+        "path": "docs/critic-0818-intrinsic-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f0809afea9819fec75d42ee44e2e5d12daf7e02/docs/critic-0818-intrinsic-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0818-08",
+      "title": "Ambient curvature tensors",
+      "status": "SCOPED",
+      "tags": [
+        "curvature",
+        "tensor"
+      ],
+      "evidence": "Analytic error2.665e-15; covariance residual3.241e-15; P95 errors .309336→.021844 and3.712029→.106228,722 vertices evaluated each state.",
+      "limits": "Diagnostics only, not tensor-target reconstruction or optical proof.",
+      "reuse": "Compare full tensors and valid-fit coverage.",
+      "source": {
+        "pr": null,
+        "sha": "4f0809afea9819fec75d42ee44e2e5d12daf7e02",
+        "path": "docs/critic-0818-intrinsic-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f0809afea9819fec75d42ee44e2e5d12daf7e02/docs/critic-0818-intrinsic-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0818-09",
+      "title": "Semantic ambiguity",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "semantics",
+        "reference"
+      ],
+      "evidence": "Four geometry proposal controls; continuous and independent trim with identical geometry indistinguishable, all abstain.",
+      "limits": "No automatic authorization; licensed photo candidates only, no calibration.",
+      "reuse": "Keep source evidence and geometry proposals separate.",
+      "source": {
+        "pr": null,
+        "sha": "4f0809afea9819fec75d42ee44e2e5d12daf7e02",
+        "path": "docs/critic-0818-intrinsic-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f0809afea9819fec75d42ee44e2e5d12daf7e02/docs/critic-0818-intrinsic-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0818-10",
+      "title": "ULP replay ambiguity",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "replay",
+        "precision"
+      ],
+      "evidence": "15/15 regenerated valid,6/15 archived exact;45/45 single ULP perturbations alter coefficients with unchanged float32 and valid certificate.",
+      "limits": "Cause of nine historical differences unresolved.",
+      "reuse": "Retain full-precision sources, do not infer exact coordinates from exports.",
+      "source": {
+        "pr": null,
+        "sha": "4f0809afea9819fec75d42ee44e2e5d12daf7e02",
+        "path": "docs/critic-0818-intrinsic-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f0809afea9819fec75d42ee44e2e5d12daf7e02/docs/critic-0818-intrinsic-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0818-11",
+      "title": "Native decoded geometry",
+      "status": "SCOPED",
+      "tags": [
+        "blender",
+        "godot"
+      ],
+      "evidence": "11 imports each,22/22 geometry readbacks pass1um/.01deg.",
+      "limits": "No renders, optical/material/motion or independent art proof.",
+      "reuse": "Separate native buffer verification and path proof.",
+      "source": {
+        "pr": null,
+        "sha": "4f0809afea9819fec75d42ee44e2e5d12daf7e02",
+        "path": "docs/critic-0818-intrinsic-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f0809afea9819fec75d42ee44e2e5d12daf7e02/docs/critic-0818-intrinsic-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0818-12",
+      "title": "Integrated qualification",
+      "status": "OPEN",
+      "tags": [
+        "safety",
+        "production"
+      ],
+      "evidence": "422 tests exit0;405 previous retained;2362 archive files,2279 previous byte-identical.",
+      "limits": "All historical and new essential failures/unknowns retained; full nonlinear solve, general penetration, lower25% budget, window path, arbitrary G2, semantics, calibrated photos, nine precision divergences, DV26/DV29/0.9 remain blocked.",
+      "reuse": "No merge, production promotion, asset publication or weight update.",
+      "source": {
+        "pr": null,
+        "sha": "4f0809afea9819fec75d42ee44e2e5d12daf7e02",
+        "path": "docs/critic-0818-intrinsic-reconstruction-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f0809afea9819fec75d42ee44e2e5d12daf7e02/docs/critic-0818-intrinsic-reconstruction-skills.md"
       }
     }
   ]
