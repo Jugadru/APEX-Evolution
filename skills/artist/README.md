@@ -968,3 +968,7 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 
 ## High-Impact Modeling 1.0
 [Five operational cards HIM-01–05](https://github.com/Jugadru/APEX-Evolution/blob/834d020e05f4192cf68d7be224cc16766cbaff65/docs/high-impact-modeling-10-rocker.md): mechanical hardpoint sculpture, position-only refinement negative, clipped-grid transfer, virtual rotation envelope, native compression and articulation. Scoped experimental evidence, no production or independent art approval.
+
+
+## GE03L REV6
+[Nine evidence cards](../../docs/ge03l-rev6-reflection-aware-fairing.md) — frozen replay, reflection fairing negatives, exact energy, active discrimination, calibration/sparse replay, guide rings, SSI crossings and constrained evolution. Registry 926 at this revision. No promotion.
