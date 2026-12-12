@@ -1,0 +1,126 @@
+{
+  "base": "fc12af08a2ec050d7dee89bba5b989c79d64c9c7",
+  "artistic_memory": {
+    "sha": "1effef0284b645c28b00360ece32ed064261d8fe",
+    "records": 905
+  },
+  "seeds": {
+    "fit": 3295846566,
+    "envelope_tangent": 2335525903,
+    "unused": 4061676942,
+    "noise": 51942015
+  },
+  "tests": {
+    "prior": 100,
+    "new": 4,
+    "passed": 104
+  },
+  "prior_archive_sha256": "b60bc421b9703749c4fc01918cd29924c7920f576e55688d940a762ab32a6422",
+  "prior_manifest": 242,
+  "recovered_protocol_blob": "166a814171f3ef1775d53a91253ac83bd807784b",
+  "e0_identical": true,
+  "fit": {
+    "readings": 246,
+    "tasks": 6,
+    "fresh": 4,
+    "exposed_regression": 1,
+    "ood": 1,
+    "dense": {
+      "position": 4,
+      "mixed": 2,
+      "active": 3
+    },
+    "native": {
+      "position": 3,
+      "mixed": 1,
+      "active": 2
+    },
+    "rank_full_records": 18,
+    "fresh1_error": {
+      "position": 0.001063791041847617,
+      "mixed": 0.0024835054119272115,
+      "active": 3.3306690738754696e-16
+    },
+    "regression_dense": {
+      "position": 1.9892554270484197e-10,
+      "mixed": 8.104628079763643e-15,
+      "active": 7.510436716984259e-12
+    },
+    "regression_reference_c2": 0.10248952573619204,
+    "hidden": {
+      "radius": 0.012,
+      "peak": 0.025,
+      "all_observations_outside_support": true,
+      "pass": 0
+    }
+  },
+  "envelope": {
+    "jet_readings": 108,
+    "cells": 256,
+    "errors": [
+      0.003125,
+      0.003125,
+      0.001875
+    ],
+    "pass": 0,
+    "total": 3
+  },
+  "tangent": {
+    "simple_roots": 8,
+    "exact_double_roots": 4,
+    "misses": 4,
+    "generic_unresolved": 4
+  },
+  "noise": {
+    "readings": 768,
+    "matched": {
+      "separate": 0.0004904569419530127,
+      "fixed": 0.00048219107167531947,
+      "estimated": 0.0004407938607786342,
+      "rho_mae": 0.04743018470831869
+    },
+    "mismatched": {
+      "separate": 0.0008653071672213602,
+      "fixed": 0.0008661701728876004,
+      "estimated": 0.0008240412352344733,
+      "rho_mae": 0.06872849817471265
+    },
+    "pass": 0,
+    "total": 24
+  },
+  "historical": {
+    "dual_pass": 10,
+    "angular_pass": 10,
+    "triangles": 833784,
+    "reference_triangles": 1835008,
+    "max_angular_deg": 0.9852901904439695,
+    "sine_lower": 4.5499465817603895,
+    "narrow_bound": 9.106655983896194e-7
+  },
+  "native": {
+    "models": 24,
+    "renders": 72,
+    "rays": 460800,
+    "seconds": 9.68617042400001,
+    "blender": "5.3.0 Release Candidate",
+    "build": "f78a5e153839"
+  },
+  "source_blob_sha": {
+    "guided/study.py": "8dcb39808fcc7379d5ee63d6c9a5e5cdc66662b6",
+    "guided/certify.py": "324010972080e2571557c216f0256dc403f81a10",
+    "guided/noise.py": "9b477865d9cf51ce93d7f522e6389c8b20fae464",
+    "guided/audit.py": "fad63b988fe64f452249e53e82b6862300783ada",
+    "test_guided.py": "bea0e1e171085234272831aa44b9c32fb712d621"
+  },
+  "memory_sha256": {
+    "discovery": "024417b0c806c15e7736709542c1f35bff5d0db3ae0db2b58cfc57f97253e6d8",
+    "academy": "c4f2af2b6a5b2f97fc4aaceea076b6777f23734aa1446b9ce15680ebedbf398b"
+  },
+  "archive": {
+    "entries": 200,
+    "manifest": 199,
+    "bytes": 1613918,
+    "sha256": "5573af70daeab4ab20723ea8a5dc5f3c4a082f591d10d476c80bb5729953d577"
+  },
+  "status": "BLOCKED"
+}

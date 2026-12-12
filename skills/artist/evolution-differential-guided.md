@@ -1,0 +1,7 @@
+# Differentially Guided Structural Intelligence — research cards
+- EVO-JET-EQUAL-BUDGET (SCOPED comparative): 198 fit scalars+48 validation; active jets uniquely recover one overlapping triple, overall 2/6 full vs position3/6 and fixed jets1/6. Exact simulated derivatives, no general advantage or equal compute.
+- EVO-NONLINEAR-RANK (NEGATIVE_CONTROL): selected18/18 full local normalized numerical Jacobian rank yet only6/18 full approval; duplicate component rank loss detected. Never infer global uniqueness or correct family from rank alone.
+- EVO-JET-INVISIBLE (NEGATIVE_CONTROL): compact radius .012 amplitude .025 outside all acquired/validation locations in three policies; derivatives also zero. No unconditional finite transcript reconstruction.
+- EVO-JET-ENVELOPE (SCOPED / precision FAIL): rational Taylor bounds with a priori Hessian and measurement-error limits, 256 cells, three quadratic examples0/3 at1e-4, linear exact control. Not a data-only inference of smoothness.
+- EVO-GAUSS-DOUBLE-CONTACT (SCOPED): exact center equality and nonzero second derivative certify4 double roots in single positive Gaussian; generic isolator still unresolved4, eight simple roots and four misses. Not general mixtures.
+- EVO-ESTIMATED-AR1 (SCOPED comparative / NEGATIVE_CONTROL): robust residual lag correlation estimation improves mean errors vs fixed or no whitening in one paired24-task synthetic study;0/24 per policy. No physical calibration.
