@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "55e8b68a2c37fdb5d2a78af0571a53aac2b0caa8",
+  "snapshot": "308f4edab00e2dd2d9e39c9fa33e4174877a34f7",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
@@ -9,10 +9,10 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits. ASL REV2-C2C: 186 prior +18 new methods, sampled dual fairing recovered, corrected remesh/native exact per-part scopes; Blender OBJ wall failure retained. ASL REV2-D2: 221 baseline hashes, 214 prior + 21 new methods, exact continuous cone for stored reflector faces, native optical and geometry probes; default Godot compression and full assembly/continuous C2C/art gates remain open. Endurance REV16/16.1: 37 manifest entries and two CRCs verified; three Python experiments rerun with matching outputs, archived native tests not rerun. See END-OPS-65–71; no vehicle approval. HIM1.0: original isolated rocker, 3 native Blender reopens, 9 renders, 6 native Godot imports, 50 hashes, scoped geometry and negative controls; no production or independent art."
   },
   "counts": {
-    "SCOPED": 613,
+    "SCOPED": 621,
     "PRELIMINARY": 91,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 202,
+    "NEGATIVE_CONTROL": 206,
     "OPEN": 11
   },
   "records": [
@@ -18156,6 +18156,235 @@
         "sha": "afb04643cda17f149023a216bfd542009b098750",
         "path": "docs/ge03l-rev6-reflection-aware-fairing.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/afb04643cda17f149023a216bfd542009b098750/docs/ge03l-rev6-reflection-aware-fairing.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2D4-WELD",
+      "title": "Verified native reconstruction by topological identity",
+      "status": "SCOPED",
+      "tags": [
+        "optics",
+        "weld",
+        "provenance",
+        "Godot"
+      ],
+      "evidence": "240 default-compressed tiles reconstructed from decoded coordinates; 36896 faces,18448 vertices,55344 edges, no incidence/link/area failures;768 rays max .015664deg.",
+      "limits": "Uncompressed reconstructed buffers; no full embedding, renderer, LOD or physical mount proof.",
+      "reuse": "Verify raw decoded positions/indices, canonical oriented face bijection and unique vertex mapping before averaging; repeat native ray and exact cone checks.",
+      "source": {
+        "pr": 4,
+        "sha": "308f4edab00e2dd2d9e39c9fa33e4174877a34f7",
+        "path": "docs/asl-061c-rev2d4-unified-optical-geometry.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/308f4edab00e2dd2d9e39c9fa33e4174877a34f7/docs/asl-061c-rev2d4-unified-optical-geometry.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2D4-LATTICE",
+      "title": "Shared dyadic optical coordinate lattice",
+      "status": "SCOPED",
+      "tags": [
+        "quantization",
+        "seams",
+        "precision"
+      ],
+      "evidence": "2^-24m common grid after native reconstruction, 768 rays max .024326deg; exact integer grid coordinates.",
+      "limits": "Runtime common lattice, not a fix for stock import compression or raw seams.",
+      "reuse": "Preserve common vertex IDs and test integer coordinates after native readback.",
+      "source": {
+        "pr": 4,
+        "sha": "308f4edab00e2dd2d9e39c9fa33e4174877a34f7",
+        "path": "docs/asl-061c-rev2d4-unified-optical-geometry.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/308f4edab00e2dd2d9e39c9fa33e4174877a34f7/docs/asl-061c-rev2d4-unified-optical-geometry.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2D4-PROVENANCE",
+      "title": "In-range and out-of-range identity counterexamples",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "topology",
+        "provenance",
+        "negative"
+      ],
+      "evidence": "Out-of-range and in-range alias controls rejected; removing one face produces three boundary edges per insert.",
+      "limits": "Sidecar integrity is not cryptographic authentication of arbitrary coordinated metadata edits.",
+      "reuse": "Verify face IDs and cyclic orientation, not merely vertex proximity or index range.",
+      "source": {
+        "pr": 4,
+        "sha": "308f4edab00e2dd2d9e39c9fa33e4174877a34f7",
+        "path": "docs/asl-061c-rev2d4-unified-optical-geometry.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/308f4edab00e2dd2d9e39c9fa33e4174877a34f7/docs/asl-061c-rev2d4-unified-optical-geometry.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2D4-CONE",
+      "title": "Exact optical cone and nominal clearance after welding",
+      "status": "SCOPED",
+      "tags": [
+        "exact",
+        "cone",
+        "clearance"
+      ],
+      "evidence": "107520 exact vertex predicates across reconstructed and dyadic-grid modes; no failures; nominal>=1mm containment; displaced-source and +8mm clearance controls fail.",
+      "limits": "Actual CAD contacts, self-intersections and mounts not certified.",
+      "reuse": "Recover binary32 coordinates exactly and apply rational cone/clearance predicates to actual native readback.",
+      "source": {
+        "pr": 4,
+        "sha": "308f4edab00e2dd2d9e39c9fa33e4174877a34f7",
+        "path": "docs/asl-061c-rev2d4-unified-optical-geometry.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/308f4edab00e2dd2d9e39c9fa33e4174877a34f7/docs/asl-061c-rev2d4-unified-optical-geometry.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2D4-AXIS",
+      "title": "Apex-centered asphere numerical conditioning",
+      "status": "SCOPED",
+      "tags": [
+        "asphere",
+        "normal",
+        "local-frame"
+      ],
+      "evidence": "43200 faces unchanged; historical near-axis .761504->.413848mm; 1408 validation rays each engine max Blender .428858mm, Godot uncompressed .428941mm.",
+      "limits": "Nonzero-radius axial incidence only; no general extended-source lens certification.",
+      "reuse": "Select optical origin near small sag differences and preserve both surface and focus reference.",
+      "source": {
+        "pr": 4,
+        "sha": "308f4edab00e2dd2d9e39c9fa33e4174877a34f7",
+        "path": "docs/asl-061c-rev2d4-unified-optical-geometry.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/308f4edab00e2dd2d9e39c9fa33e4174877a34f7/docs/asl-061c-rev2d4-unified-optical-geometry.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2D4-LENS-COMP",
+      "title": "Lens default compression destroys focal accuracy",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "compression",
+        "lens",
+        "native"
+      ],
+      "evidence": "Default compressed lens 18 invalid solutions; valid max focus error20.425471mm.",
+      "limits": "Uncompressed alternative passes; no stock compressor fix.",
+      "reuse": "Check actual facet slopes and focal error, not zero-area counts alone.",
+      "source": {
+        "pr": 4,
+        "sha": "308f4edab00e2dd2d9e39c9fa33e4174877a34f7",
+        "path": "docs/asl-061c-rev2d4-unified-optical-geometry.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/308f4edab00e2dd2d9e39c9fa33e4174877a34f7/docs/asl-061c-rev2d4-unified-optical-geometry.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2D4-JOINT-THB",
+      "title": "Joint inverse angular distribution in a THB subspace",
+      "status": "SCOPED",
+      "tags": [
+        "THB",
+        "inverse-optics",
+        "Lambertian"
+      ],
+      "evidence": "30-dimensional subspace global quadratic+25 fine basis; 32768 full holdout joint TV D3 .327072, joint quadratic .201192, THB .0571354; capture71.4691%;370 independent oracle comparisons <=6.055e-9deg.",
+      "limits": "Conditional joint angular distribution, not screen irradiance or complete THB space.",
+      "reuse": "Freeze target joint distribution and holdout; compare against same-objective global baseline and report capture separately.",
+      "source": {
+        "pr": 4,
+        "sha": "308f4edab00e2dd2d9e39c9fa33e4174877a34f7",
+        "path": "docs/asl-061c-rev2d4-unified-optical-geometry.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/308f4edab00e2dd2d9e39c9fa33e4174877a34f7/docs/asl-061c-rev2d4-unified-optical-geometry.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2D4-STAGGER",
+      "title": "Staggered angular rings for freeform optics",
+      "status": "SCOPED",
+      "tags": [
+        "tessellation",
+        "THB",
+        "native"
+      ],
+      "evidence": "Aligned24928-face reserve2.063063deg FAIL; staggered23520 faces fresh8192 rays max1.715094deg, hard TV .0613033; Godot uncompressed365 common of512 max .000326238deg.",
+      "limits": "Sampled mesh comparison only; no continuous optical certificate or mounted replacement.",
+      "reuse": "Compare angular sampling/diagonal orientations under fixed triangle budget; retain failures and use fresh reserve.",
+      "source": {
+        "pr": 4,
+        "sha": "308f4edab00e2dd2d9e39c9fa33e4174877a34f7",
+        "path": "docs/asl-061c-rev2d4-unified-optical-geometry.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/308f4edab00e2dd2d9e39c9fa33e4174877a34f7/docs/asl-061c-rev2d4-unified-optical-geometry.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2D4-THB-COMP",
+      "title": "Compressed freeform optical transport counterexample",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "compression",
+        "freeform",
+        "Godot"
+      ],
+      "evidence": "Default .187748deg discrepancy vs .05deg despite capture match512/512; uncompressed .000326238deg.",
+      "limits": "No global compressed transport correction.",
+      "reuse": "Distinguish matching capture from matching reflected direction.",
+      "source": {
+        "pr": 4,
+        "sha": "308f4edab00e2dd2d9e39c9fa33e4174877a34f7",
+        "path": "docs/asl-061c-rev2d4-unified-optical-geometry.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/308f4edab00e2dd2d9e39c9fa33e4174877a34f7/docs/asl-061c-rev2d4-unified-optical-geometry.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2D4-RING",
+      "title": "3D curved guide with parametric optical normal field",
+      "status": "SCOPED",
+      "tags": [
+        "TIR",
+        "curved-guide",
+        "native"
+      ],
+      "evidence": "8192 triangles,128 fresh trajectories/1536 events; Blender .007281mm/.021816deg and Godot .019047mm/.051362deg, all TIR.",
+      "limits": "Parametric normals at polygon hits, not literal facet normals; previous near-event failure retained.",
+      "reuse": "Separate geometric and parametric optical normals, test against independent cylinder/plane oracle.",
+      "source": {
+        "pr": 4,
+        "sha": "308f4edab00e2dd2d9e39c9fa33e4174877a34f7",
+        "path": "docs/asl-061c-rev2d4-unified-optical-geometry.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/308f4edab00e2dd2d9e39c9fa33e4174877a34f7/docs/asl-061c-rev2d4-unified-optical-geometry.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2D4-EVENT",
+      "title": "Near-simultaneous reflection event counterexample",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "TIR",
+        "event-order",
+        "robustness"
+      ],
+      "evidence": "Facet normals fail all512..8192 segment trials; parametric1024 previous holdout has event mismatch,42.943deg direction error despite .0078mm endpoint.",
+      "limits": "Arbitrary trajectories and near-simultaneous events unresolved.",
+      "reuse": "Measure ordered event sequence and direction, not endpoint alone; retain hard negative reserves.",
+      "source": {
+        "pr": 4,
+        "sha": "308f4edab00e2dd2d9e39c9fa33e4174877a34f7",
+        "path": "docs/asl-061c-rev2d4-unified-optical-geometry.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/308f4edab00e2dd2d9e39c9fa33e4174877a34f7/docs/asl-061c-rev2d4-unified-optical-geometry.md"
+      }
+    },
+    {
+      "id": "ASL-061CR2D4-PRISM",
+      "title": "Actual wedge facet TIR/transmission classification",
+      "status": "SCOPED",
+      "tags": [
+        "microprism",
+        "TIR",
+        "Snell"
+      ],
+      "evidence": "Five actual wedge fixtures,320 rays per engine,192 TIR and128 transmitted, Godot max .000305deg.",
+      "limits": "Isolated facets; not integrated extraction efficiency, flux or manufacture.",
+      "reuse": "Validate normal orientation and Snell threshold with actual mesh intersections and independent analytic normals.",
+      "source": {
+        "pr": 4,
+        "sha": "308f4edab00e2dd2d9e39c9fa33e4174877a34f7",
+        "path": "docs/asl-061c-rev2d4-unified-optical-geometry.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/308f4edab00e2dd2d9e39c9fa33e4174877a34f7/docs/asl-061c-rev2d4-unified-optical-geometry.md"
       }
     }
   ]
