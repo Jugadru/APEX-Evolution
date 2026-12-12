@@ -65,3 +65,6 @@ Consulte [CREATIVITY_18.md](CREATIVITY_18.md). Grade diádica e certificados exa
 
 ## Atualização C19
 Consulte [CREATIVITY_19.md](CREATIVITY_19.md). CCD exato estendido à montagem Vesper no caminho linear representado; correção dos 20 contatos nativos com preservação dos 2860 quads; otimização de representantes antes da emissão MDC; Labial com fundo interno separado da tampa exterior. Não confundir zero contatos com fidelidade, nem separação linear com certificação de trajetória curva/mandibular. Preserve negativos de estéreo e slivers.
+
+## Atualização C20
+Consulte [CREATIVITY_20.md](CREATIVITY_20.md). BVH inteiro e rotação racional certificam margem .001 na mandíbula Aureus ideal, com controles negativos e contenção inicial; não biomecânica ou Blender arredondado. Compensação de volume preserva os quads sem contatos, mas não recupera fidelidade local. Reposicionamento tangencial melhora slivers mantendo gates; usar amostragem local. Preservar negativos MDC e estéreo e limites artísticos.
