@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "308f4edab00e2dd2d9e39c9fa33e4174877a34f7",
+  "snapshot": "e677ed745ba9fe44953bd6dc7b4860da3fe03a29",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits. ASL REV2-C2C: 186 prior +18 new methods, sampled dual fairing recovered, corrected remesh/native exact per-part scopes; Blender OBJ wall failure retained. ASL REV2-D2: 221 baseline hashes, 214 prior + 21 new methods, exact continuous cone for stored reflector faces, native optical and geometry probes; default Godot compression and full assembly/continuous C2C/art gates remain open. Endurance REV16/16.1: 37 manifest entries and two CRCs verified; three Python experiments rerun with matching outputs, archived native tests not rerun. See END-OPS-65–71; no vehicle approval. HIM1.0: original isolated rocker, 3 native Blender reopens, 9 renders, 6 native Godot imports, 50 hashes, scoped geometry and negative controls; no production or independent art."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits. ASL REV2-C2C: 186 prior +18 new methods, sampled dual fairing recovered, corrected remesh/native exact per-part scopes; Blender OBJ wall failure retained. ASL REV2-D2: 221 baseline hashes, 214 prior + 21 new methods, exact continuous cone for stored reflector faces, native optical and geometry probes; default Godot compression and full assembly/continuous C2C/art gates remain open. Endurance REV16/16.1: 37 manifest entries and two CRCs verified; three Python experiments rerun with matching outputs, archived native tests not rerun. See END-OPS-65–71; no vehicle approval. HIM1.0: original isolated rocker, 3 native Blender reopens, 9 renders, 6 native Godot imports, 50 hashes, scoped geometry and negative controls; no production or independent art. MEMORY R05: 1506 prior manifest entries, 312 historical tests and 16 new evidence methods; exact-candidate energy interval excludes dual10%, two quantization-aware reduced native LOD certificates, 13 historical reduced LOD negatives preserved. Original REV9 and production unresolved."
   },
   "counts": {
-    "SCOPED": 621,
+    "SCOPED": 637,
     "PRELIMINARY": 91,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 206,
+    "NEGATIVE_CONTROL": 211,
     "OPEN": 11
   },
   "records": [
@@ -18386,6 +18386,404 @@
         "path": "docs/asl-061c-rev2d4-unified-optical-geometry.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/308f4edab00e2dd2d9e39c9fa33e4174877a34f7/docs/asl-061c-rev2d4-unified-optical-geometry.md"
       }
+    },
+    {
+      "id": "AM-092",
+      "title": "Scoped spline reconstruction",
+      "status": "SCOPED",
+      "tags": [
+        "spline",
+        "reconstruction",
+        "fitting"
+      ],
+      "evidence": "65x65 controls, two shifted reserves, fender .002786mm/.097803deg; haunch .011598mm/.375559deg.",
+      "limits": "Known REV8 source, higher capacity and observations, not original REV9 or equal-budget comparison.",
+      "source": {
+        "sha": "3fe09ec9c5b67b64cbf9062a79f3d056e945e35a",
+        "path": "docs/memory-14-rev10-r02-certified-adaptive.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3fe09ec9c5b67b64cbf9062a79f3d056e945e35a/docs/memory-14-rev10-r02-certified-adaptive.md"
+      },
+      "reuse": "Separate source fit and native PL validation; preserve missing original and negatives."
+    },
+    {
+      "id": "AM-093",
+      "title": "Continuous analytical graph to decoded PL certificate",
+      "status": "SCOPED",
+      "tags": [
+        "interval",
+        "certificate",
+        "normal",
+        "tessellation"
+      ],
+      "evidence": "Outward binary64 interval arithmetic, Taylor trig remainder, physical gradient and Hessian enclosures; 1416 high-precision enclosure checks, 3071544 native probes corroborate.",
+      "limits": "Paired regular graphs and IEEE binary64 assumptions; not arbitrary NURBS, analytic spline-to-target proof, self-contact or shading normals.",
+      "source": {
+        "sha": "3fe09ec9c5b67b64cbf9062a79f3d056e945e35a",
+        "path": "docs/memory-14-rev10-r02-certified-adaptive.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3fe09ec9c5b67b64cbf9062a79f3d056e945e35a/docs/memory-14-rev10-r02-certified-adaptive.md"
+      },
+      "reuse": "Certify target to actual decoded triangles, positive orientation, preserve correspondence; retain unresolved bounds."
+    },
+    {
+      "id": "AM-094",
+      "title": "Directional adaptive tensor refinement with native certificate",
+      "status": "SCOPED",
+      "tags": [
+        "adaptive",
+        "Godot",
+        "Blender",
+        "normal"
+      ],
+      "evidence": "80964/138432 triangles; default compressed .057045/.056746mm and 1.611488/1.702413deg; both modes pass. Six uniform source controls uncertified.",
+      "limits": "Development fixtures; no smallest passing uniform, global optimum or same original REV9 fit.",
+      "source": {
+        "sha": "3fe09ec9c5b67b64cbf9062a79f3d056e945e35a",
+        "path": "docs/memory-14-rev10-r02-certified-adaptive.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3fe09ec9c5b67b64cbf9062a79f3d056e945e35a/docs/memory-14-rev10-r02-certified-adaptive.md"
+      },
+      "reuse": "Separate proof and geometry refinement; verify actual decoded triangles and preserve coarse negatives."
+    },
+    {
+      "id": "AM-095",
+      "title": "Parameter-coordinate quantization and seam limit",
+      "status": "SCOPED",
+      "tags": [
+        "quantization",
+        "seam",
+        "Godot"
+      ],
+      "evidence": "Param uint16 grid explicit decode with no recompression: 310/310 exact, 1.638258/1.720482deg; default recompression 3/310 exact, both angular pass. Cartesian snap angular uncertified up to 5.209710deg.",
+      "limits": "No fix of independent native default compressed seam; raw uncompressed also exact; no native 16-bit storage claim.",
+      "source": {
+        "sha": "3fe09ec9c5b67b64cbf9062a79f3d056e945e35a",
+        "path": "docs/memory-14-rev10-r02-certified-adaptive.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3fe09ec9c5b67b64cbf9062a79f3d056e945e35a/docs/memory-14-rev10-r02-certified-adaptive.md"
+      },
+      "reuse": "Preserve dyadic station identity, audit after transport, retain Cartesian/recompression negatives."
+    },
+    {
+      "id": "AM-096",
+      "title": "Explicit constrained dual fairness remains blocked",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "fairness",
+        "optimization",
+        "constraint"
+      ],
+      "evidence": "16/36 controls, SLSQP explicit sampled constraints, 3 scales and 3 reserves, 52 boundary factor checks; 0/6 pass. Best admissible fixed 5.988898%, updated 5.193348%, .109208mm/1.939964deg.",
+      "limits": "Nonconverged solvers, finite subspace and sampled geometry constraints; no infeasibility proof.",
+      "source": {
+        "sha": "3fe09ec9c5b67b64cbf9062a79f3d056e945e35a",
+        "path": "docs/memory-14-rev10-r02-certified-adaptive.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/3fe09ec9c5b67b64cbf9062a79f3d056e945e35a/docs/memory-14-rev10-r02-certified-adaptive.md"
+      },
+      "reuse": "Preserve both 10% energy gates, geometry, crest and support; try different basis/solver without promoting partial gains."
+    },
+    {
+      "id": "AM-097",
+      "title": "Two-level truncated hierarchical fitting",
+      "status": "SCOPED",
+      "tags": [
+        "THB",
+        "spline",
+        "hierarchical",
+        "local"
+      ],
+      "evidence": "163 active basis vs 361, rank163, partition error4.44e-16, HB negative .858899. 589 vs1225 coefficients, common 4225 sites, sampled fender .028652mm/.606478deg and haunch .086385mm/1.651492deg.",
+      "limits": "First 8/16 fit fails; not continuous THB fidelity, speed, equal capacity or general transfer.",
+      "source": {
+        "sha": "0ae78ab553bb9c77af7975aa21ff539459ea093f",
+        "path": "docs/memory-14-rev10-r03-shared-native.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0ae78ab553bb9c77af7975aa21ff539459ea093f/docs/memory-14-rev10-r03-shared-native.md"
+      },
+      "reuse": "Compare common sites and reserves; audit partition, locality and rank, retain HB and coarse negatives."
+    },
+    {
+      "id": "AM-098",
+      "title": "Shared native compressed frame with separate buffers",
+      "status": "SCOPED",
+      "tags": [
+        "Godot",
+        "quantization",
+        "seam",
+        "native"
+      ],
+      "evidence": "RenderingServer common AABB/UV scale, native RGBA16UNORM position stride8, split streams and local indices. Two independent RIDs 310/310 seam exact; bounds .057270mm/1.749057deg and .053249mm/1.739831deg. Default independent import 3/310 exact.",
+      "limits": "Not automatic GLB importer repair; culling, persistent serialization, GPU, morph, skin, LOD and production open.",
+      "source": {
+        "sha": "0ae78ab553bb9c77af7975aa21ff539459ea093f",
+        "path": "docs/memory-14-rev10-r03-shared-native.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0ae78ab553bb9c77af7975aa21ff539459ea093f/docs/memory-14-rev10-r03-shared-native.md"
+      },
+      "reuse": "Preserve format and common frame, validate stream layout and exact decoded attributes; certify actual native faces."
+    },
+    {
+      "id": "AM-099",
+      "title": "Selective station removal with native recertification",
+      "status": "SCOPED",
+      "tags": [
+        "tessellation",
+        "coarsening",
+        "certificate",
+        "Godot"
+      ],
+      "evidence": "79580/135744 tris vs80964/138432, -1.86% combined and same compressed global maxima; uncompressed positional bounds slightly increase. Relaxed 77850/133504 both pass but larger position bounds.",
+      "limits": "No equal error distribution, quality perception, FPS or optimality.",
+      "source": {
+        "sha": "0ae78ab553bb9c77af7975aa21ff539459ea093f",
+        "path": "docs/memory-14-rev10-r03-shared-native.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0ae78ab553bb9c77af7975aa21ff539459ea093f/docs/memory-14-rev10-r03-shared-native.md"
+      },
+      "reuse": "Prune low-error stations, retain alternatives, revalidate exact decoded triangles and compare bounds."
+    },
+    {
+      "id": "AM-100",
+      "title": "Exact rational continuous local deformation certificate",
+      "status": "SCOPED",
+      "tags": [
+        "fairness",
+        "Bernstein",
+        "local",
+        "certificate"
+      ],
+      "evidence": "Cardinal cubic local support, crest r², dyadic coefficients and exact polynomial Bernstein derivative enclosure. 4/9 pass sufficient .5mm/2deg. 12x16 at .95 certified .096111mm/1.990183deg; 1260 exact chart jet checks; 1024 independent oracle points.",
+      "limits": "Known REV7 chart, sufficient bound only, no energy or native fairness mesh fidelity certificate, Class-A or general deformation.",
+      "source": {
+        "sha": "0ae78ab553bb9c77af7975aa21ff539459ea093f",
+        "path": "docs/memory-14-rev10-r03-shared-native.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0ae78ab553bb9c77af7975aa21ff539459ea093f/docs/memory-14-rev10-r03-shared-native.md"
+      },
+      "reuse": "Verify support jets and physical gradient, compare separate evaluator, keep unresolved boxes and fairness objectives distinct."
+    },
+    {
+      "id": "AM-101",
+      "title": "Local constrained fairness remains below prior candidate",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "fairness",
+        "variational",
+        "constraint"
+      ],
+      "evidence": "65/117 local controls, fixed QP and dual cone cuts, 12 candidates four reserves, 0/12 pass both 10% reductions. Best continuously certified local fixed4.46046%, updated3.60351%; R02 prior stronger. Four Cycles renders show subtle changes and persistent concentrated bands.",
+      "limits": "Nonconverged solvers, restricted bases; not infeasibility proof or artistic approval.",
+      "source": {
+        "sha": "0ae78ab553bb9c77af7975aa21ff539459ea093f",
+        "path": "docs/memory-14-rev10-r03-shared-native.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/0ae78ab553bb9c77af7975aa21ff539459ea093f/docs/memory-14-rev10-r03-shared-native.md"
+      },
+      "reuse": "Retain R02 and all negatives; broaden admissible space, certify geometry separately and do not promote partial gains."
+    },
+    {
+      "id": "AM-102",
+      "title": "Frozen-metric scalar Laplace-Beltrami variational THB",
+      "status": "SCOPED",
+      "tags": [
+        "Laplace-Beltrami",
+        "THB",
+        "fairness",
+        "variational"
+      ],
+      "evidence": "18 candidates; actual dyadic THB .9/weight1: four shifted reserves 6.600216% fixed and 5.878268% updated, continuous .113033mm/1.999812deg; 0/18 achieve 10%.",
+      "limits": "Frozen scalar vertical operator, not full embedding; nonconverged, energy sampled, no optimality.",
+      "source": {
+        "sha": "9382378df292817df587548cb6a88e8210a676cd",
+        "path": "docs/memory-14-rev10-r04-intrinsic-persistence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9382378df292817df587548cb6a88e8210a676cd/docs/memory-14-rev10-r04-intrinsic-persistence.md"
+      },
+      "reuse": "Preserve dual thresholds and actual rounded coefficient representation; do not promote partial gain."
+    },
+    {
+      "id": "AM-103",
+      "title": "Direct rational continuous normal cone",
+      "status": "SCOPED",
+      "tags": [
+        "Bernstein",
+        "normal-cone",
+        "certificate",
+        "THB"
+      ],
+      "evidence": "R03 .95 passes 1.999347deg vs conservative gradient 2.423933deg; scale1 remains unresolved. THB .9/.75 pass, 1664 chart jets and 512 independent value probes each.",
+      "limits": "Known reference graph; no continuous energy, arbitrary geometry or mesh approximation claim.",
+      "source": {
+        "sha": "9382378df292817df587548cb6a88e8210a676cd",
+        "path": "docs/memory-14-rev10-r04-intrinsic-persistence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9382378df292817df587548cb6a88e8210a676cd/docs/memory-14-rev10-r04-intrinsic-persistence.md"
+      },
+      "reuse": "Positive dot and rational cross/dot bound; exact support and reference; retain unresolved controls."
+    },
+    {
+      "id": "AM-104",
+      "title": "Persistent native shared compressed surface streams",
+      "status": "SCOPED",
+      "tags": [
+        "Godot",
+        "serialization",
+        "seam",
+        "LOD",
+        "material"
+      ],
+      "evidence": "Separate processes, no GLB needed, byte and decoded SHA equality; 310/310 exact seam, continuous LOD0 same R03; corruption rejected. 13 original LOD streams, synthetic distinct PBR/UV2 and rigid pivot test.",
+      "limits": "Same engine, trusted local package; not general importer, animation, textures, GPU/culling or production.",
+      "source": {
+        "sha": "9382378df292817df587548cb6a88e8210a676cd",
+        "path": "docs/memory-14-rev10-r04-intrinsic-persistence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9382378df292817df587548cb6a88e8210a676cd/docs/memory-14-rev10-r04-intrinsic-persistence.md"
+      },
+      "reuse": "Validate layout/version, reconstruct independent resources, fresh process audit attributes and geometry."
+    },
+    {
+      "id": "AM-105",
+      "title": "Native LOD seam transport is not geometric fidelity",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "LOD",
+        "seam",
+        "degenerate",
+        "quantization"
+      ],
+      "evidence": "56 level pair combinations preserve all 309 edges; reduced levels contain two exact zero-area and three positive tiny double-area <=1e-12m² faces.",
+      "limits": "No full continuous LOD certificate; one source face already tiny.",
+      "source": {
+        "sha": "9382378df292817df587548cb6a88e8210a676cd",
+        "path": "docs/memory-14-rev10-r04-intrinsic-persistence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9382378df292817df587548cb6a88e8210a676cd/docs/memory-14-rev10-r04-intrinsic-persistence.md"
+      },
+      "reuse": "Preserve original streams; verify area and boundary after decoding, do not equate persistence to geometry."
+    },
+    {
+      "id": "AM-106",
+      "title": "Local LOD diagonal swap with native roundtrip",
+      "status": "SCOPED",
+      "tags": [
+        "LOD",
+        "edge-flip",
+        "Godot",
+        "geometry"
+      ],
+      "evidence": "Ten changed faces, 13 reduced levels fresh readback, zero <=1e-12m² faces, same triangle count and seam chain, LOD0 unchanged.",
+      "limits": "No full topology/self-contact, continuous fidelity or visual LOD approval; separate patched variant.",
+      "source": {
+        "sha": "9382378df292817df587548cb6a88e8210a676cd",
+        "path": "docs/memory-14-rev10-r04-intrinsic-persistence.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/9382378df292817df587548cb6a88e8210a676cd/docs/memory-14-rev10-r04-intrinsic-persistence.md"
+      },
+      "reuse": "Use local orientation and area guards, audit actual decoded native geometry; keep original negative."
+    },
+    {
+      "id": "AM-107",
+      "title": "Updated-metric nonlinear epigraph and multiplier continuation",
+      "status": "SCOPED",
+      "tags": [
+        "THB",
+        "fairness",
+        "nonlinear",
+        "augmented-Lagrangian"
+      ],
+      "evidence": "163 controls two levels, 6 candidates, weight0 .85 fixed6.366426% updated5.759923%, continuous .106090mm/1.997329deg. Both .85 variants certified; 0/6 dual 10%.",
+      "limits": "Nonconverged; known graph, not full embedding flow or >2 levels. R04 better.",
+      "source": {
+        "sha": "e677ed745ba9fe44953bd6dc7b4860da3fe03a29",
+        "path": "docs/memory-14-rev10-r05-certified-lod.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e677ed745ba9fe44953bd6dc7b4860da3fe03a29/docs/memory-14-rev10-r05-certified-lod.md"
+      },
+      "reuse": "Retain dual objective, certify actual rounded coefficients and do not promote partial improvements."
+    },
+    {
+      "id": "AM-108",
+      "title": "Reduced-subspace trust-region fairness negative",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "trust-region",
+        "fairness",
+        "constraint"
+      ],
+      "evidence": "Rank5 span, 4 rounds capped75 iterations, 3 scales, best sampled fixed3.649741% updated3.074873%,1.536205deg.",
+      "limits": "Nonconverged; limited span and sampled constraints, no global infeasibility or continuous certificate.",
+      "source": {
+        "sha": "e677ed745ba9fe44953bd6dc7b4860da3fe03a29",
+        "path": "docs/memory-14-rev10-r05-certified-lod.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e677ed745ba9fe44953bd6dc7b4860da3fe03a29/docs/memory-14-rev10-r05-certified-lod.md"
+      },
+      "reuse": "Preserve earlier candidates and compare genuinely expanded spaces."
+    },
+    {
+      "id": "AM-109",
+      "title": "Continuous dual energy interval integration for specified graph",
+      "status": "SCOPED",
+      "tags": [
+        "interval",
+        "integration",
+        "energy",
+        "fairness"
+      ],
+      "evidence": "Outward binary64 patch enclosures, dyadic uniform refinement to128, 2048 direct matrix probes per metric. Fixed reduction [3.6128937%,9.0211120%], updated [2.9831294%,8.4361906%] for weight0 .85.",
+      "limits": "Assumes IEEE correct basic/sqrt rounding, known graph, not spatially adaptive, excludes 10% only for one candidate.",
+      "source": {
+        "sha": "e677ed745ba9fe44953bd6dc7b4860da3fe03a29",
+        "path": "docs/memory-14-rev10-r05-certified-lod.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e677ed745ba9fe44953bd6dc7b4860da3fe03a29/docs/memory-14-rev10-r05-certified-lod.md"
+      },
+      "reuse": "Integrate interval values with explicit Jacobian and actual coefficients; retain both metrics."
+    },
+    {
+      "id": "AM-110",
+      "title": "Reduced LOD projected orientation negative after area repair",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "LOD",
+        "orientation",
+        "quantization",
+        "certificate"
+      ],
+      "evidence": "0/13 historical repaired levels certified; 617 decoded projected faces not positively certified, 821 nonpositive integer chart faces and 52143 uncertified angular occurrences.",
+      "limits": "Conservative bound excess alone not actual violation; previous area-only repair scoped.",
+      "source": {
+        "sha": "e677ed745ba9fe44953bd6dc7b4860da3fe03a29",
+        "path": "docs/memory-14-rev10-r05-certified-lod.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e677ed745ba9fe44953bd6dc7b4860da3fe03a29/docs/memory-14-rev10-r05-certified-lod.md"
+      },
+      "reuse": "Audit decoded projection, orientation and exact chart coverage before certification."
+    },
+    {
+      "id": "AM-111",
+      "title": "Quantization-aware station pruning with continuous native LOD certificate",
+      "status": "SCOPED",
+      "tags": [
+        "LOD",
+        "Godot",
+        "tessellation",
+        "certificate",
+        "seam"
+      ],
+      "evidence": "110004 vs138432 triangles (-20.54%); after fresh native restoration .057270mm/1.918258deg and .088138mm/1.995225deg. 310/310 seam, 309 edges each, zero near-degenerate.",
+      "limits": "One reduced level each, narrow margin, old 13 archived; no GPU, memory or transition claim; not equal prior maxima.",
+      "source": {
+        "sha": "e677ed745ba9fe44953bd6dc7b4860da3fe03a29",
+        "path": "docs/memory-14-rev10-r05-certified-lod.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e677ed745ba9fe44953bd6dc7b4860da3fe03a29/docs/memory-14-rev10-r05-certified-lod.md"
+      },
+      "reuse": "Prune decoded coordinate strips with certificate, then verify actual persisted indices and full seams."
+    },
+    {
+      "id": "AM-112",
+      "title": "Supplementary attribute and rigid pivot preservation through reduced LOD transport",
+      "status": "SCOPED",
+      "tags": [
+        "Godot",
+        "LOD",
+        "UV2",
+        "PBR",
+        "tangents",
+        "articulation"
+      ],
+      "evidence": "Same R04 coupon, UV2 27590/42470, all arrays and material hashes preserved, .29m pivot invariant at .17rad. Blender4/4 and Godot4/4 fairing coupons count/area pass; 8 Cycles renders.",
+      "limits": "Elemental rigid pivot, not full car, skin/morph, texture graphs, baking or continuous fairness mesh fidelity. Zebra concentration persists.",
+      "source": {
+        "sha": "e677ed745ba9fe44953bd6dc7b4860da3fe03a29",
+        "path": "docs/memory-14-rev10-r05-certified-lod.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/e677ed745ba9fe44953bd6dc7b4860da3fe03a29/docs/memory-14-rev10-r05-certified-lod.md"
+      },
+      "reuse": "Audit all attributes and pivot independently; keep visual and geometric acceptance separate."
     }
   ]
 }
