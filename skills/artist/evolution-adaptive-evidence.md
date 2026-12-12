@@ -1,0 +1,7 @@
+# Adaptive Evidence & Structural Reasoning — scoped research cards
+- EVO-SEQUENTIAL-COMMITTEE (SCOPED comparative): fixed scalar count, three-stage joint channel choice; 1/6 full historical regression at changed sites, fixed mixed1/6, positions0/6. No calibrated uncertainty, hidden misses, no dominance.
+- EVO-NARROW-PROBE (SCOPED / NEGATIVE_CONTROL): 39 inside-support slots and exact positional recovery of one fresh compact at246 cached scalar purchases; reference historical C2 FAIL, all0/4 full. No general detection guarantee.
+- EVO-FINITE-SIGNATURE (SCOPED): exact minimax signature elimination inside32 declared one-dimensional hypotheses,12/12 singleton within18 slots. Actual selected queries all positional; exact measurements only, no continuous-family uniqueness.
+- EVO-RESIDUAL-COVER (SCOPED / precision FAIL): rational conditional residual Taylor remainder on adaptive proof cells, low-H3/3 pass with either depth, high-H0/3 despite deeper cover. Requires prior Hessian bound, no inferred smoothness.
+- EVO-SYMMETRIC-DOUBLE (SCOPED): equal-width symmetric positive Gaussian pair with2d²<s², exact unique double contact6/6;12 simple roots and6 misses at nearby levels. General mixture tangencies unresolved.
+- EVO-ITERATED-AR1-MAD (NEGATIVE_CONTROL / SCOPED comparative): paired robust residual iterative scale/correlation reduces rho MAE, matched geometry mean slightly worse than one-step, mismatch slight gain,0/24 all policies. No physical calibration.
