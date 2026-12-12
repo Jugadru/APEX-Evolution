@@ -1,0 +1,15 @@
+# REV17 Preintegrated Filtering & Runtime Safety — 2026-12-12
+
+Experimental; no merge, promotion or AGL-003.4. Integrated evidence archive CRC and 628/628 hashes verified; 3 pinned source archive SHA256 match; Godot 4.7.2 ed1daf0bf and both ABI hashes match. Historical Mesa 26.0.8-1ubuntu0.3 located at official Ubuntu source package, upstream 26.0.8 source with SHA512 available; local DNS acquisition failed. No historical replay; 54 archive discrepancies remain.
+
+## Exact optimization
+Three independent variants generated from adaptive shader: hoist per-fragment metadata, share sampling coordinates across tail color/ORM/RG8; then skip zero-weight color branches at coverage blend endpoints; then reduce major taps from eight to four and adjust mip (rejected). Actual 2012-1 Godot: original/metadata/endpoint each 18/18 PBR, 54/54 exact RGB to current reference. Budget4 17/18, cross scale4/view1 P95 33 >32, 45/45 nonlit exact. Endpoint transferred unchanged to 2012-2, 18/18 PBR, 54/54 exact to prior adaptive checkpoint, both LODs post-render bank hashes match. 36/45 archive controls each, historical drift still open. GT2 preparation timed out; other four GLBs and mixed/ReflectionProbe/spatial candidate tests NOT_RUN. Prior 108 PBR each and 69156 spatial, 328 RIDs/49387 vertices remain historical evidence; no new homologation.
+
+Actual 10-car 2012-1 8 serial ABBA/BAAB runs, 24 samples/mode, 384 frames; old adaptive vs endpoint P95 moving 53.47475/40.748 ms, static 50.723/37.2015. Both orders improved. 16 PNG captures exact per mode across both variants; 75 draws, 68440 primitives unchanged. Full-frame software cadence not physical GPU fragments. No performance comparison against separable within this session.
+
+## Preintegration and runtime
+CPU chart-clamped ORM integral-image probe from actual tail bank: 1580 chart domains, 4740 random integer axis-aligned rectangle sums, exact sums; 207567 ROI RGB bytes vs estimated 1041972 bytes uint32 integral storage (5.02x). Not EWA or full anisotropic shader, no normal/albedo integration, no PBR claim. Preserve chart isolation and investigate storage tradeoff before shader implementation.
+
+Recompiled prior explicit-release C++ extension against pinned Godot ABI. Compatibility actual renderer: 512 sequential resources/release pass; four worker threads attempt 64 calls per each of four entrypoints (prepare, cached prepare, submit, release), 1024/1024 rejected; 64 additional owner updates, buffer preserved after release, 65 total owner cached calls, zero instrumented pointer changes. Thread confinement test, not arbitrary concurrent ownership or sanitizer proof. Perf software task clock/context switch reads successful; hardware cycles errno 2; no CLI Perf, Tracy or physical GPU.
+
+Local evidence delta APEX_AGL-003.3_REV17_preintegrated_runtime_evidencias.zip SHA256 3e9a435c3a0a9ac9439b40bd17839719ecc314cdd3395c2ba05429dc1dff7dab, 360 entries and 359 manifest hashes verified; no source assets published. No merge or promotion.
