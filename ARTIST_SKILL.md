@@ -395,3 +395,7 @@ Read [END-OPS-65–71](https://github.com/Jugadru/APEX-Evolution/blob/d61a3c40f7
 
 ## GE03L REV5
 Read [REV5](docs/ge03l-rev5-robust-semantic-competitive-splines.md). Do not bridge occluded features without evidence. Compare six gates vs strong global and preserve frozen models; retain transfer and visual negatives. Distinguish parametric and physical SSI topology, count setup/storage/search costs, and use random evolutionary control. No promotion.
+
+
+## High-Impact Modeling 1.0 — mechanical hardpoint sculpture
+Consult [HIM-01–05](https://github.com/Jugadru/APEX-Evolution/blob/834d020e05f4192cf68d7be224cc16766cbaff65/docs/high-impact-modeling-10-rocker.md). Fix hardpoints, bore, boss and ligament budgets before sculpting. Compare constant plate and compact variable-thickness field, then independent tessellation. Position-only refinement can create unacceptable face normals and visual artifacts; use conditioning, angular tails and matched renders. Validate virtual envelopes with explicit motion margins, not strength claims. Native marker motion and triangle readback separate from production PBR. Keep independent G4.14 and Endurance gates open.
