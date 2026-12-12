@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 213,
+    "SCOPED": 220,
     "PRELIMINARY": 42,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 46,
-    "OPEN": 23
+    "NEGATIVE_CONTROL": 50,
+    "OPEN": 24
   },
   "records": [
     {
@@ -6281,6 +6281,223 @@
         "sha": "e9168912f52a9ba23f0772c6bd458083d2b83ac0",
         "path": "docs/critic-0816-algebraic-contact-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/e9168912f52a9ba23f0772c6bd458083d2b83ac0/docs/critic-0816-algebraic-contact-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0817-01",
+      "title": "Monotone seam-relative excursion",
+      "status": "SCOPED",
+      "tags": [
+        "untangling",
+        "CCD"
+      ],
+      "evidence": "650 exact samples;10/10 local segments,14 open cells,56 distance branches certified nonincreasing, all five metrics reach zero.",
+      "limits": "Registered edge identities and archived complete affine-minor partition; not physical penetration depth or whole-path collision freedom.",
+      "reuse": "Use squared distance to both seam segments, exact derivative Bernstein bounds and boundary checks.",
+      "source": {
+        "pr": null,
+        "sha": "ab881cb11ff4c418a60040919fd8d2cedae8d7e6",
+        "path": "docs/critic-0817-differential-untangling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ab881cb11ff4c418a60040919fd8d2cedae8d7e6/docs/critic-0817-differential-untangling-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0817-02",
+      "title": "Contour length and proof timeout",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "contact",
+        "metric"
+      ],
+      "evidence": "Contact395/2464 .048906mm initial diameter becomes72.335mm authorized edge; first root proof timed out after two passes.",
+      "limits": "Intersection length not penetration depth.",
+      "reuse": "Classify authorized contact; retain interrupted proofs and do not optimize raw length.",
+      "source": {
+        "pr": null,
+        "sha": "ab881cb11ff4c418a60040919fd8d2cedae8d7e6",
+        "path": "docs/critic-0817-differential-untangling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ab881cb11ff4c418a60040919fd8d2cedae8d7e6/docs/critic-0817-differential-untangling-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0817-03",
+      "title": "Root classification correction",
+      "status": "SCOPED",
+      "tags": [
+        "algebraic",
+        "precision"
+      ],
+      "evidence": "54 nonpoint prior event enclosures:26 linear rational and28 nonlinear irreducible; four more initial-pair linear roots. 89 closure entries:41 linear,48 nonlinear.",
+      "limits": "No general irrational-boundary proof; old checks unchanged.",
+      "reuse": "Determine degree before naming root irrational; verify exact linear roots in enclosures.",
+      "source": {
+        "pr": null,
+        "sha": "ab881cb11ff4c418a60040919fd8d2cedae8d7e6",
+        "path": "docs/critic-0817-differential-untangling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ab881cb11ff4c418a60040919fd8d2cedae8d7e6/docs/critic-0817-differential-untangling-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0817-04",
+      "title": "Conflicting differential and contact objectives",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "optimization",
+        "safety"
+      ],
+      "evidence": "Unconstrained coupon fits but CCD FAIL; constrained CCD PASS with .1mm gap but2.1mm position and23.113deg reflection FAIL.",
+      "limits": "Synthetic fixed-plane scalar control; no full nonlinear solver.",
+      "reuse": "Reject infeasible combined objectives without relaxing thresholds.",
+      "source": {
+        "pr": null,
+        "sha": "ab881cb11ff4c418a60040919fd8d2cedae8d7e6",
+        "path": "docs/critic-0817-differential-untangling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ab881cb11ff4c418a60040919fd8d2cedae8d7e6/docs/critic-0817-differential-untangling-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0817-05",
+      "title": "Adaptive discrepancy acquisition failure",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "acquisition",
+        "normals"
+      ],
+      "evidence": "18 conditions/36 regional outcomes; adaptive discrepancy0/6 each budget vs rank/coverage3/6.",
+      "limits": "Simulated observations and equal768 anchors.",
+      "reuse": "Do not select normals by disagreement alone.",
+      "source": {
+        "pr": null,
+        "sha": "ab881cb11ff4c418a60040919fd8d2cedae8d7e6",
+        "path": "docs/critic-0817-differential-untangling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ab881cb11ff4c418a60040919fd8d2cedae8d7e6/docs/critic-0817-differential-untangling-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0817-06",
+      "title": "Anchor-first information design",
+      "status": "SCOPED",
+      "tags": [
+        "acquisition",
+        "observability"
+      ],
+      "evidence": "48 development conditions/96 outcomes; frozen 25% fixed.1 and50% fixed3 at768 anchors: new seeds6/6 each, historical seeds10/10 each;105894 independent suffix certificates.",
+      "limits": "25% development4/6; same geometry/noise family, simulated exact observations, no lower anchor budget.",
+      "reuse": "Select vulnerable exact anchors first, then approximate information gain using anchored geometry; freeze and retest.",
+      "source": {
+        "pr": null,
+        "sha": "ab881cb11ff4c418a60040919fd8d2cedae8d7e6",
+        "path": "docs/critic-0817-differential-untangling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ab881cb11ff4c418a60040919fd8d2cedae8d7e6/docs/critic-0817-differential-untangling-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0817-07",
+      "title": "New component and source-contact negative",
+      "status": "SCOPED",
+      "tags": [
+        "transfer",
+        "CCD"
+      ],
+      "evidence": "Two new components, fixed3 geometry6/6; one915/915 CCD, other3100 PASS/30 FAIL entries, same ten source contact pairs.",
+      "limits": "Nominal units, full simulated normals, source contact remains blocked; licensed local source.",
+      "reuse": "Audit source and repaired geometry separately, never accept geometry-only success.",
+      "source": {
+        "pr": null,
+        "sha": "ab881cb11ff4c418a60040919fd8d2cedae8d7e6",
+        "path": "docs/critic-0817-differential-untangling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ab881cb11ff4c418a60040919fd8d2cedae8d7e6/docs/critic-0817-differential-untangling-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0817-08",
+      "title": "Tensor directions and graph jets",
+      "status": "SCOPED",
+      "tags": [
+        "curvature",
+        "G2"
+      ],
+      "evidence": "Four analytic seam controls; equal principal values but swapped directions tensor difference sqrt8, rotation residual0.",
+      "limits": "Restricted common graph chart, not exact mesh G2.",
+      "reuse": "Compare full curvature tensor and orientation, not eigenvalues alone.",
+      "source": {
+        "pr": null,
+        "sha": "ab881cb11ff4c418a60040919fd8d2cedae8d7e6",
+        "path": "docs/critic-0817-differential-untangling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ab881cb11ff4c418a60040919fd8d2cedae8d7e6/docs/critic-0817-differential-untangling-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0817-09",
+      "title": "Semantic authority routing",
+      "status": "SCOPED",
+      "tags": [
+        "semantics",
+        "reference"
+      ],
+      "evidence": "Trusted continuous/crease/panel/gap labels routed; unknown/conflict abstain. Official reference candidates found.",
+      "limits": "Labels externally supplied, not authenticated; no photo fit or dimensional calibration.",
+      "reuse": "Keep independent authorization and rights gate.",
+      "source": {
+        "pr": null,
+        "sha": "ab881cb11ff4c418a60040919fd8d2cedae8d7e6",
+        "path": "docs/critic-0817-differential-untangling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ab881cb11ff4c418a60040919fd8d2cedae8d7e6/docs/critic-0817-differential-untangling-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0817-10",
+      "title": "Lossy replay evidence",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "replay",
+        "precision"
+      ],
+      "evidence": "6/6 old GLB vertex sets equal float32 converted endpoints; max quantization .120830um.",
+      "limits": "Nine older coefficient divergences still unresolved; no original float64 recovered.",
+      "reuse": "Preserve full-precision geometry and distinguish coordinate-set equivalence from exact replay.",
+      "source": {
+        "pr": null,
+        "sha": "ab881cb11ff4c418a60040919fd8d2cedae8d7e6",
+        "path": "docs/critic-0817-differential-untangling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ab881cb11ff4c418a60040919fd8d2cedae8d7e6/docs/critic-0817-differential-untangling-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0817-11",
+      "title": "Native and independent path audit",
+      "status": "SCOPED",
+      "tags": [
+        "blender",
+        "godot",
+        "reflection"
+      ],
+      "evidence": "20/20 native readbacks,12 diagnostic renders,12 new path matrices109909 positive/30 witnessed FAIL entries, no invalid proofs.",
+      "limits": "Render resume required; no optics/PBR/G2/motion or independent artistic approval.",
+      "reuse": "Maintain source-contact negatives and scope.",
+      "source": {
+        "pr": null,
+        "sha": "ab881cb11ff4c418a60040919fd8d2cedae8d7e6",
+        "path": "docs/critic-0817-differential-untangling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ab881cb11ff4c418a60040919fd8d2cedae8d7e6/docs/critic-0817-differential-untangling-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0817-12",
+      "title": "Integrated qualification",
+      "status": "OPEN",
+      "tags": [
+        "safety",
+        "production"
+      ],
+      "evidence": "405 tests exit0,388 retained;2279 files,2156 prior byte-identical.",
+      "limits": "Initial five contacts, general depth, partial dev failures, source contacts, exact replay, semantics, calibrated photos, DV26/DV29/0.9 and production blocked.",
+      "reuse": "No merge, promotion, assets published or weights update.",
+      "source": {
+        "pr": null,
+        "sha": "ab881cb11ff4c418a60040919fd8d2cedae8d7e6",
+        "path": "docs/critic-0817-differential-untangling-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/ab881cb11ff4c418a60040919fd8d2cedae8d7e6/docs/critic-0817-differential-untangling-skills.md"
       }
     }
   ]
