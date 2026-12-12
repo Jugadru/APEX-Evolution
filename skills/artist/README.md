@@ -972,3 +972,7 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 
 ## GE03L REV6
 [Nine evidence cards](../../docs/ge03l-rev6-reflection-aware-fairing.md) — frozen replay, reflection fairing negatives, exact energy, active discrimination, calibration/sparse replay, guide rings, SSI crossings and constrained evolution. Registry 926 at this revision. No promotion.
+
+
+## High-Impact Modeling 1.1
+[Six operational cards HIM-06–11](https://github.com/Jugadru/APEX-Evolution/blob/77d4678c96a749bf27c5b13cf199b863674b477d/docs/high-impact-modeling-11-functional-assembly.md): hybrid mechanical interfaces, linkage closure, spherical tilt, CAD finishing, animation import failure and precise native playback. Scoped experimental evidence, no production or independent art approval.
