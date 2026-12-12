@@ -407,3 +407,7 @@ Read [REV6](docs/ge03l-rev6-reflection-aware-fairing.md). Preserve six historica
 
 ## MEMORY REV10 R05
 Read [AM-107–112](docs/memory-14-rev10-r05-certified-lod.md). Recompute metric in nonlinear fairing but preserve both original energy acceptance gates; integrate outward interval values over the actual chart and exterior domain to bound a specific stored candidate. Audit projected area/orientation after native quantization, prune stations only with a continuous certificate, then re-certify persisted native indices and exact seams. Preserve PBR/UV2/rigid-pivot evidence and limitations; nonconvergence and Class-A remain open.
+
+
+## MEMORY REV10 R06
+Read [AM-113–118](docs/memory-14-rev10-r06-multilevel-bounds.md). Truncate at each nested refinement level and test prior-space embedding, partition and locality. Distinguish descent from convergence. Certify actual rounded coefficients and dyadic domain coverage; integrate stable paired differences with exact exterior cancellation for compact support. Use decoded-frame contractions only within verified tensor charts; certify native restored indices at every level, keep shared seams and complete attributes, and do not infer runtime transitions from persistent thresholds. Preserve negative controls.
