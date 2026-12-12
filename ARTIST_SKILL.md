@@ -403,3 +403,7 @@ Consult [HIM-01–05](https://github.com/Jugadru/APEX-Evolution/blob/834d020e05f
 
 ## GE03L REV6
 Read [REV6](docs/ge03l-rev6-reflection-aware-fairing.md). Preserve six historical gates and compare spatial reflection variation; smoother energy is not Class-A. Require strict certified energy intervals and separate displacement/normals; query hypothesis disagreement without silently assigning topology. Keep sparse setup/storage costs and evolutionary controls. No promotion.
+
+
+## High-Impact Modeling 1.1 — functional assemblies
+Consult [HIM-06–11](https://github.com/Jugadru/APEX-Evolution/blob/77d4678c96a749bf27c5b13cf199b863674b477d/docs/high-impact-modeling-11-functional-assembly.md). Preserve interface IDs and source rocker; use CAD for solid clevis, radial profiles for spherical interfaces, compare B-rep vs tessellation. Compute closure with independent roots, bound specific motion envelopes using Lipschitz margins; do not infer global collisions or physical validation. Separate cosmetic finishing from tested assembly. Consolidate animation channels, audit imported marker positions at keys and intermediate samples, disable optimizer and match sampling when required; retain failing controls and independent compression audit. No automatic G4.21 promotion.
