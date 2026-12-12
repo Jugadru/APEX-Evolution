@@ -972,3 +972,7 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 
 ## GE03L REV6
 [Nine evidence cards](../../docs/ge03l-rev6-reflection-aware-fairing.md) — frozen replay, reflection fairing negatives, exact energy, active discrimination, calibration/sparse replay, guide rings, SSI crossings and constrained evolution. Registry 926 at this revision. No promotion.
+
+
+## MEMORY 1.4 REV10 R02–R05
+[R05](../../docs/memory-14-rev10-r05-certified-lod.md) — AM-107–112, prior R02–R04 evidence restored from independent research branches. 959 records. Continuous specified-candidate energy interval excludes dual10%; two reduced native LOD certificates, 13 historical reduced LOD negatives retained. No production.
