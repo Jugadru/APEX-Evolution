@@ -399,3 +399,7 @@ Read [REV5](docs/ge03l-rev5-robust-semantic-competitive-splines.md). Do not brid
 
 ## High-Impact Modeling 1.0 — mechanical hardpoint sculpture
 Consult [HIM-01–05](https://github.com/Jugadru/APEX-Evolution/blob/834d020e05f4192cf68d7be224cc16766cbaff65/docs/high-impact-modeling-10-rocker.md). Fix hardpoints, bore, boss and ligament budgets before sculpting. Compare constant plate and compact variable-thickness field, then independent tessellation. Position-only refinement can create unacceptable face normals and visual artifacts; use conditioning, angular tails and matched renders. Validate virtual envelopes with explicit motion margins, not strength claims. Native marker motion and triangle readback separate from production PBR. Keep independent G4.14 and Endurance gates open.
+
+
+## MEMORY REV10 R04
+Read [AM-102–106](docs/memory-14-rev10-r04-intrinsic-persistence.md). Freeze metric only within a declared graph model; compare both original energies on the actual rounded fine representation. Certify exact positive dot and cross/dot normal cone, preserve near-limit and unresolved controls. Persist native compressed layout and material identity, reconstruct in fresh processes, audit LOD boundary and all decoded faces separately. Local diagonal repair is not full LOD fidelity. No production.
