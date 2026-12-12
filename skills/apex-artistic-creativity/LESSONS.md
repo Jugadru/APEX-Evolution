@@ -62,3 +62,6 @@ Consulte [CREATIVITY_17.md](CREATIVITY_17.md). A ordem de vértices e faces infl
 
 ## Atualização C18
 Consulte [CREATIVITY_18.md](CREATIVITY_18.md). Grade diádica e certificados exatos cobrem todos os pares da cabeça Vesper no caminho linear exportado de 8 graus; não extrapolar à montagem ou curvas. Otimização limitada dos representantes corrigiu RMS/volume do toro com orçamento igual. Preserve os 20 contatos da triangulação nativa QuadriFlow e os negativos do prior estéreo. Regularidade de fronteira e orientação são gates adicionais a resíduos G2 nulos. Não confundir casos certificados com homologação geral.
+
+## Atualização C19
+Consulte [CREATIVITY_19.md](CREATIVITY_19.md). CCD exato estendido à montagem Vesper no caminho linear representado; correção dos 20 contatos nativos com preservação dos 2860 quads; otimização de representantes antes da emissão MDC; Labial com fundo interno separado da tampa exterior. Não confundir zero contatos com fidelidade, nem separação linear com certificação de trajetória curva/mandibular. Preserve negativos de estéreo e slivers.
