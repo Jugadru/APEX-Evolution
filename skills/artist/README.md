@@ -976,3 +976,7 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 
 ## MEMORY 1.4 REV10 R02–R05
 [R05](../../docs/memory-14-rev10-r05-certified-lod.md) — AM-107–112, prior R02–R04 evidence restored from independent research branches. 959 records. Continuous specified-candidate energy interval excludes dual10%; two reduced native LOD certificates, 13 historical reduced LOD negatives retained. No production.
+
+
+## MEMORY 1.4 REV10 R06
+[R06](../../docs/memory-14-rev10-r06-multilevel-bounds.md) — AM-113–118. Three-level THB with numerical embedding of prior space, adaptive paired-energy bounds for the R05 candidate, continuous normal cone of new deformation and three reduced native index levels per panel. 965 records. Fairness and historical failed levels remain blocked; no promotion.
