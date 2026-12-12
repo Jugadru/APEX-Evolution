@@ -626,3 +626,7 @@ Owner requested resolve all prior non-green stages, no E–L progression. Recove
 
 ## MEMORY 1.4 REV10 R05
 [Evidence](docs/memory-14-rev10-r05-certified-lod.md) AM-107–112. 1506 prior manifest entries, 312 historical software/evidence tests +16 new. Nonlinear dual fairing 0/6, rank5 trust-region 0/3, R04 better retained. Continuous energy interval for weight0 scale .85 excludes dual 10% for that candidate only. Actual native reduced LOD 110004 vs138432 triangles, continuous .057270mm/1.918258deg and .088138mm/1.995225deg, exact seam 310/310, 13 historical reduced levels uncertified. New supplemental attribute/pivot transport, 4 Blender/Godot coupon imports each and 8 Cycles renders. Original REV9, full historic native replay, generalization, Class-A and production blocked.
+
+
+## MEMORY 1.4 REV10 R06
+[Evidence](docs/memory-14-rev10-r06-multilevel-bounds.md), AM-113–118. Six original archive CRC/SHA checks, 1632 manifest entries, 328 historical software/evidence tests +13 new. Three-level THB 223 active vs163; two preconditioned nonlinear runs 0/4 dual10%, R04 superior retained. New deformation .103145mm/1.998810deg continuous certificate. Adaptive paired energy reduction bounds for R05 specified candidate exclude 10%, not global infeasibility. Three reduced LODs each, six native continuous certificates, combined 129162/119892/110004 vs138432 triangles, 310/310 seam and supplementary attributes/pivot preserved. Original REV9, full native replay, solver convergence, general geometry, Class-A and production blocked.
