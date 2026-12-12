@@ -968,3 +968,7 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 
 ## High-Impact Modeling 1.0
 [Five operational cards HIM-01–05](https://github.com/Jugadru/APEX-Evolution/blob/834d020e05f4192cf68d7be224cc16766cbaff65/docs/high-impact-modeling-10-rocker.md): mechanical hardpoint sculpture, position-only refinement negative, clipped-grid transfer, virtual rotation envelope, native compression and articulation. Scoped experimental evidence, no production or independent art approval.
+
+
+## MEMORY 1.4 REV10 R02–R04
+[R04](../../docs/memory-14-rev10-r04-intrinsic-persistence.md) — AM-102–106, with [R02](../../docs/memory-14-rev10-r02-certified-adaptive.md) and [R03](../../docs/memory-14-rev10-r03-shared-native.md) restored from independent branches. 925 registry records; persistent native shared frame, normal cone and THB variational scopes, LOD area negative and local diagonal repair. No promotion.
