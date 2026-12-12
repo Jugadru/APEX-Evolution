@@ -606,3 +606,7 @@ Owner approved the entire roadmap and authorized start. [Approved roadmap, origi
 
 ## GE03L REV5
 [Evidence](docs/ge03l-rev5-robust-semantic-competitive-splines.md). 82 prior+17 new evidence contracts; BMW10/10, Spectral replay exact, noisy graphs20/20, occlusion ambiguous, THB and selector transfer fail full gate, calibration preserved, restricted proofs, 1920 additional evolution calls. Original 0.3K and external third asset unavailable; GE04 blocked.
+
+
+## High-Impact Modeling 1.0 — isolated mechanical rocker (2026-12-12)
+[HIM-01–05](https://github.com/Jugadru/APEX-Evolution/blob/834d020e05f4192cf68d7be224cc16766cbaff65/docs/high-impact-modeling-10-rocker.md). Owner-approved 50/30/20 strategy, independent of G4.14 body work, intended future G4.21 transfer. Original hardpoints, three bore interfaces and lightening opening. A constant plate, B adaptive sculpted thickness and C clipped-grid alternative; C volume -36.087%, 19112 triangles vs B40844. B positional pass but angular P95 95.2665° and visible streaks; C P95 3.55314° with 44 faces >5° retained. Three Blender reopens, nine native renders, six Godot imports; 100800 triangles per mode matched, compression default 0/3 at1µm, disabled 3/3. Scoped virtual clearance, no strength/fatigue, physical assembly, independent visual or production approval. Private archive 50 hashes, no assets published or merge.
