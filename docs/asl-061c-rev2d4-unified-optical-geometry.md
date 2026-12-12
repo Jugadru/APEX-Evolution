@@ -1,0 +1,20 @@
+# ASL 0.6.1-C REV2-D4 — Unified Optical Geometry & Certified Precision
+
+Research only, 2026-12-12. No assets or binaries in repository, no merge or production promotion. Incremental private local package SHA256 51df0ca7ab17839163490a33e4bc7150a0ae40cfa3d0397584e6d7785f551b94 (125 files,124 manifest hashes). C2C/D1/D2/D3 CRC and 376 hashes checked. 248 historic methods rerun, D2 exact cone and D3 nominal audit rerun from stored data; 21 new checks, 269 total; some are evidence checks, not all historic optimizations or native reimports. Blender 5.3 RC f78a5e153839; Godot 4.7.2 ed1daf0bf.
+
+## Skills and counterexamples
+- WELD: 240 default-compressed tiles reconstructed from actual decoded positions, verified vertex identity and oriented face bijection. 36896 faces,18448 vertices,55344 edges, zero bad incidence/link/area. 768 native rays max .015664deg vs .05deg. Uncompressed reconstructed runtime buffers; no full embedding/renderer proof.
+- LATTICE: common dyadic 2^-24m grid after reconstruction, 768 rays max .024326deg. Exact shared coordinates, not a repair of raw imported compressed seams.
+- PROVENANCE: out-of-range and in-range aliases rejected; remove face creates3 boundary edges per reflector. Validate actual vertex/index buffers, canonical face IDs and cyclic orientation; sidecar not cryptographic authentication of arbitrary metadata.
+- CONE: 107520 exact vertex cone predicates across two reconstructed modes, no failures; nominal radial clearance>=1mm across triangles via exact rational predicate and concavity. Shifted source and +8mm clearance controls fail. Analytic cup, not actual CAD mount.
+- AXIS: translate asphere to apex local frame, 43200 faces unchanged. Historical axis .761504->.413848mm, 1408 validation rays each native engine: Blender max .428858mm, Godot uncompressed .428941mm vs .5mm. Axial rays with nonzero radial domain only.
+- LENS-COMP: default compressed lens 18 invalid solutions and max20.425471mm among valid. Nonzero triangle area does not guarantee optical fidelity.
+- JOINT-THB: quadratic global field+25 fine cubic tensor basis functions, restricted 30-dimensional subspace of 145-function THB space. 32768 full Lambertian holdout, hard joint angular TV D3 .327072, joint quadratic .201192, joint THB .0571354; capture71.4691%. 370 independent SciPy spline/Brent/finite difference comparisons max6.055e-9deg. Conditional joint angular distribution, not 2D screen irradiance or certified photometry.
+- STAGGER: aligned ring24928 faces holdout2.063063deg fail; staggered23520 faces fresh8192 rays,5927 common, max1.715094deg, hard TV .0613033. New Godot512 cases all capture classifications match;365 common uncompressed max .000326238deg. No continuous freeform certificate.
+- THB-COMP: default import divergence .187748deg vs .05deg, despite same capture classification. Preserve as failure.
+- RING: actual 3D annular fixture8192 faces, parametric cylindrical normals at polygon intersections (not literal facet normals). New128 trajectories/1536 events Blender max .007281mm/.021816deg; Godot .019047mm/.051362deg, all TIR. Scoped sampled result only.
+- EVENT: facet normals fail all 512..8192 segment trials. Parametric1024 also fails prior holdout with event-order mismatch,42.943deg even though endpoint .0078mm. Require ordered-event and endpoint checks, handle near simultaneous events; do not hide failed reserve.
+- PRISM: five actual wedge fixtures 320 rays per engine,192 TIR/128 transmitted, Godot max .000305deg discrepancy. No integrated extractor/flux/homogeneity.
+
+## Blocking conditions
+C2C continuous fairing and OBJ normal transport; stock Geometry3D meter behavior and monolithic compressed discrepancy; unmodified raw seams; lens/THB compressed optical transport; geometric ring and near-event robustness; actual CAD contacts/mounts, occlusion, self-contact, independent artistic approval. D4 experimental only; no 0.7. References: https://pubmed.ncbi.nlm.nih.gov/38571200/ and https://docs.godotengine.org/en/latest/classes/class_mesh.html . No source copied, no model weights trained.
