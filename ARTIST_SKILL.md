@@ -403,3 +403,7 @@ Consult [HIM-01–05](https://github.com/Jugadru/APEX-Evolution/blob/834d020e05f
 
 ## GE03L REV6
 Read [REV6](docs/ge03l-rev6-reflection-aware-fairing.md). Preserve six historical gates and compare spatial reflection variation; smoother energy is not Class-A. Require strict certified energy intervals and separate displacement/normals; query hypothesis disagreement without silently assigning topology. Keep sparse setup/storage costs and evolutionary controls. No promotion.
+
+
+## MEMORY REV10 R05
+Read [AM-107–112](docs/memory-14-rev10-r05-certified-lod.md). Recompute metric in nonlinear fairing but preserve both original energy acceptance gates; integrate outward interval values over the actual chart and exterior domain to bound a specific stored candidate. Audit projected area/orientation after native quantization, prune stations only with a continuous certificate, then re-certify persisted native indices and exact seams. Preserve PBR/UV2/rigid-pivot evidence and limitations; nonconvergence and Class-A remain open.
