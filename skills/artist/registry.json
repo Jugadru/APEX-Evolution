@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "purpose": "External research evidence index, not a model training set or active universal skill library.",
-  "snapshot": "8c1ca10d7514724ea688ffa69f8ae9aac06f3644",
+  "snapshot": "70cf71df7243d2e73f096c007975976e36ada54d",
   "policy": {
     "reuse": "Review original source and destination rules, then validate scope; exposed fixtures are regression-only.",
     "heldout": "Do not ingest heldout outcomes into training memory. Source reports retained separately for audit; no blind reuse.",
     "production": "Not authorized; DV26 and DV29 open.",
-    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits. ASL REV2-C2C: 186 prior +18 new methods, sampled dual fairing recovered, corrected remesh/native exact per-part scopes; Blender OBJ wall failure retained. ASL REV2-D2: 221 baseline hashes, 214 prior + 21 new methods, exact continuous cone for stored reflector faces, native optical and geometry probes; default Godot compression and full assembly/continuous C2C/art gates remain open. Endurance REV16/16.1: 37 manifest entries and two CRCs verified; three Python experiments rerun with matching outputs, archived native tests not rerun. See END-OPS-65–71; no vehicle approval. HIM1.0: original isolated rocker, 3 native Blender reopens, 9 renders, 6 native Godot imports, 50 hashes, scoped geometry and negative controls; no production or independent art. HIM1.1: 57 manifest entries, native Blender and four Godot import configurations, scoped linkage/seat and animation evidence; no production."
+    "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. ASL: five ZIP CRC checks and 420 top-level manifest entries verified; historical logs read, no geometry/native suites rerun. ASL 0.6.1-A: 174 baseline hashes, 78 prior + 9 new Python methods and 4 native imports executed; scope-specific only. SM1.4: 488 prior manifest entries checked, 47 distinct prior tests and 10 new tests executed, six native SubD regressions revalidated; new synthetic results scoped. REV6: new executed local numerical/native probes, 110 artifact hashes, scope and negative controls recorded. ASL 0.6.1-B: 222 baseline/nested hashes, 87 prior + 13 new Python methods, 8 native imports; exact stored-mesh audit scoped. SM1.5: 555 prior manifest entries, 57 distinct prior and 13 new Python tests, six prior native SubD cases and final readback checked; synthetic evidence scoped. ASL 0.6.1-C: 100 prior + 14 new verification methods, 20 native imports, static CAD/encoded lens-panel scope; no optical or artistic certification. SM1.6: six original ZIPs, 727 manifest entries, 70 prior and 14 new distinct tests, six prior SubD native regressions, actual new native assembly and readback; negative controls preserved. ASL 061C REV1: 114 prior + 13 new methods, 20 native imports, explicit seating constraints, reserved angular failure preserved, static axial CAD envelope only. SM1.7: seven original archives and 923 hashes, 84 prior and 10 new distinct tests, actual native readback, scoped repair and negative controls. ASL 061C REV2: 127 prior + 13 new methods, 20 corrected native imports; default Godot failures retained; scoped integrated surface research only. ASL REV2-B: 140 historical + 12 new methods, 20 default native imports, 2062676 additional probes and exact stored mesh contact audit; art/continuous gates open. SM1.8: eight original archives and 1008 hashes, 94 prior and 12 new distinct tests, native region replacement/readback, scoped precision and negative artistic/fairing evidence. ASL REV2-C1: 152 prior +12 new methods, dual geometry/shading and native checks; retain Blender OBJ and fairing failures. SM1.9: 1119 prior manifest entries, 106 prior and 12 new tests, native inverse fit and reference readback; preserve negative controls. ASL REV2-C2A: 164 prior +11 new methods, 5 spline variants fail dual fairing, 20 default imports and 4 exact decoded self-contact audits. SM1.10: 1224 historical manifest entries, 118 prior and 14 new methods, native shared boundary and zipper evidence; all art and physical limits retained. GE03L: original 0.3K binary unavailable; original six cards recovered verbatim. Scoped synthetic Python/OCCT/Blender probes, not historical rerun. SM1.11: 1355 prior manifest entries, 132 prior and 15 new distinct methods, reopened physical glazing and protected interfaces, scoped negative controls. GE03L REV1: original 0.3K still unavailable; Scoped Probe 25 hashes, 14 prior and 18 new evidence contracts, scoped actual native and numerical tests; retain all negative controls. ASL REV2-C2B: 175 prior +11 new methods; nonlinear candidates fail; exact stored LP dual witness under numerical construction; 20 fresh native imports, four decoded contact audits. ASL REV2-C2C: 186 prior +18 new methods, sampled dual fairing recovered, corrected remesh/native exact per-part scopes; Blender OBJ wall failure retained. ASL REV2-D2: 221 baseline hashes, 214 prior + 21 new methods, exact continuous cone for stored reflector faces, native optical and geometry probes; default Godot compression and full assembly/continuous C2C/art gates remain open. Endurance REV16/16.1: 37 manifest entries and two CRCs verified; three Python experiments rerun with matching outputs, archived native tests not rerun. See END-OPS-65–71; no vehicle approval. HIM1.0: original isolated rocker, 3 native Blender reopens, 9 renders, 6 native Godot imports, 50 hashes, scoped geometry and negative controls; no production or independent art. HIM1.1: 57 manifest entries, native Blender and four Godot import configurations, scoped linkage/seat and animation evidence; no production. HIM1.2: 89 manifest entries, native Blender 3 Godot imports and executable runtime cell, 697 oracle points, scoped clearance/retention and failed baked animation; no production."
   },
   "counts": {
-    "SCOPED": 654,
+    "SCOPED": 660,
     "PRELIMINARY": 91,
     "INCONCLUSIVE": 9,
-    "NEGATIVE_CONTROL": 214,
+    "NEGATIVE_CONTROL": 216,
     "OPEN": 11
   },
   "records": [
@@ -19169,6 +19169,158 @@
         "path": "docs/asl-061c-rev2d6-native-optical-rendering.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/8c1ca10d7514724ea688ffa69f8ae9aac06f3644/docs/asl-061c-rev2d6-native-optical-rendering.md"
       }
+    },
+    {
+      "id": "HIM-12",
+      "title": "Two-input spatial parallelogram with independent branch oracle",
+      "status": "SCOPED",
+      "tags": [
+        "kinematics",
+        "mechanical",
+        "oracle"
+      ],
+      "evidence": "697 combinations a∈[-.2,.2]rad, rack±4mm, four branches fixed length, closed tie rod sqrt(85²+35²)mm. Analytic sinusoidal root vs Brent max8.1532e-16rad, max arm/tie residual2.84217e-14mm; explicit sign and derivative bound in frozen branch.",
+      "limits": "Equal parallel arms, fixed upright camber, not general double wishbone, physical loads or measured reference. Out-of-domain guard; r80 control was not impossible, replaced by r200 and original failure logged.",
+      "source": {
+        "pr": 4,
+        "sha": "70cf71df7243d2e73f096c007975976e36ada54d",
+        "path": "docs/high-impact-modeling-12-spatial-mechanics.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/70cf71df7243d2e73f096c007975976e36ada54d/docs/high-impact-modeling-12-spatial-mechanics.md"
+      },
+      "reuse": "Equal parallel arms, fixed upright camber, not general double wishbone, physical loads or measured reference. Out-of-domain guard; r80 control was not impossible, replaced by r200 and original failure logged."
+    },
+    {
+      "id": "HIM-13",
+      "title": "Selected spatial capsule clearance with two-input Lipschitz margins",
+      "status": "SCOPED",
+      "tags": [
+        "clearance",
+        "capsule",
+        "mechanical"
+      ],
+      "evidence": "697×16=11152 segment-pair screens, all lower margins≥7.484328mm vs1mm; damper [98.5157825,124.1933858] vs[65,145]. Crossmember inserted after missing mount seen in native render; previous 11-pair audit and image retained.",
+      "limits": "Conservative proxy pairs only, binary64 bounds, not all-pair actual mesh CCD, wheel/brake/chassis absent, intended contacts and real joint retention not certified.",
+      "source": {
+        "pr": 4,
+        "sha": "70cf71df7243d2e73f096c007975976e36ada54d",
+        "path": "docs/high-impact-modeling-12-spatial-mechanics.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/70cf71df7243d2e73f096c007975976e36ada54d/docs/high-impact-modeling-12-spatial-mechanics.md"
+      },
+      "reuse": "Conservative proxy pairs only, binary64 bounds, not all-pair actual mesh CCD, wheel/brake/chassis absent, intended contacts and real joint retention not certified."
+    },
+    {
+      "id": "HIM-14",
+      "title": "Hardpoint loft and CAD validity is not tessellation validity",
+      "status": "SCOPED",
+      "tags": [
+        "cad",
+        "loft",
+        "tessellation"
+      ],
+      "evidence": "Prism71259.523mm3/6618tri, revised loft52770.510mm3/12754tri (-25.946% volume); mesh/CAD errors .0019093%/.0590691%. First valid loft had14 triangles≤1e-12m2, min2.5325984e-14m2; adjusted section radii and retessellated, no deletion. Common nominal circle radii18/4/3mm.",
+      "limits": "No complete bore center or Class-A/shading, strength or topology optimization proof. Keep rejected STEP, evaluate represented mesh and native clay.",
+      "source": {
+        "pr": 4,
+        "sha": "70cf71df7243d2e73f096c007975976e36ada54d",
+        "path": "docs/high-impact-modeling-12-spatial-mechanics.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/70cf71df7243d2e73f096c007975976e36ada54d/docs/high-impact-modeling-12-spatial-mechanics.md"
+      },
+      "reuse": "No complete bore center or Class-A/shading, strength or topology optimization proof. Keep rejected STEP, evaluate represented mesh and native clay."
+    },
+    {
+      "id": "HIM-15",
+      "title": "Axially assembled bolted split seat with actual bored ball",
+      "status": "SCOPED",
+      "tags": [
+        "bearing",
+        "assembly",
+        "retention"
+      ],
+      "evidence": "CAD/param unpierced profile volume error .0713794%; pierced CAD .0263548%. Actual mesh projection min throat4.6455856mm, ball-seat radial gap .1980641mm, pin tilted±10deg margin .6295074mm, bored ball pin gap .0990663mm, four bolt gap .1997035mm. Each half z≥0 and outward axial translation increases point distance to centered ball; projected clearance certifies aligned pin approach.",
+      "limits": "Separate coupon, not installed at suspension tips. Axial escape restricted for aligned ideal sphere only; no arbitrary escape, threads, preload, elasticity, retention force or physical manufacturing.",
+      "source": {
+        "pr": 4,
+        "sha": "70cf71df7243d2e73f096c007975976e36ada54d",
+        "path": "docs/high-impact-modeling-12-spatial-mechanics.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/70cf71df7243d2e73f096c007975976e36ada54d/docs/high-impact-modeling-12-spatial-mechanics.md"
+      },
+      "reuse": "Separate coupon, not installed at suspension tips. Axial escape restricted for aligned ideal sphere only; no arbitrary escape, threads, preload, elasticity, retention force or physical manufacturing."
+    },
+    {
+      "id": "HIM-16",
+      "title": "Inscribed polygon bore counterexample and circular CAD recovery",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "cad",
+        "clearance",
+        "negative-control"
+      ],
+      "evidence": "Six-sided nut hole nominal r1.5 has actual projected radius1.2990381mm vs pin1.3, interference .0009619mm. Initial permissive audit exposed and retained; circular CAD hole in hex nut actual gap .1997035mm, final gate≥.1mm.",
+      "limits": "Unthreaded visual nut; no torque/fastener certification. Use actual projected mesh clearance, not nominal radius; never accept a negative gap as pass.",
+      "source": {
+        "pr": 4,
+        "sha": "70cf71df7243d2e73f096c007975976e36ada54d",
+        "path": "docs/high-impact-modeling-12-spatial-mechanics.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/70cf71df7243d2e73f096c007975976e36ada54d/docs/high-impact-modeling-12-spatial-mechanics.md"
+      },
+      "reuse": "Unthreaded visual nut; no torque/fastener certification. Use actual projected mesh clearance, not nominal radius; never accept a negative gap as pass."
+    },
+    {
+      "id": "HIM-17",
+      "title": "Nonuniform animated scale plus rotation can break interface closure",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "godot",
+        "animation",
+        "negative-control"
+      ],
+      "evidence": "43 objects/107918tri native counts preserved. Godot default key closure18.569512mm, precise25fps/no optimizer/no compression18.309467mm despite marker .000016660mm; scale probe shows nonorthogonal basis columns in shaft/spring while glTF source scale channel correct.",
+      "limits": "Specific native case, no general engine defect attribution. Audit full endpoint transformations and basis, not marker centers or triangle counts.",
+      "source": {
+        "pr": 4,
+        "sha": "70cf71df7243d2e73f096c007975976e36ada54d",
+        "path": "docs/high-impact-modeling-12-spatial-mechanics.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/70cf71df7243d2e73f096c007975976e36ada54d/docs/high-impact-modeling-12-spatial-mechanics.md"
+      },
+      "reuse": "Specific native case, no general engine defect attribution. Audit full endpoint transformations and basis, not marker centers or triangle counts."
+    },
+    {
+      "id": "HIM-18",
+      "title": "Separate rotation parent and scale child",
+      "status": "SCOPED",
+      "tags": [
+        "gltf",
+        "godot",
+        "hierarchy"
+      ],
+      "evidence": "Split two nodes in GLB JSON only, binary unchanged; precise key closure .000056497mm vs18.309467mm. 200 midpoint closure .003452082mm still FAIL1um, consistent Blender midpoint .003450927mm.",
+      "limits": "Key recovery only, not entire baked playback; retain original GLB and both failing configurations. Do not claim 25fps sufficient.",
+      "source": {
+        "pr": 4,
+        "sha": "70cf71df7243d2e73f096c007975976e36ada54d",
+        "path": "docs/high-impact-modeling-12-spatial-mechanics.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/70cf71df7243d2e73f096c007975976e36ada54d/docs/high-impact-modeling-12-spatial-mechanics.md"
+      },
+      "reuse": "Key recovery only, not entire baked playback; retain original GLB and both failing configurations. Do not claim 25fps sufficient."
+    },
+    {
+      "id": "HIM-19",
+      "title": "Runtime mechanical solver in native imported cell",
+      "status": "SCOPED",
+      "tags": [
+        "godot",
+        "kinematics",
+        "runtime"
+      ],
+      "evidence": "GDScript computes a/r directly, not replaying poses, 401 cases per3 import modes; closure .000030038mm, marker .000029802mm, tie length .000018859mm, theta discrepancy3.33e-16rad. Actual GodotDemo slider callbacks9/9, tie length .000003957mm. Default decoded nearest position max1.867631um 3/43 above1um; precise/split .001901586um zero.",
+      "limits": "M2 local kinematic solver only; headless demo, no physical GPU, collision dynamics, all meshes' triangle identity, complete physical interfaces, production or baked animation approval. Use precise geometry and runtime pose authority in scoped consumer.",
+      "source": {
+        "pr": 4,
+        "sha": "70cf71df7243d2e73f096c007975976e36ada54d",
+        "path": "docs/high-impact-modeling-12-spatial-mechanics.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/70cf71df7243d2e73f096c007975976e36ada54d/docs/high-impact-modeling-12-spatial-mechanics.md"
+      },
+      "reuse": "M2 local kinematic solver only; headless demo, no physical GPU, collision dynamics, all meshes' triangle identity, complete physical interfaces, production or baked animation approval. Use precise geometry and runtime pose authority in scoped consumer."
     }
   ]
 }
