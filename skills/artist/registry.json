@@ -9,11 +9,11 @@
     "verification": "Document retrieval, registry checks, and VISION local ZIP CRC/SHA-256 verification; experimental results are historical reports, not rerun in this cataloging task. FORGE cards: historical reports inspected; native experiments not rerun during cataloging. Surface Mastery: four archive CRC and 488 manifest entries checked; 47 distinct Python tests rerun (56 executions including repeated nine); native evidence historical. Endurance: seven local ZIP CRC checks and 809 manifest entries verified; prior native experiments not rerun. CRITIC: 905 manifest entries, 92 unit tests and T01 point/transfer exact JSON replay verified; other matrices/native results historical."
   },
   "counts": {
-    "SCOPED": 228,
+    "SCOPED": 237,
     "PRELIMINARY": 42,
     "INCONCLUSIVE": 7,
-    "NEGATIVE_CONTROL": 53,
-    "OPEN": 25
+    "NEGATIVE_CONTROL": 55,
+    "OPEN": 26
   },
   "records": [
     {
@@ -6714,6 +6714,222 @@
         "sha": "4f0809afea9819fec75d42ee44e2e5d12daf7e02",
         "path": "docs/critic-0818-intrinsic-reconstruction-skills.md",
         "url": "https://github.com/Jugadru/APEX-Evolution/blob/4f0809afea9819fec75d42ee44e2e5d12daf7e02/docs/critic-0818-intrinsic-reconstruction-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0819-01",
+      "title": "Restricted window repair failure",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "CCD",
+        "optimization"
+      ],
+      "evidence": "16 grouped LP and four independent orientation MILP formulations infeasible; old window path10 initial+16 transient fails.",
+      "limits": "Restricted fixed-axis proposals, not proof general repair impossible.",
+      "reuse": "Stop equivalent refix and investigate source topology or alternate endpoints.",
+      "source": {
+        "pr": null,
+        "sha": "45659cbe42e7792ddb81aa6500909b5652e878ee",
+        "path": "docs/critic-0819-spatiotemporal-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/45659cbe42e7792ddb81aa6500909b5652e878ee/docs/critic-0819-spatiotemporal-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0819-02",
+      "title": "Exact local path obstruction",
+      "status": "SCOPED",
+      "tags": [
+        "contact",
+        "topology"
+      ],
+      "evidence": "Five shared-edge sign changes with positive cross-edge dot lower bound on per-coordinate1um boxes; max tested radii10,25,1,25,1um.",
+      "limits": "Only paths to old endpoint inside certified boxes; not all paths or endpoints.",
+      "reuse": "Check exact determinant signs and conservative same-side bound before adding waypoints.",
+      "source": {
+        "pr": null,
+        "sha": "45659cbe42e7792ddb81aa6500909b5652e878ee",
+        "path": "docs/critic-0819-spatiotemporal-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/45659cbe42e7792ddb81aa6500909b5652e878ee/docs/critic-0819-spatiotemporal-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0819-03",
+      "title": "Barycentric monotonicity",
+      "status": "SCOPED",
+      "tags": [
+        "intersection",
+        "Bernstein"
+      ],
+      "evidence": "14/14 cells,28 active branches,364 exact inequalities, boundary metric limits agree; increasing control not certified.",
+      "limits": "Archived affine-minor partition; no general depth, coplanar polygon or nonlinear proof.",
+      "reuse": "Prove feasibility, slope upper bound and nonpositive derivative with rational signs.",
+      "source": {
+        "pr": null,
+        "sha": "45659cbe42e7792ddb81aa6500909b5652e878ee",
+        "path": "docs/critic-0819-spatiotemporal-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/45659cbe42e7792ddb81aa6500909b5652e878ee/docs/critic-0819-spatiotemporal-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0819-04",
+      "title": "Lower anchor budget failures",
+      "status": "NEGATIVE_CONTROL",
+      "tags": [
+        "acquisition",
+        "normals"
+      ],
+      "evidence": "12 intermediate-budget and24 two-stage acquisition conditions;72 regional outcomes all FAIL at tested reduced budgets.",
+      "limits": "Simulated observations; not universal impossibility. Prior768/640 retained.",
+      "reuse": "Change acquisition hypothesis rather than thresholds.",
+      "source": {
+        "pr": null,
+        "sha": "45659cbe42e7792ddb81aa6500909b5652e878ee",
+        "path": "docs/critic-0819-spatiotemporal-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/45659cbe42e7792ddb81aa6500909b5652e878ee/docs/critic-0819-spatiotemporal-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0819-05",
+      "title": "Nonlinear tensor constrained graph solve",
+      "status": "SCOPED",
+      "tags": [
+        "curvature",
+        "optimization"
+      ],
+      "evidence": "Three analytic quadratic controls geometry0/3 without tensor vs3/3 with exact tensor;2700/2700 independently verified pair certificates.",
+      "limits": "Additional exact tensor observation, fixed plane; not automotive global solver.",
+      "reuse": "Treat tensors as explicit observation cost; verify trajectory and position/reflection.",
+      "source": {
+        "pr": null,
+        "sha": "45659cbe42e7792ddb81aa6500909b5652e878ee",
+        "path": "docs/critic-0819-spatiotemporal-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/45659cbe42e7792ddb81aa6500909b5652e878ee/docs/critic-0819-spatiotemporal-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0819-06",
+      "title": "Automatic transition two-jet discovery",
+      "status": "SCOPED",
+      "tags": [
+        "G2",
+        "parametric"
+      ],
+      "evidence": "3 positive controls,2 rejected and2 inconclusive with known seam map.",
+      "limits": "Polynomial normal-direction transition, not general correspondence or G2.",
+      "reuse": "Derive two-jets by chain rule then independently check previous symbolic contract.",
+      "source": {
+        "pr": null,
+        "sha": "45659cbe42e7792ddb81aa6500909b5652e878ee",
+        "path": "docs/critic-0819-spatiotemporal-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/45659cbe42e7792ddb81aa6500909b5652e878ee/docs/critic-0819-spatiotemporal-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0819-07",
+      "title": "Semantic evidence fusion",
+      "status": "SCOPED",
+      "tags": [
+        "semantics",
+        "materials"
+      ],
+      "evidence": "Six controls,4 abstentions and2 proposals; no authorization.",
+      "limits": "Externally supplied verified status; not autonomous authentication.",
+      "reuse": "Preserve unknown or conflicting material/intent and require external authority.",
+      "source": {
+        "pr": null,
+        "sha": "45659cbe42e7792ddb81aa6500909b5652e878ee",
+        "path": "docs/critic-0819-spatiotemporal-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/45659cbe42e7792ddb81aa6500909b5652e878ee/docs/critic-0819-spatiotemporal-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0819-08",
+      "title": "Camera calibration controls",
+      "status": "SCOPED",
+      "tags": [
+        "camera",
+        "reference"
+      ],
+      "evidence": "3 synthetic fits16 train/8 heldout, max .845979px; exact scale gauge control. Photo license metadata verified.",
+      "limits": "Real photo retrieval failed, no calibrated correspondences, real calibration NOT_RUN.",
+      "reuse": "Require source rights, verified dimensions and holdout correspondence checks.",
+      "source": {
+        "pr": null,
+        "sha": "45659cbe42e7792ddb81aa6500909b5652e878ee",
+        "path": "docs/critic-0819-spatiotemporal-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/45659cbe42e7792ddb81aa6500909b5652e878ee/docs/critic-0819-spatiotemporal-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0819-09",
+      "title": "Historical coefficient localization",
+      "status": "SCOPED",
+      "tags": [
+        "precision",
+        "replay"
+      ],
+      "evidence": "108 single-coordinate tests;2 of9 mismatches reproducible by opposite single ULP changes with unchanged float32, independent coefficient checker passes.",
+      "limits": "Hypotheses only, actual cause unknown, seven not reproduced, no archive modification.",
+      "reuse": "Use multilinearity to rule out single-coordinate explanations.",
+      "source": {
+        "pr": null,
+        "sha": "45659cbe42e7792ddb81aa6500909b5652e878ee",
+        "path": "docs/critic-0819-spatiotemporal-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/45659cbe42e7792ddb81aa6500909b5652e878ee/docs/critic-0819-spatiotemporal-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0819-10",
+      "title": "Independent component transfer",
+      "status": "SCOPED",
+      "tags": [
+        "transfer",
+        "CCD"
+      ],
+      "evidence": "GT brake disc and intake runner, two methods6/6 each, fixed3 worst .119078mm/.554891deg;24975/24975 independent proofs.",
+      "limits": "Nominal units and simulated complete normals. Initial runner mask empty, logged and adjusted axis; not tensor-target transfer.",
+      "reuse": "Check nonempty damage coverage before solve; audit source, endpoints and path.",
+      "source": {
+        "pr": null,
+        "sha": "45659cbe42e7792ddb81aa6500909b5652e878ee",
+        "path": "docs/critic-0819-spatiotemporal-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/45659cbe42e7792ddb81aa6500909b5652e878ee/docs/critic-0819-spatiotemporal-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0819-11",
+      "title": "Native geometry readbacks",
+      "status": "SCOPED",
+      "tags": [
+        "blender",
+        "godot"
+      ],
+      "evidence": "9 imports each,18/18 decoded buffers within1um/.01deg.",
+      "limits": "No new renders/optical/material/motion or independent art validation.",
+      "reuse": "Do not substitute native import for safety or artistic proof.",
+      "source": {
+        "pr": null,
+        "sha": "45659cbe42e7792ddb81aa6500909b5652e878ee",
+        "path": "docs/critic-0819-spatiotemporal-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/45659cbe42e7792ddb81aa6500909b5652e878ee/docs/critic-0819-spatiotemporal-skills.md"
+      }
+    },
+    {
+      "id": "CRITIC0819-12",
+      "title": "Integrated qualification",
+      "status": "OPEN",
+      "tags": [
+        "safety",
+        "production"
+      ],
+      "evidence": "440 tests exit0 after bounded retry;422 previous preserved;2456 files,2362 byte-identical.",
+      "limits": "Window B0/B2, lower budgets R1, general nonlinear solve, semantics, photos, original nine replay causes and historical gates blocked; no M3/M5.",
+      "reuse": "No merge, assets published, weights update or production promotion.",
+      "source": {
+        "pr": null,
+        "sha": "45659cbe42e7792ddb81aa6500909b5652e878ee",
+        "path": "docs/critic-0819-spatiotemporal-skills.md",
+        "url": "https://github.com/Jugadru/APEX-Evolution/blob/45659cbe42e7792ddb81aa6500909b5652e878ee/docs/critic-0819-spatiotemporal-skills.md"
       }
     }
   ]
