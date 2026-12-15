@@ -630,3 +630,7 @@ Owner requested resolve all prior non-green stages, no E–L progression. Recove
 
 ## MEMORY 1.4 REV10 R06
 [Evidence](docs/memory-14-rev10-r06-multilevel-bounds.md), AM-113–118. Six original archive CRC/SHA checks, 1632 manifest entries, 328 historical software/evidence tests +13 new. Three-level THB 223 active vs163; two preconditioned nonlinear runs 0/4 dual10%, R04 superior retained. New deformation .103145mm/1.998810deg continuous certificate. Adaptive paired energy reduction bounds for R05 specified candidate exclude 10%, not global infeasibility. Three reduced LODs each, six native continuous certificates, combined 129162/119892/110004 vs138432 triangles, 310/310 seam and supplementary attributes/pivot preserved. Original REV9, full native replay, solver convergence, general geometry, Class-A and production blocked.
+
+
+## MEMORY 1.4 REV10 R07
+[Evidence](docs/memory-14-rev10-r07-feasible-collapse.md), AM-119–124. Seven archives, 1737 manifest entries, 341 prior checks +13 new evidence methods. Finite SQP four successful subproblems, remaining 27 separator violations; .95 candidate sampled6.856434%/6.175859%, continuous deformation .124662mm/1.999946deg. Specified energy intervals exclude dual10%; frozen one-ray bound excludes all s in [0,1] only. 2498 independent contractions accepted/890 rejected, 105008 tris vs110004; native max .166683mm/1.999584deg, exact seam310/310, attributes/pivot preserved. Prior candidates and 13 historical failures retained, original REV9, global convergence, Class-A and production blocked.
