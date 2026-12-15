@@ -411,3 +411,7 @@ Read [AM-107–112](docs/memory-14-rev10-r05-certified-lod.md). Recompute metric
 
 ## MEMORY REV10 R06
 Read [AM-113–118](docs/memory-14-rev10-r06-multilevel-bounds.md). Truncate at each nested refinement level and test prior-space embedding, partition and locality. Distinguish descent from convergence. Certify actual rounded coefficients and dyadic domain coverage; integrate stable paired differences with exact exterior cancellation for compact support. Use decoded-frame contractions only within verified tensor charts; certify native restored indices at every level, keep shared seams and complete attributes, and do not infer runtime transitions from persistent thresholds. Preserve negative controls.
+
+
+## MEMORY REV10 R07
+Read [AM-119–124](docs/memory-14-rev10-r07-feasible-collapse.md). Separate finite SQP convergence and numerical multipliers from semi-infinite feasibility; certify rounded coefficients and energy, use frozen quadratic along a single stored ray only within its proved scale interval. Protect boundary and link condition for individual contractions, verify exact chart area/orientation and replacement-face continuous bounds; after native readback, recertify inherited and changed faces. Retain negative witnesses, prior candidates and visual limitations.
