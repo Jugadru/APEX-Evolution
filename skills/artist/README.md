@@ -976,3 +976,7 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 
 ## High-Impact Modeling 1.1
 [Six operational cards HIM-06–11](https://github.com/Jugadru/APEX-Evolution/blob/77d4678c96a749bf27c5b13cf199b863674b477d/docs/high-impact-modeling-11-functional-assembly.md): hybrid mechanical interfaces, linkage closure, spherical tilt, CAD finishing, animation import failure and precise native playback. Scoped experimental evidence, no production or independent art approval.
+
+
+## High-Impact Modeling 1.2
+[Eight operational cards HIM-12–19](https://github.com/Jugadru/APEX-Evolution/blob/70cf71df7243d2e73f096c007975976e36ada54d/docs/high-impact-modeling-12-spatial-mechanics.md): two-input spatial linkage, capsule envelopes, CAD loft tessellation, split-seat assembly, inscribed bore negative, animated scale/rotation negative, separated hierarchy, runtime kinematic solver. Scoped experimental results, no production or independent art approval.
