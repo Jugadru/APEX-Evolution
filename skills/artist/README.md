@@ -980,3 +980,7 @@ Recover [AM-087–091](../../docs/memory-14-rev10-angular-skills.md) for exact g
 
 ## MEMORY 1.4 REV10 R06
 [R06](../../docs/memory-14-rev10-r06-multilevel-bounds.md) — AM-113–118. Three-level THB with numerical embedding of prior space, adaptive paired-energy bounds for the R05 candidate, continuous normal cone of new deformation and three reduced native index levels per panel. 965 records. Fairness and historical failed levels remain blocked; no promotion.
+
+
+## MEMORY 1.4 REV10 R07
+[R07](../../docs/memory-14-rev10-r07-feasible-collapse.md) — AM-119–124. Finite SQP and KKT diagnostics, actual new-candidate energy and one-ray exclusion, individual decoded-frame edge contractions and native certificates. 971 records. Dual10%, semi-infinite/global feasibility, historical failed levels and original REV9 remain blocked; no promotion.
