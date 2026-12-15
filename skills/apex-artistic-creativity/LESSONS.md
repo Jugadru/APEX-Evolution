@@ -68,3 +68,6 @@ Consulte [CREATIVITY_19.md](CREATIVITY_19.md). CCD exato estendido à montagem V
 
 ## Atualização C20
 Consulte [CREATIVITY_20.md](CREATIVITY_20.md). BVH inteiro e rotação racional certificam margem .001 na mandíbula Aureus ideal, com controles negativos e contenção inicial; não biomecânica ou Blender arredondado. Compensação de volume preserva os quads sem contatos, mas não recupera fidelidade local. Reposicionamento tangencial melhora slivers mantendo gates; usar amostragem local. Preservar negativos MDC e estéreo e limites artísticos.
+
+## C21 — preflight bloqueado (não concluída)
+Consulte [CREATIVITY_21_PRECHECK.md](CREATIVITY_21_PRECHECK.md). Fixture racional independente demonstra que torque antagonista não implica retenção axial. Runtime Python/Blender bloqueado antes de executar; sem nova validação binária ou promoção. C20 permanece referência histórica.
