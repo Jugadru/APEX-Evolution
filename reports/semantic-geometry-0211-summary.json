@@ -1,0 +1,176 @@
+{
+  "base": "ea1f5ed940c3c447acff09a18e0674a63d00c979",
+  "memory": {
+    "sha": "516a357e53cf19aefcccceb8ed613045e8a9fac9",
+    "records": 963
+  },
+  "seeds": {
+    "fit": 1569406991,
+    "cert": 2539118091,
+    "occlusion": 1299265892,
+    "rays": 13921137,
+    "asymmetric": 3207243282
+  },
+  "tests": {
+    "prior": 110,
+    "new": 5,
+    "total": 115
+  },
+  "prior_manifest": 366,
+  "prior_archive_sha256": "5ce5ea6c347912fd2a07c7a140bfad4d5a4ce9d1cf0ef859fded95b2b97fb1b3",
+  "e0_identical": true,
+  "fit": {
+    "readings": 246,
+    "passed": {
+      "radial": 0,
+      "semantic": 3,
+      "semantic-active": 3
+    },
+    "dense_errors": {
+      "radial": [
+        0.0017658569090381881,
+        0.020387505627581626,
+        0.0342324783743716,
+        0.025577987536345548,
+        0.022172115344144983
+      ],
+      "semantic": [
+        5.551115123125783e-16,
+        3.92030852225389e-12,
+        4.440892098500626e-16,
+        0.00150802143911144,
+        0.015387609233781241
+      ],
+      "semantic-active": [
+        4.440892098500626e-16,
+        4.774292072795561e-12,
+        5.551115123125783e-16,
+        0.0014214062672467387,
+        0.012437830926049331
+      ]
+    },
+    "reference_c2": [
+      2.3625562032203104e-7,
+      2.6653260488951336e-7,
+      0.0002654298884719674,
+      0.003270383951370359,
+      3.4279705585227305e-7
+    ],
+    "approved_vertex_error": 0,
+    "normal_max": {
+      "radial": [
+        0.8417391827465037,
+        11.301185033993004,
+        30.034925509012496,
+        21.499092872423358,
+        14.903535894680507
+      ],
+      "semantic": [
+        9.21570315426247e-10,
+        3.854207775370098e-9,
+        8.51416377655951e-10,
+        2.971562980165323,
+        7.7474872867029365
+      ],
+      "semantic-active": [
+        8.538977162584093e-10,
+        4.3204827738651856e-9,
+        1.0609788143035023e-9,
+        1.4686879753090458,
+        6.0414029618880765
+      ]
+    },
+    "reflection_max": {
+      "radial": [
+        1.6833931248384681,
+        22.565615427129348,
+        59.9681849913602,
+        42.76619499756808,
+        29.730351225250143
+      ],
+      "semantic": [
+        1.8334932957762215e-9,
+        7.692596637452856e-9,
+        1.6955051632667722e-9,
+        5.9293028894670865,
+        15.491164699647781
+      ],
+      "semantic-active": [
+        1.7042671747986118e-9,
+        8.629527047315782e-9,
+        2.1191538031471456e-9,
+        2.932439349314204,
+        12.059287237106464
+      ]
+    }
+  },
+  "tess": {
+    "triangles": [
+      14080,
+      13312
+    ],
+    "reference_triangles": [
+      131072,
+      131072
+    ],
+    "position": [
+      0.00009265186979711246,
+      0.00009694882353982631
+    ],
+    "angle_deg": [
+      0.9705195400301022,
+      0.9716114094104144
+    ],
+    "depth_max": 0.000110626220703125,
+    "reflection_max": 0.4348937689174441,
+    "passed": 2
+  },
+  "occlusion": {
+    "total": 12,
+    "active_unique": 12,
+    "random_unique": 1,
+    "visible": 182,
+    "hidden": 19
+  },
+  "rays": {
+    "configurations": 4,
+    "roots": 16,
+    "unknown": 0,
+    "asymmetric_local_double": 6,
+    "second_upper": -7.9797070345557
+  },
+  "historical": {
+    "dual": 10,
+    "angular": 10,
+    "triangles": 833784,
+    "max_angle": 0.9852901904439695
+  },
+  "native": {
+    "models": 24,
+    "renders": 72,
+    "rays": 460800,
+    "seconds": 14.085685143000035,
+    "reflection_models": 9,
+    "reflection_renders": 18,
+    "reflection_seconds": 24.801305436999996,
+    "reflection_triangles": 165888,
+    "reflection_faces_identical": true
+  },
+  "source_blob_sha": {
+    "semantic/asymmetric.py": "54a822b0ea5d3d628cbfedc9645a704fde4cf976",
+    "semantic/audit.py": "bd7dc1b772aad8c6498f1c402ce6c7dc5dbd7dc8",
+    "semantic/certificate.py": "4dcbc29a7f8480c63a6684b468592b58dad2d226",
+    "semantic/prepare.py": "e2d2ce6d642d82cd12da3cdad2a90e033a3d45e0",
+    "semantic/reflection_native.py": "001e885a6fae06a55950bcb129ed451cffd14109",
+    "semantic/reflection_prepare.py": "6bb4de31215f3653b44a14b63fe481c4fc568f3c",
+    "semantic/study.py": "480af6806224f81b7586c206736cbacdffa2edc1",
+    "test_semantic.py": "4abd0de0cf3e3408419cbb844005a1c62dfa5eae"
+  },
+  "status": "BLOCKED",
+  "archive": {
+    "entries": 504,
+    "manifest": 503,
+    "bytes": 15001254,
+    "sha256": "5d1b8994b23b74a4477ceabf69cee0dd2faf593d0afcdc4d39493cd282194681"
+  }
+}
